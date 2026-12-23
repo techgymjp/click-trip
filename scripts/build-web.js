@@ -12,6 +12,8 @@ for (const item of ['index.html', 'css', 'js', 'icon.svg']) {
 // 観光地データはゲームが読む spots.json だけを同梱する（spots_base.json はデータ作成用）
 fs.mkdirSync(path.join(out, 'data'), { recursive: true });
 fs.copyFileSync(path.join(root, 'data', 'spots.json'), path.join(out, 'data', 'spots.json'));
+// 観光地データの各言語の訳（使う言語の分だけゲームが読む）
+if (fs.existsSync(path.join(root, 'data', 'i18n'))) fs.cpSync(path.join(root, 'data', 'i18n'), path.join(out, 'data', 'i18n'), { recursive: true });
 // アプリ（Android / iOS）に同梱するときは、Web 版だけの部分（ストアへのリンクと、それを端末によって隠す処理）を取り除く。
 // iOS の審査では、端末によって出し分ける機能は「審査中に隠した機能」と見なされるため、アプリには最初から入れない
 if (process.env.APP_BUILD === '1') {

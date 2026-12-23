@@ -712,6 +712,7 @@
       el.addEventListener('change', () => { Sound.se('cursor'); I18N.setLang(el.value); });
     });
     I18N.onChange(() => {
+      if (!S) return; // 観光地データを読み込む前
       refresh();
       if (pendingStart) showGateways(pendingStart.mode, pendingStart.gps);
       if (!$('arrival').hidden && current) openArrival(current, [current, ...arrivalGroup.filter((x) => x.id !== current.id)], null);

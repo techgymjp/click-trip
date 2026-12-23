@@ -70,18 +70,44 @@ const I18N = (() => {
     try { localStorage.setItem(STORE_KEY, l); } catch (e) { /* 保存不可 */ }
     apply();
     listeners.forEach((f) => f(l));
+    loadSpotText(l);
   }
 
-  // 日本語以外では、観光地の名前・解説・クイズは英訳（name_en など）を使う
-  const en = () => lang !== 'ja';
+  // 観光地の名前・所在地・解説・クイズの訳（data/i18n/<言語>.json）。使う言語の分だけ、必要になったときに読む。
+  // 形式: { p: { 都道府県名: 訳 }, s: { id: [名前, 所在地, 解説, クイズ] } }。訳の無い項目は英語で出す
+  const SPOT_TEXT = {};
+  const loadingSpotText = {};
+  function loadSpotText(l) {
+    if (l === 'ja' || l === 'en' || SPOT_TEXT[l] || loadingSpotText[l]) return;
+    loadingSpotText[l] = fetch(`data/i18n/${l}.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!d) return;
+        SPOT_TEXT[l] = d;
+        if (l === lang) listeners.forEach((f) => f(l));
+      })
+      .catch(() => { /* 読めなければ英語のまま */ })
+      .finally(() => { delete loadingSpotText[l]; });
+  }
+  const ja = () => lang === 'ja';
+  const local = (s, i) => { const d = SPOT_TEXT[lang]; const v = d && d.s[s.id]; return (v && v[i]) || ''; };
+  const prefLocal = (p) => { const d = SPOT_TEXT[lang]; return (d && d.p && d.p[p]) || PREF_EN[p] || p; };
+  // 所在地は、東アジアの言語では「県 市区」、それ以外は「市区, 県」の順
+  const BIG_FIRST = { ko: ' ', 'zh-TW': '' };
 
-  // 観光地の表示用テキスト。英訳がなければ日本語のまま
+  // 観光地の表示用テキスト。日本語以外は、その言語の訳 → 英訳 → 日本語の順に使う
   const spot = {
-    name: (s) => (en() && s.name_en) || s.name,
-    pref: (s) => (en() && PREF_EN[s.pref]) || s.pref,
-    place: (s) => (en() ? [s.area_en, PREF_EN[s.pref] || s.pref].filter(Boolean).join(', ') : `${s.pref} ${s.addr && s.addr !== s.name ? s.addr : ''}`.trim()),
-    desc: (s) => (en() ? s.desc_en : s.desc),
-    quiz: (s) => (en() ? s.quiz_en : s.quiz),
+    name: (s) => (ja() ? s.name : local(s, 0) || s.name_en || s.name),
+    pref: (s) => (ja() ? s.pref : prefLocal(s.pref)),
+    place: (s) => {
+      if (ja()) return `${s.pref} ${s.addr && s.addr !== s.name ? s.addr : ''}`.trim();
+      const area = local(s, 1) || s.area_en || '';
+      const pref = prefLocal(s.pref);
+      if (lang in BIG_FIRST) return [pref, area].filter(Boolean).join(BIG_FIRST[lang]);
+      return [area, pref].filter(Boolean).join(lang === 'ar' ? '، ' : ', ');
+    },
+    desc: (s) => (ja() ? s.desc : local(s, 2) || s.desc_en || s.desc),
+    quiz: (s) => (ja() ? s.quiz : local(s, 3) || s.quiz_en || s.quiz),
   };
 
   // 言語を選ぶ <select> に選択肢を入れる（表示名はその言語自身の名前）
@@ -90,11 +116,13 @@ const I18N = (() => {
     sel.value = lang;
   }
 
+  loadSpotText(lang);
+
   return {
     t, apply, setLang, spot, fillSelect,
     get dirs() { return LANGS[lang].dirs || null; },
     get rtl() { return LANGS[lang].dir === 'rtl'; },
-    prefName: (p) => (en() && PREF_EN[p]) || p,
+    prefName: (p) => (ja() ? p : prefLocal(p)),
     get lang() { return lang; },
     get locale() { return LANGS[lang].locale; },
     onChange(f) { listeners.push(f); },
