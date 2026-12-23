@@ -1,0 +1,2502 @@
+[
+ {
+  "id": "15-10262",
+  "name": "Teradomari-Kaigan-Onsen",
+  "area": "Nagaoka"
+ },
+ {
+  "id": "15-10263",
+  "name": "Teradomari-Onsen",
+  "area": "Nagaoka"
+ },
+ {
+  "id": "15-10289",
+  "name": "Burgruine Tochio",
+  "area": "Nagaoka"
+ },
+ {
+  "id": "15-10352",
+  "name": "Teradomari-Nozumi-Kaigan-Onsen",
+  "area": "Nagaoka"
+ },
+ {
+  "id": "15-10402",
+  "name": "Kannon-Fest (Sanjō)",
+  "area": "Sanjō"
+ },
+ {
+  "id": "15-10599",
+  "name": "Shiunji-Gedenkpark der Präfektur",
+  "area": "Shibata"
+ },
+ {
+  "id": "15-10612",
+  "name": "Suwa-Schrein und Higashi-Park",
+  "area": "Shibata"
+ },
+ {
+  "id": "15-10613",
+  "name": "Burgruinenpark Shibata",
+  "area": "Shibata"
+ },
+ {
+  "id": "15-10661",
+  "name": "Burgruine Ōida",
+  "area": "Tōkamachi"
+ },
+ {
+  "id": "15-10662",
+  "name": "Tempel Jingū-ji (Tōkamachi)",
+  "area": "Tōkamachi"
+ },
+ {
+  "id": "15-10720",
+  "name": "Bergöffnungsfest an der Burgruine Fushiguro",
+  "area": "Tōkamachi"
+ },
+ {
+  "id": "15-10738",
+  "name": "Kiyotsukyō-Koide-Onsen",
+  "area": "Tōkamachi"
+ },
+ {
+  "id": "15-10739",
+  "name": "Kiyotsukyō-Onsen",
+  "area": "Tōkamachi"
+ },
+ {
+  "id": "15-10753",
+  "name": "Burgruinenpark Matsudai",
+  "area": "Tōkamachi"
+ },
+ {
+  "id": "15-10765",
+  "name": "Matsudai-Kannon-Fest",
+  "area": "Tōkamachi"
+ },
+ {
+  "id": "15-10773",
+  "name": "Daigenji-Kōgen-Hochland",
+  "area": "Tōkamachi"
+ },
+ {
+  "id": "15-10805",
+  "name": "Burgruine Murakami",
+  "area": "Murakami"
+ },
+ {
+  "id": "15-10826",
+  "name": "Ikoi-no-Mori und Shojō-ji-Park",
+  "area": "Murakami"
+ },
+ {
+  "id": "15-10835",
+  "name": "Burgruine Hirabayashi",
+  "area": "Murakami"
+ },
+ {
+  "id": "15-10857",
+  "name": "Suzugataki-Wasserfall",
+  "area": "Murakami"
+ },
+ {
+  "id": "15-10873",
+  "name": "Kirschblütenfest (Fuya)",
+  "area": "Murakami"
+ },
+ {
+  "id": "15-10877",
+  "name": "Großes Hachimangū-Fest (Gatsugi)",
+  "area": "Murakami"
+ },
+ {
+  "id": "15-10903",
+  "name": "Tenmangū-Fest (Yoshida)",
+  "area": "Tsubame"
+ },
+ {
+  "id": "15-10926",
+  "name": "Fudō-Wasserfall (Itoigawa)",
+  "area": "Itoigawa"
+ },
+ {
+  "id": "15-10996",
+  "name": "Wanderung auf den Berg Gongen",
+  "area": "Itoigawa"
+ },
+ {
+  "id": "15-11019",
+  "name": "Berg Myōkō",
+  "area": "Myōkō"
+ },
+ {
+  "id": "15-11020",
+  "name": "Myōkō-Kōgen-Onsengebiet",
+  "area": "Myōkō"
+ },
+ {
+  "id": "15-11021",
+  "name": "Tsubame-Onsen (Myōkō-Kōgen)",
+  "area": "Myōkō"
+ },
+ {
+  "id": "15-11022",
+  "name": "Seki-Onsen (Myōkō-Kōgen)",
+  "area": "Myōkō"
+ },
+ {
+  "id": "15-11032",
+  "name": "Naena-Wasserfall",
+  "area": "Myōkō"
+ },
+ {
+  "id": "15-11034",
+  "name": "Sōtaki-Wasserfall",
+  "area": "Myōkō"
+ },
+ {
+  "id": "15-11068",
+  "name": "Berg Bodaiji und Berg Takadate",
+  "area": "Gosen"
+ },
+ {
+  "id": "15-11102",
+  "name": "Burgruine Kasugayama",
+  "area": "Jōetsu"
+ },
+ {
+  "id": "15-11154",
+  "name": "Burgruine Naomine",
+  "area": "Jōetsu"
+ },
+ {
+  "id": "15-11305",
+  "name": "Japanische Schopfibisse auf Sado",
+  "area": "Sado"
+ },
+ {
+  "id": "15-11308",
+  "name": "Ogi-Kaigan-Onsen",
+  "area": "Sado"
+ },
+ {
+  "id": "15-11411",
+  "name": "Wanderung auf den Berg Gongendō",
+  "area": "Uonuma"
+ },
+ {
+  "id": "15-11478",
+  "name": "Uenohara-Kōgen-Onsen",
+  "area": "Minamiuonuma"
+ },
+ {
+  "id": "15-11498",
+  "name": "Burgruine Sakado",
+  "area": "Minamiuonuma"
+ },
+ {
+  "id": "15-11612",
+  "name": "Biergarten Tainai-Kōgen",
+  "area": "Tainai"
+ },
+ {
+  "id": "15-11683",
+  "name": "Berg Iide",
+  "area": "Aga"
+ },
+ {
+  "id": "15-11684",
+  "name": "Mikagura-Onsen",
+  "area": "Aga"
+ },
+ {
+  "id": "15-11700",
+  "name": "Burgruine Kirinzan",
+  "area": "Aga"
+ },
+ {
+  "id": "15-11735",
+  "name": "Waldpark in der Nakanosawa-Schlucht",
+  "area": "Aga"
+ },
+ {
+  "id": "15-11740",
+  "name": "Berg Mikagura",
+  "area": "Aga"
+ },
+ {
+  "id": "15-11752",
+  "name": "Burgruine Ogi",
+  "area": "Izumozaki"
+ },
+ {
+  "id": "15-11779",
+  "name": "Berg Tanigawa",
+  "area": "Yuzawa"
+ },
+ {
+  "id": "15-11780",
+  "name": "Moore am Gipfel des Berges Naeba",
+  "area": "Yuzawa"
+ },
+ {
+  "id": "16-10001",
+  "name": "Owara-Kaze-no-Bon-Fest",
+  "area": "Toyama"
+ },
+ {
+  "id": "16-10002",
+  "name": "Luftspiegelungen in der Toyama-Bucht",
+  "area": "Toyama"
+ },
+ {
+  "id": "16-10003",
+  "name": "Kumonotaira-Plateau",
+  "area": "Toyama"
+ },
+ {
+  "id": "16-10004",
+  "name": "Berg Yakushi",
+  "area": "Toyama"
+ },
+ {
+  "id": "16-10005",
+  "name": "Hakuba Sanzan (Drei Gipfel von Hakuba)",
+  "area": "Kurobe"
+ },
+ {
+  "id": "16-10006",
+  "name": "Kurobe-Schlucht",
+  "area": "Kurobe und Tateyama"
+ },
+ {
+  "id": "16-10007",
+  "name": "Jōhana-Hikiyama-Fest",
+  "area": "Nanto"
+ },
+ {
+  "id": "16-10008",
+  "name": "Gasshō-zukuri-Dörfer von Gokayama",
+  "area": "Nanto"
+ },
+ {
+  "id": "16-10009",
+  "name": "Berg Tsurugi",
+  "area": "Kamiichi"
+ },
+ {
+  "id": "16-10010",
+  "name": "Kurobe-Staudamm",
+  "area": "Tateyama"
+ },
+ {
+  "id": "16-10011",
+  "name": "Alpenschneehühner am Tateyama",
+  "area": "Tateyama"
+ },
+ {
+  "id": "16-10012",
+  "name": "Shōmyō-Wasserfall",
+  "area": "Tateyama"
+ },
+ {
+  "id": "16-10013",
+  "name": "Berg Tateyama",
+  "area": "Tateyama"
+ },
+ {
+  "id": "17-10003",
+  "name": "Teehausviertel Higashi Chaya, Kanazawa",
+  "area": "Kanazawa"
+ },
+ {
+  "id": "17-10006",
+  "name": "Tempel Myōryū-ji (Ninja-Tempel)",
+  "area": "Kanazawa"
+ },
+ {
+  "id": "17-10009",
+  "name": "Tempel Fushimi-ji",
+  "area": "Kanazawa"
+ },
+ {
+  "id": "17-10053",
+  "name": "Yuwaku-Onsen",
+  "area": "Kanazawa"
+ },
+ {
+  "id": "17-10054",
+  "name": "Fukatani-Onsen",
+  "area": "Kanazawa"
+ },
+ {
+  "id": "17-10055",
+  "name": "Kyokusui-Onsen",
+  "area": "Kanazawa"
+ },
+ {
+  "id": "17-10091",
+  "name": "Berg Akakura",
+  "area": "Nanao"
+ },
+ {
+  "id": "17-10092",
+  "name": "Berg Bessho",
+  "area": "Nanao"
+ },
+ {
+  "id": "17-10095",
+  "name": "Burgruine Nanao",
+  "area": "Nanao"
+ },
+ {
+  "id": "17-10110",
+  "name": "Wakura-Onsen",
+  "area": "Nanao"
+ },
+ {
+  "id": "17-10111",
+  "name": "Yukawa-Onsen",
+  "area": "Nanao"
+ },
+ {
+  "id": "17-10112",
+  "name": "Akasaki-Onsen",
+  "area": "Nanao"
+ },
+ {
+  "id": "17-10158",
+  "name": "Tempel Natadera",
+  "area": "Komatsu"
+ },
+ {
+  "id": "17-10159",
+  "name": "Ōkuradake-Kōgen-Hochland",
+  "area": "Komatsu"
+ },
+ {
+  "id": "17-10160",
+  "name": "Aramata-Schlucht",
+  "area": "Komatsu"
+ },
+ {
+  "id": "17-10164",
+  "name": "Komatsu-Tenmangū-Schrein",
+  "area": "Komatsu"
+ },
+ {
+  "id": "17-10179",
+  "name": "Awazu-Onsen",
+  "area": "Komatsu"
+ },
+ {
+  "id": "17-10180",
+  "name": "Kiba-Onsen",
+  "area": "Komatsu"
+ },
+ {
+  "id": "17-10182",
+  "name": "Akoudani-Onsen",
+  "area": "Komatsu"
+ },
+ {
+  "id": "17-10208",
+  "name": "Reisterrassen Shiroyone Senmaida",
+  "area": "Wajima"
+ },
+ {
+  "id": "17-10209",
+  "name": "Insel Hegurajima",
+  "area": "Wajima"
+ },
+ {
+  "id": "17-10222",
+  "name": "Wajima-Onsengebiet",
+  "area": "Wajima"
+ },
+ {
+  "id": "17-10223",
+  "name": "Nebuta-Onsen",
+  "area": "Wajima"
+ },
+ {
+  "id": "17-10241",
+  "name": "Kap Saruyama",
+  "area": "Wajima"
+ },
+ {
+  "id": "17-10247",
+  "name": "Großes Fest des Tsurugiji-Hachiman-Schreins",
+  "area": "Wajima"
+ },
+ {
+  "id": "17-10268",
+  "name": "Suzu-Onsen",
+  "area": "Suzu"
+ },
+ {
+  "id": "17-10269",
+  "name": "Yoshigaura-Onsen",
+  "area": "Suzu"
+ },
+ {
+  "id": "17-10270",
+  "name": "Hachigasaki-Onsen",
+  "area": "Suzu"
+ },
+ {
+  "id": "17-10293",
+  "name": "Jike-Kiriko-Fest",
+  "area": "Suzu"
+ },
+ {
+  "id": "17-10298",
+  "name": "Yamashiro-Onsen",
+  "area": "Kaga"
+ },
+ {
+  "id": "17-10299",
+  "name": "Yamanaka-Onsen",
+  "area": "Kaga"
+ },
+ {
+  "id": "17-10303",
+  "name": "Tempel Zenshō-ji",
+  "area": "Kaga"
+ },
+ {
+  "id": "17-10316",
+  "name": "Katayamazu-Onsen",
+  "area": "Kaga"
+ },
+ {
+  "id": "17-10317",
+  "name": "Shibayama-Onsen",
+  "area": "Kaga"
+ },
+ {
+  "id": "17-10346",
+  "name": "Ochigata-Lagune",
+  "area": "Hakui"
+ },
+ {
+  "id": "17-10348",
+  "name": "Keta-Taisha-Schrein",
+  "area": "Hakui"
+ },
+ {
+  "id": "17-10350",
+  "name": "Tempel Yōkō-ji",
+  "area": "Hakui"
+ },
+ {
+  "id": "17-10366",
+  "name": "Pagodenfest am Tempel Myōjō-ji",
+  "area": "Hakui"
+ },
+ {
+  "id": "17-10385",
+  "name": "Berg Hakusan",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10392",
+  "name": "Kōbō-Teich",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10394",
+  "name": "Tedori-Schlucht",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10396",
+  "name": "Burgruinen Torigoe und Futamage",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10397",
+  "name": "Tempel Shōkō-ji",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10400",
+  "name": "Tempel Ikkan-ji",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10423",
+  "name": "Mikawa-Onsen",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10424",
+  "name": "Chūgū-Onsen",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10426",
+  "name": "Senjō-Onsen",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10435",
+  "name": "Senyo-Onsen",
+  "area": "Hakusan"
+ },
+ {
+  "id": "17-10552",
+  "name": "Tatsunokuchi-Onsen",
+  "area": "Nomi"
+ },
+ {
+  "id": "17-10576",
+  "name": "Kawakita-Onsen",
+  "area": "Kawakita"
+ },
+ {
+  "id": "17-10578",
+  "name": "Kikubo-Ōtaki-Wasserfall",
+  "area": "Tsubata"
+ },
+ {
+  "id": "17-10605",
+  "name": "Bokkai-Onsen",
+  "area": "Shika"
+ },
+ {
+  "id": "17-10660",
+  "name": "Myōsen-ji-Kiriko-Fest",
+  "area": "Anamizu"
+ },
+ {
+  "id": "17-10667",
+  "name": "Dörfer mit schwarzen Ziegeldächern in Oku-Noto",
+  "area": "Noto"
+ },
+ {
+  "id": "17-10708",
+  "name": "Fundstättenpark Mawaki",
+  "area": "Noto"
+ },
+ {
+  "id": "18-10001",
+  "name": "Ruinen der Asakura-Residenz in Ichijōdani",
+  "area": "Fukui"
+ },
+ {
+  "id": "18-10002",
+  "name": "Burg Maruoka",
+  "area": "Sakai"
+ },
+ {
+  "id": "18-10003",
+  "name": "Tempel Eihei-ji",
+  "area": "Eiheiji"
+ },
+ {
+  "id": "18-10004",
+  "name": "Mikata-Goko (Fünf Seen von Mikata)",
+  "area": "Mihama und Wakasa"
+ },
+ {
+  "id": "19-10001",
+  "name": "Shōsenkyō-Schlucht",
+  "area": "Kōfu"
+ },
+ {
+  "id": "19-10002",
+  "name": "Kanazakura-Schrein",
+  "area": "Kōfu"
+ },
+ {
+  "id": "19-10006",
+  "name": "Takeda-Schrein",
+  "area": "Kōfu"
+ },
+ {
+  "id": "19-10011",
+  "name": "Yanagichō-Daijingū-Setsubun-Fest",
+  "area": "Kōfu"
+ },
+ {
+  "id": "19-10014",
+  "name": "Kōfu-Daisuki-Fest",
+  "area": "Kōfu"
+ },
+ {
+  "id": "19-10025",
+  "name": "Feuerfest und Susuki-Fest von Yoshida",
+  "area": "Fujiyoshida"
+ },
+ {
+  "id": "19-10028",
+  "name": "Frühlingsfest Refre Fujiyoshida",
+  "area": "Fujiyoshida"
+ },
+ {
+  "id": "19-10035",
+  "name": "Nishizawa-Schlucht",
+  "area": "Yamanashi"
+ },
+ {
+  "id": "19-10041",
+  "name": "Tsuzumigawa-Onsen",
+  "area": "Yamanashi"
+ },
+ {
+  "id": "19-10046",
+  "name": "Saruhashi-Brücke",
+  "area": "Ōtsuki"
+ },
+ {
+  "id": "19-10049",
+  "name": "Kagaribi-Bürgerfest",
+  "area": "Ōtsuki"
+ },
+ {
+  "id": "19-10052",
+  "name": "Heimatfest Takeda-no-Sato Nirasaki",
+  "area": "Nirasaki"
+ },
+ {
+  "id": "19-10055",
+  "name": "Hakusan-Onsen Takeda-no-Sato",
+  "area": "Nirasaki"
+ },
+ {
+  "id": "19-10056",
+  "name": "Shiramine Sanzan (Drei Gipfel von Shiramine)",
+  "area": "Minami-Alps"
+ },
+ {
+  "id": "19-10057",
+  "name": "Berg Senjō",
+  "area": "Minami-Alps"
+ },
+ {
+  "id": "19-10060",
+  "name": "Yukari-no-Sato Juen",
+  "area": "Minami-Alps"
+ },
+ {
+  "id": "19-10068",
+  "name": "Berg Kaikoma",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10069",
+  "name": "Yatsugatake-Gebirge",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10075",
+  "name": "Botanischer Heilpflanzengarten CMIC Yatsugatake",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10077",
+  "name": "Makiba-Park der Präfektur Yamanashi",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10089",
+  "name": "Kai-Genji-Fest",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10093",
+  "name": "Mizugakiyama-Naturpark",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10098",
+  "name": "Tempel Jissō-ji (Jindai-Kirschbaum)",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10105",
+  "name": "Quellwasserfest Kaikoma-no-Sato, Hokuto",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10106",
+  "name": "Hokuto-Furusato-Fest",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10110",
+  "name": "Asao-Rettichfest",
+  "area": "Hokuto"
+ },
+ {
+  "id": "19-10116",
+  "name": "Pfirsichplantagen im Kōfu-Becken",
+  "area": "Fuefuki"
+ },
+ {
+  "id": "19-10122",
+  "name": "Momo-no-Sato-Onsen",
+  "area": "Fuefuki"
+ },
+ {
+  "id": "19-10130",
+  "name": "Nachtkirschblütenfest im Isawa-Onsen",
+  "area": "Fuefuki"
+ },
+ {
+  "id": "19-10136",
+  "name": "Großes Jahresfest des Ushikura-Schreins",
+  "area": "Uenohara"
+ },
+ {
+  "id": "19-10139",
+  "name": "Shin-Tōjiba-Akiyama-Onsen",
+  "area": "Uenohara"
+ },
+ {
+  "id": "19-10140",
+  "name": "Kanzō-Yashiki (ehemalige Residenz der Familie Takano)",
+  "area": "Kōshū"
+ },
+ {
+  "id": "19-10142",
+  "name": "Tempel Jiun-ji",
+  "area": "Kōshū"
+ },
+ {
+  "id": "19-10145",
+  "name": "Matsusato-Obstgarten",
+  "area": "Kōshū"
+ },
+ {
+  "id": "19-10152",
+  "name": "Yamato-Tenmokuzan-Onsen",
+  "area": "Kōshū"
+ },
+ {
+  "id": "19-10154",
+  "name": "Furusato-Takeda-Katsuyori-Fest",
+  "area": "Kōshū"
+ },
+ {
+  "id": "19-10158",
+  "name": "Renge-Fest in Chūō",
+  "area": "Chūō"
+ },
+ {
+  "id": "19-10161",
+  "name": "Yoichi-kō-Fest in Chūō",
+  "area": "Chūō"
+ },
+ {
+  "id": "19-10166",
+  "name": "Fest der Wildgemüse in Hayakawa (Minami-Alps)",
+  "area": "Hayakawa"
+ },
+ {
+  "id": "19-10167",
+  "name": "Tempel Kuon-ji",
+  "area": "Minobu"
+ },
+ {
+  "id": "19-10177",
+  "name": "Wanpaku-Fest",
+  "area": "Minobu"
+ },
+ {
+  "id": "19-10178",
+  "name": "Shimobe-Onsen-Fest",
+  "area": "Minobu"
+ },
+ {
+  "id": "19-10179",
+  "name": "Fünf Fuji-Seen",
+  "area": "Minobu, Yamanakako und Fujikawaguchiko"
+ },
+ {
+  "id": "19-10182",
+  "name": "Feuerfest Nanbu",
+  "area": "Nanbu"
+ },
+ {
+  "id": "19-10183",
+  "name": "Takenoko-Fest (Bambussprossen)",
+  "area": "Nanbu"
+ },
+ {
+  "id": "19-10184",
+  "name": "Berg Kushigata",
+  "area": "Fujikawa"
+ },
+ {
+  "id": "19-10192",
+  "name": "Daihōshi-Kirschblütenfest in Fujikawa",
+  "area": "Fujikawa"
+ },
+ {
+  "id": "19-10197",
+  "name": "Wildgemüsefest im Dōshi-Tal",
+  "area": "Dōshi"
+ },
+ {
+  "id": "19-10202",
+  "name": "Oshino-Hakkai-Fest",
+  "area": "Oshino"
+ },
+ {
+  "id": "19-10207",
+  "name": "Berg Fuji",
+  "area": "Narusawa"
+ },
+ {
+  "id": "19-10211",
+  "name": "Aokigahara-Wald",
+  "area": "Fujikawaguchiko"
+ },
+ {
+  "id": "19-10223",
+  "name": "Fest der Fuji-Kirschen und Mitsuba-Azaleen am Kawaguchi-See",
+  "area": "Fujikawaguchiko"
+ },
+ {
+  "id": "19-10224",
+  "name": "Winterfeuerwerk im Fujikawaguchiko-Onsengebiet",
+  "area": "Fujikawaguchiko"
+ },
+ {
+  "id": "19-10233",
+  "name": "Tama-Genryū-Fest",
+  "area": "Kosuge"
+ },
+ {
+  "id": "20-10001",
+  "name": "Tempel Zenkō-ji",
+  "area": "Nagano"
+ },
+ {
+  "id": "20-10002",
+  "name": "Shibu-Onsen: Kopfsteinpflastergassen und Badehaus-Rundgang",
+  "area": "Yamanouchi"
+ },
+ {
+  "id": "20-10003",
+  "name": "Togakushi-Soba (Shinshū-Soba)",
+  "area": "Nagano"
+ },
+ {
+  "id": "20-10055",
+  "name": "Burg Matsumoto",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10057",
+  "name": "Berg Hotaka",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10058",
+  "name": "Berg Jōnen",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10059",
+  "name": "Berg Yari (Yarigatake)",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10061",
+  "name": "Asama-Onsen",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10062",
+  "name": "Tobira-Onsen",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10064",
+  "name": "Nagawa-Onsen",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10065",
+  "name": "Nagawa-Hochland",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10067",
+  "name": "Norikura-Hochland",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10068",
+  "name": "Shirahone-Onsen",
+  "area": "Matsumoto"
+ },
+ {
+  "id": "20-10096",
+  "name": "Burgruine Ueda",
+  "area": "Ueda"
+ },
+ {
+  "id": "20-10098",
+  "name": "Bessho-Onsen",
+  "area": "Ueda"
+ },
+ {
+  "id": "20-10101",
+  "name": "Kakuma-Onsen",
+  "area": "Ueda"
+ },
+ {
+  "id": "20-10102",
+  "name": "Sugadaira-Hochland",
+  "area": "Ueda"
+ },
+ {
+  "id": "20-10114",
+  "name": "Onbashira-Fest am Suwa-Taisha Shimosha",
+  "area": "Shimosuwa"
+ },
+ {
+  "id": "20-10115",
+  "name": "Onbashira-Fest am Suwa-Taisha Kamisha",
+  "area": "Suwa und Chino"
+ },
+ {
+  "id": "20-10133",
+  "name": "Frühlingsblumenfest in der Tenryūkyō-Schlucht",
+  "area": "Iida"
+ },
+ {
+  "id": "20-10134",
+  "name": "Taglilien von Kirigamine",
+  "area": "Suwa"
+ },
+ {
+  "id": "20-10135",
+  "name": "Burg Suwa Takashima",
+  "area": "Suwa"
+ },
+ {
+  "id": "20-10141",
+  "name": "Yashima-Moor",
+  "area": "Suwa und Shimosuwa"
+ },
+ {
+  "id": "20-10143",
+  "name": "Senni-Onsen",
+  "area": "Suzaka"
+ },
+ {
+  "id": "20-10147",
+  "name": "Suzaka-Onsen",
+  "area": "Suzaka"
+ },
+ {
+  "id": "20-10150",
+  "name": "Takamine-Hochland",
+  "area": "Komoro"
+ },
+ {
+  "id": "20-10160",
+  "name": "Berg Senjō",
+  "area": "Ina"
+ },
+ {
+  "id": "20-10161",
+  "name": "Kirschblüte von Takatō",
+  "area": "Ina"
+ },
+ {
+  "id": "20-10162",
+  "name": "Berg Kaikoma",
+  "area": "Ina"
+ },
+ {
+  "id": "20-10165",
+  "name": "Kirschblütenfest im Burgruinenpark Takatō",
+  "area": "Ina"
+ },
+ {
+  "id": "20-10191",
+  "name": "Herbstfest des Ōmike-Schreins",
+  "area": "Komagane"
+ },
+ {
+  "id": "20-10192",
+  "name": "Herbstfest des Ōmiya-Isuzu-Schreins",
+  "area": "Komagane"
+ },
+ {
+  "id": "20-10205",
+  "name": "Madarao-Hochland",
+  "area": "Iiyama"
+ },
+ {
+  "id": "20-10206",
+  "name": "Togari-Onsen",
+  "area": "Iiyama"
+ },
+ {
+  "id": "20-10219",
+  "name": "Yutaki-Onsen",
+  "area": "Iiyama"
+ },
+ {
+  "id": "20-10223",
+  "name": "Kurumayama-Hochland",
+  "area": "Chino"
+ },
+ {
+  "id": "20-10231",
+  "name": "Kiso-Lackwarenfest und Poststationsfest Narai-juku",
+  "area": "Shiojiri"
+ },
+ {
+  "id": "20-10242",
+  "name": "Kasuga-Onsen",
+  "area": "Saku"
+ },
+ {
+  "id": "20-10243",
+  "name": "Fuse-Onsen",
+  "area": "Saku"
+ },
+ {
+  "id": "20-10265",
+  "name": "Historischer Park Jōyama",
+  "area": "Chikuma"
+ },
+ {
+  "id": "20-10268",
+  "name": "Chikuma-Hochland",
+  "area": "Chikuma"
+ },
+ {
+  "id": "20-10278",
+  "name": "Berg Muro",
+  "area": "Azumino"
+ },
+ {
+  "id": "20-10292",
+  "name": "Yachiho-Hochland-Naturpark",
+  "area": "Sakuho"
+ },
+ {
+  "id": "20-10320",
+  "name": "Tazawa-Onsen",
+  "area": "Aoki"
+ },
+ {
+  "id": "20-10321",
+  "name": "Kutsukake-Onsen",
+  "area": "Aoki"
+ },
+ {
+  "id": "20-10328",
+  "name": "Yatsugatake-Gebirge",
+  "area": "Hara"
+ },
+ {
+  "id": "20-10342",
+  "name": "Ōshiba-Hochland",
+  "area": "Minamiminowa"
+ },
+ {
+  "id": "20-10344",
+  "name": "Koshibu-Schlucht",
+  "area": "Nakagawa"
+ },
+ {
+  "id": "20-10356",
+  "name": "Anan-Onsen",
+  "area": "Anan"
+ },
+ {
+  "id": "20-10387",
+  "name": "Berg Akaishi",
+  "area": "Ōshika"
+ },
+ {
+  "id": "20-10394",
+  "name": "Fūkihata-Kōgen-Onsen",
+  "area": "Nagiso"
+ },
+ {
+  "id": "20-10403",
+  "name": "Berg Ontake",
+  "area": "Kiso"
+ },
+ {
+  "id": "20-10442",
+  "name": "Schneeaffen im Affenpark Jigokudani",
+  "area": "Yamanouchi"
+ },
+ {
+  "id": "20-10443",
+  "name": "Nozawa-Onsen: Ogama und öffentliche Bäder wie Ōyu",
+  "area": "Nozawaonsen"
+ },
+ {
+  "id": "20-10473",
+  "name": "Moore am Gipfel des Berges Naeba",
+  "area": "Sakae"
+ },
+ {
+  "id": "21-10005",
+  "name": "Burg Gifu",
+  "area": "Gifu"
+ },
+ {
+  "id": "21-10006",
+  "name": "Tempel Dairyū-ji",
+  "area": "Gifu"
+ },
+ {
+  "id": "21-10027",
+  "name": "Burg Ōgaki",
+  "area": "Ōgaki"
+ },
+ {
+  "id": "21-10034",
+  "name": "Ayu-Angeln am Makita-Fluss und Herbstlaub in der Tara-Schlucht",
+  "area": "Ōgaki"
+ },
+ {
+  "id": "21-10071",
+  "name": "Berg Hotaka",
+  "area": "Takayama"
+ },
+ {
+  "id": "21-10072",
+  "name": "Berg Yari (Yarigatake)",
+  "area": "Takayama"
+ },
+ {
+  "id": "21-10073",
+  "name": "Morgenmärkte von Takayama",
+  "area": "Takayama"
+ },
+ {
+  "id": "21-10074",
+  "name": "Freiluftbäder im Okuhida-Onsengebiet",
+  "area": "Takayama"
+ },
+ {
+  "id": "21-10097",
+  "name": "Nomugi-Pass",
+  "area": "Takayama"
+ },
+ {
+  "id": "21-10111",
+  "name": "Okuhida-Onsen",
+  "area": "Takayama"
+ },
+ {
+  "id": "21-10135",
+  "name": "Kōka-Schrein",
+  "area": "Seki"
+ },
+ {
+  "id": "21-10139",
+  "name": "Teraogahara-Senbonzakura-Park",
+  "area": "Seki"
+ },
+ {
+  "id": "21-10142",
+  "name": "Itadorigawa-Onsen",
+  "area": "Seki"
+ },
+ {
+  "id": "21-10145",
+  "name": "Nakaike-Park",
+  "area": "Seki"
+ },
+ {
+  "id": "21-10147",
+  "name": "Hyakunen-Park der Präfektur Gifu",
+  "area": "Seki"
+ },
+ {
+  "id": "21-10172",
+  "name": "Nenoue-Hochland",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10174",
+  "name": "Fudō-Tal",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10176",
+  "name": "Magome-juku",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10182",
+  "name": "Tsukechikyō-Kuraya-Onsen",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10183",
+  "name": "Ganju-Onsen",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10184",
+  "name": "Higashiyama-Onsen",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10185",
+  "name": "Beniiwa-Onsen",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10195",
+  "name": "Yūmori-Park",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10214",
+  "name": "Großes Fest des Sakakiyama-Schreins",
+  "area": "Nakatsugawa"
+ },
+ {
+  "id": "21-10229",
+  "name": "Ogura-Park",
+  "area": "Mino"
+ },
+ {
+  "id": "21-10280",
+  "name": "Ena-Schlucht",
+  "area": "Ena"
+ },
+ {
+  "id": "21-10282",
+  "name": "Berg Kasagi",
+  "area": "Ena"
+ },
+ {
+  "id": "21-10286",
+  "name": "Burgruine Iwamura",
+  "area": "Ena"
+ },
+ {
+  "id": "21-10305",
+  "name": "Enakyō-Sansai-Garten",
+  "area": "Ena"
+ },
+ {
+  "id": "21-10371",
+  "name": "Glühwürmchenfest am Daianji-Fluss",
+  "area": "Kakamigahara"
+ },
+ {
+  "id": "21-10385",
+  "name": "Berg Hatofuki",
+  "area": "Kani"
+ },
+ {
+  "id": "21-10427",
+  "name": "Kamagataki-Wasserfall",
+  "area": "Gujō"
+ },
+ {
+  "id": "21-10433",
+  "name": "Amidagataki-Wasserfall",
+  "area": "Gujō"
+ },
+ {
+  "id": "21-10445",
+  "name": "Yunohira-Onsen",
+  "area": "Gujō"
+ },
+ {
+  "id": "21-10451",
+  "name": "Gujō-Onsen",
+  "area": "Gujō"
+ },
+ {
+  "id": "21-10455",
+  "name": "Tropfsteinhöhlen von Gujō Hachiman",
+  "area": "Gujō"
+ },
+ {
+  "id": "21-10474",
+  "name": "Pfingstrosengarten des Keishō-ji",
+  "area": "Gujō"
+ },
+ {
+  "id": "21-10478",
+  "name": "Musikfestival Meihō-Kōgen",
+  "area": "Gujō"
+ },
+ {
+  "id": "21-10488",
+  "name": "Berg Ontake",
+  "area": "Gero"
+ },
+ {
+  "id": "21-10489",
+  "name": "Tōsenkyō-Schlucht und Kanayama-See",
+  "area": "Gero"
+ },
+ {
+  "id": "21-10490",
+  "name": "Vier Wasserfälle der Yokotani-Schlucht",
+  "area": "Gero"
+ },
+ {
+  "id": "21-10498",
+  "name": "Gero-Onsen",
+  "area": "Gero"
+ },
+ {
+  "id": "21-10515",
+  "name": "Gandatekyō-Schlucht und Gandate-Park",
+  "area": "Gero"
+ },
+ {
+  "id": "21-10516",
+  "name": "Tempel Zenshō-ji",
+  "area": "Gero"
+ },
+ {
+  "id": "21-10523",
+  "name": "Wajū-Ringdeichdörfer am Kiso-Fluss",
+  "area": "Kaizu"
+ },
+ {
+  "id": "21-10525",
+  "name": "Kaizu-Onsen",
+  "area": "Kaizu"
+ },
+ {
+  "id": "21-10548",
+  "name": "Nangū-Taisha-Schrein",
+  "area": "Tarui"
+ },
+ {
+  "id": "21-10581",
+  "name": "Burg Fujihashi",
+  "area": "Ibigawa"
+ },
+ {
+  "id": "21-10584",
+  "name": "Ahornfest am Tempel Yokokura-ji",
+  "area": "Ibigawa"
+ },
+ {
+  "id": "21-10606",
+  "name": "Ōno-Onsen",
+  "area": "Ōno"
+ },
+ {
+  "id": "21-10619",
+  "name": "Tempel Enkyō-ji",
+  "area": "Kitagata"
+ },
+ {
+  "id": "21-10635",
+  "name": "Flussfest in der Sosuikyō-Schlucht",
+  "area": "Yaotsu"
+ },
+ {
+  "id": "21-10655",
+  "name": "Poststationsfest Yotterya Mitake Yumeiro Kaidō",
+  "area": "Mitake"
+ },
+ {
+  "id": "21-10657",
+  "name": "Berg Hakusan",
+  "area": "Shirakawa"
+ },
+ {
+  "id": "21-10659",
+  "name": "Hirase-Onsen",
+  "area": "Shirakawa"
+ },
+ {
+  "id": "22-10001",
+  "name": "Berg Akaishi",
+  "area": "Aoi-ku, Shizuoka"
+ },
+ {
+  "id": "22-10002",
+  "name": "Dampfzüge der Ōigawa-Eisenbahn",
+  "area": "Aoi-ku, Shizuoka"
+ },
+ {
+  "id": "22-10006",
+  "name": "Momijiyama-Garten",
+  "area": "Aoi-ku, Shizuoka"
+ },
+ {
+  "id": "22-10092",
+  "name": "Hirono-Küstenpark",
+  "area": "Suruga-ku, Shizuoka"
+ },
+ {
+  "id": "22-10177",
+  "name": "Tempel Tesshū-ji",
+  "area": "Shimizu-ku, Shizuoka"
+ },
+ {
+  "id": "22-10204",
+  "name": "Aal-Gerichte aus Hamamatsu",
+  "area": "Naka-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10283",
+  "name": "Großes Fest des Hoda Yakuyoke Kannon",
+  "area": "Kita-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10289",
+  "name": "Tempel Ryōtan-ji",
+  "area": "Kita-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10293",
+  "name": "Okuyama-Hochland",
+  "area": "Kita-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10300",
+  "name": "Kaname-Jingū-Schrein",
+  "area": "Kita-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10315",
+  "name": "Großes Fest des Kōgetsu-Schreins",
+  "area": "Kita-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10330",
+  "name": "Tempel Daifuku-ji",
+  "area": "Kita-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10362",
+  "name": "Shirakura-Schlucht",
+  "area": "Tenryū-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10367",
+  "name": "Herbstlaub in der Myōjin-Schlucht",
+  "area": "Tenryū-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10368",
+  "name": "Tempel Shūyō-ji",
+  "area": "Tenryū-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10381",
+  "name": "Aokuzure-Pass",
+  "area": "Tenryū-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10387",
+  "name": "Großes Herbstfest des Yamazumi-Schreins",
+  "area": "Tenryū-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10397",
+  "name": "Herbstlaubfest in der Shirakura-Schlucht",
+  "area": "Tenryū-ku, Hamamatsu"
+ },
+ {
+  "id": "22-10455",
+  "name": "Burg Atami",
+  "area": "Atami"
+ },
+ {
+  "id": "22-10510",
+  "name": "Großes Jahresfest des Izusan-Schreins",
+  "area": "Atami"
+ },
+ {
+  "id": "22-10532",
+  "name": "Großes Jahresfest des Ajiko-Schreins",
+  "area": "Atami"
+ },
+ {
+  "id": "22-10568",
+  "name": "Burgruinenpark Yamanaka",
+  "area": "Mishima"
+ },
+ {
+  "id": "22-10575",
+  "name": "Poststationsfest Mishima Ōdōri",
+  "area": "Mishima"
+ },
+ {
+  "id": "22-10599",
+  "name": "Berg Fuji",
+  "area": "Fujinomiya"
+ },
+ {
+  "id": "22-10623",
+  "name": "Shiraito-Wasserfall",
+  "area": "Fujinomiya"
+ },
+ {
+  "id": "22-10670",
+  "name": "Izu-Kōgen-Kirschblütenfest",
+  "area": "Itō"
+ },
+ {
+  "id": "22-10671",
+  "name": "Kirschblütenfest Izu-Kōgen (Sakura-no-Sato)",
+  "area": "Itō"
+ },
+ {
+  "id": "22-10726",
+  "name": "Hōrai-Brücke",
+  "area": "Shimada"
+ },
+ {
+  "id": "22-10782",
+  "name": "Großes Kannon-Fest am Tempel Shinpōin",
+  "area": "Fuji"
+ },
+ {
+  "id": "22-10800",
+  "name": "Fu-Hachimangū-Schrein",
+  "area": "Iwata"
+ },
+ {
+  "id": "22-10877",
+  "name": "Tempel Iō-ji",
+  "area": "Iwata"
+ },
+ {
+  "id": "22-10878",
+  "name": "Tempel Fukuō-ji",
+  "area": "Iwata"
+ },
+ {
+  "id": "22-10881",
+  "name": "Tempel Hōun-ji",
+  "area": "Iwata"
+ },
+ {
+  "id": "22-10926",
+  "name": "Burg Kakegawa",
+  "area": "Kakegawa"
+ },
+ {
+  "id": "22-10930",
+  "name": "Berg Awagatake",
+  "area": "Kakegawa"
+ },
+ {
+  "id": "22-10943",
+  "name": "Burgruine Takatenjin",
+  "area": "Kakegawa"
+ },
+ {
+  "id": "22-10947",
+  "name": "Blumengarten des Ryūbi-Schreins",
+  "area": "Kakegawa"
+ },
+ {
+  "id": "22-10954",
+  "name": "Burgruine Yokosuka",
+  "area": "Kakegawa"
+ },
+ {
+  "id": "22-10980",
+  "name": "Historische Stätte Tanaka-jō Shimoyashiki",
+  "area": "Fujieda"
+ },
+ {
+  "id": "22-10988",
+  "name": "Jahresfest des Akunami-Schreins",
+  "area": "Fujieda"
+ },
+ {
+  "id": "22-11017",
+  "name": "Jahresfest am Tempel Kigan-ji",
+  "area": "Fujieda"
+ },
+ {
+  "id": "22-11026",
+  "name": "Shida-Onsen",
+  "area": "Fujieda"
+ },
+ {
+  "id": "22-11131",
+  "name": "Großes Fest des Sakazuka Kannon",
+  "area": "Fukuroi"
+ },
+ {
+  "id": "22-11234",
+  "name": "Tempel Honkō-ji",
+  "area": "Kosai"
+ },
+ {
+  "id": "22-11240",
+  "name": "Shuzenji-Onsen, Tokko-no-Yu und Tempel Shuzen-ji",
+  "area": "Izu"
+ },
+ {
+  "id": "22-11252",
+  "name": "Koibito Misaki (Kap der Liebenden)",
+  "area": "Izu"
+ },
+ {
+  "id": "22-11270",
+  "name": "Banjō-Wasserfall",
+  "area": "Izu"
+ },
+ {
+  "id": "22-11290",
+  "name": "Motoyu-Onsen",
+  "area": "Izu"
+ },
+ {
+  "id": "22-11324",
+  "name": "Sakuragaike-Teich",
+  "area": "Omaezaki"
+ },
+ {
+  "id": "22-11342",
+  "name": "Teefelder von Makinohara",
+  "area": "Kikugawa"
+ },
+ {
+  "id": "22-11362",
+  "name": "Gion-Fest am Yasaka-Schrein des Chōkai-ji",
+  "area": "Kikugawa"
+ },
+ {
+  "id": "22-11370",
+  "name": "Großes Jahresfest des Daitōryū-Schreins",
+  "area": "Kikugawa"
+ },
+ {
+  "id": "22-11373",
+  "name": "Pflaumenblütenfest am Daikan-Yashiki (Magistratsresidenz)",
+  "area": "Kikugawa"
+ },
+ {
+  "id": "22-11495",
+  "name": "Mitaka-Iriya-Kōgen-Onsen",
+  "area": "Kawazu"
+ },
+ {
+  "id": "22-11673",
+  "name": "Tennō-Fest des Yamana-Schreins",
+  "area": "Mori"
+ },
+ {
+  "id": "23-10001",
+  "name": "Burg Nagoya",
+  "area": "Naka-ku, Nagoya"
+ },
+ {
+  "id": "23-10002",
+  "name": "Atsuta-Jingū-Schrein",
+  "area": "Atsuta-ku, Nagoya"
+ },
+ {
+  "id": "23-10003",
+  "name": "Owari-Tsushima-Tennō-Matsuri (Tsushima-Fest)",
+  "area": "Tsushima"
+ },
+ {
+  "id": "23-10004",
+  "name": "Museum Meiji-mura",
+  "area": "Inuyama"
+ },
+ {
+  "id": "24-10007",
+  "name": "Anō-Onsen",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10024",
+  "name": "Kirschblütenfest im Kiminono-Dammpark",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10026",
+  "name": "Karasu-Strand",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10029",
+  "name": "Sakakibara-Onsen",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10032",
+  "name": "Mitake-Kirschblütenfest",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10036",
+  "name": "Ishiyama Kannon",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10039",
+  "name": "Inokura-Onsen",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10043",
+  "name": "Tempel Tsu Kannon-ji",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10050",
+  "name": "Kitabatake-Schrein",
+  "area": "Tsu"
+ },
+ {
+  "id": "24-10067",
+  "name": "Ise-Schrein (Toyouke-Daijingū, Äußerer Schrein)",
+  "area": "Ise"
+ },
+ {
+  "id": "24-10068",
+  "name": "Shikinen Sengū (periodische Erneuerung des Schreins)",
+  "area": "Ise"
+ },
+ {
+  "id": "24-10088",
+  "name": "Sukiyaki mit Matsusaka-Rind",
+  "area": "Matsusaka"
+ },
+ {
+  "id": "24-10092",
+  "name": "Kinderburg Mie",
+  "area": "Matsusaka"
+ },
+ {
+  "id": "24-10100",
+  "name": "Berg Miune",
+  "area": "Matsusaka"
+ },
+ {
+  "id": "24-10114",
+  "name": "Matsusaka-Waldpark",
+  "area": "Matsusaka"
+ },
+ {
+  "id": "24-10130",
+  "name": "Kyūka-Park",
+  "area": "Kuwana"
+ },
+ {
+  "id": "24-10139",
+  "name": "Tado-Taisha-Schrein",
+  "area": "Kuwana"
+ },
+ {
+  "id": "24-10145",
+  "name": "Kasado-Schrein",
+  "area": "Suzuka"
+ },
+ {
+  "id": "24-10154",
+  "name": "Tsubaki-Großschrein",
+  "area": "Suzuka"
+ },
+ {
+  "id": "24-10165",
+  "name": "Yanase-juku",
+  "area": "Nabari"
+ },
+ {
+  "id": "24-10169",
+  "name": "Shōrenji-See",
+  "area": "Nabari"
+ },
+ {
+  "id": "24-10170",
+  "name": "Erlebnisbauernhöfe am Shōrenji-See",
+  "area": "Nabari"
+ },
+ {
+  "id": "24-10171",
+  "name": "Akame-48-Wasserfälle",
+  "area": "Nabari"
+ },
+ {
+  "id": "24-10178",
+  "name": "Nabari-Kirschblütenfest",
+  "area": "Nabari"
+ },
+ {
+  "id": "24-10187",
+  "name": "Mikisato-Strand",
+  "area": "Owase"
+ },
+ {
+  "id": "24-10196",
+  "name": "Kannonyama-Park",
+  "area": "Kameyama"
+ },
+ {
+  "id": "24-10202",
+  "name": "Kameyama-Kirschblütenfest",
+  "area": "Kameyama"
+ },
+ {
+  "id": "24-10236",
+  "name": "Onigajō (Dämonenburg)",
+  "area": "Kumano"
+ },
+ {
+  "id": "24-10240",
+  "name": "Yumoto-Yunokuchi-Onsen",
+  "area": "Kumano"
+ },
+ {
+  "id": "24-10242",
+  "name": "Doro-Schlucht (Dorokyō)",
+  "area": "Kumano"
+ },
+ {
+  "id": "24-10245",
+  "name": "Inabe-Park",
+  "area": "Inabe"
+ },
+ {
+  "id": "24-10252",
+  "name": "Tempel Shōhō-ji",
+  "area": "Inabe"
+ },
+ {
+  "id": "24-10255",
+  "name": "Berg Fujiwara",
+  "area": "Inabe"
+ },
+ {
+  "id": "24-10257",
+  "name": "Berg Ryūgatake",
+  "area": "Inabe"
+ },
+ {
+  "id": "24-10260",
+  "name": "Ago-Bucht",
+  "area": "Shima"
+ },
+ {
+  "id": "24-10281",
+  "name": "Insel Watakano",
+  "area": "Shima"
+ },
+ {
+  "id": "24-10303",
+  "name": "Burg Iga-Ueno",
+  "area": "Iga"
+ },
+ {
+  "id": "24-10306",
+  "name": "Tempel Shin-Daibutsu-ji",
+  "area": "Iga"
+ },
+ {
+  "id": "24-10309",
+  "name": "Aoyama-Plateau",
+  "area": "Iga"
+ },
+ {
+  "id": "24-10318",
+  "name": "Yono-Park",
+  "area": "Iga"
+ },
+ {
+  "id": "24-10319",
+  "name": "Berg Ryōzen",
+  "area": "Iga"
+ },
+ {
+  "id": "24-10320",
+  "name": "Kisosaki-Onsen",
+  "area": "Kisosaki"
+ },
+ {
+  "id": "24-10324",
+  "name": "Taisha-Fest des Inabe-Schreins",
+  "area": "Tōin"
+ },
+ {
+  "id": "24-10331",
+  "name": "Asake-Schlucht",
+  "area": "Komono"
+ },
+ {
+  "id": "24-10332",
+  "name": "Toriido-Schlucht",
+  "area": "Komono"
+ },
+ {
+  "id": "24-10334",
+  "name": "Yunoyama-Onsen",
+  "area": "Komono"
+ },
+ {
+  "id": "24-10336",
+  "name": "Odaka-Plateau",
+  "area": "Komono"
+ },
+ {
+  "id": "24-10337",
+  "name": "Berg Fukuō",
+  "area": "Komono"
+ },
+ {
+  "id": "24-10350",
+  "name": "Ōsugi-Tal",
+  "area": "Ōdai"
+ },
+ {
+  "id": "24-10351",
+  "name": "Berg Ōdaigahara",
+  "area": "Ōdai"
+ },
+ {
+  "id": "24-10363",
+  "name": "Nishikiura",
+  "area": "Taiki"
+ },
+ {
+  "id": "24-10378",
+  "name": "Furusato-Onsen",
+  "area": "Kihoku"
+ },
+ {
+  "id": "24-10388",
+  "name": "Shichiri-Mihama-Strand",
+  "area": "Mihama"
+ },
+ {
+  "id": "24-10392",
+  "name": "Tashiro-Park",
+  "area": "Kihō"
+ },
+ {
+  "id": "25-10001",
+  "name": "Hiyoshi-Taisha-Schrein",
+  "area": "Ōtsu"
+ },
+ {
+  "id": "25-10002",
+  "name": "Tempel Enryaku-ji",
+  "area": "Ōtsu"
+ },
+ {
+  "id": "25-10003",
+  "name": "Tempel Onjō-ji (Mii-dera)",
+  "area": "Ōtsu"
+ },
+ {
+  "id": "25-10050",
+  "name": "Biwa-See",
+  "area": "Ōtsu, Hikone, Nagahama und weitere Städte am See"
+ },
+ {
+  "id": "25-10051",
+  "name": "Burg Hikone",
+  "area": "Hikone"
+ },
+ {
+  "id": "25-10109",
+  "name": "Tempel Sōji-ji",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10110",
+  "name": "Tempel Jinshō-ji",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10112",
+  "name": "Nagahama-Hachimangū-Schrein",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10118",
+  "name": "Berg Kanakuso",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10127",
+  "name": "Insel Chikubu",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10131",
+  "name": "Tempel Anraku-ji",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10135",
+  "name": "Berg Yamamoto",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10136",
+  "name": "Mizudori-Park (Wasservogelpark)",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10138",
+  "name": "Burgruine Odani",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10142",
+  "name": "Kannon-Halle Takatsuki",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10145",
+  "name": "Tempel Shakugo-ji",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10150",
+  "name": "Berg Yokoyama",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10152",
+  "name": "Tempel Shakudō-ji",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10153",
+  "name": "Tempel Iō-ji (Kinomoto)",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10155",
+  "name": "Tempel Kuroda Kannon-ji",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10159",
+  "name": "Schlucht des Nyū-Flusses",
+  "area": "Nagahama"
+ },
+ {
+  "id": "25-10176",
+  "name": "Insel Oki",
+  "area": "Ōmihachiman"
+ },
+ {
+  "id": "25-10179",
+  "name": "Burgruine Azuchi",
+  "area": "Ōmihachiman"
+ },
+ {
+  "id": "25-10181",
+  "name": "Tempel Kuwanomi-ji",
+  "area": "Ōmihachiman"
+ },
+ {
+  "id": "25-10201",
+  "name": "Rokuha-Park",
+  "area": "Kusatsu"
+ },
+ {
+  "id": "25-10204",
+  "name": "Sandai-Schrein",
+  "area": "Kusatsu"
+ },
+ {
+  "id": "25-10208",
+  "name": "Poststationsfest Kusatsu-juku",
+  "area": "Kusatsu"
+ },
+ {
+  "id": "25-10217",
+  "name": "Katsube-Schrein",
+  "area": "Moriyama"
+ },
+ {
+  "id": "25-10219",
+  "name": "Otsu-Schrein (Moriyama)",
+  "area": "Moriyama"
+ },
+ {
+  "id": "25-10256",
+  "name": "Tempel Daichi-ji",
+  "area": "Kōka"
+ },
+ {
+  "id": "25-10278",
+  "name": "Tempel Rakuya-ji",
+  "area": "Kōka"
+ },
+ {
+  "id": "25-10296",
+  "name": "Miyano-Onsen",
+  "area": "Kōka"
+ },
+ {
+  "id": "25-10297",
+  "name": "Shiono-Onsen",
+  "area": "Kōka"
+ },
+ {
+  "id": "25-10298",
+  "name": "Palastruine Shigaraki (Fundstätte Miyamachi, Tempelruine Kōka-dera)",
+  "area": "Kōka"
+ },
+ {
+  "id": "25-10320",
+  "name": "Tashiro-Kōgen-no-Sato",
+  "area": "Kōka"
+ },
+ {
+  "id": "25-10332",
+  "name": "Mikami-Schrein",
+  "area": "Yasu"
+ },
+ {
+  "id": "25-10333",
+  "name": "Berg Mikami",
+  "area": "Yasu"
+ },
+ {
+  "id": "25-10336",
+  "name": "Hyōzu-Taisha-Schrein",
+  "area": "Yasu"
+ },
+ {
+  "id": "25-10337",
+  "name": "Tempel Kinshoku-ji",
+  "area": "Yasu"
+ },
+ {
+  "id": "25-10348",
+  "name": "Tempel Zensui-ji",
+  "area": "Konan"
+ },
+ {
+  "id": "25-10351",
+  "name": "Tempel Chōju-ji",
+  "area": "Konan"
+ },
+ {
+  "id": "25-10352",
+  "name": "Tempel Jōraku-ji",
+  "area": "Konan"
+ },
+ {
+  "id": "25-10359",
+  "name": "Shiratani-Onsen",
+  "area": "Takashima"
+ },
+ {
+  "id": "25-10365",
+  "name": "Nukigawa-Naiko-Lagune",
+  "area": "Takashima"
+ },
+ {
+  "id": "25-10391",
+  "name": "Yatsubuchi-Wasserfall",
+  "area": "Takashima"
+ },
+ {
+  "id": "25-10392",
+  "name": "Otomegaike-Teich",
+  "area": "Takashima"
+ },
+ {
+  "id": "25-10395",
+  "name": "Hiyoshi-Schrein (Takashima)",
+  "area": "Takashima"
+ },
+ {
+  "id": "25-10409",
+  "name": "Berg Ibuki",
+  "area": "Maibara"
+ },
+ {
+  "id": "25-10422",
+  "name": "Berg Watamuki",
+  "area": "Hino"
+ },
+ {
+  "id": "25-10451",
+  "name": "Namura-Schrein",
+  "area": "Ryūō"
+ },
+ {
+  "id": "25-10459",
+  "name": "Tempel Ryūō-ji",
+  "area": "Ryūō"
+ },
+ {
+  "id": "25-10460",
+  "name": "Feuerfest des Misaki-Schreins",
+  "area": "Aishō"
+ },
+ {
+  "id": "25-10469",
+  "name": "Kofun-Park im Dorf des Echi-Hata-Klans",
+  "area": "Aishō"
+ },
+ {
+  "id": "25-10478",
+  "name": "Taga-Taisha-Schrein",
+  "area": "Taga"
+ },
+ {
+  "id": "26-10001",
+  "name": "Gion Matsuri",
+  "area": "Kyōto"
+ },
+ {
+  "id": "26-10002",
+  "name": "Aoi Matsuri",
+  "area": "Kyōto"
+ },
+ {
+  "id": "26-10003",
+  "name": "Jidai Matsuri (Fest der Zeitalter)",
+  "area": "Kyōto"
+ },
+ {
+  "id": "26-10005",
+  "name": "Rokuon-ji (Kinkaku-ji, Goldener Pavillon)",
+  "area": "Kita-ku, Kyōto"
+ },
+ {
+  "id": "26-10006",
+  "name": "Tempel Daitoku-ji",
+  "area": "Kita-ku, Kyōto"
+ },
+ {
+  "id": "26-10007",
+  "name": "Kirschblüte von Omuro",
+  "area": "Ukyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10008",
+  "name": "Kaiserpalast Kyōto",
+  "area": "Kamigyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10009",
+  "name": "Sentō-Palast",
+  "area": "Kamigyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10010",
+  "name": "Kyōto-Kaiseki-Küche",
+  "area": "Kamigyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10011",
+  "name": "Kyōto-Küche auf Flussterrassen (Kawadoko)",
+  "area": "Kamigyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10012",
+  "name": "Tempel Nanzen-ji",
+  "area": "Sakyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10013",
+  "name": "Tempel Kurama-dera",
+  "area": "Sakyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10014",
+  "name": "Jishō-ji (Ginkaku-ji, Silberner Pavillon)",
+  "area": "Sakyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10015",
+  "name": "Heian-Schrein",
+  "area": "Sakyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10016",
+  "name": "Tempel Entsū-ji",
+  "area": "Sakyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10017",
+  "name": "Gärten der Kaiserlichen Villa Shūgakuin",
+  "area": "Sakyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10018",
+  "name": "Burg Nijō",
+  "area": "Nakagyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10019",
+  "name": "Tempel Kiyomizu-dera",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10020",
+  "name": "Rengeō-in (Sanjūsangen-dō)",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10021",
+  "name": "Tempel Tōfuku-ji",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10022",
+  "name": "Yasaka-Schrein",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10023",
+  "name": "Gion-Viertel",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10024",
+  "name": "Straßenbild von Sanneizaka",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10025",
+  "name": "Nationalmuseum Kyōto",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10026",
+  "name": "Kabuki im Minamiza-Theater",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10027",
+  "name": "Miyako Odori (Gion Kōbu Kaburenjō)",
+  "area": "Higashiyama-ku, Kyōto"
+ },
+ {
+  "id": "26-10028",
+  "name": "Shinshū Honbyō (Tempel Higashi Hongan-ji)",
+  "area": "Shimogyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10029",
+  "name": "Hongan-ji (Tempel Nishi Hongan-ji)",
+  "area": "Shimogyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10030",
+  "name": "Kyōōgokoku-ji (Tempel Tō-ji)",
+  "area": "Minami-ku, Kyōto"
+ },
+ {
+  "id": "26-10031",
+  "name": "Tempel Ryōan-ji",
+  "area": "Ukyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10032",
+  "name": "Tempel Tenryū-ji",
+  "area": "Ukyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10033",
+  "name": "Tempel Myōshin-ji",
+  "area": "Ukyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10034",
+  "name": "Tōei Kyōto Studio Park",
+  "area": "Ukyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10035",
+  "name": "Tempel Daigo-ji",
+  "area": "Fushimi-ku, Kyōto"
+ },
+ {
+  "id": "26-10036",
+  "name": "Saihō-ji (Koke-dera, Moostempel)",
+  "area": "Nishikyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10037",
+  "name": "Kaiserliche Villa Katsura",
+  "area": "Nishikyō-ku, Kyōto"
+ },
+ {
+  "id": "26-10046",
+  "name": "Tempel Kannon-ji (Fukuchiyama)",
+  "area": "Fukuchiyama"
+ },
+ {
+  "id": "26-10064",
+  "name": "Herbstfest des Nukata-Ichinomiya-Schreins",
+  "area": "Fukuchiyama"
+ },
+ {
+  "id": "26-10112",
+  "name": "Kisaichi-Maruyama-Kofun-Park",
+  "area": "Ayabe"
+ },
+ {
+  "id": "26-10177",
+  "name": "Amanohashidate",
+  "area": "Miyazu"
+ },
+ {
+  "id": "26-10196",
+  "name": "Shinomura-Hachimangū-Schrein",
+  "area": "Kameoka"
+ },
+ {
+  "id": "26-10197",
+  "name": "Izumo-Daijingū-Schrein",
+  "area": "Kameoka"
+ },
+ {
+  "id": "26-10242",
+  "name": "Kamodani-Wasserfall",
+  "area": "Jōyō"
+ },
+ {
+  "id": "26-10252",
+  "name": "Großes Jahresfest des Mukō-Schreins",
+  "area": "Mukō"
+ },
+ {
+  "id": "26-10266",
+  "name": "Nagaoka-Tenmangū-Schrein",
+  "area": "Nagaokakyō"
+ },
+ {
+  "id": "26-10271",
+  "name": "Burgpark Shōryūji",
+  "area": "Nagaokakyō"
+ },
+ {
+  "id": "26-10283",
+  "name": "Iwashimizu-Hachimangū-Schrein",
+  "area": "Yawata"
+ },
+ {
+  "id": "26-10333",
+  "name": "Ikari-Plateau",
+  "area": "Kyōtango"
+ },
+ {
+  "id": "26-10369",
+  "name": "Strohdachdorf Kitamura in Miyama",
+  "area": "Miyama, Nantan"
+ }
+]
