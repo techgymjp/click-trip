@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "22-10387",
+  "desc": "É a grande festa anual de outono do Santuário Yamazumi, que fica no coração das montanhas de Misakubo, no norte de Hamamatsu. O santuário é conhecido desde tempos antigos por uma crença que vê o yamainu (cão da montanha, ou lobo) como mensageiro dos deuses, e cedros gigantescos se enfileiram no seu recinto. No ar puro das montanhas profundas, quando as folhas começam a ganhar cor, você pode presenciar um momento de festa que os moradores preservam com carinho.",
+  "quiz": "Qual animal é venerado desde tempos antigos no Santuário Yamazumi como mensageiro dos deuses?"
+ },
+ {
+  "id": "22-10397",
+  "desc": "Festival de folhas de outono realizado no Desfiladeiro Shirakura, um vale em Tatsuyama, no distrito de Tenryu, em Hamamatsu, entre as montanhas da bacia do rio Tenryu. Árvores tingidas de vermelho e amarelo enfeitam os paredões de pedra escarpados e as águas cristalinas. Com a hospitalidade simples de uma vila de montanha, você pode apreciar com calma o outono nas montanhas profundas de Tenryu.",
+  "quiz": "Que sabor típico da vila de montanha você gostaria de provar enquanto admira as folhas de outono no festival do Desfiladeiro Shirakura?"
+ },
+ {
+  "id": "22-10455",
+  "desc": "Atração turística em forma de torre de castelo, erguida no alto de Nishikigaura, de onde se avistam o centro de Atami e o mar. Não é um castelo histórico: foi construído na era Showa, e por dentro há exposições sobre castelos e a cultura dos samurais. Do mirante se tem uma vista panorâmica da cidade termal e da baía de Sagami, e em dias claros dá para ver até Hatsushima e Izu Oshima.",
+  "quiz": "Da vista que você teve do mirante do Castelo de Atami, o que ficou mais marcado na sua memória?"
+ },
+ {
+  "id": "22-10510",
+  "desc": "É a grande festa anual do Santuário Izusan, localizado no monte Izusan, em Atami, e conhecido por sua ligação com Minamoto no Yoritomo e Hojo Masako. Uma longa escadaria de pedra sobe do mar até os pavilhões do santuário, e nos dias de festa o caminho se enche de mikoshi (andores sagrados) e procissões. Ao pé do monte fica Hashiriyu, onde a água quente brota de uma caverna à beira-mar, revelando a antiga devoção da cidade termal de Atami.",
+  "quiz": "Qual é o nome da fonte termal ao pé do Santuário Izusan, em que a água quente jorra de uma caverna horizontal?"
+ },
+ {
+  "id": "22-10532",
+  "desc": "É a grande festa anual do Santuário Ajiko, profundamente ligado à comunidade de Atami, cidade de fontes termais e de mar. De frente para a baía de Sagami, os moradores de Atami, que viveram da pesca e das águas termais, sempre honraram com carinho sua divindade protetora. No dia da festa, mikoshi (andores sagrados) e músicas festivas percorrem a cidade, e você conhece o lado cotidiano dos moradores, bem diferente do destino turístico.",
+  "quiz": "Depois de assistir a uma festa em Atami, em qual fonte termal ou especialidade local você gostaria de parar para descansar?"
+ },
+ {
+  "id": "22-10568",
+  "desc": "Parque que preserva as ruínas do Castelo de Yamanaka, castelo de montanha construído pelo clã Hojo posterior no sopé oeste de Hakone. O castelo foi erguido escavando a terra, sem muralhas de pedra, e seus fossos peculiares do tipo shoji-bori, com cristas de terra deixadas no fundo, foram restaurados de forma impressionante. Também foi palco de combates ferozes e caiu durante a campanha de Toyotomi Hideyoshi contra Odawara. Dos recintos cobertos de grama, avista-se o Monte Fuji.",
+  "quiz": "Como se chama o tipo peculiar de fosso das ruínas do Castelo de Yamanaka, dividido por cristas de terra deixadas no fundo?"
+ },
+ {
+  "id": "22-10575",
+  "desc": "Festival que acontece na avenida principal de Mishima, que prosperou como cidade-pousada na estrada Tokaido. Mishima era base para a travessia de Hakone e vivia cheia de viajantes, além de ser a cidade que se formou diante do Santuário Mishima Taisha. No charme dessa cidade das águas, onde a água de nascente do Monte Fuji corre pelas ruas, você aproveita a animação da festa sentindo a história da antiga pousada.",
+  "quiz": "Depois de curtir o festival da cidade-pousada de Mishima, qual especialidade de Mishima você gostaria de provar?"
+ },
+ {
+  "id": "22-10599",
+  "desc": "Situado entre a Província de Shizuoka e a Província de Yamanashi, é o pico mais alto do Japão, com 3776 metros. É um estratovulcão de bela forma cônica, objeto de culto desde tempos antigos e retratado em inúmeras obras de arte. Está inscrito como Patrimônio Cultural da Humanidade, e na temporada de escalada de verão muita gente sobe com o objetivo de ver o goraiko, o nascer do sol no cume.",
+  "quiz": "Qual é a altitude, em metros, do Monte Fuji, a montanha mais alta do Japão, situada entre a Província de Shizuoka e a Província de Yamanashi?"
+ },
+ {
+  "id": "22-10623",
+  "desc": "Famosa cachoeira em Fujinomiya, onde a água de nascente do Monte Fuji desce em inúmeros fios por um paredão de lava. A imagem elegante da água branca caindo como fios de seda de uma larga parede de rocha lhe rendeu o título de Lugar de Beleza Cênica e Monumento Natural do país, e ela também integra o Patrimônio Cultural da Humanidade. Os respingos deixam o ar fresco e revigorante mesmo no verão.",
+  "quiz": "Qual é o nome da cachoeira impetuosa bem perto da Cachoeira Shiraito, ligada à lenda dos irmãos Soga?"
+ },
+ {
+  "id": "22-10670",
+  "desc": "Festival de cerejeiras realizado na primavera em Izu Kogen, planalto salpicado de casas de veraneio e museus de arte. Quando as fileiras de cerejeiras que partem dos arredores da estação Izu-Kogen florescem por completo, a rua inteira vira um túnel cor-de-rosa claro. Nessa região de clima ameno perto da baía de Sagami, depois das flores você ainda pode aproveitar frutos do mar e fontes termais, num típico passeio de primavera em Izu.",
+  "quiz": "Depois de caminhar sob as cerejeiras de Izu Kogen, qual prato típico de Izu você gostaria de experimentar?"
+ },
+ {
+  "id": "22-10671",
+  "desc": "Parte do festival das cerejeiras de Izu Kogen, este local é o Sakura no Sato, que se estende ao pé do monte Omuro. Ali foram plantadas várias espécies de cerejeira, de floração precoce a tardia, o que permite apreciar as flores por um longo período. O grande atrativo é a paisagem tranquila, com o monte Omuro, em forma de tigela virada, aparecendo além da colina gramada.",
+  "quiz": "Qual é o nome da montanha em forma de tigela virada que se ergue atrás do Sakura no Sato?"
+ },
+ {
+  "id": "22-10726",
+  "desc": "Passarela de madeira sobre o rio Oi, em Shimada, reconhecida pelo Guinness World Records como a passarela de pedestres de madeira mais longa do mundo. Foi construída na era Meiji para quem ia cultivar o planalto de Makinohara. Atravessando devagar essa ponte rústica de madeira, você aprecia a paisagem típica do rio Oi, com seu leito largo e as montanhas ao fundo.",
+  "quiz": "A Ponte Horai tem 897,4 metros. Que trocadilho japonês de boa sorte está associado a esse número?"
+ },
+ {
+  "id": "22-10782",
+  "desc": "Grande festival dedicado à Kannon do templo Shinpoin, em Fuji, cidade conhecida pela fabricação de papel. Fuji se estende ao pé do Monte Fuji, e em dias claros é possível contemplar a grande montanha de quase qualquer ponto da cidade. Em meio à animação do recinto onde os moradores se reúnem, você conhece a devoção e os eventos sazonais de quem vive no sopé do Fuji.",
+  "quiz": "Se você for a um festival na cidade de Fuji, de qual mirante do Monte Fuji gostaria de tirar uma foto?"
+ },
+ {
+  "id": "22-10800",
+  "desc": "Santuário dedicado a Hachiman em Nakaizumi, Iwata, onde ficava a antiga capital provincial (kokufu) da província de Totomi. Como o nome indica, é venerado na região como santuário ligado à sede do governo provincial. No recinto ergue-se um portal de dois andares pintado de vermelhão, e as árvores ao redor criam um clima sereno. É um lugar para sentir a história de Iwata, centro de Totomi desde a antiguidade.",
+  "quiz": "O “Fu” de Santuário Fu Hachimangu vem de qual repartição de governo que existiu em Iwata?"
+ },
+ {
+  "id": "22-10877",
+  "desc": "Templo budista em Kamata, Iwata. Iwata é uma cidade na planície a leste do rio Tenryu que prosperou desde tempos antigos como centro de Totomi, e preserva muitos templos e santuários históricos. Entre bairros residenciais tranquilos e campos de cultivo, o recinto convida você a sentir o tempo calmo de um templo que sempre esteve próximo da comunidade.",
+  "quiz": "A palavra “Io” (Rei da Medicina), presente no nome do Templo Io-ji, se refere a qual buda?"
+ },
+ {
+  "id": "22-10878",
+  "desc": "Templo budista em Jonosaki, Iwata. Jonosaki fica a oeste do centro da cidade, perto do rio Tenryu, onde se estende uma planície fértil formada pelo rio. Preservado no cotidiano dos moradores, o recinto tem uma atmosfera serena: um lugar de oração tranquilo, onde dá vontade de parar um pouco durante o passeio pela cidade.",
+  "quiz": "Durante um roteiro pelos templos de Iwata, qual especialidade ou prato típico da região de Enshu você gostaria de provar?"
+ },
+ {
+  "id": "22-10881",
+  "desc": "Templo budista em Mukasa, no norte de Iwata. Mukasa é uma região rica em natureza, com planaltos e campos de cultivo, onde ainda resiste a paisagem rural tranquila do satoyama. Envolto pelo verde ao redor, o recinto muda de aparência a cada estação e é ideal para quem quer visitar em silêncio. Aqui se respira um ar simples de campo, bem diferente do centro de Iwata.",
+  "quiz": "Se você visitasse o Templo Houn-ji, em meio aos campos de Mukasa, a paisagem de qual estação gostaria de ver?"
+ },
+ {
+  "id": "22-10926",
+  "desc": "O Castelo de Kakegawa teve como senhor, no período Sengoku, Yamauchi Kazutoyo, que o ampliou consideravelmente. A torre atual foi reconstruída em madeira na era Heisei, e sua silhueta branca e elegante lhe valeu o título de castelo célebre da região de Tokai. Ao pé dele fica o Ninomaru Goten, um dos raros palácios de castelo originais que restam no Japão, onde se vê de perto o cenário da administração feudal do período Edo.",
+  "quiz": "Qual guerreiro foi senhor do Castelo de Kakegawa e depois se tornou o primeiro senhor do domínio de Tosa?"
+ },
+ {
+  "id": "22-10930",
+  "desc": "Montanha em Higashiyama, Kakegawa, que vigia a região produtora de chá de Enshu. Na encosta há um enorme caractere que significa “chá”, desenhado com árvores, que se lê com clareza lá de baixo. Perto do cume avistam-se plantações de chá a perder de vista, o mar de Enshu-nada e, com tempo bom, até o Monte Fuji. Na época do chá novo, o verde fica especialmente vivo.",
+  "quiz": "Qual caractere kanji está desenhado em tamanho gigante com árvores plantadas na encosta do Monte Awagatake?"
+ },
+ {
+  "id": "22-10943",
+  "desc": "Ruínas do Castelo de Takatenjin, no alto de uma montanha em Kakegawa. Dizia-se desta fortaleza que “quem domina Takatenjin domina Totomi”, e no período Sengoku os clãs Tokugawa e Takeda travaram disputas ferozes por ela. Nas cristas íngremes restam vestígios de recintos e fossos, e ao percorrer as trilhas cobertas de árvores você sente na pele a dureza das batalhas daquela época.",
+  "quiz": "Qual guerreiro do período Sengoku disputou ferozmente com o clã Takeda o controle do Castelo de Takatenjin?"
+ },
+ {
+  "id": "22-10947",
+  "desc": "Jardim de flores que se estende pelo recinto do Santuário Ryubi, em Shimosaigo, Kakegawa. No início da primavera, magníficas ameixeiras-chorões florescem e recebem os visitantes com galhos carregados de flores. A paisagem formada pelo bosque do santuário e pelas flores é exuberante, com flores diferentes a cada estação. É um passeio na atmosfera tranquila de Kakegawa, terra do chá.",
+  "quiz": "Qual flor desabrocha no início da primavera no jardim do Santuário Ryubi, com seus galhos pendentes?"
+ },
+ {
+  "id": "22-10954",
+  "desc": "Ruínas do Castelo de Yokosuka, em Osuka, Kakegawa, perto do mar de Enshu-nada. O destaque são as muralhas no estilo tamaishi-zumi, feitas com pedras arredondadas de rio, uma paisagem conhecida por ser rara no Japão. Abaixo ainda restam traços da antiga cidade-castelo, e toda primavera a cidade se anima com o vibrante grande festival do Santuário Mikumano.",
+  "quiz": "Como se chama a técnica de empilhar pedras redondas, sem cantos, vista nas muralhas das Ruínas do Castelo de Yokosuka?"
+ },
+ {
+  "id": "22-10980",
+  "desc": "Sítio histórico que preserva o shimoyashiki (residência secundária) do Castelo de Tanaka, em Fujieda. O Castelo de Tanaka tinha um traçado incomum, com fossos em círculos concêntricos, e Tokugawa Ieyasu o visitava com frequência em suas caçadas com falcões. No local foi criado um jardim, e também podem ser vistos edifícios do castelo transferidos para lá. É um lugar para sentir a história de Fujieda, cidade-pousada da estrada Tokaido.",
+  "quiz": "Depois de conhecer a história do castelo no Sítio Histórico Shimoyashiki do Castelo de Tanaka, qual especialidade de Fujieda você gostaria de provar?"
+ },
+ {
+  "id": "22-10988",
+  "desc": "Festival anual do Santuário Akunami, em Fujieda, que prosperou como cidade-pousada da estrada Tokaido. O santuário é querido como protetor local, e no dia da festa saem mikoshi (andores sagrados) e carros alegóricos, enchendo a cidade de animação. Fujieda também produz chá, e uma pausa com o chá local entre uma atração e outra mostra o calor humano da região de Shida.",
+  "quiz": "No festival anual do Santuário Akunami, em Fujieda, qual você acha que é o momento mais empolgante?"
+ },
+ {
+  "id": "22-11017",
+  "desc": "Festival anual realizado no Kigan-ji, antigo templo de Fujieda. O templo tem um nome marcante, que contém os caracteres de “demônio” e “rocha”, e há muito tempo atrai a devoção dos moradores perto do centro de Fujieda. No dia da festa, muitos visitantes vêm e o recinto ganha vida. Venha sentir a atmosfera desse templo histórico e o calor humano da cidade.",
+  "quiz": "Se você for ao festival anual do Templo Kigan-ji, em Fujieda, o que gostaria de ver no recinto ou diante do portão?"
+ },
+ {
+  "id": "22-11026",
+  "desc": "Fonte termal de clima tranquilo nas montanhas de Fujieda. Cercada pelo satoyama (colinas rurais) da região de Shida, seu charme está no ar recolhido de antigo local de banhos terapêuticos (toji-ba), bem diferente de uma cidade termal movimentada. Mergulhe na água em meio à paisagem serena das plantações de chá, e o cansaço da viagem vai se desfazendo aos poucos.",
+  "quiz": "Depois de um banho relaxante nas Termas de Shida, o que você gostaria de provar na região?"
+ },
+ {
+  "id": "22-11131",
+  "desc": "Grande festival do Kannon de Sakazuka em Fukuroi, cidade localizada quase no centro da região de Enshu. Fukuroi prosperou como cidade-pousada da estrada Tokaido e também é conhecida por templos antigos como Hattasan e Kasuisai. Aproveite o clima da festa, em que os moradores se reúnem para rezar à Kannon, e conheça a fé simples de Enshu.",
+  "quiz": "Depois de curtir o grande festival da Kannon em Fukuroi, qual prato típico de Fukuroi você gostaria de provar?"
+ },
+ {
+  "id": "22-11234",
+  "desc": "Antigo templo da escola Nichiren em Kosai, na margem oeste do lago Hamana. O recinto, com seus pavilhões imponentes, tem uma atmosfera serena e é envolto por árvores verdes. A região é rica na natureza do lago Hamana, e uma parada durante um passeio de carro ou a pé pela orla permite passar um momento tranquilo de oração.",
+  "quiz": "Depois de visitar o Templo Honko-ji, em Kosai, qual especialidade da região do lago Hamana você gostaria de provar?"
+ },
+ {
+  "id": "22-11240",
+  "desc": "Shuzenji Onsen fica no centro da península de Izu, com ryokan (pousadas tradicionais) enfileirados ao longo do rio Katsura. O Tokko-no-Yu, uma fonte no meio do rio, é conhecido pela lenda de que Kobo Daishi a fez brotar, e virou o símbolo da cidade termal. Com o antigo Templo Shuzen-ji e um caminho em meio a um bambuzal, é um destino delicioso para passear de yukata (quimono leve de algodão) pelas ruas charmosas.",
+  "quiz": "Segundo a tradição, qual grande monge golpeou uma rocha e fez brotar a fonte Tokko-no-Yu, em Shuzenji Onsen?"
+ },
+ {
+  "id": "22-11252",
+  "desc": "Cabo que avança sobre a baía de Suruga, na costa oeste da cidade de Izu. No fim da trilha, o deque do mirante tem um sino, um ponto muito procurado por casais que o tocam juntos. Em dias claros avista-se o Monte Fuji do outro lado da baía de Suruga, e ao entardecer o mar e o céu se tingem de vermelho-alaranjado, numa paisagem romântica típica de Izu Ocidental.",
+  "quiz": "No deque do mirante do Koibito Misaki (Cabo dos Namorados), o que se diz trazer felicidade quando duas pessoas tocam juntas?"
+ },
+ {
+  "id": "22-11270",
+  "desc": "Cachoeira em Jizodo, na cidade de Izu, nas montanhas de Amagi. Cercada por uma floresta densa, tem uma boa altura, e a água branca despenca com força por uma parede de rocha em colunas. A área conta com estrutura como camping, ideal para se refrescar entre águas cristalinas e muito verde. É um lugar para sentir a abundância de água das montanhas de Izu.",
+  "quiz": "Nas montanhas de Amagi, onde fica a Cachoeira Banjo, qual produto típico é cultivado aproveitando as águas cristalinas?"
+ },
+ {
+  "id": "22-11290",
+  "desc": "Fonte termal em Toi Onsen, em Izu Ocidental, que leva o nome de “Motoyu”, considerada a origem das fontes da região. Toi já foi uma cidade próspera graças às minas de ouro, e a antiga mina ainda pode ser visitada. É uma cidade termal de frente para a baía de Suruga: depois do banho, caminhe pela orla e deixe-se receber pelo mar de Izu Ocidental tingido pelo pôr do sol.",
+  "quiz": "O que era extraído na mina que fez a cidade de Toi prosperar no período Edo?"
+ },
+ {
+  "id": "22-11324",
+  "desc": "Lagoa misteriosa cercada por uma floresta densa, no recinto do Santuário Ikemiya, em Omaezaki. É uma das Sete Maravilhas de Enshu, e ali se mantém um ritual em que, na semana do equinócio de outono, recipientes de madeira cheios de sekihan (arroz com feijão vermelho) são afundados na água. A superfície calma e límpida, rodeada de árvores, transmite a presença de uma fé muito antiga.",
+  "quiz": "Como se chama o ritual realizado na Lagoa Sakuragaike na semana do equinócio de outono, em que recipientes de arroz com feijão vermelho são afundados na lagoa?"
+ },
+ {
+  "id": "22-11342",
+  "desc": "Plantações de chá no planalto de Makinohara, que se estende por várias cidades, entre elas Kikugawa. Quando antigos vassalos do xogunato desbravaram a terra na era Meiji, nasceu uma enorme área de cultivo, e a região se tornou uma das principais produtoras de chá do Japão. O tapete verde de fileiras sem fim é espetacular, e na época do chá novo você fica envolto pela colheita e por um aroma refrescante.",
+  "quiz": "Qual era a condição social original das pessoas que desbravaram as plantações de chá do planalto de Makinohara na era Meiji?"
+ },
+ {
+  "id": "22-11362",
+  "desc": "Festival Gion do Santuário Yasaka, no distrito de Chokai-ji, em Kikugawa. O festival Gion é uma festa de verão para pedir proteção contra epidemias, e a comunidade local o preserva com carinho há gerações. No dia da festa, carros alegóricos e mikoshi (andores sagrados) percorrem a cidade ao som de música festiva. É um evento local cheio de energia que colore o verão de Kikugawa, terra do chá.",
+  "quiz": "No Festival Gion de Chokai-ji, o que mais chamou sua atenção ao ver os carros alegóricos e os andores sagrados percorrendo a cidade?"
+ },
+ {
+  "id": "22-11370",
+  "desc": "Grande festival anual realizado no Santuário Daitoryu, em Kikugawa. Com o nome de um dragão, o santuário é querido como protetor da região, e no dia da festa recebe muitos visitantes. Na paisagem tranquila de Kikugawa, com suas plantações de chá, você aproveita a atmosfera de uma festa que os moradores mantêm viva há gerações.",
+  "quiz": "Qual atração do grande festival anual do Santuário Daitoryu, em Kikugawa, você mais gostaria de ver?"
+ },
+ {
+  "id": "22-11373",
+  "desc": "Festival das ameixeiras realizado no Daikan Yashiki, a residência da família Kuroda, em Kikugawa. A casa pertencia a uma família que exerceu o cargo de magistrado (daikan) no período Edo, e ainda conserva seu imponente nagayamon (portal com alojamentos). No início da primavera, as ameixeiras florescem ao redor da residência, e o conjunto de construções antigas e flores vermelhas e brancas é belíssimo. Um passeio tranquilo para sentir a chegada da primavera.",
+  "quiz": "No festival das ameixeiras do Daikan Yashiki, como você gostaria de enquadrar uma foto da casa antiga com as flores?"
+ },
+ {
+  "id": "22-11495",
+  "desc": "Fonte termal nas montanhas de Kawazu, cidade conhecida pelas cerejeiras Kawazu-zakura de floração precoce. Num ambiente tranquilo de planalto, você pode se banhar sem pressa, cercado pelo verde. Kawazu também tem águas cristalinas e vales belíssimos, como o das Sete Cachoeiras, então dá para combinar termas e passeios pela natureza. Na primavera, a cidade inteira se tinge de rosa.",
+  "quiz": "Qual é o nome da variedade de cerejeira de floração precoce, que desabrocha por volta de fevereiro e tornou a cidade de Kawazu famosa no Japão inteiro?"
+ },
+ {
+  "id": "22-11673",
+  "desc": "Festival Tenno realizado no verão no Santuário Yamana, em Mori. As danças bugaku oferecidas na festa preservam uma forma antiga e são designadas Importante Patrimônio Cultural Folclórico Imaterial do país. Danças simples e arcaicas são apresentadas uma após a outra no recinto, revelando a profundidade histórica de Mori, cidade também chamada de “pequena Quioto” de Enshu.",
+  "quiz": "Quem é o personagem que seria natural de Mori, famoso no rokyoku (canto narrativo) como seguidor de Shimizu no Jirocho?"
+ },
+ {
+  "id": "23-10001",
+  "desc": "O Castelo de Nagoya, construído por ordem de Tokugawa Ieyasu como residência da família Tokugawa de Owari, é famoso pelos shachi dourados que brilham no telhado da torre. A torre foi reconstruída depois de ser destruída na guerra, e o Palácio Honmaru foi restaurado recentemente com suas suntuosas pinturas em biombos e paredes. No amplo terreno você percorre muralhas de pedra e torres de vigia, e na primavera ainda pode apreciar as cerejeiras.",
+  "quiz": "Como se chama o enfeite dourado em forma de criatura imaginária que brilha no telhado da torre do Castelo de Nagoya?"
+ },
+ {
+  "id": "23-10002",
+  "desc": "Santuário histórico no distrito de Atsuta, em Nagoya, que abriga a espada Kusanagi, um dos Três Tesouros Sagrados. Chamado carinhosamente de “Atsuta-san”, é venerado desde tempos antigos como um santuário de prestígio superado apenas pelo Grande Santuário de Ise. Envolto por um bosque denso de canforeiras gigantes, oferece uma tranquilidade difícil de imaginar no meio da cidade.",
+  "quiz": "Qual é o nome da espada guardada no Santuário Atsuta, um dos Três Tesouros Sagrados do Japão?"
+ },
+ {
+  "id": "23-10003",
+  "desc": "Festa de verão do Santuário Tsushima, um festival fluvial realizado no lago do Parque Tennogawa. Na festa da noite, os barcos makiwara, enfeitados com incontáveis lanternas, deslizam sobre a água numa cena mágica. Na festa da manhã seguinte, partem barcos decorados com bonecos de Nô. Faz parte dos festivais inscritos pela UNESCO como Patrimônio Imaterial, no conjunto “Yama, Hoko, Yatai”, festivais de carros alegóricos.",
+  "quiz": "Na festa da noite do Owari Tsushima Tenno Matsuri, como se chamam os barcos enfeitados com lanternas em semicírculo que deslizam sobre a água?"
+ },
+ {
+  "id": "23-10004",
+  "desc": "Museu a céu aberto às margens do lago Iruka, em Inuyama, que transfere e preserva construções da era Meiji. Ali se enfileiram muitos edifícios, como a entrada central do Imperial Hotel, igrejas e estações, e circulam uma locomotiva a vapor e um bonde de Quioto. Andando pelas ruas retrô, você se sente como se tivesse voltado no tempo para uma cidade da era Meiji.",
+  "quiz": "Qual arquiteto americano projetou a entrada central do Imperial Hotel, transferida para o Museu Meiji-mura?"
+ },
+ {
+  "id": "24-10007",
+  "desc": "Fonte termal em Geino, na cidade de Tsu. Geino é uma região rica em natureza no sopé sul da cordilheira de Suzuka, onde se sucedem paisagens tranquilas de campos e montanhas. Aqueça o corpo sem pressa nesse banho despretensioso, e o cansaço da viagem vai embora. Combina bem com passeios pelo satoyama (colinas rurais) dos arredores.",
+  "quiz": "Depois de um banho nas Termas de Ano, qual especialidade da Província de Mie ou prato local você gostaria de provar?"
+ },
+ {
+  "id": "24-10024",
+  "desc": "Festival das cerejeiras realizado nos arredores da represa de Kiminono, nas montanhas de Misugi, na cidade de Tsu. As cerejeiras florescem à beira do lago da represa, e o verde das montanhas com o reflexo das flores na água forma um belo cenário. Misugi é uma região montanhosa perto da divisa com a Província de Nara, onde se aprecia a florada com calma, respirando ar puro.",
+  "quiz": "Para apreciar as cerejeiras do Parque da Represa de Kiminono junto com o lago, qual horário você recomendaria?"
+ },
+ {
+  "id": "24-10026",
+  "desc": "Praia de frente para a baía de Ise, em Karasu, na cidade de Tsu. Uma faixa de areia calma e de águas rasas se estende pela orla, e no verão ela fica cheia de banhistas. É uma praia aberta perto da foz do rio Kumozu, de onde se avistam, do outro lado da baía, as terras da península de Chita. Ao entardecer, a baía de Ise fica envolta por uma luz suave.",
+  "quiz": "Se você passasse um tempo na Praia de Karasu, o que gostaria mais de fazer: nadar, caminhar ou ver o pôr do sol?"
+ },
+ {
+  "id": "24-10029",
+  "desc": "As Termas de Sakakibara ficam nas montanhas da cidade de Tsu. Diz-se que a “Nanakuri no Yu”, citada como fonte famosa no “O Livro do Travesseiro”, de Sei Shonagon, é este lugar, conhecido desde tempos antigos. A água suave é apreciada como “banho para a beleza da pele”, e você pode relaxar numa pousada em meio às tranquilas colinas rurais.",
+  "quiz": "Qual é o nome da fonte termal citada em “O Livro do Travesseiro” que se acredita ser as Termas de Sakakibara?"
+ },
+ {
+  "id": "24-10032",
+  "desc": "Festival das cerejeiras realizado em Mitake, em Misugi, na cidade de Tsu. Uma fileira de cerejeiras-da-montanha acompanha o caminho que leva ao templo Shinpukuin, designado Lugar de Beleza Cênica do país. A paisagem de arrozais em terraços e casas rurais misturadas às flores é a própria imagem do Japão rural tradicional, e o local foi escolhido entre os 100 melhores pontos de cerejeiras do Japão.",
+  "quiz": "A alameda de cerejeiras de Mitake acompanha o caminho que leva a qual templo?"
+ },
+ {
+  "id": "24-10036",
+  "desc": "Conjunto de magaibutsu, imagens budistas esculpidas na rocha, nas montanhas de Geino, na cidade de Tsu. Seguindo a trilha, estátuas de Kannon e Jizo talhadas em rochas gigantes vão aparecendo uma após a outra. A imagem dessas figuras de expressão simples e serena entre as árvores é misteriosa, e numa caminhada tranquila pela montanha você sente a presença de preces de muito tempo atrás.",
+  "quiz": "Como se chamam as imagens budistas esculpidas diretamente na rocha, como as do Kannon de Ishiyama?"
+ },
+ {
+  "id": "24-10039",
+  "desc": "As Termas de Inokura brotam nas montanhas dos arredores da cidade de Tsu. Cercadas pelo verde do satoyama (colinas rurais), permitem um banho sem pressa num ambiente natural e silencioso. Fácil de visitar até num bate-volta, é um lugar para descansar o corpo apreciando a paisagem das montanhas em cada estação.",
+  "quiz": "Qual animal que vive nas vilas de montanha aparece no nome das Termas de Inokura?"
+ },
+ {
+  "id": "24-10043",
+  "desc": "Templo no centro de Tsu, conhecido carinhosamente como “Tsu Kannon”. Junto com o Asakusa Kannon, de Tóquio, e o Osu Kannon, de Nagoya, é contado entre os três grandes templos de Kannon do Japão e atrai muitos visitantes desde tempos antigos. No recinto ergue-se um pagode de cinco andares cor de vermelhão, e com a rua comercial Daimon diante do portão, você sente a animação da cidade-castelo de Tsu.",
+  "quiz": "Qual templo de Tóquio é contado, junto com o Tsu Kannon e o Osu Kannon, entre os três grandes templos de Kannon do Japão?"
+ },
+ {
+  "id": "24-10050",
+  "desc": "Situado em Tage, Misugi, na cidade de Tsu, este santuário homenageia o clã Kitabatake, que governou a região como governador provincial de Ise do período Nanboku-cho ao período Sengoku. No recinto resta o jardim das ruínas da residência dos Kitabatake, cujos arranjos de pedra vigorosos são designados Lugar de Beleza Cênica e Sítio Histórico do país. Nesta vila no fundo das montanhas, você encontra vestígios da cultura samurai medieval.",
+  "quiz": "Qual membro do clã Kitabatake, alto conselheiro da Corte do Sul, escreveu o “Jinno Shotoki” no período Nanboku-cho?"
+ },
+ {
+  "id": "24-10067",
+  "desc": "É o Toyouke Daijingu, o Geku (Santuário Externo) do Grande Santuário de Ise. Ali é venerada Toyouke-no-Omikami, encarregada das refeições de Amaterasu-Omikami no Santuário Interno, considerada protetora da alimentação, do vestuário, da moradia e da indústria. Pela tradição, a peregrinação a Ise começa pelo Santuário Externo e segue para o Interno. Pavilhões simples e puros ficam em meio a um bosque denso, pertinho da estação Iseshi.",
+  "quiz": "Qual é o nome da divindade venerada no Santuário Externo, considerada responsável pela alimentação e pela indústria?"
+ },
+ {
+  "id": "24-10068",
+  "desc": "É o maior ritual do Grande Santuário de Ise: a cada 20 anos, todos os pavilhões e tesouros sagrados são refeitos do zero, e as divindades são convidadas a se mudar para eles. Mantido por mais de 1300 anos, teve papel fundamental na transmissão das técnicas dos carpinteiros de santuários e do artesanato tradicional. Outra característica são os muitos eventos com participação dos moradores, como o Okihiki e o Oshiraishi-mochi.",
+  "quiz": "De quantos em quantos anos acontece o Shikinen Sengu, em que os pavilhões do Grande Santuário de Ise são reconstruídos?"
+ },
+ {
+  "id": "24-10088",
+  "desc": "Sukiyaki feito com a carne de Matsusaka, uma das marcas de carne bovina mais famosas do Japão. A carne finamente marmorizada se destaca pela gordura adocicada; ela é cozida no molho warishita ou selada com açúcar e shoyu, e depois passada no ovo batido antes de comer. Em Matsusaka há vários restaurantes tradicionais de carne, onde você pode saboreá-la no clima de cidade-castelo.",
+  "quiz": "Os bois criados para a carne de Matsusaka são, em sua maioria, de qual cor de pelagem de wagyu?"
+ },
+ {
+  "id": "24-10092",
+  "desc": "Grande centro infantil em Matsusaka, onde as crianças aprendem brincando. Há programas práticos de ciência, cultura, artesanato e mais, para pais e filhos passarem o dia inteiro. Cercado por um parque bem verde, oferece espaço para gastar energia dentro e fora, e é uma ótima opção de passeio em dias de chuva.",
+  "quiz": "Que atividade ou brincadeira do Castelo das Crianças de Mie você gostaria de experimentar junto com seu filho ou seus pais?"
+ },
+ {
+  "id": "24-10100",
+  "desc": "Montanha na divisa entre Matsusaka e a Província de Nara, no extremo norte da cordilheira Daiko. É famosa pelo muhyo (geada de névoa), quando no inverno o gelo adere aos galhos e as árvores parecem cobertas de flores brancas, atraindo muitos montanhistas. Perto do cume há um campo aberto, e em dias claros a vista se estende até cordilheiras distantes, num panorama revigorante.",
+  "quiz": "Como se chama o fenômeno de inverno no Monte Miune em que os galhos parecem cobertos de flores de gelo brancas?"
+ },
+ {
+  "id": "24-10114",
+  "desc": "Parque florestal em Matsusaka. Cercado de árvores, tem trilhas e gramados para passear aproveitando o shinrin-yoku (banho de floresta). Flores, folhagem nova e cores de outono se alternam conforme a estação, e o lugar é perfeito para piqueniques em família. Um cantinho verde para respirar entre um passeio e outro pela cidade-castelo de Matsusaka.",
+  "quiz": "Para passar um dia tranquilo no Parque Florestal de Matsusaka, em qual estação você gostaria de caminhar pela floresta?"
+ },
+ {
+  "id": "24-10130",
+  "desc": "Parque que preserva o local do Castelo de Kuwana, às margens do rio Ibi. O castelo foi organizado por Honda Tadakatsu, um dos Quatro Reis Celestiais de Tokugawa, como primeiro senhor do domínio, e seu traçado era cercado de água. No parque restam fossos e muralhas de pedra, e com as cerejeiras, azaleias e íris da primavera, o passeio pelas ruínas à beira d'água é encantador.",
+  "quiz": "Qual dos Quatro Reis Celestiais de Tokugawa organizou o Castelo de Kuwana como primeiro senhor do domínio de Kuwana?"
+ },
+ {
+  "id": "24-10139",
+  "desc": "Antigo santuário ao pé do monte Tado, em Kuwana, celebrado no ditado “se for a Ise, visite também Tado”. No Festival de Tado, todo mês de maio, é oferecido o Ageuma Shinji, em que cavalos montados sobem a galope uma ladeira íngreme, atraindo multidões. Um riacho de águas límpidas corre pelo recinto, e a área sagrada é envolta em verde.",
+  "quiz": "Como se chama o ritual realizado em maio no Santuário Tado Taisha, em que cavalos montados sobem a galope uma ladeira íngreme?"
+ },
+ {
+  "id": "24-10145",
+  "desc": "Santuário no alto de uma pequena colina em Suzuka, dedicado a Yamato Takeru. Conta a lenda que Yamato Takeru, que morreu em Nobono ao voltar de sua campanha no leste, se transformou num pássaro branco e voou para longe; perto dali há um túmulo antigo chamado Shiratori-zuka. Diz-se que o nome do santuário vem do chapéu (kasa) e do cajado de Yamato Takeru, ali guardados.",
+  "quiz": "Quem é o herói da antiguidade venerado no Santuário Kasado, que segundo a lenda virou um pássaro branco e voou para longe?"
+ },
+ {
+  "id": "24-10154",
+  "desc": "Santuário em Yamamoto, Suzuka, ao pé do monte Nyudogatake, na cordilheira de Suzuka. É dedicado a Sarutahiko-no-Okami, o deus que abre caminhos, e considerado o santuário principal de todos os dedicados a Sarutahiko no Japão. No recinto fica também o Santuário Tsubaki Kishi, dedicado a Ame-no-Uzume, venerada como deusa das artes cênicas. O caminho pelo bosque denso é cheio de ar puro.",
+  "quiz": "Quem é a divindade principal do Grande Santuário de Tsubaki, venerada como o deus que abre caminhos?"
+ },
+ {
+  "id": "24-10165",
+  "desc": "Espaço em Nabari inspirado na história das cidades-pousada da estrada Hase Kaido. Nabari prosperou como pousada dessa estrada, que ligava Yamato a Ise, por onde passavam os peregrinos a caminho de Ise. Nas ruas antigas dessa cidade-castelo às margens do rio Nabari ainda restam traços das casas comerciais de outrora, e é gostoso passear sem pressa.",
+  "quiz": "Caminhando por Nabari, onde você sentiu os vestígios da antiga cidade-pousada e cidade-castelo?"
+ },
+ {
+  "id": "24-10169",
+  "desc": "Lago de represa em Nabari, formado pelo barramento do rio Shorenji. A superfície, cercada de montanhas, é tranquila, e o reflexo das cerejeiras na primavera e das folhas de outono na água é magnífico. Ao redor do lago há fazendas turísticas com colheita de uvas e outras atividades, o que rende um dia inteiro de passeio, junto com um trajeto de carro ou uma caminhada pela orla.",
+  "quiz": "Se você visitasse as margens do Lago Shorenji, o que gostaria de fazer além de apreciar o lago?"
+ },
+ {
+  "id": "24-10170",
+  "desc": "Fazendas turísticas às margens do lago Shorenji, em Nabari. Dá para colher frutas, principalmente uvas, e saborear ali mesmo as frutas doces recém-colhidas. Colher em campos ensolarados cercados pelo lago e pelas montanhas, com a família ou os amigos, é um prazer à parte. O movimento é maior do verão ao outono.",
+  "quiz": "Na colheita de uvas das Fazendas turísticas do Lago Shorenji, qual variedade você achou mais gostosa?"
+ },
+ {
+  "id": "24-10171",
+  "desc": "Paisagem do vale de Akame, em Nabari, com uma sequência de cachoeiras de vários tamanhos. Seguindo a trilha pela floresta primária, surgem uma após a outra cachoeiras de personalidade própria, como Fudo, Senju e Nunobiki. Conta a tradição que ninjas treinavam aqui, e perto da entrada há um espaço onde se podem ver salamandras-gigantes-japonesas.",
+  "quiz": "Como são chamadas em conjunto as cinco cachoeiras mais famosas das 48 Cachoeiras de Akame?"
+ },
+ {
+  "id": "24-10178",
+  "desc": "Festival das cerejeiras realizado na primavera em Nabari. A cidade fica no sul da bacia de Iga e é uma cidade de água e verde, cortada pelos rios Nabari e Uda. Quando as margens dos rios e os parques se cobrem de flores, a cidade toda ganha um ar festivo. Depois do hanami, caminhe pelas ruas antigas da cidade-castelo para aproveitar ao máximo a primavera em Nabari.",
+  "quiz": "Se você fizesse hanami no Festival das Cerejeiras de Nabari, o que gostaria de levar na sua marmita (bento)?"
+ },
+ {
+  "id": "24-10187",
+  "desc": "Praia no sul de Owase, de frente para a baía de Kata. É uma enseada calma cercada por um litoral recortado do tipo ria, com uma faixa de areia protegida por pinheiros. No verão dá para nadar em águas muito transparentes, e a rota Ise-ji do Kumano Kodo passa por perto. Aqui você encontra a paisagem típica de Higashi-Kishu, onde as montanhas chegam até o mar.",
+  "quiz": "Depois de nadar na Praia de Mikisato, qual fruto do mar você gostaria de comer na cidade portuária de Owase?"
+ },
+ {
+  "id": "24-10196",
+  "desc": "Parque criado numa pequena colina em Kameyama. Na primavera florescem muitas cerejeiras e a colina inteira fica coberta de flores, o que o torna um ponto de cerejeiras muito querido. Do alto se avistam as ruas de Kameyama e as montanhas de Suzuka. Vale a visita junto com um passeio histórico por Kameyama, cidade-pousada da estrada Tokaido.",
+  "quiz": "Depois de ver as cerejeiras do Parque Kannonyama, onde você gostaria de passear em Kameyama, cidade-pousada da Tokaido?"
+ },
+ {
+  "id": "24-10202",
+  "desc": "Festival das cerejeiras realizado em Kameyama. A cidade prosperou como pousada da estrada Tokaido e como cidade-castelo, e nas ruínas do Castelo de Kameyama ainda está de pé a torre tamon yagura, do período Edo. A torre de paredes brancas sobre a muralha de pedra, ao lado das cerejeiras em flor, forma um cenário cheio de charme, para curtir a chegada da primavera caminhando pela cidade.",
+  "quiz": "Como se chama a torre que resta nas ruínas do Castelo de Kameyama, construída como uma casa comprida sobre a muralha de pedra?"
+ },
+ {
+  "id": "24-10236",
+  "desc": "Paisagem de rochas curiosas de frente para o mar de Kumano-nada, na cidade de Kumano, com uma sequência de cavernas de vários tamanhos esculpidas pela erosão das ondas. Uma trilha acompanha os penhascos do litoral e permite ver de perto as imponentes paredes de rocha. Diz a lenda que demônios viviam aqui e foram derrotados por Sakanoue no Tamuramaro; o local faz parte do Patrimônio Mundial “Locais Sagrados e Rotas de Peregrinação nas Montanhas de Kii”.",
+  "quiz": "Na lenda de Onigajo (Castelo do Demônio), qual guerreiro teria derrotado os demônios?"
+ },
+ {
+  "id": "24-10240",
+  "desc": "Fonte termal que brota nas montanhas de Kiwa, na cidade de Kumano. Kiwa prosperou com a mina de Kishu, e um vagonete que circulava pelos túneis da mina hoje funciona para turistas e serve de acesso às termas. É um banho tranquilo cercado pelo verde das montanhas, onde você relaxa pensando na história da mina.",
+  "quiz": "Qual é o pequeno veículo que percorre os antigos trilhos da mina a caminho das Termas de Yumoto Yunokuchi?"
+ },
+ {
+  "id": "24-10242",
+  "desc": "Desfiladeiro do rio Kitayama, que se estende por três províncias: Mie, Nara e Wakayama. No trecho chamado Dorohatcho, especialmente, uma corrente profunda de cor verde-azulada flui em silêncio entre paredões de rocha, e ele é designado Lugar Especial de Beleza Cênica do país. Num barco turístico subindo o rio, você sente de perto a imponência das rochas gigantes e curiosas que se erguem nas duas margens.",
+  "quiz": "Como se chama o trecho mais bonito do Desfiladeiro Dorokyo, designado Lugar Especial de Beleza Cênica do país?"
+ },
+ {
+  "id": "24-10245",
+  "desc": "Parque bem arborizado em Inabe, cidade rica em natureza que se estende ao pé da cordilheira de Suzuka; do parque se avista o amplo perfil das montanhas. Com gramados extensos e trilhas, é um ponto de lazer dos moradores, que passeiam entre as flores da estação enquanto as crianças brincam à vontade.",
+  "quiz": "Se você passasse o dia no Parque Inabe, o que escolheria: piquenique no gramado, passeio entre as flores ou brinquedos do parquinho?"
+ },
+ {
+  "id": "24-10252",
+  "desc": "Templo antigo e sereno nas montanhas de Fujiwara, em Inabe. Conhecido pelas folhas de outono, tem o recinto inteiro tingido de vermelhos e amarelos vibrantes nessa estação. Subindo a escadaria de pedra e passando pelo portal, você entra na atmosfera silenciosa de um templo de montanha. Abraçado pela cordilheira de Suzuka, o lugar oferece as cores da estação e momentos de calma.",
+  "quiz": "Para admirar as folhas de outono do Templo Shoho-ji, qual seria o melhor horário: manhã, meio-dia ou fim de tarde?"
+ },
+ {
+  "id": "24-10255",
+  "desc": "Montanha de calcário no norte da cordilheira de Suzuka, querida como uma das “100 famosas montanhas de flores”, com muitas flores do início da primavera ao começo do verão. Ao longo das trilhas aparecem flores delicadas como a setsubunso e a fukujuso (adônis-do-amur), e do cume se avistam a baía de Ise e as montanhas de Yoro. Muitos montanhistas partem de Inabe, ao pé da montanha.",
+  "quiz": "Qual flor branca desabrocha no início da primavera no Monte Fujiwara e recebeu esse nome por florir na época do Setsubun?"
+ },
+ {
+  "id": "24-10257",
+  "desc": "Montanha no meio da cordilheira de Suzuka, na divisa entre a Província de Mie e a Província de Shiga. Perto do cume se estendem suaves campos de bambu-anão, e ela é conhecida pelas flores brancas das azaleias shiroyashio, que desabrocham no começo do verão e parecem um rebanho de ovelhas. A caminhada pela crista é aberta e agradável, e em dias claros a vista alcança a baía de Ise.",
+  "quiz": "Qual flor branca desabrocha no começo do verão perto do cume do Monte Ryugatake e parece um rebanho de ovelhas?"
+ },
+ {
+  "id": "24-10260",
+  "desc": "Baía de litoral recortado do tipo ria, no sul da península de Shima. Em suas águas calmas, salpicadas de ilhas grandes e pequenas, o cultivo de pérolas é intenso, e as fileiras de balsas formam uma paisagem única. A vista do arquipélago a partir do Mirante Yokoyama é especialmente famosa, e ao entardecer a baía inteira brilha em tons dourados. É uma das paisagens-símbolo do Parque Nacional de Ise-Shima.",
+  "quiz": "O que é cultivado intensamente nas águas calmas da Baía de Ago e também é conhecido como pedra preciosa?"
+ },
+ {
+  "id": "24-10281",
+  "desc": "Pequena ilha na baía de Matoya, na cidade de Shima, que se alcança em poucos minutos de barco a partir da margem oposta. Cercada por uma baía tranquila, tem pousadas onde se provam os frutos do mar de Matoya, baía também conhecida pelo cultivo de ostras. Passeando sem pressa pela ilha, você vive o ritmo de uma ilha afastada, embalado pelo som das ondas e pela brisa do mar.",
+  "quiz": "No barco a caminho da Ilha Watakano, o que você sentiu ao olhar a paisagem da baía de Matoya?"
+ },
+ {
+  "id": "24-10303",
+  "desc": "Castelo no Parque Ueno, em Iga, conhecido por suas altas muralhas de pedra, com cerca de 30 metros, construídas pelo mestre construtor de castelos Todo Takatora. A torre atual é uma réplica de madeira erguida no início da era Showa, e sua silhueta branca e elegante lhe deu o nome de Hakuho-jo (Castelo da Fênix Branca). Perto dele fica o Museu Ninja Iga-ryu, para curtir ao máximo Iga, a terra dos ninjas.",
+  "quiz": "Qual mestre construtor de castelos ergueu as altas muralhas de pedra do Castelo de Iga Ueno, com cerca de 30 metros?"
+ },
+ {
+  "id": "24-10306",
+  "desc": "Templo antigo em Iga que abriga uma grande estátua de Buda. Fica num local tranquilo nas montanhas de Iga, com pavilhões num recinto sereno. Iga sempre teve ligação com Yamato e Ise, e vestígios da cultura budista aparecem por toda a região. Diante da expressão serena do grande Buda, você sente o coração se acalmar.",
+  "quiz": "Como você se sentiu diante da grande estátua de Buda do Templo Shin-Daibutsu-ji?"
+ },
+ {
+  "id": "24-10309",
+  "desc": "Planalto nas montanhas de Nunobiki, entre Iga e Tsu. Muitas turbinas eólicas se enfileiram nas cristas, e suas pás brancas girando devagar criam uma paisagem singular. Do mirante se avistam a bacia de Iga e a baía de Ise, e na primavera as azaleias florescem em profusão. É um lugar revigorante e fácil de visitar de carro.",
+  "quiz": "Ao ver as turbinas eólicas brancas enfileiradas nas cristas do Planalto de Aoyama, o que lhe veio à mente?"
+ },
+ {
+  "id": "24-10318",
+  "desc": "Parque em Iga, conhecido pelas cerejeiras e azaleias da primavera. As flores colorem as colinas do parque, e na época da florada muita gente vem visitar. A paisagem florida tendo ao fundo as montanhas de Iga é ampla e perfeita para passeios em família. Aproveite com calma a primavera na terra dos ninjas.",
+  "quiz": "Se você fosse visitar o Parque Yono, em Iga, preferiria ir na época das cerejeiras ou das azaleias?"
+ },
+ {
+  "id": "24-10319",
+  "desc": "Montanha de formas suaves em Iga. Do cume se vê toda a bacia de Iga, e o atrativo é o panorama que alcança até as montanhas de Suzuka. A trilha é bem cuidada, então até iniciantes podem fazer uma caminhada tranquila. Em meio à natureza do satoyama (colinas rurais), que muda a cada estação, você aproveita um passeio sem pressa pela montanha.",
+  "quiz": "Do cume do Monte Ryozen, olhando para a bacia de Iga, que paisagem você viu?"
+ },
+ {
+  "id": "24-10320",
+  "desc": "Fonte termal em Kisosaki, cidade entre os rios Kiso e Nabeta. Kisosaki é uma cidade de terras baixas na foz dos três rios Kiso, onde se estendem campos planos criados por aterros. Um banho sem pressa sob o céu aberto alivia o cansaço da viagem. Aqui se sente o jeito tranquilo de uma terra de águas perto da baía de Ise.",
+  "quiz": "Depois de um banho nas Termas de Kisosaki, que sabor local da foz do rio Kiso você gostaria de provar?"
+ },
+ {
+  "id": "24-10324",
+  "desc": "Festival Taisha realizado na primavera no Santuário Inabe, em Toin. Na festa é oferecido o Ageuma Shinji, em que cavalos montados sobem a galope uma ladeira, e a imagem vigorosa de cavalo e cavaleiro em sintonia arranca aplausos. Diz-se que o sucesso ou fracasso da subida prevê a colheita do ano, e você sente de perto a empolgação de uma festa tradicional da região de Hokusei.",
+  "quiz": "Como se chama o ritual oferecido no Festival Taisha do Santuário Inabe, em que cavalos sobem uma ladeira a galope?"
+ },
+ {
+  "id": "24-10331",
+  "desc": "Desfiladeiro ao pé da cordilheira de Suzuka, em Komono. A areia branca de granito e a água cristalina são lindas, e no verão o lugar se enche de gente brincando no rio e acampando. Daqui também partem trilhas, o que faz dele uma porta de entrada para as montanhas de Suzuka. À beira do riacho cercado de floresta, você passa momentos frescos e agradáveis.",
+  "quiz": "Se você acampasse no Desfiladeiro Asake, que prato ao ar livre gostaria de preparar à beira do rio?"
+ },
+ {
+  "id": "24-10332",
+  "desc": "Desfiladeiro formado por um riacho cristalino que desce da cordilheira de Suzuka, em Komono. A água límpida corre entre as rochas, e o verde das árvores se reflete na superfície numa cena refrescante. No verão, as pessoas vêm brincar na água e caminhar, em contato com a natureza nas montanhas tranquilas. Também é uma boa parada na ida ou na volta das Termas de Yunoyama.",
+  "quiz": "O que você gostaria de fazer no verão no riacho do Desfiladeiro Toriido: brincar na água, caminhar ou tirar fotos?"
+ },
+ {
+  "id": "24-10334",
+  "desc": "Estância termal em Komono, ao pé do monte Gozaisho, na cordilheira de Suzuka. Ryokan (pousadas tradicionais) e hotéis se enfileiram ao longo do desfiladeiro, e o lugar é apreciado desde tempos antigos para banhos terapêuticos. Subindo a montanha no teleférico Gozaisho, você tem vistas deslumbrantes em todas as estações, e no inverno ainda pode ver a geada de névoa. Natureza de montanha e termas, tudo de uma vez.",
+  "quiz": "Qual meio de transporte é usado para subir das Termas de Yunoyama até o alto do monte Gozaisho?"
+ },
+ {
+  "id": "24-10336",
+  "desc": "Planalto que se estende em grande altitude ao pé da cordilheira de Suzuka, em Komono. O ar puro e o céu amplo fazem bem, e lá embaixo se estende a planície de Ise. Relativamente fresco mesmo no verão, é perfeito para caminhadas e piqueniques. Perto das Termas de Yunoyama, vale a visita junto com um passeio pela natureza.",
+  "quiz": "Respirando fundo no Planalto de Odaka, que paisagem você gostaria de contemplar primeiro?"
+ },
+ {
+  "id": "24-10337",
+  "desc": "Montanha em Komono, na linha de frente da cordilheira de Suzuka. Nela existe um local de culto muito antigo, preservado com carinho pelos moradores. A trilha é um caminho silencioso entre as árvores, e perto do cume se avistam a planície de Ise e a baía de Ise. Entre as montanhas de Suzuka, é um pico ideal para uma caminhada tranquila.",
+  "quiz": "Se você subisse o Monte Fukuo, em qual estação gostaria de caminhar: verde da primavera, folhas de outono ou árvores nuas do inverno?"
+ },
+ {
+  "id": "24-10350",
+  "desc": "Um dos grandes desfiladeiros do Japão, esculpido no curso superior do rio Miya, que desce de Odaigahara. O riacho cristalino, que corre por uma das áreas mais chuvosas do país, forma cachoeiras de vários tamanhos e poços profundos entre rochas gigantes. É contado entre os três grandes desfiladeiros do Japão, ao lado do Kurobe e do Kiyotsu, e o ponto alto é a trilha que cruza pontes suspensas.",
+  "quiz": "Qual desfiladeiro da Província de Toyama é contado, junto com o Vale Osugi, entre os três grandes desfiladeiros do Japão?"
+ },
+ {
+  "id": "24-10351",
+  "desc": "Montanha em forma de planalto, com cerca de 1500 metros de altitude, entre a Província de Mie e a Província de Nara. É uma das áreas mais chuvosas do Japão, com paisagens singulares como a floresta primária coberta de musgo e os abetos secos ainda de pé. Do Hidegatake, o pico mais alto, avista-se o mar de Kumano-nada, e a vista do penhasco de Daijagura é de tirar o fôlego.",
+  "quiz": "Qual é o nome do pico mais alto do Monte Odaigahara, que tem um mirante voltado para o mar de Kumano-nada?"
+ },
+ {
+  "id": "24-10363",
+  "desc": "Paisagem à beira-mar em Taiki, de frente para o mar de Kumano-nada. É uma enseada cercada por um litoral recortado do tipo ria, onde as montanhas chegam até o mar numa paisagem grandiosa. Com a vida de cidade portuária e ricos pesqueiros, oferece frutos do mar fresquíssimos. Aproveite o cenário típico de Higashi-Kishu, feito de mar azul e límpido e montanhas verdes.",
+  "quiz": "Qual fruto do mar fresco do Kumano-nada você gostaria de provar na cidade portuária de Nishikiura?"
+ },
+ {
+  "id": "24-10378",
+  "desc": "Fonte termal perto do mar de Kumano-nada, em Kihoku. Kihoku é uma cidade onde montanha e mar ficam pertinho, rica em natureza, com litoral recortado e o límpido rio Choshi. Mergulhe na água sentindo o mar por perto e, depois do banho, prove os frutos do mar locais, num momento de viagem típico de Higashi-Kishu.",
+  "quiz": "Depois de se aquecer nas Termas de Furusato, qual fruto do mar do Kumano-nada você gostaria de saborear em Kihoku?"
+ },
+ {
+  "id": "24-10388",
+  "desc": "Litoral que se estende por mais de 20 quilômetros ao longo do mar de Kumano-nada, da cidade de Kumano até Kiho. A praia não é de areia, mas de seixos redondos polidos pelas ondas, e o som da arrebentação ecoa de um jeito único. Faz parte do Patrimônio Mundial “Locais Sagrados e Rotas de Peregrinação nas Montanhas de Kii” e, como Hama Kaido do Kumano Kodo, é um caminho percorrido por viajantes desde tempos antigos.",
+  "quiz": "Se não é areia, o que cobre a Praia de Shichiri Mihama e chacoalha toda vez que uma onda recua?"
+ },
+ {
+  "id": "24-10392",
+  "desc": "Parque em Kiho, no extremo sul da Província de Mie. Kiho fica perto da foz do rio Kumano, de frente para a cidade de Shingu, na Província de Wakayama, do outro lado do rio. No parque arborizado, você passeia admirando as flores e árvores da estação. No ar tranquilo de Nanki, de clima ameno, é um lugar para passar o tempo sem pressa.",
+  "quiz": "Se você visitasse o Parque Tashiro, em Kiho, aonde gostaria de ir nos arredores do rio Kumano?"
+ },
+ {
+  "id": "25-10001",
+  "desc": "Situado em Sakamoto, Otsu, ao pé do monte Hiei, é o santuário principal de todos os santuários Hiyoshi, Hie e Sanno do Japão. É venerado como divindade protetora do Templo Enryaku-ji, e seu recinto preserva pavilhões principais que são Tesouros Nacionais e as pontes de pedra Hiyoshi Sankyo. Os macacos, considerados mensageiros dos deuses, são tratados com carinho como “masaru”, e no outono o lugar fica movimentado como um famoso ponto de folhagem.",
+  "quiz": "Qual animal é considerado mensageiro dos deuses no Santuário Hiyoshi Taisha e também é chamado de “masaru”?"
+ },
+ {
+  "id": "25-10002",
+  "desc": "Templo principal da escola Tendai, cujo recinto abrange todo o monte Hiei, fundado por Saicho no período Heian. Por ter formado muitos grandes monges, como Honen, Shinran, Dogen e Nichiren, é chamado de “montanha-mãe do budismo japonês”. No pavilhão Konponchudo, a “Luz Inextinguível do Darma” arde sem parar desde a fundação, e o templo está inscrito como Patrimônio Cultural da Humanidade.",
+  "quiz": "Qual monge do período Heian fundou o Templo Enryaku-ji no monte Hiei e difundiu a escola Tendai?"
+ },
+ {
+  "id": "25-10003",
+  "desc": "Templo principal da escola Tendai Jimon, em Otsu, conhecido carinhosamente como “Mii-dera”. O som do seu sino ecoando ao entardecer é uma das Oito Vistas de Omi, como “o sino da tarde de Mii”, e ainda se conserva um sino que, segundo a tradição, foi arrastado por Benkei. O vasto recinto reúne muitos pavilhões, como o Kondo, Tesouro Nacional, e as cerejeiras da primavera e as folhas de outono também são magníficas.",
+  "quiz": "Qual das Oito Vistas de Omi retrata o som do sino do Templo Onjo-ji (Mii-dera)?"
+ },
+ {
+  "id": "25-10050",
+  "desc": "O maior lago do Japão, no centro da Província de Shiga. Ocupa cerca de um sexto da área da província e, como reservatório de água da região de Kinki, sustenta a vida de muita gente. Castelos, templos, santuários e cidades portuárias se espalham por suas margens, e nele flutuam ilhas como Chikubu e Oki. Também se desenvolveu aqui uma culinária que aproveita as riquezas do lago, como a truta-de-biwa e o funazushi (sushi fermentado de carpa).",
+  "quiz": "O Lago Biwa, maior lago do Japão, ocupa aproximadamente que fração da área da Província de Shiga?"
+ },
+ {
+  "id": "25-10051",
+  "desc": "O Castelo de Hikone foi construído no início do período Edo como residência da família Ii. Sua torre é Tesouro Nacional e uma das torres originais que sobreviveram desde o período Edo. Fossos, muralhas de pedra e torres de vigia estão bem conservados, e do Genkyuen, jardim de daimyo, tem-se uma bela vista da torre. O mascote local “Hikonyan” também faz muito sucesso.",
+  "quiz": "Qual família de daimyo tinha como residência o Castelo de Hikone, com sua torre Tesouro Nacional, e chegou a ter um tairo (ministro-chefe) no fim do período Edo?"
+ },
+ {
+  "id": "25-10109",
+  "desc": "Templo antigo em Miyaji, Nagahama, conhecido como o templo das peônias. No auge da florada, na primavera, grandes peônias de várias cores desabrocham juntas pelo recinto, atraindo muita gente. No clima sereno da região de Kohoku, você aprecia o contraste entre as flores exuberantes e os pavilhões silenciosos. Vale uma parada durante o passeio por Nagahama.",
+  "quiz": "Qual flor grande, chamada de “rainha das cem flores”, desabrocha na primavera por todo o recinto do Templo Soji-ji?"
+ },
+ {
+  "id": "25-10110",
+  "desc": "Templo antigo em Shinjoteramachi, Nagahama, conhecido carinhosamente como o templo do hagi (trevo-arbustivo). No início do outono, o hagi floresce em profusão pelo recinto, e suas florzinhas vermelho-arroxeadas em galhos pendentes dão um charme especial. Kohoku é uma região onde a cultura budista está profundamente enraizada desde tempos antigos, e no recinto silencioso você passa um momento sereno entre as flores da estação.",
+  "quiz": "Qual flor, uma das Sete Flores do Outono, desabrocha em profusão no recinto do Templo Jinsho-ji no início do outono?"
+ },
+ {
+  "id": "25-10112",
+  "desc": "Santuário querido como protetor da cidade de Nagahama. O festival Nagahama Hikiyama, na primavera, é a festa deste santuário e ficou famoso pelas crianças que encenam kabuki em cima de suntuosos carros alegóricos. O festival integra o Patrimônio Imaterial da UNESCO no conjunto “Yama, Hoko, Yatai”, festivais de carros alegóricos. Dá para chegar a pé a partir das ruas antigas, como a Kurokabe Square.",
+  "quiz": "O que as crianças encenam nos palcos dos carros alegóricos do festival Nagahama Hikiyama?"
+ },
+ {
+  "id": "25-10118",
+  "desc": "Montanha no nordeste de Nagahama, perto da divisa com a Província de Gifu, é o segundo pico mais alto da Província de Shiga, atrás do monte Ibuki. Coberta por ricas florestas de faias e outras árvores, oferece caminhadas tranquilas. Do cume se abre um grande panorama sobre o lago Biwa, o monte Ibuki e montanhas distantes. É um pico para sentir o encanto das montanhas profundas de Kohoku.",
+  "quiz": "Da vista do cume do Monte Kanakuso, qual montanha ou lago você mais gostaria de ver?"
+ },
+ {
+  "id": "25-10127",
+  "desc": "Ilha no norte do lago Biwa, venerada desde tempos antigos como morada dos deuses. Abriga o Templo Hogon-ji e o Santuário Tsukubusuma, além de construções ornamentadas ligadas, segundo a tradição, a Toyotomi Hideyoshi. Chega-se de barco a partir de lugares como o porto de Nagahama, e é muito popular o kawarake-nage: lançar pratinhos de barro sem esmalte do penhasco para o lago, fazendo um pedido.",
+  "quiz": "Na Ilha Chikubu, como se chama o costume de lançar em direção ao lago pratinhos de barro com pedidos escritos?"
+ },
+ {
+  "id": "25-10131",
+  "desc": "Templo em Hosoe, Nagahama. Nagahama fica na região norte do lago Biwa chamada Kohoku, conhecida pela tradição de cada vila proteger com carinho e transmitir sua estátua de Kannon. Num vilarejo tranquilo, o recinto tem uma atmosfera serena, e você sente o calor de um lugar de oração enraizado na comunidade.",
+  "quiz": "Ao visitar um templo protegido e mantido pelos moradores de um vilarejo de Kohoku, o que você sentiu?"
+ },
+ {
+  "id": "25-10135",
+  "desc": "Pequena montanha em Kohoku, Nagahama, na margem nordeste do lago Biwa. Perto do cume ficam as ruínas de um castelo de montanha do período Sengoku, e é possível seguir pela crista em direção a Shizugatake. É conhecida pela águia-marinha-de-steller, grande ave de rapina que aparece quase todo inverno, e muita gente vai observá-la a partir do centro de observação de aves ao pé da montanha.",
+  "quiz": "Qual grande ave de rapina é conhecida por aparecer quase todo inverno no Monte Yamamoto?"
+ },
+ {
+  "id": "25-10136",
+  "desc": "Parque na margem do lago Biwa, em Kohoku, Nagahama, ao lado do Centro de Aves Selvagens de Kohoku. No inverno, muitas aves aquáticas migram para o lago, e dá para observar de perto bandos de cisnes-pequenos e patos. Do outro lado do lago avistam-se a ilha Chikubu e as montanhas da margem oposta, e o lugar permite observar aves com calma o ano inteiro.",
+  "quiz": "Qual grande ave migratória, de silhueta branca e elegante, chega todo inverno à margem de Kohoku do lago Biwa?"
+ },
+ {
+  "id": "25-10138",
+  "desc": "Ruínas da residência do clã Azai, daimyo do período Sengoku, construída no monte Odani, em Nagahama. Azai Nagamasa se casou com Oichi, irmã mais nova de Oda Nobunaga, mas depois entrou em conflito com Nobunaga, e o castelo caiu. Vestígios de recintos e muralhas de pedra se sucedem pela crista, e o local é contado entre os cinco grandes castelos de montanha do Japão. Do alto se avista o lago Biwa.",
+  "quiz": "Qual daimyo do período Sengoku, com base no Castelo de Odani, se casou com Oichi, irmã mais nova de Oda Nobunaga?"
+ },
+ {
+  "id": "25-10142",
+  "desc": "Pavilhão de Kannon no centro de Takatsuki, Nagahama, área chamada de “Vila de Kannon”. Na região de Kohoku, incluindo Takatsuki, cada vilarejo protege com carinho sua estátua de Kannon, e há muitas histórias de moradores que salvaram as imagens budistas em guerras e desastres. É um lugar para conhecer a fé profunda da população local.",
+  "quiz": "Por que você acha que a região de Kohoku, incluindo Takatsuki, é chamada de “Vila de Kannon”?"
+ },
+ {
+  "id": "25-10145",
+  "desc": "Templo no vilarejo de Karakawa, em Takatsuki, Nagahama. A área de Takatsuki é chamada de “Vila de Kannon” e conhecida como uma terra onde os moradores protegeram e transmitiram suas estátuas de Kannon. Num vilarejo tranquilo cercado de campos e montanhas, permite sentir a atmosfera de um lugar de oração querido pela comunidade.",
+  "quiz": "Para um roteiro pelos templos dos vilarejos de Takatsuki, a Vila de Kannon, em qual estação você gostaria de ir?"
+ },
+ {
+  "id": "25-10150",
+  "desc": "Uma das montanhas mais representativas de Kohoku, erguendo-se no interior de Kinomoto, Nagahama. As trilhas passam por florestas de faias e ao longo de riachos, e da primavera ao início do verão as flores silvestres encantam os montanhistas. Do cume se avistam o lago Biwa, o monte Ibuki e até as montanhas do lado da Província de Fukui. É uma montanha para sentir a natureza exuberante de Kohoku, terra de neve abundante.",
+  "quiz": "Se você subisse o Monte Yokoyama, o que mais gostaria de apreciar: o verde novo, as flores silvestres ou as folhas de outono?"
+ },
+ {
+  "id": "25-10152",
+  "desc": "Nas montanhas de Shakudo, Kinomoto, Nagahama, é um dos templos mais representativos da Vila de Kannon. Abriga uma estátua de Kannon de Onze Faces, protegida e transmitida pelos moradores. No outono, o recinto se cobre de folhas de cores vivas, de uma beleza especial em harmonia com o clima tranquilo do vilarejo de montanha. Aqui se sente o calor da devoção simples a Kannon.",
+  "quiz": "Se você visitasse o Templo Shakudo-ji, qual estação preferiria: o outono das folhas coloridas ou o início do verão com o verde novo?"
+ },
+ {
+  "id": "25-10153",
+  "desc": "Templo nas montanhas de Omi, Kinomoto, Nagahama. Kinomoto prosperou como cidade-pousada da estrada Hokkoku Kaido, e templos que guardam estátuas de Kannon se espalham pelos vilarejos ao redor. O recinto, num vilarejo no fundo das montanhas, é cheio de silêncio e revela a fé simples transmitida nas vilas de montanha de Kohoku.",
+  "quiz": "Depois de visitar os templos das montanhas de Kinomoto, o que você gostaria de provar na antiga cidade-pousada?"
+ },
+ {
+  "id": "25-10155",
+  "desc": "Templo de Kannon em Kuroda, Kinomoto, Nagahama. Kuroda seria a terra de origem do clã Kuroda, conhecido pelo guerreiro do período Sengoku Kuroda Kanbei, e há quem venha visitar o lugar por essa ligação. Como é típico de Kohoku, a Vila de Kannon, é um templo protegido com carinho pelos moradores, onde se sente o calor da fé num vilarejo tranquilo.",
+  "quiz": "Qual guerreiro do período Sengoku, famoso como estrategista, tem sua origem familiar ligada a Kuroda, em Kinomoto?"
+ },
+ {
+  "id": "25-10159",
+  "desc": "Desfiladeiro formado pelo rio Nyu, que corre pelas montanhas de Yogo, em Nagahama. Yogo, no extremo norte da Província de Shiga, é uma área de neve abundante, e a água que desce das montanhas é límpida e gelada. No verão dá para se refrescar nas margens cobertas de verde, e no outono apreciar as folhas coloridas. Vale a visita junto com o lago Yogo, conhecido pela lenda do manto de plumas de uma donzela celestial.",
+  "quiz": "Se você visitasse o Desfiladeiro do Rio Nyu, onde gostaria de parar nos arredores do lago Yogo?"
+ },
+ {
+  "id": "25-10176",
+  "desc": "A maior ilha do lago Biwa e um lugar raro no Japão, onde pessoas vivem numa ilha de lago de água doce. Chega-se de barco a partir do porto de Horikiri, em Omihachiman. Quase não há carros na ilha, e triciclos circulam pelas vielas estreitas. A pesca é forte, e um modo de vida que aproveita as riquezas do lago continua vivo.",
+  "quiz": "Na Ilha Oki, qual veículo os moradores costumam usar para se locomover no lugar dos carros?"
+ },
+ {
+  "id": "25-10179",
+  "desc": "Ruínas do Castelo de Azuchi, construído por Oda Nobunaga no monte Azuchi, à beira do lago Biwa. O castelo, com sua suntuosa torre (tenshu), foi destruído pelo fogo logo depois do Incidente de Honno-ji, e hoje restam apenas muralhas de pedra e pedras de fundação. Subindo a longa escadaria do caminho principal, chega-se à base da antiga torre. Aqui você pode imaginar o grandioso sonho de Nobunaga de unificar o país.",
+  "quiz": "Qual guerreiro do período Sengoku construiu o Castelo de Azuchi, com sua suntuosa torre, no monte Azuchi, à beira do lago Biwa?"
+ },
+ {
+  "id": "25-10181",
+  "desc": "Templo antigo a meia encosta do monte Kinugasa, em Azuchi, Omihachiman. Também é conhecido por ter abrigado por um tempo o xogum Ashikaga Yoshiharu no período Muromachi. O pavilhão principal fica no alto de uma longa escadaria de pedra que sobe desde o pé da montanha, num recinto silencioso cercado de árvores. A trilha também segue em direção às ruínas do Castelo de Azuchi, para um passeio histórico.",
+  "quiz": "Qual planta, indispensável para a produção de seda, deu origem ao nome do Templo Kuwanomi-ji?"
+ },
+ {
+  "id": "25-10201",
+  "desc": "Parque esportivo bem arborizado em Kusatsu. Com um amplo gramado, brinquedos e uma piscina que lota no verão, é um lugar para a família aproveitar o dia inteiro. O terreno cercado de árvores é ótimo para caminhar, e há flores da estação para apreciar. Ao sul do lago Biwa, é um espaço de lazer que faz parte do dia a dia de Kusatsu.",
+  "quiz": "Se você passasse o dia no Parque Rokuha, em Kusatsu, começaria pela piscina, pelo gramado ou pelos brinquedos?"
+ },
+ {
+  "id": "25-10204",
+  "desc": "Santuário em Shina, Kusatsu. A glicínia do recinto é chamada de “Sunazuri no Fuji” (glicínia que roça a areia), porque seus cachos pendem tão longos que chegam a tocar a areia do chão. No auge da florada, na primavera, uma cortina de flores roxas enfeita o recinto, envolta num perfume adocicado. Fica num vilarejo tranquilo perto da margem sul do lago Biwa.",
+  "quiz": "Como se chama a famosa glicínia do Santuário Sandai, cujos cachos pendem até tocar o chão?"
+ },
+ {
+  "id": "25-10208",
+  "desc": "Festival realizado em Kusatsu, que prosperou como cidade-pousada onde as estradas Tokaido e Nakasendo se separavam e se juntavam. Kusatsu-juku ainda conserva seu honjin (pousada oficial dos senhores) do período Edo, que mostra como viajavam os daimyo daquela época. No dia da festa, a cidade se anima com eventos como um desfile com trajes de época, e você sente de perto a história da cidade-pousada.",
+  "quiz": "Qual outra das Cinco Rotas do período Edo se separa e se junta à Tokaido na cidade-pousada de Kusatsu-juku?"
+ },
+ {
+  "id": "25-10217",
+  "desc": "Santuário em Katsube, Moriyama. É conhecido pelo Festival do Fogo de Katsube, realizado todo mês de janeiro, um espetáculo vigoroso em que grandes tochas são acesas e iluminam o céu noturno. No dia a dia o recinto é tranquilo, e você sente as tradições preservadas em Moriyama e a fé profunda dos moradores.",
+  "quiz": "Como você acha que se sentiria vendo as enormes tochas ardendo no Festival do Fogo do Santuário Katsube?"
+ },
+ {
+  "id": "25-10219",
+  "desc": "Santuário antigo em Sugie, Moriyama. Situado numa área rural perto da margem sudeste do lago Biwa, é protegido com carinho pelos moradores. O recinto, cercado de árvores, tem uma atmosfera serena, com pavilhões que transmitem a passagem do tempo. Neste lugar de oração enraizado nas vilas agrícolas da terra do lago, você pode passar um momento tranquilo de visita.",
+  "quiz": "Ao visitar o Santuário Otsu, em meio aos campos da terra do lago, o que mais ficou na sua memória?"
+ },
+ {
+  "id": "25-10256",
+  "desc": "Templo em Minakuchi, Koka, conhecido pelo Jardim Horai, que segundo a tradição foi criado por Kobori Enshu. O jardim seco, em que grandes arbustos de azaleia satsuki podados representam o vasto oceano e um barco do tesouro, é magnífico, e no início do verão as flores colorem o jardim. Sentado na sala de tatame, tomando matcha e contemplando o jardim, você vive um momento de paz.",
+  "quiz": "No Jardim Horai do Templo Daichi-ji, que tipo de barco é representado pelos grandes arbustos podados de azaleia satsuki?"
+ },
+ {
+  "id": "25-10278",
+  "desc": "Antigo templo da escola Tendai em Koka, na cidade de Koka, conhecido carinhosamente como “Ichii no Kannon-san”. A imagem principal, uma grande Kannon de Onze Faces sentada, é designada Importante Bem Cultural. O recinto, aninhado nas vilas de montanha de Koka, é envolto em silêncio, e por preservar muitas estátuas budistas do período Heian, o templo é muito procurado por apreciadores de arte budista.",
+  "quiz": "Como se escreve, com um único kanji, a árvore ichii, que também aparece no nome do Templo Rakuya-ji?"
+ },
+ {
+  "id": "25-10296",
+  "desc": "Fonte termal em Konan, na cidade de Koka. Konan é conhecida pela ligação com os ninjas da escola Koka-ryu, e por perto há atrações como casas ninja. Cercado pela paisagem tranquila do satoyama (colinas rurais), você se banha sem pressa e alivia o cansaço da viagem. É uma fonte termal local que vale a parada junto com um passeio pelas vilas ninja.",
+  "quiz": "Antes de entrar nas Termas de Miyano, em Koka, que experiência você gostaria de ter na vila dos ninjas?"
+ },
+ {
+  "id": "25-10297",
+  "desc": "Fonte termal em Shiono, Konan, na cidade de Koka. Num ambiente tranquilo cercado pelo satoyama (colinas rurais) de Koka, é também querida pelos moradores. Campos e bosques se estendem ao redor, com paisagens rurais que mudam a cada estação. Perto da vila ninja de Koka-ryu e da região produtora da cerâmica de Shigaraki, é perfeita para uma pausa entre os passeios.",
+  "quiz": "Depois de se aquecer nas Termas de Shiono, que tipo de cerâmica você gostaria de ver na vizinha Shigaraki?"
+ },
+ {
+  "id": "25-10298",
+  "desc": "Sítio do Palácio de Shigaraki, construído pelo imperador Shomu no período Nara, em Shigaraki, na cidade de Koka. Foi aqui que o imperador Shomu emitiu o decreto para a construção do Grande Buda, mais tarde concluído no Templo Todai-ji, em Nara. Nas Ruínas de Miyamachi foram encontrados vestígios de edifícios do palácio, e no Sítio do Templo Koka-dera as pedras de fundação continuam alinhadas. Aqui você caminha entre os vestígios do sonho de uma antiga capital.",
+  "quiz": "Qual imagem budista o imperador Shomu decidiu construir no Palácio de Shigaraki e mais tarde foi concluída em Nara?"
+ },
+ {
+  "id": "25-10320",
+  "desc": "Espaço de convivência cercado de natureza nas montanhas de Shigaraki, a cidade da cerâmica. No ar puro do planalto, você aproveita atividades ao ar livre como camping e caminhadas. Os ateliês de cerâmica de Shigaraki se espalham pelos arredores, então vale combinar a visita com uma oficina de cerâmica. É um vilarejo tranquilo onde à noite também se pode contemplar o céu estrelado.",
+  "quiz": "Se você ficasse no Tashiro Kogen no Sato, em Shigaraki, o que gostaria mais de curtir: camping, céu estrelado ou cerâmica?"
+ },
+ {
+  "id": "25-10332",
+  "desc": "Santuário antigo em Yasu que venera como corpo sagrado o monte Mikami, chamado de “Omi Fuji”. O pavilhão principal, do período Kamakura, é Tesouro Nacional, e o portal de dois andares e o salão de culto são Importantes Bens Culturais. No outono acontece o Festival Zuiki, em que crianças carregam andores feitos de talos de taro. O recinto sereno se estende tendo o monte Mikami ao fundo.",
+  "quiz": "Qual montanha, também chamada de “Omi Fuji”, o Santuário Mikami venera como corpo sagrado?"
+ },
+ {
+  "id": "25-10333",
+  "desc": "Montanha de bela forma cônica em Yasu, chamada de “Omi Fuji”. É conhecida pela lenda de Tawara Toda, que derrotou uma centopeia gigante enrolada sete voltas e meia ao redor da montanha. Pode-se subir ao cume a partir das proximidades do Santuário Mikami, e lá de cima se avistam o lago Biwa e a planície de Omi.",
+  "quiz": "Qual guerreiro é conhecido pela lenda de ter derrotado a centopeia gigante enrolada no Monte Mikami?"
+ },
+ {
+  "id": "25-10336",
+  "desc": "Santuário antigo em Gojo, Yasu, que impressiona com seu portal de dois andares pintado de vermelhão. No recinto se estende um jardim com lago para passeio, que preservaria o estilo do período Heian, e no outono as folhas coloridas refletidas no lago formam uma bela cena. Caminhando pela alameda de pinheiros, você sente a atmosfera de um santuário de longa e nobre história.",
+  "quiz": "Se você visitasse o jardim do Santuário Hyozu Taisha, preferiria ir no outono das folhas coloridas ou no início do verão com o verde novo?"
+ },
+ {
+  "id": "25-10337",
+  "desc": "Em Kibe, Yasu, é o templo principal do ramo Kibe do budismo Jodo Shinshu. No amplo recinto se enfileiram pavilhões imponentes, como o Goeido (pavilhão do fundador) e o pavilhão de Amida, com a dignidade de um templo principal. Em meio aos campos que se estendem a sudeste do lago Biwa, é querido há muito tempo como centro da fé dos moradores.",
+  "quiz": "Diante dos grandes pavilhões do Templo Kinshoku-ji, templo principal do ramo Kibe do Shinshu, o que mais surpreendeu você?"
+ },
+ {
+  "id": "25-10348",
+  "desc": "Antigo templo da escola Tendai a meia encosta do monte Iwane, em Konan, um dos Konan Sanzan (três templos de Konan). O pavilhão principal, construído no período Nanboku-cho, é Tesouro Nacional e tem uma presença simples e vigorosa. Diz-se que o nome do templo vem de uma água sagrada, e do recinto se avistam os campos de Konan. No outono, as folhas coloridas enfeitam os pavilhões.",
+  "quiz": "Como são chamados em conjunto os três templos Zensui-ji, Choju-ji e Joraku-ji?"
+ },
+ {
+  "id": "25-10351",
+  "desc": "Antigo templo da escola Tendai em Higashidera, Konan, um dos Konan Sanzan (três templos de Konan). O pavilhão principal, que dataria do período Kamakura, é Tesouro Nacional, e seu telhado de casca de cipreste desenha uma curva elegante. No outono, o caminho de acesso e o recinto se cobrem de folhas de cores vivas, atraindo muitos visitantes. Nas tranquilas colinas rurais, você aprecia a beleza da arquitetura antiga.",
+  "quiz": "O telhado do pavilhão principal do Templo Choju-ji, Tesouro Nacional, é coberto com a casca de qual árvore?"
+ },
+ {
+  "id": "25-10352",
+  "desc": "Antigo templo da escola Tendai em Nishidera, Konan, um dos Konan Sanzan (três templos de Konan). Tanto o pavilhão principal quanto o pagode de três andares são Tesouros Nacionais, e as construções antigas no recinto arborizado impressionam. Na época das folhas de outono, o pagode se destaca entre as árvores coloridas, sendo um dos pontos altos do roteiro pelos três templos.",
+  "quiz": "Quantos andares tem o pagode, Tesouro Nacional, do Templo Joraku-ji, um dos três templos de Konan?"
+ },
+ {
+  "id": "25-10359",
+  "desc": "Fonte termal na área de Shiratani, em Makino, na cidade de Takashima. Makino fica a noroeste do lago Biwa, e perto dali há uma alameda de metassequoias de cerca de 2 quilômetros, que muda de aparência a cada estação. Aqueça-se sem pressa nesse banho tranquilo cercado de montanhas e depois aproveite um passeio de carro pela alameda ou pela orla do lago.",
+  "quiz": "Que árvore está plantada na famosa alameda perto das Termas de Shiratani?"
+ },
+ {
+  "id": "25-10365",
+  "desc": "Naiko (lago interior) em Imazu, na cidade de Takashima. Um naiko é um pequeno lago formado à beira do lago Biwa, separado por bancos de areia, onde se estendem juncais que abrigam aves aquáticas e peixes. A orla tranquila preserva a paisagem simples típica da terra do lago, e dá para observar aves e caminhar acompanhando a mudança das estações.",
+  "quiz": "Como se chamam os pequenos lagos formados à beira do lago Biwa, como a Laguna Nukigawa Naiko?"
+ },
+ {
+  "id": "25-10391",
+  "desc": "Sequência de cachoeiras com oito poços nas montanhas de Hira, em Takashima. Seguindo a trilha ao longo do riacho, cachoeiras de vários tamanhos e poços profundos surgem uma após a outra, e o lugar foi escolhido entre as 100 melhores cachoeiras do Japão. É uma rota exigente, com trechos de rocha e correntes, para aproveitar ao máximo a beleza do vale junto com a caminhada na montanha.",
+  "quiz": "Qual é o nome da serra na margem oeste do lago Biwa de onde desce a Cachoeira Yatsubuchi?"
+ },
+ {
+  "id": "25-10392",
+  "desc": "Lagoa à beira do lago Biwa, em Katsuno, na cidade de Takashima. Uma charmosa ponte em arco atravessa a lagoa, formando com os pinheirais e as montanhas ao redor uma paisagem serena à beira d'água. As ruas antigas de Takashima ficam perto, ideal para um passeio sem pressa. A época das cerejeiras na primavera e das folhas de outono também tem seu encanto.",
+  "quiz": "Das vistas que você teve da ponte em arco da Lagoa Otomegaike, de qual gostou mais?"
+ },
+ {
+  "id": "25-10395",
+  "desc": "Santuário em Katsuno, na cidade de Takashima. Katsuno fica de frente para a margem oeste do lago Biwa, e perto dali estão a lagoa Otomegaike e o Santuário Shirahige, conhecido por seu grande torii (portal) dentro do lago. Faça sua visita no recinto sereno, protegido com carinho pelos moradores, e aproveite o tempo no ar tranquilo da margem oeste do lago.",
+  "quiz": "Qual santuário perto de Katsuno, em Takashima, é conhecido pelo grande torii erguido dentro do lago?"
+ },
+ {
+  "id": "25-10409",
+  "desc": "Na divisa entre a Província de Shiga e a Província de Gifu, é o pico mais alto de Shiga, com 1377 metros. Conhecido desde tempos antigos como montanha de ervas medicinais, no verão a área do cume vira um campo de flores de muitas cores. A montanha também guarda lendas de Yamato Takeru, e do cume se abre um grande panorama sobre o lago Biwa.",
+  "quiz": "O que se espalha por toda a área perto do cume do Monte Ibuki quando chega o verão?"
+ },
+ {
+  "id": "25-10422",
+  "desc": "Montanha no leste de Hino, no lado oeste da cordilheira de Suzuka. Querida pelos moradores de Hino, é popular entre montanhistas por permitir ver no inverno árvores cobertas de gelo e geada de névoa. Do cume se avistam o lago Biwa e a bacia de Omi, e com tempo bom a vista alcança cordilheiras distantes.",
+  "quiz": "Como se chama o fenômeno de inverno no Monte Watamuki em que os galhos das árvores ficam cobertos de gelo branco?"
+ },
+ {
+  "id": "25-10451",
+  "desc": "Santuário antigo em Ayado, Ryuo, cujo pavilhão principal oeste é Tesouro Nacional. No recinto se enfileiram construções históricas como o portal de dois andares e o pavilhão principal leste, designados Importantes Bens Culturais. Envolto pelo bosque sagrado em meio aos campos, o recinto tem uma atmosfera serena e transmite a dignidade de um santuário venerado pelo povo de Omi desde tempos antigos.",
+  "quiz": "No Santuário Namura, qual pavilhão é Tesouro Nacional: o principal leste ou o principal oeste?"
+ },
+ {
+  "id": "25-10459",
+  "desc": "Templo em Kawamori, Ryuo. Ryuo é uma cidade rica em natureza, cercada pelos campos da planície de Omi e por montanhas como o monte Kagami, e também conhecida pela produção da carne de Omi. O recinto, num vilarejo tranquilo, é silencioso e transmite a atmosfera serena de um templo antigo protegido com carinho pelos moradores.",
+  "quiz": "Em Ryuo, onde fica o Templo Ryuo-ji, qual marca de carne bovina de Omi você gostaria de provar?"
+ },
+ {
+  "id": "25-10460",
+  "desc": "Festival do fogo realizado no Santuário Misaki, em Kawara, Aisho. Aisho fica nos campos da margem leste do lago e é conhecida por indústrias tradicionais como o Omi jofu (tecido fino de cânhamo). O festival, com chamas que se erguem na escuridão da noite, é impressionante, e você sente de perto o fervor das preces transmitidas pelos moradores.",
+  "quiz": "Vendo as chamas se erguerem no Festival do Fogo do Santuário Misaki, que desejo você gostaria de fazer?"
+ },
+ {
+  "id": "25-10469",
+  "desc": "Parque em Kamikano, Aisho, que preserva um conjunto de kofun (túmulos antigos). A área é ligada ao clã Echi Hata, que seria de origem imigrante, e ali restam muitos túmulos do fim do período Kofun. Em alguns túmulos do parque é possível ver as câmaras de pedra, e você passeia imaginando a vida e as técnicas das pessoas da antiguidade.",
+  "quiz": "Ao espiar a câmara de pedra de um túmulo no Parque Kofun da Vila do Clã Echi Hata, o que você pensou?"
+ },
+ {
+  "id": "25-10478",
+  "desc": "Chamado carinhosamente de “Otaga-san”, este santuário antigo é dedicado a Izanagi e Izanami. É venerado desde tempos antigos como santuário das divindades da longevidade e dos laços afetivos, celebrado no ditado “se for a Ise, visite também Taga”. Na rua diante do santuário há lojas que vendem o itokiri mochi, especialidade local, e o jardim com a ponte em arco chamada Taiko-bashi é outro destaque.",
+  "quiz": "Como se chama o mochi típico vendido diante do Santuário Taga Taisha, cortado em pedaços com uma corda de shamisen?"
+ },
+ {
+  "id": "26-10001",
+  "desc": "Realizado durante todo o mês de julho como festa do Santuário Yasaka, é o festival mais emblemático de Quioto. No ponto alto, o desfile Yamaboko Junko, os carros alegóricos yama e hoko, enfeitados com tapeçarias suntuosas, avançam pelas grandes avenidas da cidade e são chamados de “museu de arte em movimento”. Nas noites de Yoiyama, acendem-se as lanternas komagata e ecoa a música Gion-bayashi, dando às noites de verão de Quioto um charme todo especial.",
+  "quiz": "No desfile de carros alegóricos do Gion Matsuri, como se chama a manobra ousada de girar um carro 90 graus num cruzamento?"
+ },
+ {
+  "id": "26-10002",
+  "desc": "Realizado todo dia 15 de maio, é o festival do Santuário Shimogamo e do Santuário Kamigamo. Um cortejo de pessoas em trajes do período Heian parte do Palácio Imperial de Quioto em direção aos dois santuários. As carruagens puxadas por bois e a figura elegante da Saio-dai se destacam contra o verde novo da antiga capital, numa cena que parece um rolo pintado da corte imperial. É um dos três grandes festivais de Quioto, ao lado do Gion Matsuri e do Jidai Matsuri.",
+  "quiz": "No cortejo do Aoi Matsuri, como se chama o papel da mulher que veste o quimono de doze camadas e é levada numa liteira?"
+ },
+ {
+  "id": "26-10003",
+  "desc": "Festa do Santuário Heian, fundado para comemorar a transferência da capital para Heian-kyo, realizada todo dia 22 de outubro. Um cortejo com trajes que voltam no tempo, da Restauração Meiji até o período Heian, desfila do Palácio Imperial de Quioto até o Santuário Heian. Com participantes vestidos como personagens históricos, o desfile é um grandioso painel de época que percorre de uma vez os mil anos de história de Quioto.",
+  "quiz": "A data do Jidai Matsuri, 22 de outubro, lembra o dia em que qual imperador entrou na capital Heian-kyo?"
+ },
+ {
+  "id": "26-10005",
+  "desc": "Templo zen que nasceu como casa de campo de Ashikaga Yoshimitsu, terceiro xogum do xogunato Muromachi, e é famoso pelo pavilhão das relíquias, o Kinkaku, coberto de folhas de ouro. O reflexo invertido do Pavilhão Dourado no lago Kyokochi é uma das vistas mais emblemáticas de Quioto, e sua imagem coberta de neve no inverno é excepcional. Faz parte do Patrimônio Cultural da Humanidade “Monumentos Históricos da Antiga Quioto”.",
+  "quiz": "Qual terceiro xogum do xogunato Muromachi construiu a casa de campo de Kitayama que deu origem ao Kinkaku-ji?"
+ },
+ {
+  "id": "26-10006",
+  "desc": "Em Murasakino, no distrito de Kita, em Quioto, é o templo principal do ramo Daitoku-ji do zen Rinzai. É conhecido pelos esforços de Ikkyu Sojun para reerguê-lo e tem laços profundos com a cerimônia do chá. Muitos subtemplos se enfileiram no vasto recinto, cada um com um jardim seco de estilo próprio. A começar pelo portal Sanmon, o “Kinmokaku”, tudo é envolto no ar digno de um mosteiro zen.",
+  "quiz": "Qual mestre do chá teria despertado a ira de Toyotomi Hideyoshi ao colocar uma estátua de madeira de si mesmo no portal Sanmon do Templo Daitoku-ji?"
+ },
+ {
+  "id": "26-10007",
+  "desc": "Cerejeiras de floração tardia no recinto do Templo Ninna-ji, no distrito de Ukyo, em Quioto. Chamadas de Omuro-zakura, são árvores baixas, com flores que se abrem na altura dos olhos, e há muito tempo são queridas como sinal de que a temporada das cerejeiras em Quioto está chegando ao fim. Floridas tendo ao fundo o pagode de cinco andares, oferecem uma deslumbrante despedida da primavera em Quioto.",
+  "quiz": "No recinto de qual templo florescem as baixas Cerejeiras de Omuro, com flores na altura dos olhos?"
+ },
+ {
+  "id": "26-10008",
+  "desc": "Residência dos sucessivos imperadores até a capital se mudar para Tóquio com a Restauração Meiji. Fica dentro do amplo Kyoto Gyoen e reúne edifícios como o Shishinden, onde aconteciam as cerimônias de entronização, e o Seiryoden, residência cotidiana do imperador. Hoje é aberto ao público o ano todo, e você pode visitar um espaço que transmite a elegância da cultura da corte imperial.",
+  "quiz": "Como se chama o pavilhão principal do Palácio Imperial de Quioto, onde eram realizadas cerimônias importantes como a entronização do imperador?"
+ },
+ {
+  "id": "26-10009",
+  "desc": "Jardim dentro do Kyoto Gyoen, construído como palácio dos imperadores aposentados. A maior parte dos edifícios foi destruída pelo fogo, mas restou o jardim com lago para passeio, que teria sido projetado por Kobori Enshu. As pedras redondas que cobrem a prainha do lago são lindas, e você passeia por um jardim elegante onde a natureza de cada estação se harmoniza com perfeição.",
+  "quiz": "Como são chamadas as pedras redondas da prainha do Palácio Imperial Sento, que segundo a tradição foram trocadas, cada uma, por um sho de arroz?"
+ },
+ {
+  "id": "26-10010",
+  "desc": "Refeição tradicional em vários pratos de Quioto, com raízes na comida servida na cerimônia do chá. Aproveita os ingredientes da estação e expressa a época do ano na louça e na apresentação; seu encanto está nos sabores delicados que realçam o umami do dashi (caldo). Saboreado na sala de tatame de um ryotei (restaurante tradicional), contemplando o jardim, revela o espírito de hospitalidade de Quioto.",
+  "quiz": "A palavra “kaiseki” vem do costume de monges zen colocarem o que dentro da dobra do hábito para enganar a fome?"
+ },
+ {
+  "id": "26-10011",
+  "desc": "Tradição do verão em Quioto, é a culinária local saboreada em plataformas montadas sobre o rio ou à beira dele. Ao longo do rio Kamo são famosos os “noryo-yuka”, que se estendem dos salões dos restaurantes sobre a margem; em Kibune, no norte da cidade, os “kawadoko” são armados sobre o riacho de montanha. Sentindo o murmúrio da água e a brisa fresca, você aprecia pratos de verão de Quioto, como o hamo (congro).",
+  "quiz": "Nas refeições de verão sobre o rio em Quioto, as plataformas do rio Kamo são chamadas de “yuka”. E em Kibune, como são chamadas?"
+ },
+ {
+  "id": "26-10012",
+  "desc": "Ao pé das colinas de Higashiyama, no distrito de Sakyo, em Quioto, é o templo principal do ramo Nanzen-ji do zen Rinzai. Seu imponente portal Sanmon ficou famoso pela cena de kabuki em que Ishikawa Goemon faz pose e exclama: “Que vista magnífica!”. No recinto fica o Suirokaku, aqueduto do Canal do Lago Biwa construído na era Meiji, e a paisagem singular de arcos de tijolo em harmonia com o templo antigo faz muito sucesso.",
+  "quiz": "No kabuki, qual grande ladrão faz pose no alto do portal Sanmon do Templo Nanzen-ji e exclama “Que vista magnífica!”?"
+ },
+ {
+  "id": "26-10013",
+  "desc": "Templo antigo a meia encosta do monte Kurama, ao norte de Quioto. Diz-se que Ushiwakamaru (Minamoto no Yoshitsune) treinou aqui quando criança, e o lugar é conhecido pelas lendas dos tengu (duendes de nariz comprido) que viveriam nas montanhas. O caminho do Portal Nio até o pavilhão principal é uma trilha de montanha entre cedros, e também há um funicular. A caminhada atravessando a montanha até Kibune também é muito procurada.",
+  "quiz": "Qual era o nome de infância do guerreiro que, segundo a tradição, treinou no monte Kurama quando menino e aprendeu esgrima com os tengu?"
+ },
+ {
+  "id": "26-10014",
+  "desc": "Templo zen que nasceu como casa de campo de Ashikaga Yoshimasa, oitavo xogum do xogunato Muromachi. O pavilhão de Kannon, o Ginkaku, tem uma presença discreta que transmite a beleza do wabi-sabi. Os destaques são o Ginshadan, areia branca rastelada em ondas, o Kogetsudai, em forma de cone, e o jardim de passeio coberto de musgo, onde se sente a essência da cultura de Higashiyama.",
+  "quiz": "Como se chama a forma de areia branca amontoada em tronco de cone no jardim do Ginkaku-ji?"
+ },
+ {
+  "id": "26-10015",
+  "desc": "Santuário fundado na era Meiji para comemorar os 1100 anos da transferência da capital para Heian-kyo, dedicado ao imperador Kanmu, que fundou Heian-kyo, entre outros. Os pavilhões em vermelhão reproduzem em escala menor o salão principal do palácio de Heian-kyo, e o grande torii (portal) de Okazaki também é um marco de Quioto. No jardim que envolve os pavilhões, florescem lindamente as cerejeiras-chorões vermelhas na primavera e as íris no começo do verão.",
+  "quiz": "Qual imperador, que transferiu a capital para Heian-kyo, é venerado no Santuário Heian?"
+ },
+ {
+  "id": "26-10016",
+  "desc": "Templo em Iwakura, no distrito de Sakyo, em Quioto, fundado no local da casa de campo do imperador Go-Mizunoo, o Palácio Hataeda. A vista do monte Hiei além do jardim seco, com pedras dispostas sobre o musgo, parece uma pintura. Conhecido como um dos melhores jardins de “paisagem emprestada” de Quioto, usa uma sebe e cedros para emoldurar o monte Hiei como um quadro.",
+  "quiz": "Como se chama a técnica de jardinagem, vista no Templo Entsu-ji, de incorporar uma montanha distante à paisagem do jardim?"
+ },
+ {
+  "id": "26-10017",
+  "desc": "Casa de campo ao pé do monte Hiei construída pelo imperador aposentado Go-Mizunoo no início do período Edo. É formada por três vilas, a superior, a do meio e a inferior, com campos de cultivo entre elas, e essa paisagem tranquila é parte do encanto. Do alto da vila superior, uma vista grandiosa se estende sobre o lago Yokuryuchi e a cidade de Quioto, até as colinas do oeste. Para visitar, é preciso fazer uma solicitação à Agência da Casa Imperial.",
+  "quiz": "Qual imperador aposentado do início do período Edo construiu a Vila Imperial Shugakuin ao pé do monte Hiei?"
+ },
+ {
+  "id": "26-10018",
+  "desc": "Castelo construído por Tokugawa Ieyasu como residência em Quioto, testemunha do início e do fim do xogunato Edo. O Palácio Ninomaru é Tesouro Nacional como exemplo da arquitetura palaciana do período Edo e é famoso pelos corredores que, ao serem pisados, emitem um som parecido com canto de pássaros. Em 1867, o décimo quinto xogum, Tokugawa Yoshinobu, anunciou aqui a devolução do poder ao imperador.",
+  "quiz": "Como se chamam os corredores do Palácio Ninomaru, no Castelo de Nijo, que emitem um som parecido com canto de pássaros quando pisados?"
+ },
+ {
+  "id": "26-10019",
+  "desc": "Templo antigo a meia encosta do monte Otowa, nas colinas de Higashiyama, famoso pelo “palco de Kiyomizu”, que avança sobre um penhasco. O palco do pavilhão principal é montado no estilo kakezukuri, sem pregos, e nas épocas das cerejeiras e das folhas de outono a vista lá embaixo vira um mar de flores ou de folhas coloridas. A cachoeira Otowa, no recinto, e a movimentada ladeira Kiyomizu-zaka também são clássicos de Quioto.",
+  "quiz": "Como se chama o estilo arquitetônico, como o do pavilhão principal do Templo Kiyomizu-dera, em que o piso é sustentado por longos pilares fincados no penhasco?"
+ },
+ {
+  "id": "26-10020",
+  "desc": "Templo no distrito de Higashiyama, em Quioto, famoso por seu pavilhão longo que se estende de norte a sul. Chama-se Sanjusangendo porque o pavilhão principal tem 33 vãos entre colunas, e lá dentro 1001 estátuas de Kannon de Mil Braços se enfileiram numa visão impressionante. No período Edo, sob os beirais do pavilhão, acontecia o toshiya, competição de tiro com arco.",
+  "quiz": "Quantas estátuas de Kannon de Mil Braços se enfileiram, no total, dentro do Sanjusangendo?"
+ },
+ {
+  "id": "26-10021",
+  "desc": "Templo principal do ramo Tofuku-ji do zen Rinzai, no distrito de Higashiyama, e um dos melhores pontos de folhas de outono de Quioto. Vistas da ponte Tsutenkyo, que cruza a ravina, as folhas parecem um mar de nuvens vermelhas enchendo o vale. Não deixe de ver o portal Sanmon, Tesouro Nacional e um dos mais antigos portais de templo zen ainda de pé, e os jardins do Hojo, famosos pelo jardim de musgo em padrão xadrez.",
+  "quiz": "No Templo Tofuku-ji, qual ponte coberta é famosa pela vista da ravina tingida pelas folhas de outono?"
+ },
+ {
+  "id": "26-10022",
+  "desc": "Santuário em Gion, no distrito de Higashiyama, em Quioto, conhecido carinhosamente como “Gion-san”. É dedicado a Susanoo, entre outras divindades, e o Gion Matsuri de julho é a festa deste santuário. O Portal da Torre Oeste, em vermelhão, no fim da avenida Shijo, é o símbolo de Gion, e à noite o pavilhão de dança iluminado por lanternas cria uma atmosfera mágica.",
+  "quiz": "Qual divindade principal do Santuário Yasaka é conhecida por ter derrotado a serpente de oito cabeças Yamata no Orochi?"
+ },
+ {
+  "id": "26-10023",
+  "desc": "Diante do Santuário Yasaka se estende o hanamachi (bairro das gueixas) mais emblemático de Quioto. Na Hanamikoji se enfileiram casas machiya com fachadas de treliça e casas de chá, e ao entardecer às vezes se vê passar uma elegante maiko. A margem do canal Shirakawa, com seus salgueiros, e as vielas de pedra também são cheias de charme discreto, e basta caminhar para sentir a essência de Quioto.",
+  "quiz": "Como se chamam as jovens vistas em Gion que estão em formação para se tornar geiko (gueixas de Quioto)?"
+ },
+ {
+  "id": "26-10024",
+  "desc": "Ladeira com degraus de pedra que leva ao Templo Kiyomizu-dera, também chamada de “Sannenzaka”. Casas machiya tradicionais se enfileiram ao longo da subida, com lojas de cerâmica Kyo-yaki, doces japoneses, conservas e mais. O trecho que segue de Ninenzaka até o Pagode Yasaka foi escolhido como Importante Distrito de Preservação de Conjuntos de Edifícios Tradicionais, para um passeio impregnado da atmosfera da antiga capital.",
+  "quiz": "Segundo uma crendice contada sobre a Ladeira Sanneizaka, quem tropeçar ali morreria em quantos anos?"
+ },
+ {
+  "id": "26-10025",
+  "desc": "Museu nacional no distrito de Higashiyama, em Quioto, que guarda e expõe pinturas, esculturas, artesanato e mais, com foco nos bens culturais de Quioto do período Heian ao período Edo. O Meiji Kotokan, edifício de tijolos construído na era Meiji, é Importante Bem Cultural e se destaca pela elegância da arquitetura de estilo ocidental. O museu fica em frente ao Sanjusangendo.",
+  "quiz": "Qual arquiteto, que também projetou o Palácio Akasaka, desenhou o edifício Meiji Kotokan do Museu Nacional de Quioto?"
+ },
+ {
+  "id": "26-10026",
+  "desc": "Erguido na ponta leste da ponte Shijo Ohashi, o Minamiza seria o teatro de história mais antiga do Japão. Querido como templo do kabuki desde o período Edo, seu “Kichirei Kaomise Kogyo”, apresentado todo mês de dezembro, é uma tradição de fim de ano em Quioto. Durante a temporada, placas com os nomes dos atores escritos na caligrafia Kanteiryu são exibidas na fachada, deixando a cidade em clima de festa.",
+  "quiz": "Como se chamam as placas com os nomes dos atores exibidas na fachada do Minamiza durante as apresentações do Kaomise?"
+ },
+ {
+  "id": "26-10027",
+  "desc": "Espetáculo de dança de primavera com a participação de todas as geiko e maiko de Gion Kobu, realizado desde a era Meiji. Com trajes deslumbrantes, as geiko e maiko dançam em sincronia, e cada cena retrata paisagens da estação. A abertura com os gritos “Miyako Odori wa” e “Yoiyasa” é outra marca registrada deste evento tradicional que colore a primavera de Quioto.",
+  "quiz": "Na abertura do Miyako Odori, que grito as geiko e maiko respondem depois do chamado “Miyako Odori wa”?"
+ },
+ {
+  "id": "26-10028",
+  "desc": "Ao norte da estação de Quioto, é o templo principal da escola Shinshu Otani, conhecido carinhosamente como “Ohigashi-san”. O Goeido (pavilhão do fundador), que guarda a imagem do fundador Shinran, é uma das maiores construções de madeira do mundo, e seu tamanho impressiona. O Shoseien (Kikokutei), numa área separada do recinto, é conhecido como um belo jardim com lago para passeio.",
+  "quiz": "Quem é o fundador do budismo Jodo Shinshu cuja imagem está guardada no pavilhão do fundador do Templo Higashi Hongan-ji?"
+ },
+ {
+  "id": "26-10029",
+  "desc": "Templo principal da escola Hongwanji do Jodo Shinshu, no distrito de Shimogyo, em Quioto, conhecido carinhosamente como “Onishi-san”. Inscrito como Patrimônio Cultural da Humanidade, reúne o Goeido e o pavilhão de Amida, Tesouros Nacionais, e o portal Karamon, decorado com entalhes deslumbrantes. Os salões shoin e o pavilhão Hiunkaku, que transmitem a cultura Momoyama, também são Tesouros Nacionais, e o conjunto grandioso impressiona.",
+  "quiz": "Por ser tão bonito que nunca cansa de ser admirado, por qual outro nome é conhecido o portal Karamon do Templo Nishi Hongan-ji?"
+ },
+ {
+  "id": "26-10030",
+  "desc": "Construído na fundação de Heian-kyo e depois confiado a Kobo Daishi Kukai, é o centro fundamental de prática do budismo Shingon. Seu pagode de cinco andares, com cerca de 55 metros, é a torre de madeira mais alta do Japão e um símbolo de Quioto. A mandala tridimensional do Salão de Palestras é impressionante, e o “Kobo-ichi”, mercado realizado todo dia 21, atrai multidões.",
+  "quiz": "Qual monge recebeu o To-ji do imperador Saga e fez dele o centro fundamental do budismo esotérico Shingon?"
+ },
+ {
+  "id": "26-10031",
+  "desc": "Templo do ramo Myoshin-ji do zen Rinzai, no distrito de Ukyo, mundialmente famoso por seu jardim de pedras, com 15 rochas dispostas sobre areia branca. Dizem que, de qualquer ponto, não é possível ver todas as pedras ao mesmo tempo, e seu encanto é uma beleza simples entregue à imaginação de quem observa. O jardim de passeio em torno do lago Kyoyochi também oferece belas paisagens em todas as estações.",
+  "quiz": "Quantas pedras ao todo estão dispostas no jardim de areia branca do Templo Ryoan-ji?"
+ },
+ {
+  "id": "26-10032",
+  "desc": "Em Arashiyama, é o templo principal do ramo Tenryu-ji do zen Rinzai, fundado por Ashikaga Takauji para rezar pelo descanso do imperador Go-Daigo. O Jardim Sogenchi, criado por Muso Soseki, é um grandioso jardim com lago para passeio que incorpora a paisagem de Arashiyama e do monte Kameyama, e foi o primeiro do Japão designado Sítio Histórico e Lugar Especial de Beleza Cênica. Saindo pelo portal norte, segue o caminho do bambuzal.",
+  "quiz": "Qual monge zen criou o Jardim Sogenchi do Templo Tenryu-ji e também foi o primeiro abade do templo?"
+ },
+ {
+  "id": "26-10033",
+  "desc": "Em Hanazono, no distrito de Ukyo, em Quioto, é o templo principal do ramo Myoshin-ji do zen Rinzai, um grande complexo zen com muitos subtemplos espalhados pelo vasto recinto. No teto do Salão do Darma há a pintura de um dragão entre nuvens, cuja expressão parece mudar conforme o ponto de onde se olha. Também dá para apreciar jardins famosos, cada um com seu estilo, em subtemplos como o Taizo-in e o Keishun-in.",
+  "quiz": "Qual pintor do período Edo criou a pintura do dragão entre nuvens no teto do Salão do Darma do Templo Myoshin-ji?"
+ },
+ {
+  "id": "26-10034",
+  "desc": "Parque temático em Uzumasa, no distrito de Ukyo, em Quioto, anexo a um estúdio de jidaigeki (dramas de época). Ali se espalham cenários a céu aberto, como ruas do período Edo, o bairro de Yoshiwara e paisagens da era Meiji, e às vezes acontecem filmagens de verdade. Com atrações como shows de ninjas e experiências com trajes de época, você entra no mundo do cinema.",
+  "quiz": "Se você se vestisse com trajes de época no Toei Kyoto Studio Park, preferiria ser samurai, moça da cidade ou ninja?"
+ },
+ {
+  "id": "26-10035",
+  "desc": "Espalhado pelo monte Daigo, no distrito de Fushimi, em Quioto, é o templo principal da escola Daigo do budismo Shingon. É um famoso ponto de cerejeiras, onde Toyotomi Hideyoshi promoveu no fim da vida o suntuoso “hanami de Daigo”, e na primavera o recinto se cobre de flores. O pagode de cinco andares, do período Heian, é Tesouro Nacional como a construção de madeira mais antiga da Província de Quioto. Integra o Patrimônio Cultural da Humanidade.",
+  "quiz": "Como se chama a suntuosa festa de contemplação das flores que Toyotomi Hideyoshi promoveu no Templo Daigo-ji no fim da vida?"
+ },
+ {
+  "id": "26-10036",
+  "desc": "Templo zen Rinzai no distrito de Nishikyo, em Quioto, chamado de “Koke-dera” (Templo dos Musgos) pela beleza do musgo que cobre o recinto. No jardim criado por Muso Soseki crescem muitas espécies de musgo, e um tapete verde envolve o lago Ogonchi. A visita exige agendamento prévio, e os visitantes seguem para o jardim depois de práticas como a cópia de sutras.",
+  "quiz": "Qual monge zen criou o jardim que deu ao Templo Saiho-ji o apelido de “Templo dos Musgos”?"
+ },
+ {
+  "id": "26-10037",
+  "desc": "Vila imperial construída às margens do rio Katsura no início do período Edo, como casa de campo da família Hachijo-no-miya. Seu jardim de passeio, com casas de chá e salões shoin em torno de um lago, é considerado uma obra-prima do jardim japonês e ficou famoso também pelos elogios do arquiteto alemão Bruno Taut. A visita exige solicitação à Agência da Casa Imperial e é feita com guia.",
+  "quiz": "Qual arquiteto alemão elogiou com entusiasmo a beleza simples da Vila Imperial Katsura?"
+ },
+ {
+  "id": "26-10046",
+  "desc": "Templo antigo em Kannonji, Fukuchiyama, conhecido carinhosamente como o “templo das hortênsias de Tanba”. Na estação das chuvas, muitas hortênsias florescem pelo recinto, e flores azuis, roxas e brancas envolvem as escadarias de pedra e os pavilhões. Molhadas pela chuva, as hortênsias ficam ainda mais vivas, num clima delicado de início de verão.",
+  "quiz": "No Templo Kannon-ji, o “templo das hortênsias de Tanba”, de qual cor de hortênsia você mais gosta?"
+ },
+ {
+  "id": "26-10064",
+  "desc": "Festa de outono realizada no Santuário Nukata Ichinomiya, em Fukuchiyama. Fukuchiyama é uma cidade-castelo de Tanba cortada pelo rio Yura, e nos vilarejos ao redor se preservam festas de outono para agradecer a boa colheita. No dia da festa, mikoshi (andores sagrados) e tambores percorrem a região, e gritos animados ecoam pela vila de montanha.",
+  "quiz": "No Festival de Outono do Santuário Nukata Ichinomiya, qual momento faria seu coração disparar?"
+ },
+ {
+  "id": "26-10112",
+  "desc": "Parque numa colina em Kisaichi, Ayabe, que preserva um dos maiores túmulos circulares da Província de Quioto. As pedras de revestimento e os haniwa (figuras de barro) do túmulo foram restaurados, recriando sua aparência da época da construção. Do topo se avistam o rio Yura, as ruas de Ayabe e as montanhas ao redor, e dá para imaginar os antigos clãs que governaram esta terra.",
+  "quiz": "Como se chama o kofun que, visto de cima, tem forma redonda, como o do Parque Kofun de Kisaichi Maruyama?"
+ },
+ {
+  "id": "26-10177",
+  "desc": "Banco de areia de cerca de 3,6 quilômetros que atravessa a baía de Miyazu. É coberto por uma fileira de pinheiros, que somariam cerca de 8000, e é contado entre as Três Vistas do Japão, ao lado de Matsushima e Miyajima. Olhando de cabeça para baixo, por entre as pernas, do Parque Kasamatsu ou do Amanohashidate View Land, o chamado “matanozoki”, dizem que ele parece uma ponte suspensa no céu.",
+  "quiz": "Como se chama o jeito de olhar Amanohashidate do alto, de costas e curvado, espiando por entre as pernas?"
+ },
+ {
+  "id": "26-10196",
+  "desc": "Santuário dedicado a Hachiman em Shino, Kameoka. É conhecido como o lugar onde Ashikaga Takauji levantou tropas para derrubar o xogunato, no fim do período Kamakura, e no recinto resta o Hatatate-yanagi (salgueiro do estandarte) ligado a esse episódio. Situado num ponto estratégico entre Tanba e Quioto, foi palco de uma virada na história. No recinto cercado de árvores, você pode imaginar aqueles tempos.",
+  "quiz": "Qual guerreiro levantou tropas no Santuário Shinomura Hachimangu para derrubar o xogunato Kamakura?"
+ },
+ {
+  "id": "26-10197",
+  "desc": "Em Chitose, Kameoka, é o ichinomiya (santuário de maior prestígio) da antiga província de Tanba, um santuário antigo que venera como corpo sagrado o monte Mikage, logo atrás. Atrai devotos como santuário dos laços afetivos, e no recinto restam vestígios do antigo culto à natureza, como iwakura (rochas sagradas) e uma nascente. O pavilhão principal é Importante Bem Cultural, e um ar puro enche o bosque silencioso.",
+  "quiz": "O Santuário Izumo Daijingu, em Kameoka, é venerado como ichinomiya de qual antiga província do centro da Província de Quioto?"
+ },
+ {
+  "id": "26-10242",
+  "desc": "Cachoeira nas colinas do leste de Joyo. Joyo fica a meio caminho entre Quioto e Nara e também é conhecida por pontos de ameixeiras como o Bosque de Ameixeiras de Aodani. A cachoeira, que desce por um riacho tranquilo cercado de árvores, tem um encanto difícil de imaginar tão perto da cidade, e é um bom lugar para se refrescar durante um passeio.",
+  "quiz": "Se você visitasse a Cachoeira Kamodani, que outras atrações ou especialidades gostaria de aproveitar em Joyo?"
+ },
+ {
+  "id": "26-10252",
+  "desc": "Grande festa anual do Santuário Muko, no monte Mukoyama, na cidade de Muko. É um santuário antigo com um longo caminho de acesso, e seu pavilhão principal, do período Muromachi, é Importante Bem Cultural. Na primavera, o caminho se cobre de cerejeiras, e no recinto, lindo com as folhas de outono, você aproveita a animação de uma festa transmitida pelos moradores.",
+  "quiz": "Se você fosse ao Grande Festival Anual do Santuário Muko, o que gostaria de ver enquanto caminha pelo acesso ao santuário?"
+ },
+ {
+  "id": "26-10266",
+  "desc": "Santuário em Nagaokakyo dedicado a Sugawara no Michizane. Dos dois lados do caminho que atravessa o lago Hachijogaike, no recinto, foram plantadas antigas azaleias Kirishima, que na primavera explodem em flores de um vermelho intenso como fogo. Diz-se que o santuário nasceu quando Michizane parou aqui, lamentando a despedida, a caminho do exílio em Dazaifu.",
+  "quiz": "Qual variedade de azaleia tinge de vermelho intenso, na primavera, o caminho sobre o lago Hachijogaike no Santuário Nagaoka Tenmangu?"
+ },
+ {
+  "id": "26-10271",
+  "desc": "Parque em Nagaokakyo que preserva o local do Castelo de Shoryuji. No período Sengoku, Hosokawa Fujitaka foi senhor do castelo, e Tama, filha de Akechi Mitsuhide (mais tarde Hosokawa Gracia), teria se casado ali com Hosokawa Tadaoki. Na Batalha de Yamazaki, Mitsuhide fez dele sua base. Com fossos, muralhas de pedra e uma torre de vigia reconstituídos, é agradável para passear.",
+  "quiz": "Por qual nome é conhecida a filha de Akechi Mitsuhide que teria se casado com Hosokawa Tadaoki no Castelo de Shoryuji?"
+ },
+ {
+  "id": "26-10283",
+  "desc": "Santuário antigo fundado no período Heian, no alto do monte Otoko, em Yawata. Como guardião do ura-kimon de Quioto (a direção sudoeste, considerada de mau agouro), recebeu profunda veneração da corte imperial e dos samurais, e seu pavilhão principal é Tesouro Nacional. Dá para subir de funicular, e do mirante se vê toda a cidade de Quioto. No recinto há um monumento ligado a Edison.",
+  "quiz": "Quem inventou a lâmpada cujo filamento usou bambu dos arredores do Santuário Iwashimizu Hachimangu?"
+ },
+ {
+  "id": "26-10333",
+  "desc": "Planalto que se estende pelas colinas de Tango, na cidade de Kyotango. É uma área aberta perto do mar do Japão, com fazendas de criação e de cultivo, onde se veem vacas pastando tranquilas. Do alto se avista o horizonte do mar do Japão, e ao entardecer o sol se pondo no mar forma uma linda paisagem. É um desvio perfeito numa viagem de carro pela península de Tango.",
+  "quiz": "Depois de contemplar o mar do Japão do Planalto de Ikari, qual atração da península de Tango você gostaria de visitar em seguida?"
+ },
+ {
+  "id": "26-10369",
+  "desc": "Vilarejo no norte de Miyama, na cidade de Nantan, que preserva muitas casas com telhado de palha e é chamado de “Kayabuki no Sato” (Vila dos Telhados de Palha). Foi escolhido como Importante Distrito de Preservação de Conjuntos de Edifícios Tradicionais do país, e a paisagem rural tradicional do Japão se estende pelas montanhas ao longo do rio Yura. O disparo simultâneo dos canhões de água, na primavera e no outono, e a paisagem coberta de neve no inverno também encantam muitos visitantes.",
+  "quiz": "Na vila de telhados de palha de Miyama, como se chama o evento em que os canhões de água disparam jatos ao mesmo tempo para testar o equipamento contra incêndio?"
+ }
+]
