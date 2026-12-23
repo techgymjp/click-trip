@@ -3,4 +3,4 @@
 - 作業を始める前に、既定ブランチの最新の状態を取り込む。古いブランチのアイコン画像で上書きしない。
 - アイコンの元画像：このリポジトリでは `docs/store/icon-512.png`、`assets/icon-only.png`、`assets/icon-background.png`、`android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png`（ストア用 512×512 と、アダプティブアイコンの背景用の1枚絵。前景 ic_launcher_foreground は透明、monochrome は使わない）。原本は techgymjp/play-publisher の `store/icons-20261223/store/clicktrip.png`（512×512）と `store/icons-20261223/app/clicktrip.png`（432×432、背景用）。アイコンやストア用の画像を作り直すときは、必ずこの元画像を使う。
 - 前のアイコンの控えは、techgymjp/play-publisher の `store/icons-backup/`（ブランチ `claude/magical-albattani-2b4u6f`。main には未反映）にある。
-- 次のファイルは前の絵のまま残っている（アプリやストアのアイコンには使われていない）。アイコンの元にしない：`icon.svg`、`assets/icon-foreground.svg`、`assets/icon-background.svg`。
+- `icon.svg`（Web 版のファビコン）、`assets/icon-foreground.svg`、`assets/icon-background.svg` は前の絵のまま。`tools/render-assets.js`（アイコン・icon.svg を書き出す）、`tools/play-localized.js`、`tools/store-compose.html` はこの古い SVG を元にしているので、アイコンを作り直す用途には使わない（使うとアプリのアイコンが前の絵に戻る）。アプリやストアのアイコンは上の元画像から作る。
