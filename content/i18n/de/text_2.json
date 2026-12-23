@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "12-10021",
+  "desc": "Sie haben den Izumi-Naturpark im Bezirk Wakaba-ku von Chiba erreicht. Der weitläufige Park bewahrt Mischwald, Teiche und Feuchtwiesen in Tallagen und ist von einer Stille umgeben, die man so nah an der Stadt kaum erwarten würde. Im Frühling färben Kirschblüten, im Herbst bunte Blätter das Gelände, und wer gemächlich die Spazierwege entlanggeht, hört auch Wildvögel singen. Genießen Sie die Satoyama-Landschaft, die mit jeder Jahreszeit ihr Gesicht verändert.",
+  "quiz": "Wenn Sie die Spazierwege des Izumi-Naturparks entlanggehen: Welche Jahreszeit würden Sie wählen – den Frühling mit Kirschblüten oder den Herbst mit buntem Laub?"
+ },
+ {
+  "id": "12-10033",
+  "desc": "Sie sind am Inage-Strand im Bezirk Mihama-ku von Chiba angekommen. Dieser künstliche Strand wurde auf Neuland in der Bucht von Tokio angelegt; der flache Sandstrand zieht sich weit hin. Obwohl das Zentrum Tokios nah ist, öffnet sich hier eine großzügige Küste, und abends kommen viele Menschen, um die Sonne über dem Meer untergehen zu sehen. Spazieren Sie in der Meeresbrise über den Sand und erleben Sie das Leben einer Stadt an der Bucht.",
+  "quiz": "Wenn Sie am Inage-Strand den Sonnenuntergang betrachten: In welcher Jahreszeit ist die Abenddämmerung Ihrer Meinung nach am schönsten?"
+ },
+ {
+  "id": "12-10039",
+  "desc": "Sie sind im Mihama-en angekommen, einem japanischen Garten an der Küste von Makuhari. Direkt neben den Hochhäusern des neuen Stadtzentrums Makuhari breitet sich ruhig ein Wandelgarten rund um einen Teich aus. Bäume, die sich im Wasser spiegeln, Steinlaternen und ein Teehaus schaffen eine gelassene Atmosphäre, und auch Blumen der Jahreszeiten und Herbstlaub lassen sich genießen. Ein besonderer Reiz ist der Kontrast zum futuristischen Stadtbild.",
+  "quiz": "Der Mihama-en liegt direkt neben Hochhäusern – welcher Anblick im Garten würde Ihnen am meisten Ruhe schenken?"
+ },
+ {
+  "id": "12-10045",
+  "desc": "Sie sind am Tempel Mangan-ji in Chōshi angekommen, das weit in den Pazifik hinausragt. Der Tempel liegt auf einer Anhöhe im Stadtteil Tennōdai, und auf seinem großen Gelände reihen sich stattliche Hallen aneinander. Chōshi ist eine Hafenstadt zwischen der Mündung des Tone und dem offenen Meer, die durch Fischerei und Sojasaucenherstellung aufgeblüht ist. Probieren Sie nach dem Besuch unbedingt frische Fischgerichte, wie sie zu einer Hafenstadt gehören.",
+  "quiz": "Welche Meeresfrüchte möchten Sie nach dem Besuch des Tempels Mangan-ji in der Hafenstadt Chōshi am liebsten probieren?"
+ },
+ {
+  "id": "12-10052",
+  "desc": "Sie sind am Iinuma Kannon mitten in Chōshi angekommen. Er ist als 27. Station der Bandō-Pilgerroute zu den 33 Kannon-Stätten bekannt und wird seit alters von Pilgern und den Menschen der Fischerstadt verehrt. Rund um das Gelände entstand eine Tempelstadt, und der Tempel hat sich gemeinsam mit Chōshi entwickelt. Betrachten Sie die zinnoberroten Hallen und die Pagode und lassen Sie die Geschichte der Hafenstadt auf sich wirken.",
+  "quiz": "Die wievielte Station der Bandō-Pilgerroute zu den 33 Kannon-Stätten ist der Iinuma Kannon in Chōshi?"
+ },
+ {
+  "id": "12-10056",
+  "desc": "Sie sind am Saruta-Schrein im Ortsteil Sarutachō von Chōshi angekommen. Der Schrein ist Sarutahiko no Ōkami geweiht, einer als Wegbereiter bekannten Gottheit, und sein von einem dichten heiligen Hain umgebenes Gelände ist von feierlicher Stimmung erfüllt. Da diese Gottheit als diejenige gilt, die die Dinge in eine gute Richtung lenkt, kommen viele Besucher mit dem Wunsch nach sicherer Reise oder einem guten Neuanfang. Hier passt der Wunsch nach einer sicheren Weiterreise.",
+  "quiz": "Wie heißt die im Saruta-Schrein verehrte Gottheit, die als Wegbereiter bekannt ist?"
+ },
+ {
+  "id": "12-10071",
+  "desc": "Sie sind im Satomi-Park im Stadtteil Kōnodai von Ichikawa angekommen. Er liegt auf einer Anhöhe über dem Fluss Edogawa und ist als Schauplatz der Schlachten von Kōnodai bekannt, in denen die Klans Hōjō und Satomi in der Zeit der streitenden Reiche gegeneinander kämpften. Der Park ist ein berühmter Ort für Kirschblüten, der im Frühling viele Besucher anzieht, und auch der Rosengarten ist prächtig. Spazieren Sie durch diesen Park voller Geschichte und Blumen und blicken Sie über den Fluss auf Tokio.",
+  "quiz": "Die Gegend um den Satomi-Park war Schauplatz einer Schlacht in der Zeit der streitenden Reiche. Wie heißt diese Schlacht?"
+ },
+ {
+  "id": "12-10074",
+  "desc": "Sie sind am Katsushika-Hachimangū-Schrein im Stadtteil Yawata von Ichikawa angekommen. Der Schrein wird seit langem als oberster Schutzschrein der Provinz Shimōsa verehrt. Auf dem Gelände ragt ein mächtiger Ginkgo namens „Senbon Ichō“ empor, der als nationales Naturdenkmal ausgewiesen ist. Im Herbst erhellt sein goldgelbes Laub das Gelände – ein berühmter Anblick, zu dem viele Besucher staunend hinaufschauen.",
+  "quiz": "Wie heißt der mächtige Ginkgo auf dem Gelände des Katsushika-Hachimangū-Schreins, der ein nationales Naturdenkmal ist?"
+ },
+ {
+  "id": "12-10076",
+  "desc": "Sie sind im Zierpflanzengarten Ichikawa im Stadtteil Ōmachi angekommen. Der botanische Garten liegt im naturreichen Bereich des Ōmachi-Parks; im Gewächshaus kann man tropische und subtropische Pflanzen bewundern, im Freien Blumen der Saison. In der Umgebung sind Feuchtgebiete in Tälern und Mischwald erhalten, und zusammen mit dem Zoo und botanischen Park der Stadt Ichikawa kann man hier einen gemütlichen Tag verbringen. Nehmen Sie sich Zeit, seltene Pflanzen genau zu betrachten.",
+  "quiz": "Welche Lieblingsblume oder -pflanze würde Sie im Gewächshaus des botanischen Gartens unwillkürlich stehen bleiben lassen?"
+ },
+ {
+  "id": "12-10088",
+  "desc": "Sie sind am Heisaura-Strand in Tateyama angekommen. Nahe der Südspitze der Halbinsel Bōsō zieht sich hier ein langer, bogenförmiger Sandstrand am Pazifik entlang. Weil die Wellen vom offenen Meer heranrollen, ist er ein beliebter Ort zum Surfen; dahinter erstrecken sich Schutzwälder und Dünen. Genießen Sie an dieser hellen Küste des milden Süd-Bōsō die Meeresbrise und das Rauschen der Wellen in vollen Zügen.",
+  "quiz": "Welches Strandvergnügen möchten Sie an einem Strand zum offenen Meer wie dem Heisaura-Strand nach dem Surfen als Nächstes ausprobieren?"
+ },
+ {
+  "id": "12-10091",
+  "desc": "Sie sind am Tsurugaya-Hachimangū-Schrein im Stadtteil Yawata von Tateyama angekommen. Er ist als Sōja, als Gesamtschrein der Provinz Awa, bekannt und wird von den Einheimischen liebevoll „Hachiman-sama“ genannt. Jeden Herbst findet hier das Awa-Kuni-Shisai-Fest statt, das „Yawatanmachi“ genannt wird; dann kommen tragbare Schreine und Festwagen aus der ganzen Gegend zusammen, und die Stadt ist voller Leben. Besuchen Sie einen Schrein, der tief im Alltag der Menschen von Awa verwurzelt ist.",
+  "quiz": "Wie wird das Awa-Kuni-Shisai-Fest, das jeden Herbst am Tsurugaya-Hachimangū-Schrein stattfindet, von den Einheimischen genannt?"
+ },
+ {
+  "id": "12-10092",
+  "desc": "Sie sind am Tempel Nago-ji im Ortsteil Nago von Tateyama angekommen. Er ist die 33. Station der Bandō-Pilgerroute zu den 33 Kannon-Stätten und damit als der Tempel bekannt, an dem die Pilgerreise vollendet wird. Die Hallen stehen auf halber Höhe eines Berges, und vom Gelände aus überblickt man die Bucht von Tateyama. Es ist ein besonderer, gefühlsbeladener Ort, an dem Pilger nach ihrer Reise durch die Kantō-Region ans Ziel kommen.",
+  "quiz": "Wie nennt man einen Tempel wie den Nago-ji, an dem die Bandō-Pilgerroute zu den 33 Kannon-Stätten endet?"
+ },
+ {
+  "id": "12-10096",
+  "desc": "Sie sind am Unterirdischen Bunker Akayama in Tateyama angekommen. Diese Stollen wurden zur Zeit des Pazifikkriegs im Umfeld des Marinefliegerstützpunkts Tateyama gegraben, und im Inneren des Felshügels verzweigen sich die Gänge wie ein Netz. Wer durch die kühlen Stollen geht, spürt die Geschichte Tateyamas, das einst ein strategischer Punkt zum Schutz der Einfahrt in die Bucht von Tokio war. Ein Ort, um in Ruhe über den Frieden nachzudenken.",
+  "quiz": "Was ist Ihnen beim Besuch von Kriegsrelikten wie dem Unterirdischen Bunker Akayama am stärksten in Erinnerung geblieben?"
+ },
+ {
+  "id": "12-10108",
+  "desc": "Sie sind am Tempel Kōzō-ji im Ortsteil Yana von Kisarazu angekommen. Er ist die 30. Station der Bandō-Pilgerroute zu den 33 Kannon-Stätten und auch unter dem Namen „Takakura Kannon“ beliebt. Auf dem von sattgrünen Hügeln umgebenen Gelände steht die Kannon-Halle, und der Wind, der durch die Bäume streicht, ist angenehm. Bis heute kommen Pilger zu diesem alten Tempel – genießen Sie die ruhige Luft der ländlichen Bōsō-Landschaft.",
+  "quiz": "Der Kōzō-ji ist eine Station der Bandō-Pilgerroute. Unter welchem Kannon-Namen ist die Kannon dieses Tempels beliebt?"
+ },
+ {
+  "id": "12-10113",
+  "desc": "Sie sind am Tempel Shōjō-ji im Ortsteil Fujimi von Kisarazu angekommen. Er ist bekannt für die Legende von Tanuki, die in einer Mondnacht tanzten und auf ihren Bäuchen trommelten, und diente als Vorbild für das Kinderlied „Shōjōji no Tanuki-bayashi“. Auf dem Gelände gibt es sogar einen den Tanuki gewidmeten Hügel, an dem Kinder wie Erwachsene ihre Freude haben. Ein liebenswerter Tempel, bei dem man unwillkürlich das Lied vor sich hin summen möchte.",
+  "quiz": "Wie heißt das berühmte Kinderlied über Tanuki, die auf ihren Bäuchen trommeln, das auf der Legende des Tempels Shōjō-ji beruht?"
+ },
+ {
+  "id": "12-10116",
+  "desc": "Sie sind am Tempel Hondo-ji im Ortsteil Hiraga von Matsudo angekommen. Der alte Tempel der Nichiren-Schule ist weithin als „Hortensien-Tempel“ bekannt. In der Regenzeit füllen Zehntausende Hortensien das Gelände, und blaue und violette Blüten säumen den Zugangsweg. Auch die Schwertlilien im Frühling und das Herbstlaub sind prächtig, sodass viele Menschen diesen Blumentempel das ganze Jahr über besuchen. Selbst ein Spaziergang an einem Regentag hat hier seinen Reiz.",
+  "quiz": "Der Hondo-ji ist als Blumentempel berühmt. Welchen Beinamen trägt er nach den Blüten, die in der Regenzeit sein Gelände schmücken?"
+ },
+ {
+  "id": "12-10121",
+  "desc": "Sie sind im Gensen-Nanakōdai-Onsen im Stadtteil Nanakōdai von Noda angekommen. Die heiße Quelle liegt mitten in einem Wohngebiet und lässt sich als Tagesbesuch genießen – ideal, um unkompliziert die Reisemüdigkeit loszuwerden. Noda blüht seit der Edo-Zeit durch die Herstellung von Sojasauce auf und liegt ruhig zwischen den Flüssen Tone und Edogawa. Suchen Sie nach dem Bad nach Geschmäckern, wie es sie nur in einer Sojasaucenstadt gibt.",
+  "quiz": "Welches Gericht mit dem Aroma von Sojasauce möchten Sie nach dem Bad in der Sojasaucenstadt Noda essen?"
+ },
+ {
+  "id": "12-10133",
+  "desc": "Sie sind am Tempel Naritasan Shinshō-ji angekommen. Er ist ein Haupttempel der Chisan-Richtung des Shingon-Buddhismus mit Fudō Myōō als Hauptbildnis, und der Überlieferung nach geht er auf Gebete um die Niederschlagung des Aufstands von Taira no Masakado in der Heian-Zeit zurück. Zum Neujahrsbesuch kommen hier so viele Menschen wie an kaum einem anderen Ort Japans, und auf dem Gelände stehen unter anderem die Große Haupthalle und eine dreistöckige Pagode. Am Zugangsweg reihen sich Aal-Restaurants aneinander, und der Bummel durch die Tempelstadt gehört zum Vergnügen.",
+  "quiz": "Welches Gericht aus Flussfisch bieten viele Läden am Hauptzugangsweg zum Tempel Naritasan Shinshō-ji als Spezialität an?"
+ },
+ {
+  "id": "12-10152",
+  "desc": "Sie sind am Komikado-Schrein im Ortsteil Nagoya von Narita angekommen. Der Schrein ist Fujiwara no Morokata geweiht, einem Hofadligen aus der Zeit der Nord- und Südhöfe, und von einem tiefen heiligen Hain mit Zedern und anderen mächtigen Bäumen umgeben. Die Luft auf dem Gelände ist klar, und schon beim Gang über den Zugangsweg kommt man in der Stille zur Ruhe. Erleben Sie die Atmosphäre eines Schreins in der ländlichen Landschaft von Nord-Bōsō, ganz anders als der Trubel am Naritasan.",
+  "quiz": "Welche Geräusche oder Düfte sind Ihnen auf dem von tiefem Wald umgebenen Zugangsweg zum Komikado-Schrein besonders im Gedächtnis geblieben?"
+ },
+ {
+  "id": "12-10160",
+  "desc": "Sie sind bei den Samurai-Residenzen der Burgstadt Sakura angekommen. Am Kaburagi-kōji unterhalb der Burg Sakura sind Wohnhäuser von Samurai aus der Edo-Zeit erhalten und öffentlich zugänglich. Wer in die von Hecken und Erdwällen umgebenen Anwesen und die strohgedeckten Gebäude blickt, bekommt ein anschauliches Bild vom damaligen Alltag. Schlendern Sie gemächlich durch die hügelige Burgstadt und spüren Sie die Spuren der Samurai-Zeit.",
+  "quiz": "Wie heißt die Gasse in der Burgstadt Sakura, an der die Samurai-Residenzen erhalten sind?"
+ },
+ {
+  "id": "12-10179",
+  "desc": "Sie sind am Kamakazu-Ise-Daijingū-Schrein im Ortsteil Kamakazu von Asahi angekommen. Als Schrein für die Gottheiten von Ise wird er von den Menschen der Gegend seit langem in Ehren gehalten. Asahi liegt am Nordende des Kujūkuri-Strands und ist eine Stadt der Landwirtschaft und Fischerei, deren Felder sich über eine weite Ebene erstrecken. Der Schrein liegt inmitten friedlicher Felder – ein Ort, an dem man die reichen Ernten des Landes würdigen kann.",
+  "quiz": "Welche Spezialität aus den Gaben von Meer und Feldern möchten Sie in Asahi nahe dem Kujūkuri-Strand probieren?"
+ },
+ {
+  "id": "12-10183",
+  "desc": "Sie sind im Yatsu-Rosengarten in Narashino angekommen. In diesem berühmten Blumengarten wachsen zahlreiche Rosensorten, und zur Blütezeit im Frühling und Herbst ist das Gelände in bunte Blüten und süßen Duft gehüllt. Die Rosen an Bögen und in Beeten unterscheiden sich je nach Sorte in Form und Farbe, und sie zu vergleichen macht Spaß. In der Nähe liegt auch das Watt Yatsu-Higata, das sich für einen gemeinsamen Spaziergang anbietet.",
+  "quiz": "Welche Rosenfarbe ist Ihre liebste, die Sie im Yatsu-Rosengarten entdecken möchten?"
+ },
+ {
+  "id": "12-10210",
+  "desc": "Sie sind am Tempel Tanjō-ji im Ortsteil Kominato von Kamogawa angekommen. Er ist ein Haupttempel der Nichiren-Schule, errichtet am Geburtsort des Mönchs Nichiren, mit einem stattlichen Niō-Tor und einer Gründerhalle. Das Meer davor heißt Tai-no-ura und ist als Ort, an dem man Schwärme von Meerbrassen sehen kann, als besonderes nationales Naturdenkmal ausgewiesen. Nach dem Besuch lockt eine Rundfahrt mit dem Ausflugsboot durch Tai-no-ura.",
+  "quiz": "Wie heißt das Meeresgebiet vor dem Tanjō-ji, das als besonderes Naturdenkmal für seine Meerbrassenschwärme bekannt ist?"
+ },
+ {
+  "id": "12-10218",
+  "desc": "Sie sind am Tempel Seichō-ji im Ortsteil Kiyosumi von Kamogawa angekommen. Der alte Tempel auf dem Gipfel des Kiyosumi-Bergs ist als der Ort bekannt, an dem Nichiren sich in Askese übte und die Gründung seiner Lehre verkündete. Auf dem Gelände ragt eine riesige, uralte Zeder namens „Sennen-sugi“ empor, und die Luft ist die eines tiefen Waldes. Nach dem Vorbild Nichirens, der hier oben die aufgehende Sonne verehrte, lohnt sich auch ein Besuch am frühen Morgen.",
+  "quiz": "Wie heißt die riesige, sehr alte Zeder, die auf dem Gelände des Tempels Seichō-ji emporragt?"
+ },
+ {
+  "id": "12-10225",
+  "desc": "Sie sind auf der Insel Niemonjima im Ortsteil Futomi von Kamogawa angekommen. Die kleine Insel liegt dicht vor der Küste, gehört einer Familie, deren Oberhäupter seit Generationen den Namen Hirano Niemon tragen, und wird mit einem handgeruderten Fährboot erreicht. Auf der Insel gibt es unter anderem eine Höhle, in der sich der Legende nach Minamoto no Yoritomo versteckt haben soll, und der Blick von den Felsen auf den Pazifik ist überwältigend. Genießen Sie die Überfahrt beim Knarren des Ruders.",
+  "quiz": "Auf welche Weise wird das Fährboot fortbewegt, mit dem Besucher zur Insel Niemonjima in Kamogawa übersetzen?"
+ },
+ {
+  "id": "12-10226",
+  "desc": "Sie sind am Tempel Kyōnin-ji im Ortsteil Hiroba von Kamogawa angekommen. Der Tempel der Nichiren-Schule steht an dem Ort der „Verfolgung von Komatsubara“, bei der Nichiren überfallen wurde, und wird seit jeher als Gedenkstätte für jene bewahrt, die bei dem Versuch, ihn zu schützen, ihr Leben verloren. Das von friedlichen Feldern und Bergen umgebene Gelände ist still und lässt spüren, dass man auf einem Schauplatz der Geschichte steht.",
+  "quiz": "Wie wird das Ereignis genannt, bei dem Nichiren an dem Ort überfallen wurde, an dem heute der Kyōnin-ji steht?"
+ },
+ {
+  "id": "12-10228",
+  "desc": "Sie sind in Kamogawa Matsushima in Kamogawa angekommen. Vor der Küste liegen große und kleine Inseln verstreut, und weil diese Landschaft an Matsushima erinnert, eine der drei berühmtesten Landschaften Japans, trägt sie diesen Namen. Die mit Kiefern bewachsenen Inseln haben einen Reiz, wie man ihn nur an der Sotobō-Küste findet, und der Anblick der zwischen den Inseln aufgehenden Sonne ist einzigartig. Spazieren Sie an der Küste entlang und genießen Sie die abwechslungsreichen Ausblicke.",
+  "quiz": "Nach welchem Ort, einer der drei berühmtesten Landschaften Japans, ist Kamogawa Matsushima benannt?"
+ },
+ {
+  "id": "12-10248",
+  "desc": "Sie sind am Tempel Mitsuishi Kannon-ji im Ortsteil Kusagawara von Kimitsu angekommen. Der Tempel steht nahe dem Gipfel des Mitsuishi-Bergs und ist für seine eigentümliche Landschaft aus übereinandergetürmten Riesenfelsen bekannt. Die Halle ist gleichsam zwischen die Felsen gebaut, was eine geheimnisvolle Atmosphäre schafft, in der Natur und Glaube eins werden. Auch der Blick über die Berge von Bōsō ist schön, und ein Besuch lässt sich gut mit einer Wanderung verbinden.",
+  "quiz": "Was ist auf dem Gelände des Tempels Mitsuishi Kannon-ji der Anblick, zu dem man unwillkürlich staunend hinaufschaut?"
+ },
+ {
+  "id": "12-10258",
+  "desc": "Sie sind im Futtsu-Park in Futtsu angekommen. Der Park liegt auf dem Kap Futtsu, das lang und schmal in die Bucht von Tokio hineinragt, und an seiner Spitze steht ein Aussichtsturm in Form einer Mädchen-Kiefer. Vom Turm blickt man über die Bucht auf die Halbinsel Miura und in Richtung Yokohama, und an klaren Tagen ist sogar der Fuji zu sehen. In der Saison des Muschelsammelns herrscht auch am Strand großer Andrang.",
+  "quiz": "Die Form welches Baumes ahmt der Aussichtsturm an der Spitze des Kaps Futtsu nach?"
+ },
+ {
+  "id": "12-10261",
+  "desc": "Sie sind bei der Tokyo-Bay-Kannon im Ortsteil Kokubo von Futtsu angekommen. Die riesige weiße Kannon-Statue steht auf einem Hügel und wurde als Wunsch nach Frieden errichtet. Im Inneren der Statue führen Treppen nach oben, sodass man durch ihr Inneres hinaufsteigen kann. Aus den hoch gelegenen Aussichtsfenstern überblickt man die Bucht von Tokio und die Berge von Bōsō, und an klaren Tagen reicht der Blick bis zum Fuji.",
+  "quiz": "Welche Aussicht haben Sie aus den Fenstern gesehen, als Sie im Inneren der Tokyo-Bay-Kannon hinaufgestiegen sind?"
+ },
+ {
+  "id": "12-10281",
+  "desc": "Sie sind im Sodegaura-Park im Ortsteil Obu von Sodegaura angekommen. Der grüne Park erstreckt sich rund um einen großen Teich, und man kann beim Spazierengehen Blumen am Ufer und Bäume der Jahreszeit bewundern. Auf dem Teich versammeln sich Wasservögel, und man sieht Familien, die hier entspannt ihre Zeit verbringen. In Sodegaura bestehen Industriegebiete an der Bucht von Tokio und ländliche Felder im Binnenland nebeneinander, und der Park zeigt die ruhige Seite der Stadt.",
+  "quiz": "Die Blumen welcher Jahreszeit möchten Sie am liebsten betrachten, wenn Sie am Teichufer im Sodegaura-Park entspannen?"
+ },
+ {
+  "id": "12-10283",
+  "desc": "Sie sind im Dōmeki-Park in Sodegaura angekommen. Der Park erstreckt sich über das Hügelland von Bōsō, und man kann hier ganz nach Belieben im Grünen Sport treiben oder gemütlich spazieren gehen. In der Umgebung sind ländliche Satoyama-Landschaften und Felder erhalten, und die Farben der Bäume wechseln mit den Jahreszeiten. Ein bei Einheimischen beliebter Erholungsort – legen Sie hier eine Pause ein, bevor Sie weiterreisen.",
+  "quiz": "Wie verbringen Sie Ihre Zeit am liebsten in einem ländlichen Park wie dem Dōmeki-Park?"
+ },
+ {
+  "id": "12-10288",
+  "desc": "Sie sind auf dem Ishibashi-Bauernhof im Ortsteil Sanga von Sodegaura angekommen. Sodegaura liegt zwar nah am Zentrum Tokios, ist aber zugleich eine Gegend mit reger Landwirtschaft, in deren Binnenland sich Felder und Obstgärten ausbreiten. Auf dem Hof kann man je nach Saison Feldfrüchte selbst ernten, und der Geschmack frisch geernteter Produkte ist unvergleichlich. Erleben Sie den Duft der Erde und die Freude am Selbstpflücken und lernen Sie die reichen Ernten von Bōsō kennen.",
+  "quiz": "Welches Obst oder Gemüse würden Sie auf einem Bauernhof am liebsten mit eigenen Händen ernten?"
+ },
+ {
+  "id": "12-10306",
+  "desc": "Sie sind am Kap Taibusa im Ortsteil Tomiura von Minamibōsō angekommen. Das Kap ragt nahe der Einfahrt in die Bucht von Tokio ins Meer und ist als Ganzes als Naturpark angelegt. Immergrüne Laubwälder, Steilküsten und Felsufer bieten abwechslungsreiche Landschaften, und von der Aussichtsplattform kann man über die Bucht hinweg sogar den Fuji sehen. Auch Reste ehemaliger Militäranlagen sind erhalten, sodass man an diesem Kap Natur und Geschichte zugleich erlebt.",
+  "quiz": "Welchen höchsten Berg Japans kann man an klaren Tagen von der Aussichtsplattform am Kap Taibusa über die Bucht von Tokio hinweg sehen?"
+ },
+ {
+  "id": "12-10313",
+  "desc": "Sie sind am Itsukushima-Schrein in Shirahama, Minamibōsō, an der Südspitze der Halbinsel Bōsō angekommen. Schreine mit dem Namen Itsukushima sind oft Ichikishimahime no Mikoto geweiht, einer mit Meer und Wasser verbundenen Gottheit, und spiegeln den Glauben der Menschen von Shirahama wider, die seit jeher mit dem Meer leben. Shirahama ist eine milde Gegend, bekannt für die Ama-Taucherinnen und den Blumenanbau – verbinden Sie den Besuch mit der Küstenlandschaft.",
+  "quiz": "Welche Meeresspezialität möchten Sie in Shirahama an der Südspitze der Halbinsel Bōsō bei einem Spaziergang an der Küste entdecken?"
+ },
+ {
+  "id": "12-10319",
+  "desc": "Sie sind am Takabe-Schrein im Ortsteil Chikura von Minamibōsō angekommen. Er ist Iwaka Mutsukari no Mikoto geweiht, dem Gott der Kochkunst, und damit ein in ganz Japan seltener Schrein. Köche und Menschen aus der Lebensmittelbranche verehren ihn besonders, und auf dem Gelände wird als Opfergabe die „Hōchō-shiki“-Zeremonie vorgeführt, bei der ein Fisch nach alter Art nur mit Messer und Stäbchen zerlegt wird, ohne ihn mit der Hand zu berühren. Ein Ort, der jede kulinarische Reise bereichert.",
+  "quiz": "Wie heißt die am Takabe-Schrein dargebrachte Zeremonie, bei der ein Fisch nur mit Messer und Stäbchen zerlegt wird, ohne ihn mit der Hand zu berühren?"
+ },
+ {
+  "id": "12-10320",
+  "desc": "Sie sind am Tempel Shinno-ji im Ortsteil Kubo von Minamibōsō angekommen. Der alte Tempel liegt eingebettet in die Hügel von Bōsō, und sein stilles Gelände ist von Bäumen umgeben. Minamibōsō ist mit mildem Klima gesegnet und als Gegend bekannt, in der die Blumen schon im zeitigen Frühjahr zu blühen beginnen. Zu diesem alten Tempel gelangt man über friedliche ländliche Wege – spüren Sie hier, wie gemächlich die Zeit vergeht.",
+  "quiz": "Was möchten Sie auf dem Gelände eines alten Tempels in der ländlichen Gegend von Minamibōsō entdecken?"
+ },
+ {
+  "id": "12-10321",
+  "desc": "Sie sind am Tempel Ishidō-ji im Ortsteil Ishidō von Minamibōsō angekommen. Er gilt als einer der ältesten Tempel in Bōsō, und auf seinem Gelände in den Bergen sind historische Gebäude wie die Haupthalle und eine Tahōtō-Pagode erhalten. Die Hallen in dem stillen Bergdorf besitzen eine ruhige Schönheit und harmonieren zur Zeit des frischen Grüns und des Herbstlaubs wunderbar mit den umliegenden Bäumen. Betrachten Sie die Details der alten Bauten in aller Ruhe.",
+  "quiz": "Wie heißt unter den alten Gebäuden des Ishidō-ji die zweistöckige Pagode, deren oberes und unteres Geschoss unterschiedlich geformt sind?"
+ },
+ {
+  "id": "12-10323",
+  "desc": "Sie sind am Tempel Komatsu-ji im Ortsteil Ōnuki von Chikura, Minamibōsō, angekommen. Der alte Tempel liegt in den Bergen von Bōsō, und sein von einem Bergbach und Bäumen umgebenes Gelände zeigt zu jeder Jahreszeit eine eigene Schönheit. Zur Zeit des frischen Grüns leuchtet das Laub, im Herbst färbt buntes Laub die Hänge. Hier lernt man die stille Bergseite von Chikura kennen, das eigentlich als Küstenort bekannt ist.",
+  "quiz": "Der Komatsu-ji liegt auf der Bergseite des Küstenorts Chikura – würden Sie ihn lieber zur Zeit des frischen Grüns oder des Herbstlaubs besuchen?"
+ },
+ {
+  "id": "12-10333",
+  "desc": "Sie sind am Tempel Nichiun-ji im Ortsteil Kamo von Minamibōsō angekommen. Der Tempel liegt ruhig in den Hügeln von Bōsō, und Blumen der Jahreszeit schmücken sein Gelände. Minamibōsō hat ein mildes Klima und ist eine Gegend mit regem Blumenanbau; wer durch die ländliche Landschaft wandert, sieht ein sanftes Zusammenspiel von Feldern und Wäldern. Überlassen Sie sich der Stille des Tempels und gönnen Sie sich eine Verschnaufpause auf Ihrer Reise.",
+  "quiz": "Welche Blume der Jahreszeit möchten Sie im Blumenanbaugebiet Minamibōsō am liebsten blühen sehen?"
+ },
+ {
+  "id": "12-10334",
+  "desc": "Sie sind im Dōrakuen-Garten im Ortsteil Tomiura von Minamibōsō angekommen. Tomiura ist eine milde Gegend an der Bucht von Tokio und als Anbaugebiet der Bōshū-Wollmispeln bekannt. In der Umgebung erstrecken sich Blumenfelder und Obstgärten, und schon ab dem Vorfrühling scheint hier eine helle, fast südländische Sonne. Verbringen Sie umgeben von Blumen und Grün entspannte Stunden und genießen Sie die ruhige Zeit, wie sie typisch für Minamibōsō ist.",
+  "quiz": "Welches Mitbringsel aus Wollmispeln würden Sie in Tomiura, dem Anbaugebiet der Bōshū-Wollmispeln, auswählen?"
+ },
+ {
+  "id": "12-10337",
+  "desc": "Sie sind am Tempel Iitaka-ji im Ortsteil Iitaka von Sōsa angekommen. Hier befand sich einst das „Iitaka Danrin“, eine Lehrstätte zur Ausbildung von Mönchen der Nichiren-Schule, an der viele Gelehrtenmönche studierten. Auf dem von Zedernhainen umgebenen Gelände sind alte Gebäude wie eine Lehrhalle und ein Glockenturm erhalten, und eine feierliche Stimmung liegt in der Luft. Spazieren Sie umher und stellen Sie sich die Zeit vor, als hier die Gelehrsamkeit blühte.",
+  "quiz": "Wie hieß die Lehrstätte für Mönche der Nichiren-Schule, die sich einst am Iitaka-ji befand?"
+ },
+ {
+  "id": "12-10341",
+  "desc": "Sie sind am Katori-Jingū-Schrein in Katori angekommen. Er ist der Ichinomiya, der ranghöchste Schrein der Provinz Shimōsa, und der Hauptschrein aller Katori-Schreine Japans, geweiht Futsunushi no Ōkami. Zusammen mit dem Kashima-Jingū wird er seit alters als Schrein des Kriegsgottes verehrt, und am Ende eines von tiefem Wald umhüllten Zugangswegs steht eine erhabene, in Schwarz gehaltene Haupthalle. Die Luft auf dem Gelände ist klar, und nach dem Besuch kann man die berühmten Kusa-Dango genießen.",
+  "quiz": "Welcher Schrein in der Präfektur Ibaraki wird seit alters zusammen mit dem Katori-Jingū-Schrein als Schrein des Kriegsgottes verehrt?"
+ },
+ {
+  "id": "12-10364",
+  "desc": "Sie sind im Hasunuma-Strandpark in Sammu angekommen. Der Park erstreckt sich entlang des Kujūkuri-Strands; im Sommer herrscht in seinem großen Schwimmbad reger Betrieb, und es gibt Spielgeräte für Kinder sowie einen Aussichtsturm. Gleich nebenan erstreckt sich der weite Sandstrand am Pazifik – ein Ort, an dem man in der Meeresbrise den ganzen Tag verbringen kann. Er ist ein beliebter Klassiker für Familienausflüge in den Sommerferien.",
+  "quiz": "Womit würden Sie einen ganzen Sommertag im Hasunuma-Strandpark am Kujūkuri-Strand zuerst beginnen?"
+ },
+ {
+  "id": "12-10365",
+  "desc": "Sie sind im Sammu-Waldpark in Sammu angekommen. Sammu ist eine Forststadt, bekannt für die „Sambu-sugi“-Zedern, und auch der Park ist vom Grün der Zedern und Mischwälder umhüllt. Beim Spaziergang durch den Wald fällt Sonnenlicht durch das Laub, und je nach Jahreszeit kann man Blumen oder Herbstlaub genießen. Erleben Sie auf diesen Hügeln im Binnenland unweit des Kujūkuri-Strands den Reiz der Wälder von Bōsō, ganz anders als das Meer.",
+  "quiz": "Wie heißt die Zeder, die in dieser Gegend seit langem angebaut wird und den Namen der Stadt Sammu trägt?"
+ },
+ {
+  "id": "12-10380",
+  "desc": "Sie sind am Tempel Kiyomizu-dera im Ortsteil Misaki von Isumi angekommen. Er ist die 32. Station der Bandō-Pilgerroute zu den 33 Kannon-Stätten, und auf seinem Gelände auf dem Berg steht eine Kannon-Halle. Sein Name erinnert an den Kiyomizu-dera in Kyōto, und seit alters steigen Pilger die Steinstufen zu ihm hinauf. Die Umgebung ist von dichtem Wald bedeckt, im Herbst ist das Laub wunderschön, und man spürt die Stimmung eines stillen Bergtempels.",
+  "quiz": "Die wievielte Station der Bandō-Pilgerroute zu den 33 Kannon-Stätten ist der Kiyomizu-dera im Ortsteil Misaki von Isumi?"
+ },
+ {
+  "id": "12-10383",
+  "desc": "Sie sind am Leuchtturm Taitōzaki in Isumi angekommen. Der weiße Leuchtturm steht auf den Klippen des Kaps Taitō am Südende des Kujūkuri-Strands. Die Aussicht ist weit, und man überblickt, wie die lange Küstenlinie des Kujūkuri-Strands sich in sanftem Bogen nach Norden zieht. Der Blick von den Klippen, an die die Wellen des Pazifiks schlagen, ist gewaltig, und bei Sonnenaufgang ist es hier besonders schön.",
+  "quiz": "Wie heißt die lange Sandküste, die man vom Leuchtturm Taitōzaki aus nach Norden hin überblickt?"
+ },
+ {
+  "id": "12-10389",
+  "desc": "Sie sind am Tempel Gyōgan-ji im Ortsteil Ogiwara von Isumi angekommen. Der alte Tempel in den Bergen von Bōsō ist für die Schnitzereien von Takeshi Ihachirō Nobuyoshi bekannt, einem Meister der Edo-Zeit, der „Nami no Ihachi“ genannt wurde. Die kraftvollen Wellenschnitzereien zeugen bis heute vom Können Ihachis, von dem es hieß, im Schnitzen von Wellen sei ihm in der ganzen Kantō-Region niemand ebenbürtig. Betrachten Sie die kunstvolle Arbeit in aller Ruhe.",
+  "quiz": "Unter welchem Beinamen, abgeleitet von seinem Lieblingsmotiv, war der Edo-zeitliche Meister bekannt, dessen Schnitzereien im Gyōgan-ji erhalten sind?"
+ },
+ {
+  "id": "12-10390",
+  "desc": "Sie sind am Tempel Iizuna-ji im Ortsteil Izumi von Misaki, Isumi, angekommen. Der Tempel ist mit dem Glauben an Tengu verbunden, langnasige Berggeister, und in der Haupthalle sind Ranma-Schnitzereien des Meisters „Nami no Ihachi“ erhalten. Die schwungvolle Schnitzerei mit einem Tengu und Ushiwakamaru gilt neben seinen Wellendarstellungen als eines von Ihachis Hauptwerken. Erleben Sie auf dem stillen Gelände nahe dem Meer die Kunst des Meisters.",
+  "quiz": "Unter welchem Namen war der junge Minamoto no Yoshitsune bekannt, der in der Ranma-Schnitzerei des Iizuna-ji zusammen mit einem Tengu dargestellt ist?"
+ },
+ {
+  "id": "12-10423",
+  "desc": "Sie sind an der Küste des Kujūkuri-Naturparks angekommen. Der Kujūkuri-Strand ist einer der bedeutendsten Sandstrände Japans und zieht sich in einem Bogen über etwa 66 Kilometer; von hier sieht man ungehindert die Sonne über dem Pazifik aufgehen. Die Wellen des offenen Meeres sind beim Surfen beliebt, und schon am frühen Morgen gehen viele Surfer ins Wasser. Ein weiteres Vergnügen sind fangfrischer Fisch und Hamaguri-Venusmuscheln in den Lokalen am Strand.",
+  "quiz": "Welche berühmte Muschel möchten Sie nach dem Sonnenaufgang am Kujūkuri-Strand in einem Strandlokal essen?"
+ },
+ {
+  "id": "12-10473",
+  "desc": "Sie sind am Tempel Nihon-ji auf dem Berg Nokogiri in Kyonan angekommen. Der riesige Tempel nutzt den ganzen Berg als Gelände; zu den Höhepunkten zählen einer der größten Großen Buddhas Japans, gemeißelt an der Stelle eines alten Steinbruchs, und die in eine Felswand gehauene Hyakushaku-Kannon. Nahe dem Gipfel liegt der „Jigoku Nozoki“, ein spektakulärer Aussichtspunkt, an dem ein Felsen frei in die Luft ragt, während sich unten die Bucht von Tokio ausbreitet. Achten Sie beim Erkunden des Felsbergs gut auf Ihre Schritte.",
+  "quiz": "Wie heißt der spektakuläre Aussichtspunkt am Tempel Nihon-ji auf dem Berg Nokogiri, an dem ein Felsen von der Klippe frei in die Luft ragt?"
+ },
+ {
+  "id": "13-10001",
+  "desc": "Sie sind am Chidorigafuchi und Ushigafuchi angekommen, den Wassergräben des Kaiserpalasts. Im Frühling stehen die Kirschbaumalleen entlang des Wassers in voller Blüte, und die Zweige neigen sich weit über die Wasseroberfläche. Am Chidorigafuchi kann man mit dem Boot auf den Graben hinausfahren und zu den Blüten hinaufschauen, und abends lassen sich die beleuchteten Kirschblüten genießen. Einer der schönsten Orte Tokios für die Kirschblütenschau, mitten im Herzen der Stadt.",
+  "quiz": "Was gefällt Ihnen bei den Kirschblüten am Chidorigafuchi besser: vom Boot aus vom Wasser hinaufzuschauen oder sie vom Spazierweg aus zu betrachten?"
+ },
+ {
+  "id": "13-10002",
+  "desc": "Sie sind an der Burgruine Edo angekommen. Die Burg wurde in der Muromachi-Zeit von Ōta Dōkan erbaut, später von Tokugawa Ieyasu bezogen und zum Sitz des Shogunats gemacht; seit der Meiji-Zeit ist sie der Kaiserpalast. In den Ostgärten des Kaiserpalasts sieht man gewaltige Steinmauern, den Sockel des Hauptturms sowie Reste von Toren und Wachhäusern aus nächster Nähe. Spüren Sie inmitten der Hochhäuser, dass Sie im Zentrum von 260 Jahren Edo-Geschichte stehen.",
+  "quiz": "Welcher Feldherr erbaute die Burg Edo ursprünglich in der Muromachi-Zeit, bevor Tokugawa Ieyasu einzog?"
+ },
+ {
+  "id": "13-10003",
+  "desc": "Sie sind am Nationalen Parlamentsgebäude in Nagatachō angekommen. Das zu Beginn der Shōwa-Zeit fertiggestellte Zentrum der japanischen Gesetzgebung ist ein gewichtiger, symmetrischer Bau mit einem Turm in der Mitte. Von vorn gesehen liegt links das Unterhaus und rechts das Oberhaus. Wer sich zu einer Besichtigung anmeldet, kann den Plenarsaal und die Zentralhalle sehen – eine seltene Gelegenheit, ein aus Schulbüchern bekanntes Gebäude von innen zu erleben.",
+  "quiz": "Welche Kammer liegt links, wenn man das Nationale Parlamentsgebäude von vorn betrachtet – das Unterhaus oder das Oberhaus?"
+ },
+ {
+  "id": "13-10004",
+  "desc": "Sie sind am Bahnhof Tokio angekommen. Das rote Backsteingebäude auf der Marunouchi-Seite wurde nach Plänen von Tatsuno Kingo in der Taishō-Zeit fertiggestellt und bei Arbeiten in jüngerer Zeit in seine ursprüngliche dreistöckige Form mit Kuppeldächern zurückversetzt. Als Knotenpunkt des japanischen Bahnnetzes laufen hier Shinkansen und konventionelle Linien zusammen, und täglich kommen und gehen unzählige Reisende. Auch das abends beleuchtete Bahnhofsgebäude ist prachtvoll.",
+  "quiz": "Welcher Architekt der Meiji- und Taishō-Zeit entwarf das rote Backsteingebäude des Bahnhofs Tokio auf der Marunouchi-Seite?"
+ },
+ {
+  "id": "13-10005",
+  "desc": "Sie sind im Nationalmuseum für moderne Kunst, Tokio, im Kitanomaru-Park angekommen. Es wurde als erstes staatliches Kunstmuseum Japans eröffnet und besitzt eine breite Sammlung mit Schwerpunkt auf moderner japanischer Kunst von der Meiji-Zeit bis heute. In der Sammlungsausstellung lässt sich die Entwicklung der japanischen Kunst der Reihe nach verfolgen. Das Museum liegt am Wassergraben des Kaiserpalasts, und nach dem Besuch lädt die Umgebung zu einem Spaziergang ein.",
+  "quiz": "Die japanische Kunst welcher Epoche möchten Sie sich im Nationalmuseum für moderne Kunst, Tokio, am ausführlichsten ansehen?"
+ },
+ {
+  "id": "13-10006",
+  "desc": "Sie sind am Nationaltheater in Hayabusachō angekommen. Als Zentrum zur Bewahrung und Aufführung traditioneller darstellender Künste wie Kabuki und Bunraku war es viele Jahre lang Schauplatz zahlreicher Vorstellungen. Bunraku ist ein Puppentheater, in dem Tayū, Shamisen-Spieler und Puppenspieler als Einheit eine Geschichte erzählen. Das Gebäude ist für einen Neubau geschlossen, doch die Flamme der traditionellen Künste lebt in Aufführungen an Theatern andernorts weiter.",
+  "quiz": "Bunraku entsteht aus drei Rollen: Welche ist neben dem Tayū und dem Shamisen-Spieler die dritte?"
+ },
+ {
+  "id": "13-10007",
+  "desc": "Sie sind in Ōtemachi angekommen, dem Startpunkt des Hakone-Ekiden. Bei diesem Universitäts-Staffellauf, der jedes Jahr am 2. und 3. Januar stattfindet, reichen Läufer von Universitäten der Kantō-Region auf der Strecke zwischen Tokio und dem Ashi-See in Hakone hin und zurück die Schärpe weiter. Entlang der Strecke versammeln sich zahlreiche Fans, und das Rennen ist eine beliebte Neujahrstradition. Spüren Sie die Begeisterung am Morgen, wenn der Startschuss fällt.",
+  "quiz": "In wie vielen Abschnitten wird beim Hakone-Ekiden auf Hin- und Rückweg zusammen die Schärpe weitergereicht?"
+ },
+ {
+  "id": "13-10009",
+  "desc": "Sie sind in Tsukiji im Bezirk Chūō angekommen. Der Tsukiji-Markt war lange als „Küche Tokios“ bekannt; der Großhandel ist zwar nach Toyosu umgezogen, doch auf dem äußeren Markt reihen sich nach wie vor Fischläden, Geschäfte für getrocknete Waren und Lokale aneinander, und es herrscht reges Treiben. Schon am frühen Morgen sind Einkäufer und Touristen unterwegs und genießen im Gehen Tamagoyaki und Meeresfrüchte. Erleben Sie die lebhafte Atmosphäre des Marktviertels.",
+  "quiz": "Wohin ist der Großhandel des Tsukiji-Markts, der als „Küche Tokios“ galt, im Jahr 2018 umgezogen?"
+ },
+ {
+  "id": "13-10010",
+  "desc": "Sie sind in den Hamarikyū-Gärten angekommen. Der Garten wurde in der Edo-Zeit als Landsitz der Shogunfamilie angelegt und ist für seinen „Shioiri no Ike“ bekannt, einen Teich, in den Meerwasser aus der Bucht von Tokio geleitet wird. Mit Ebbe und Flut verändert der Teich sein Gesicht, und im Teehaus auf der Insel in seiner Mitte kann man bei einem Matcha die Aussicht genießen. Ein weiterer Höhepunkt ist der Kontrast zwischen den umliegenden Hochhäusern und dem Edo-Garten.",
+  "quiz": "Der Teich der Hamarikyū-Gärten wird mit Meerwasser gespeist und verändert sich mit den Gezeiten. Wie nennt man diesen Teich?"
+ },
+ {
+  "id": "13-10011",
+  "desc": "Sie sind bei den Meeresfrüchten aus Tsukiji angekommen. Auf dem äußeren Markt reihen sich Sushi-Restaurants und Lokale für Kaisendon aneinander, wo man frischen Thunfisch, Seeigel, Lachsrogen und mehr in Hülle und Fülle genießen kann. Viele beliebte Läden haben schon morgens lange Schlangen, und eine Schüssel inmitten der Marktatmosphäre ist etwas Besonderes. Genießen Sie zusammen mit Leckereien zum Mitnehmen wie gegrillten Jakobsmuscheln und Tamagoyaki das Beste der Tokioter Esskultur.",
+  "quiz": "Welche Zutat muss auf Ihrer Kaisendon-Schüssel auf dem äußeren Markt von Tsukiji unbedingt dabei sein?"
+ },
+ {
+  "id": "13-10012",
+  "desc": "Sie sind am Kabuki-za in Ginza angekommen. Seit seiner Eröffnung in der Meiji-Zeit ist das Theater als Tempel des Kabuki beliebt; das heutige Gebäude bewahrt die traditionelle Fassade, während dahinter ein Hochhaus aufragt. Prächtige Kostüme, Kumadori-Schminke und Schauspieler in dramatischen Mie-Posen begeistern, und zum Reiz gehören auch die Zurufe der Gildennamen aus dem Publikum. Es gibt auch Plätze, um nur einen einzelnen Akt anzusehen.",
+  "quiz": "Wie nennt man im Kabuki die Zurufe wie „Naritaya!“, die das Publikum den Schauspielern zuruft?"
+ },
+ {
+  "id": "13-10014",
+  "desc": "Sie sind am Tokyo Tower im Shiba-Park angekommen. Der 1958 fertiggestellte, 333 Meter hohe Sendeturm hebt sich mit seinem rot-weißen Anstrich schön vom Tokioter Himmel ab. Von den Aussichtsplattformen überblickt man das Stadtzentrum, und an klaren Tagen ist sogar der Fuji zu sehen. Nachts erhellt der beleuchtete Turm die Stadt – ein seit der Shōwa-Zeit geliebtes Wahrzeichen Tokios.",
+  "quiz": "Wie viele Meter hoch ist der rot-weiße Sendeturm Tokyo Tower, der 1958 fertiggestellt wurde?"
+ },
+ {
+  "id": "13-10015",
+  "desc": "Sie sind im Nezu-Museum in Minami-Aoyama angekommen. Das Museum beherbergt die vom Unternehmer Nezu Kaichirō zusammengetragene Sammlung alter japanischer und ostasiatischer Kunst und ist besonders für Ogata Kōrins Stellschirme „Schwertlilien“ bekannt, die ein Nationalschatz sind. Es besitzt einen weitläufigen japanischen Garten, den man mitten in der Stadt kaum erwarten würde, und am Teichufer blühen echte Kakitsubata-Schwertlilien. Genießen Sie in Ruhe Kunst und Garten zugleich.",
+  "quiz": "Welche Blumen sind auf den von Ogata Kōrin gemalten Stellschirmen dargestellt, die als Nationalschatz im Nezu-Museum aufbewahrt werden?"
+ },
+ {
+  "id": "13-10016",
+  "desc": "Sie sind im Shinjuku Gyoen angekommen. Er wurde auf dem Gelände einer Daimyō-Residenz der Edo-Zeit als kaiserlicher Garten angelegt und nach dem Krieg als Nationalgarten für die Öffentlichkeit geöffnet. Hier lassen sich ein japanischer Garten, ein englischer Landschaftsgarten und ein französischer formaler Garten zugleich genießen, und im Frühling blühen Kirschbäume zahlreicher Sorten. Verbringen Sie entspannte Stunden auf den Rasenflächen gleich neben den Hochhausvierteln.",
+  "quiz": "Im Shinjuku Gyoen gibt es Gärten in drei Stilen: Nach welchen Ländern sind neben dem japanischen Garten die anderen beiden benannt?"
+ },
+ {
+  "id": "13-10017",
+  "desc": "Sie sind beim Edomae-Sushi angekommen. Nigiri-Sushi soll sich in der Stadt Edo als schneller Imbiss an Straßenständen verbreitet haben. Ursprünglich bezeichnete „Edomae“ Fisch und Meeresfrüchte aus dem Meer direkt vor Edo, und kennzeichnend sind Beläge, die in Essig eingelegt, geköchelt oder mariniert werden. Genießen Sie über die Theke hinweg jedes einzelne Stück, in dem das Können des Meisters steckt.",
+  "quiz": "Wie heißt beim Edomae-Sushi der Belag aus magerem Thunfisch, der in einer Sauce auf Sojasaucenbasis mariniert wird?"
+ },
+ {
+  "id": "13-10018",
+  "desc": "Sie sind im Suehirotei in Shinjuku 3-chōme angekommen. Das Holzgebäude und der mit Laternen gesäumte Eingang vermitteln die Stimmung eines Yose-Varietés von einst; im Mittelpunkt steht Rakugo, dazu treten nacheinander Manzai, Zauberkunst, Scherenschnitt und andere Darbietungen auf. Es gibt auch Tatami-Logen, und der Reiz des Yose liegt darin, spontan hereinzuschauen und sich dem Lachen hinzugeben. Genießen Sie diese eigene Welt mitten im Neonviertel.",
+  "quiz": "Wie nennt man in Yose-Theatern wie dem Suehirotei die erhöhte Bühne, auf der der Rakugo-Erzähler auf einem Kissen sitzend vorträgt?"
+ },
+ {
+  "id": "13-10019",
+  "desc": "Sie sind am Tempel Sensō-ji in Asakusa angekommen. Der Überlieferung nach begann er in der Asuka-Zeit, als eine Kannon-Statue, die sich im Sumida-Fluss im Netz eines Fischers verfangen hatte, hier aufgestellt wurde; er ist der älteste Tempel Tokios. Hinter dem Kaminarimon mit seiner riesigen Laterne führt die Einkaufsstraße Nakamise mit Souvenir- und Süßwarenläden bis zur Haupthalle. Auch die fünfstöckige Pagode und das Hōzōmon sind beeindruckend – das ganzjährig belebte Aushängeschild der Tokioter Altstadt.",
+  "quiz": "Wie heißt das äußere Haupttor des Sensō-ji, an dem eine riesige rote Laterne hängt?"
+ },
+ {
+  "id": "13-10020",
+  "desc": "Sie sind beim Sanja Matsuri in Asakusa angekommen. Das jedes Jahr im Mai stattfindende große Fest des Asakusa-Schreins hat seinen Namen von den drei Gottheiten, die in diesem Schrein neben dem Sensō-ji verehrt werden. Während des Festes ziehen fast hundert tragbare Schreine der Nachbarschaften durch die Straßen, und am letzten Tag erreicht die Stimmung ihren Höhepunkt, wenn die Haupt-Mikoshi des Schreins hinausgetragen werden. Spüren Sie in den kräftigen Rufen und den Trägern in Happi-Jacken den Geist der echten Edokko.",
+  "quiz": "In welchem Monat findet jedes Jahr das Sanja Matsuri des Asakusa-Schreins statt, bei dem tragbare Schreine durch Asakusa ziehen?"
+ },
+ {
+  "id": "13-10021",
+  "desc": "Sie sind im Ueno-Zoo angekommen. Er wurde in der Meiji-Zeit als erster Zoo Japans eröffnet und ist bis heute bei Familien sehr beliebt. Große Pandas sind seit vielen Jahren die Publikumslieblinge, und man kann Tiere aus aller Welt wie Elefanten, Gorillas und Eisbären aus nächster Nähe beobachten. Der Zoo liegt im Ueno-Park, und zusammen mit den Kunst- und anderen Museen der Umgebung lässt sich hier ein ganzer Tag verbringen.",
+  "quiz": "Welches Tier ist im Ueno-Zoo, dem ersten Zoo Japans, seit vielen Jahren der größte Publikumsliebling?"
+ },
+ {
+  "id": "13-10022",
+  "desc": "Sie sind im Nationalmuseum Tokio im Ueno-Park angekommen. Das in der Meiji-Zeit gegründete Museum ist das älteste Japans und besitzt eine riesige Sammlung japanischer und ostasiatischer Kunst sowie archäologischer Funde, darunter Nationalschätze und Wichtige Kulturgüter. Im gewichtigen Honkan verfolgt man die Entwicklung der japanischen Kunst in zeitlicher Abfolge, und auch die Galerie der Hōryū-ji-Schätze ist sehenswert. Ein Ort, für den man sich einen ganzen Tag nehmen sollte.",
+  "quiz": "Welchen Nationalschatz würden Sie sehen wollen, wenn Sie im Nationalmuseum Tokio nur ein einziges Werk betrachten dürften?"
+ },
+ {
+  "id": "13-10023",
+  "desc": "Sie sind im Nationalmuseum für westliche Kunst im Ueno-Park angekommen. Das Museum wurde auf Grundlage der Sammlung des Unternehmers Matsukata Kōjirō eröffnet, und sein Hauptgebäude entwarf der französische Architekt Le Corbusier. Das Bauwerk ist auch als Weltkulturerbe eingetragen. Im Vorhof stehen Rodins „Der Denker“ und „Das Höllentor“, und im Inneren kann man westliche Meisterwerke in Ruhe betrachten.",
+  "quiz": "Welcher Architekt entwarf das Hauptgebäude des Nationalmuseums für westliche Kunst, das heute zum Welterbe gehört?"
+ },
+ {
+  "id": "13-10024",
+  "desc": "Sie sind im Nationalmuseum für Natur und Wissenschaft im Ueno-Park angekommen. Das umfassende Wissenschaftsmuseum bietet ein breites Spektrum an Ausstellungen, von Dinosaurierskeletten über die Natur und die Menschen des japanischen Archipels bis zur Geschichte von Wissenschaft und Technik. Sehenswert ist auch der gewichtige Bau des zu Beginn der Shōwa-Zeit errichteten Japan-Gebäudes. Exponate wie der in Japan entdeckte langhalsige Futabasaurus begeistern Erwachsene wie Kinder.",
+  "quiz": "Wie heißt der in Japan entdeckte langhalsige Meeressaurier, der im Nationalmuseum für Natur und Wissenschaft ausgestellt ist?"
+ },
+ {
+  "id": "13-10025",
+  "desc": "Sie sind im Suzumoto Engeijō in Ueno angekommen. Das traditionsreiche Yose-Varieté blickt auf eine Geschichte bis in die späte Edo-Zeit zurück; im Mittelpunkt steht Rakugo, dazu wechseln sich Manzai, Daikagura-Jonglage, Zauberkunst und andere Darbietungen auf der Bühne ab. Es gibt ein Nachmittags- und ein Abendprogramm, sodass man spontan hereinschauen und eine seit Edo überlieferte Kultur des Lachens erleben kann. Lassen Sie sich bei einem Bummel durch Uenos Altstadt vom Gelächter umfangen.",
+  "quiz": "Wie nennt man im Yose zusammenfassend die Darbietungen wie Manzai, Zauberkunst oder Daikagura, die zwischen den Rakugo-Vorträgen auftreten?"
+ },
+ {
+  "id": "13-10026",
+  "desc": "Sie sind am Tokyo Skytree in Oshiage angekommen. Mit 634 Metern ist er einer der höchsten Sendetürme der Welt, und die Zahl spielt auf „Musashi“ an, den alten Namen dieser Provinz. Vom Tembo Deck und der Tembo Galleria überblickt man die Kantō-Ebene, an klaren Tagen sogar bis zum Fuji. Am Fuß des Turms gibt es Geschäfte und ein Aquarium, und nachts färbt eine je nach Jahreszeit wechselnde Beleuchtung den Himmel über der Altstadt.",
+  "quiz": "Auf welchen alten Provinznamen spielt die Höhe von 634 Metern des Tokyo Skytree als Wortspiel an?"
+ },
+ {
+  "id": "13-10027",
+  "desc": "Sie sind beim Sumō im Ryōgoku Kokugikan angekommen. Die Turniere in Tokio finden dreimal im Jahr statt, im Januar, Mai und September, und während der Turniere flattern vor der Halle bunte Fahnen. Im Ring setzen die Ringer in Kämpfen, die in einem Augenblick entschieden sind, ihre ganze Kraft ein, und die Halle ist von lautem Jubel erfüllt. In Ryōgoku gibt es viele Lokale für Chanko-Nabe, daher lohnt es sich, nach den Kämpfen das Essen der Ringer zu probieren.",
+  "quiz": "Wie oft im Jahr findet das Tokioter Turnier der großen Sumō-Turniere im Ryōgoku Kokugikan statt?"
+ },
+ {
+  "id": "13-10028",
+  "desc": "Sie sind am Meiji-Schrein in Yoyogi angekommen. Der in der Taishō-Zeit gegründete Schrein ist Kaiser Meiji und Kaiserin Shōken geweiht. Der weitläufige Wald auf dem Gelände ist ein von Menschenhand angelegter Wald aus Bäumen, die aus ganz Japan gespendet wurden, und heute ein dichter Hain mitten in der Großstadt. Wer durch das große hölzerne Torii schreitet und über den Kiesweg geht, wird von einer Stille umfangen, die den Trubel vergessen lässt.",
+  "quiz": "Ist der weitläufige Wald des Meiji-Schreins ein natürlicher Wald oder ein von Menschenhand angelegter Wald?"
+ },
+ {
+  "id": "13-10029",
+  "desc": "Sie sind in Harajuku im Stadtteil Jingūmae von Shibuya angekommen. In der Takeshita-dōri drängen sich Crêpe-Stände und Läden mit ausgefallener Mode, und die Straße ist weltweit als Ursprungsort der Jugendkultur bekannt. Die von Zelkoven gesäumte Omotesandō dagegen ist von Bauten von Luxusmarken geprägt und zeigt das ruhigere, erwachsene Gesicht des Viertels. Dass der Wald des Meiji-Schreins direkt nebenan liegt, gibt es nur hier.",
+  "quiz": "Wie heißt die schmale Straße in Harajuku mit Crêpe-Ständen und Modeläden, die als Symbol der Jugendkultur gilt?"
+ },
+ {
+  "id": "13-10030",
+  "desc": "Sie sind im Nationalen Nō-Theater in Sendagaya angekommen. Auf dieser eigens für Nō und Kyōgen bestimmten Bühne, auf der der Duft von Zypressenholz liegt, tanzt der maskierte Shite ruhig zu Gesang und Instrumentalbegleitung. Im Gegensatz zur ernsten Welt des Nō ist Kyōgen ein Sprechtheater, das den Humor des einfachen Volkes zeigt. Dank Untertitelanzeigen können auch Erstbesucher diese seit der Muromachi-Zeit überlieferten Künste genießen.",
+  "quiz": "Wie nennt man auf der Nō-Bühne die Rolle, die die Hauptfigur der Geschichte spielt und mit Maske tanzt?"
+ },
+ {
+  "id": "13-10031",
+  "desc": "Sie sind im Ghibli-Museum, Mitaka, angekommen. Das Museum schmiegt sich an das Grün des Inokashira-Parks, und hier kann man die Welt des Studio Ghibli hautnah erleben. Der Eintritt ist nur mit Reservierung für ein bestimmtes Datum und eine bestimmte Uhrzeit möglich; im Inneren gibt es Ausstellungen zur Funktionsweise von Animation und einen Kinosaal mit Kurzfilmen, die nur hier zu sehen sind. Besuchen Sie unbedingt auch den Roboter-Soldaten, der auf dem Dach wartet.",
+  "quiz": "Welche Figur steht auf dem Dach des Ghibli-Museums, Mitaka, und empfängt die Besucher?"
+ },
+ {
+  "id": "13-10032",
+  "desc": "Sie sind an den Lavafeldern des Berges Mihara auf Izu-Ōshima angekommen. Der Mihara in der Mitte der Insel ist ein noch heute aktiver Vulkan, und an seinen Hängen und am äußeren Kraterrand breitet sich schwarze Lava aus früheren Ausbrüchen aus. Auch die Spuren der Lavaströme des großen Ausbruchs der Shōwa-Zeit sind deutlich erhalten, und man kann die raue Vulkanlandschaft zu Fuß erkunden. Einzigartig ist auch der Anblick der Ura-Sabaku mit ihrem schwarzen Vulkangeröll.",
+  "quiz": "Wie heißt die Wildnis aus schwarzem Vulkangeröll, die sich auf der Ostseite des Berges Mihara auf Izu-Ōshima erstreckt?"
+ },
+ {
+  "id": "13-10033",
+  "desc": "Sie sind auf Mikurajima in der Izu-Inselgruppe angekommen. Im Meer rund um die Insel leben wilde Indopazifische Große Tümmler, und mit einem Führer kann man beim Delfinschwimmen mit ihnen ins Wasser gehen. Der Moment, in dem die neugierigen Delfine dicht an einem vorbeischwimmen, ist bewegend. Die Insel ist von Steilküsten und dichten Wäldern bedeckt, und ihre reiche Natur wird sorgfältig geschützt.",
+  "quiz": "Welche Art wilder Delfine lebt im Meer rund um Mikurajima und kann beim Delfinschwimmen begleitet werden?"
+ },
+ {
+  "id": "13-10034",
+  "desc": "Sie sind auf der Insel Minamijima in der Ogasawara-Inselgruppe angekommen. Die unbewohnte Insel südwestlich von Chichijima zeigt eine eigentümliche Landschaft aus versunkenem Kalkstein. Die von weißem Sand umgebene Bucht Ōgiike bildet einen atemberaubenden Kontrast zum klaren blauen Meer. Zum Schutz der Natur gelten für das Betreten der Insel Regeln, etwa zur Zahl der Besucher und zur Besuchszeit, und man kommt nur mit einem Führer hierher.",
+  "quiz": "Wie heißt die von weißem Sand umgebene schöne Bucht auf der Insel Minamijima in Ogasawara?"
+ },
+ {
+  "id": "13-10035",
+  "desc": "Sie sind bei den Walen von Ogasawara angekommen. Von Winter bis Frühling kommen Buckelwale zur Paarung und Aufzucht ihrer Jungen in die nahen Gewässer, und manchmal sieht man, wie sie ihre riesigen Körper beim Breaching aus dem Wasser katapultieren. Weiter draußen besteht auch die Chance, Pottwalen zu begegnen. Gehen Sie an Bord eines Walbeobachtungsboots und lauschen Sie dem Blasen der Wale über dem weiten Ozean.",
+  "quiz": "Wie nennt man das Verhalten, wenn die von Winter bis Frühling bei Ogasawara zu sehenden Wale hoch aus dem Wasser springen?"
+ },
+ {
+  "id": "13-10036",
+  "desc": "Sie sind bei der Abschiedszeremonie im Hafen von Chichijima in Ogasawara angekommen. Wenn das Linienschiff nach Tokio ablegt, versammeln sich die Inselbewohner am Kai und verabschieden die Reisenden mit Trommeln und Winken. Mehrere Boote begleiten das Schiff noch ein Stück, und zum Schluss springen manche sogar ins Meer. Der Ruf „Itterasshai“ – „Bis bald!“ – weckt den Wunsch wiederzukommen: eine herzliche Szene, wie es sie nur in Ogasawara gibt.",
+  "quiz": "Was rufen die Inselbewohner bei der Abschiedszeremonie im Hafen von Ogasawara den Abreisenden statt „Auf Wiedersehen“ zu?"
+ },
+ {
+  "id": "14-10001",
+  "desc": "Sie sind in Yokohamas Chinatown angekommen. Mit der Öffnung des Hafens am Ende der Edo-Zeit ließen sich hier Chinesen nieder, und hinter den farbenprächtigen Toren reihen sich dicht an dicht chinesische Restaurants und Läden mit chinesischen Waren. Die Geschmäcker reichen von gefüllten Teigtaschen und Xiaolongbao für unterwegs bis zur authentischen kantonesischen und Sichuan-Küche. Machen Sie auch einen Abstecher zum Kanteibyō, dem Tempel für Guan Yu aus der Zeit der Drei Reiche.",
+  "quiz": "Wie heißt der Tempel in Yokohamas Chinatown, der Guan Yu, dem Helden der Drei Reiche, geweiht ist?"
+ },
+ {
+  "id": "14-10002",
+  "desc": "Sie sind am Tempel Kenchō-ji in Kita-Kamakura angekommen. Er wurde in der Kamakura-Zeit vom Regenten Hōjō Tokiyori gegründet, der den Zen-Mönch Lanxi Daolong aus dem China der Song-Dynastie einlud, und gilt als erstes vollwertiges Zen-Übungskloster Japans. Er steht an erster Stelle der Fünf Berge von Kamakura, und vom Haupttor über das Sanmon und die Buddha-Halle bis zur Dharma-Halle reihen sich die Bauten in einer geraden Linie. Vom Hansōbō im hinteren Teil überblickt man Kamakura und die Sagami-Bucht.",
+  "quiz": "An welcher Stelle der „Fünf Berge von Kamakura“, der Rangordnung der Zen-Tempel Kamakuras, steht der Kenchō-ji in Kita-Kamakura?"
+ },
+ {
+  "id": "14-10003",
+  "desc": "Sie sind am Tempel Engaku-ji in Kita-Kamakura angekommen. Der Zen-Tempel wurde in der Kamakura-Zeit vom Regenten Hōjō Tokimune gegründet, um aller in den Mongoleninvasionen Gefallenen zu gedenken, ohne zwischen Freund und Feind zu unterscheiden. Er steht an zweiter Stelle der Fünf Berge von Kamakura; seine Hallen ziehen sich tief in ein Tal hinein, darunter die Reliquienhalle Shariden, ein Nationalschatz, und eine große Tempelglocke. Das Tor liegt direkt vor dem Bahnhof, und in der Stille der Zedernhaine spürt man den Geist des Zen.",
+  "quiz": "Welcher Regent des Kamakura-Shogunats aus dem Hōjō-Klan gründete den Engaku-ji zum Gedenken an die Gefallenen der Mongoleninvasionen?"
+ },
+ {
+  "id": "14-10004",
+  "desc": "Sie sind am Kōtoku-in in Hase angekommen. Das Hauptbildnis, ein sitzender Amida-Buddha aus Bronze und Nationalschatz, ist als „Großer Buddha von Kamakura“ bekannt; die etwa elf Meter hohe Statue sitzt ruhig unter freiem Himmel ohne Dach. Einst war sie von einer Halle umgeben, doch seit diese verloren ging, sitzt sie unter offenem Himmel. Gegen eine geringe Gebühr kann man sogar das Innere der Statue betreten.",
+  "quiz": "Welchen Buddha stellt das Hauptbildnis des Kōtoku-in dar, das als Großer Buddha von Kamakura bekannt ist?"
+ },
+ {
+  "id": "14-10005",
+  "desc": "Sie sind am Tsurugaoka-Hachimangū-Schrein in Kamakura angekommen. Minamoto no Yoritomo verlegte den Schrein an seinen heutigen Ort und baute ihn aus; er bildet das Zentrum Kamakuras, und die Allee Wakamiya-Ōji führt vom Strand Yuigahama schnurgerade zum Gelände. Von der zinnoberroten Haupthalle oberhalb der großen Steintreppe blickt man auf die Stadt hinab. Auch die Lotosblüten der Genpei-Teiche und die Kirschblüten am Dankazura im Frühling sind wunderschön – ein Ort, an dem man die Geschichte der alten Hauptstadt Kamakura spürt.",
+  "quiz": "Wie heißt der erhöhte Weg in der Mitte der Allee Wakamiya-Ōji, die zum Tsurugaoka-Hachimangū-Schrein führt?"
+ },
+ {
+  "id": "14-10006",
+  "desc": "Sie sind am Ashi-See in Hakone angekommen. Der See entstand durch die vulkanische Tätigkeit des Hakone-Vulkans, und an klaren Tagen sieht man vom Ufer aus die majestätische Gestalt des Fuji. Auf dem See verkehren Ausflugsschiffe, die Piratenschiffen nachempfunden sind, und das im Wasser stehende Torii des Hakone-Schreins ist ein beliebtes Fotomotiv. Rund um den See liegen die Reste einer Kontrollstation und eine alte, von Zedern gesäumte Handelsstraße – ideal für einen historischen Spaziergang.",
+  "quiz": "Welchen Schiffen sind die ungewöhnlich gestalteten Ausflugsschiffe auf dem Ashi-See nachempfunden?"
+ },
+ {
+  "id": "14-10007",
+  "desc": "Sie sind im Ōwakudani-Vulkantal in Hakone angekommen. In diesem Fumarolengebiet des Hakone-Vulkans steigen mit Schwefelgeruch überall am Hang weiße Dampfwolken auf, und man spürt förmlich den Atem des Vulkans. Die berühmten „Kuro-Tamago“ sind Eier, deren Schale beim Kochen in den heißen Quellteichen schwarz wird. Im nahen Ubako gibt es ein altes Bad, in dem heißes Wasser aus dem Felsgestein quillt – hier genießt man die Gabe des Vulkans.",
+  "quiz": "Welche Spezialität aus dem Ōwakudani wird beim Kochen in den heißen Quellteichen außen ganz schwarz?"
+ },
+ {
+  "id": "14-10008",
+  "desc": "Sie sind in Hakone angekommen, dem Schauplatz des Hakone-Ekiden. Im fünften Abschnitt des Hinwegs laufen die Läufer von Odawara steile Steigungen hinauf zum Ziel am Ashi-See. Hier sind viele große Läufer hervorgegangen, die als „Gott des Berges“ gefeiert wurden. Am Folgetag starten die Läufer zum Rückweg gemeinsam am Ashi-See und laufen den Berg hinab. Die Begeisterung der Zuschauer am Straßenrand wärmt den winterlichen Hakone.",
+  "quiz": "Mit welchem Ehrentitel werden Läufer gefeiert, die im fünften Abschnitt des Hinwegs beim Hakone-Ekiden den Berg überragend schnell hinauflaufen?"
+ },
+ {
+  "id": "15-10080",
+  "desc": "Sie sind am Agano-Fluss in der Präfektur Niigata angekommen. Der große Fluss kommt aus der Präfektur Fukushima, mündet in Niigata ins Japanische Meer und ist für seine reiche Wasserführung bekannt. Am Mittellauf um Aga schlängelt er sich durch die Berge, und bei einer Bootsfahrt kann man das Grün oder das Herbstlaub an beiden Ufern bewundern. Seit alters diente er als Wasserweg zwischen Aizu und Niigata und beförderte Menschen und Waren.",
+  "quiz": "Welche Jahreszeit würden Sie für eine Bootsfahrt auf dem Agano-Fluss wählen – das frische Grün oder das Herbstlaub?"
+ },
+ {
+  "id": "15-10180",
+  "desc": "Sie sind im Katsura-Onsen im Ortsteil Katsuramachi von Nagaoka angekommen. Nagaoka ist die zentrale Stadt im mittleren Teil der Präfektur Niigata, durch die der Shinano fließt, und bekannt für ihr großes Sommerfeuerwerk sowie als Land des Reises und des Sake. In der Stadt gibt es solche heißen Quellen in nächster Nähe, die den Einheimischen als Ort der Erholung dienen. Steigen Sie ins Bad, lösen Sie die Reisemüdigkeit und genießen Sie die Wärme der Quellen von Echigo.",
+  "quiz": "Was möchten Sie nach dem Bad in Nagaoka in Echigo, dem Land des Reises und des Sake, kosten?"
+ },
+ {
+  "id": "15-10183",
+  "desc": "Sie sind im Jiho-Onsen im Ortsteil Jihomachi von Nagaoka angekommen. Die heiße Quelle liegt nahe dem Stadtzentrum von Nagaoka, und man kann unkompliziert vorbeischauen und sich aufwärmen. Die Winter in Nagaoka bringen viel Schnee, und die Zeit, in der man im Dampf langsam warm wird, ist etwas Besonderes. Suchen Sie nach dem Bad nach regionalen Spezialitäten wie der Ingwer-Sojasaucen-Ramen, die als Spezialität Nagaokas bekannt ist.",
+  "quiz": "Welches wärmende regionale Gericht möchten Sie nach dem Bad im schneereichen Nagaoka am liebsten essen?"
+ },
+ {
+  "id": "15-10185",
+  "desc": "Sie sind im Asoda-Kannondo-Onsen im Ortsteil Asodamachi von Nagaoka angekommen. Die heiße Quelle trägt den Namen einer Kannon-Halle und liegt am Fuß der Hügel östlich des Stadtzentrums von Nagaoka. Ringsum erstrecken sich Felder und ländliche Satoyama-Landschaften, und man kann das Bad in friedlicher Atmosphäre genießen. Spüren Sie beim Baden die schlichte Frömmigkeit und die Wärme des Alltagslebens in diesem Dorf im Schneeland.",
+  "quiz": "Welche jahreszeitliche Landschaft möchten Sie beim Baden in einer ländlichen heißen Quelle am liebsten betrachten?"
+ },
+ {
+  "id": "15-10225",
+  "desc": "Sie sind am Hōtokusan-Inari-Taisha-Schrein im Ortsteil Iizuka von Nagaoka angekommen. Der Inari-Schrein in den grünen Hügeln im Osten Nagaokas wird von Menschen besucht, die um geschäftlichen Erfolg und reiche Ernten bitten. Auf dem weitläufigen Gelände stehen große Schreingebäude, und zinnoberrote Torii säumen den Zugangsweg. Der Schrein ist eng mit den reichen Ernten von Echigo, dem Land des Reises, verbunden.",
+  "quiz": "Welches Tier gilt an Inari-Schreinen als Bote der Gottheit und ist oft als Statue auf dem Gelände zu sehen?"
+ },
+ {
+  "id": "15-10259",
+  "desc": "Sie sind an der Burgruine Muraoka und dem Tempel Myōhō-ji im Ortsteil Murata von Nagaoka angekommen. Die Reste einer mittelalterlichen Bergburg auf den Hügeln und der Tempel an ihrem Fuß bilden gemeinsam einen Schauplatz der Geschichte. Auf dem Burggelände sind Spuren von Burghöfen und Gräben zu erkennen, und von der Anhöhe überblickt man die umliegenden Dörfer. Erkunden Sie den stillen Tempel und die Burgruine und denken Sie dabei an die Zeit der streitenden Reiche.",
+  "quiz": "Auf welche Spuren im Gelände wie Burghöfe oder Trockengräben möchten Sie beim Gang durch eine mittelalterliche Bergburgruine besonders achten?"
+ },
+ {
+  "id": "15-10261",
+  "desc": "Sie sind im Teradomari-Misaki-Onsen im Ortsteil Teradomari-Nozumi von Nagaoka angekommen. Die heiße Quelle liegt nahe der Küste von Teradomari am Japanischen Meer, und an schönen Tagen sieht man jenseits des Meeres die Insel Sado. Abends färbt die am Horizont versinkende Sonne das Meer rot, und der Blick durch den aufsteigenden Dampf ist einzigartig. Teradomari ist auch für seine Fischmarktstraße bekannt, sodass man zugleich frische Meeresfrüchte genießen kann.",
+  "quiz": "Welche große Insel sieht man an klaren Tagen von der heißen Quelle an der Küste von Teradomari jenseits des Japanischen Meeres?"
+ },
+ {
+  "id": "15-10262",
+  "desc": "Sie sind im Teradomari-Kaigan-Onsen im Ortsteil Teradomari-Nentomo von Nagaoka angekommen. Die heiße Quelle liegt nahe der Küstenlinie am Japanischen Meer, und man kann das Bad beim Rauschen der Wellen genießen. Teradomari blühte seit alters als Hafen für die Überfahrt nach Sado auf, und noch heute ist die Lebendigkeit des Fischereihafens zu spüren. An Sommerabenden färbt sich das Meer tiefrot, und ein Strandspaziergang nach dem Bad ist ein angenehmer Ausklang.",
+  "quiz": "Wann würden Sie in einer heißen Quelle am Japanischen Meer lieber baden – zur Zeit des Sonnenuntergangs oder am Morgen?"
+ },
+ {
+  "id": "15-10263",
+  "desc": "Sie sind im Teradomari-Onsen mitten in Teradomari angekommen. Teradomari ist eine Hafenstadt am Japanischen Meer; an der Küste reihen sich in der „Fischmarktstraße“ Fischläden aneinander, wo viele Menschen nach Krabben und Hamayaki, gegrillten Meeresfrüchten, suchen. Nach einem Bummel durch die Hafenstadt wärmt man sich in der heißen Quelle auf und ruht sich aus. Verbringen Sie eine für Teradomari typische Zeit, in der sich Meeresduft und Quelldampf mischen.",
+  "quiz": "Welche Meeresfrüchte würden Sie in der Fischmarktstraße von Teradomari als Hamayaki direkt vor dem Laden gegrillt essen?"
+ },
+ {
+  "id": "15-10289",
+  "desc": "Sie sind an der Burgruine Tochio im Ortsteil Tochio von Nagaoka angekommen. Die Bergburg ist als der Ort bekannt, an dem der junge Uesugi Kenshin als Burgherr lebte – der Ausgangspunkt, von dem aus er später Echigo einte. Am Berg sind Spuren von Burghöfen und Gräben erhalten, und vom Gipfel überblickt man die Stadt Tochio und die umliegenden Berge. Tochio am Fuß des Berges ist für seinen großen frittierten Tofu bekannt, den man nach dem Burgbesuch genießen kann.",
+  "quiz": "Welcher Feldherr der Zeit der streitenden Reiche hatte in seiner Jugend die Burg Tochio als Stützpunkt und wurde später „Drache von Echigo“ genannt?"
+ },
+ {
+  "id": "15-10352",
+  "desc": "Sie sind im Teradomari-Nozumi-Kaigan-Onsen im Ortsteil Teradomari-Nozumi von Nagaoka angekommen. Die Küste von Nozumi am Japanischen Meer ist ein landschaftlich reizvoller Ort, hinter dem die Bergkette zum Yahiko-Berg dicht aufragt. In dieser ruhigen Gegend zwischen Meer und Bergen kann man baden und dabei auf den weiten Horizont blicken. An klaren Abenden ist die im Japanischen Meer versinkende Sonne wunderschön – der perfekte Abschluss eines Reisetags.",
+  "quiz": "Welche Meeresfrüchte aus dem Japanischen Meer möchten Sie nach dem Bad in der heißen Quelle von Nozumi zwischen Meer und Bergen essen?"
+ },
+ {
+  "id": "15-10402",
+  "desc": "Sie sind beim Kannon-Fest in Sanjō angekommen. Sanjō ist zusammen mit Tsubame für seine Handwerkskunst bei Metallwaren und Klingen bekannt und liegt in der Mitte der Echigo-Ebene, durch die die Flüsse Shinano und Igarashi fließen. Zu diesem Fest, bei dem Gebete an Kannon gerichtet werden, kommen die Menschen der Gegend zusammen, und die Stadt ist voller Leben. Spüren Sie den Glauben und die Lebendigkeit der Menschen dieser Handwerksstadt.",
+  "quiz": "Welche Metallwaren oder Klingen würden Sie als Mitbringsel auswählen, wenn Sie in der Handwerksstadt Sanjō ein Fest besuchen?"
+ },
+ {
+  "id": "15-10599",
+  "desc": "Sie sind im Shiunji-Gedenkpark der Präfektur in Shibata angekommen. Der große Park liegt in einem Dünengebiet nahe dem Japanischen Meer und wurde zur Erinnerung an die Trockenlegung der Shiunji-Lagune angelegt, die einst diese Gegend bedeckte. Mit weiten Rasenflächen, Spielgeräten und Spazierwegen durch Kiefernwälder ist er ein Ort, an dem Familien entspannte Stunden verbringen. Denken Sie in der offenen Landschaft nahe dem Meer an die Mühen der Menschen, die die Echigo-Ebene urbar machten.",
+  "quiz": "Wie hieß die einst trockengelegte Lagune, die dem Shiunji-Gedenkpark der Präfektur ihren Namen gab?"
+ },
+ {
+  "id": "15-10612",
+  "desc": "Sie sind am Suwa-Schrein und im Higashi-Park im Stadtteil Suwachō von Shibata angekommen. Der Suwa-Schrein ist der oberste Schutzschrein Shibatas und wird von den Bewohnern der Burgstadt sorgsam gepflegt. Zusammen mit dem angrenzenden Higashi-Park bildet er ein grünes Areal, in dem man nach dem Besuch auch spazieren gehen kann. Spüren Sie die Geschichte Shibatas, das als Burgstadt aufblühte, bei einem Besuch dieses Schreins, der eng mit dem Alltag der Bewohner verbunden ist.",
+  "quiz": "Wohin würden Sie nach dem Besuch des obersten Schutzschreins der Burgstadt Shibata bei Ihrem Stadtbummel als Nächstes gehen?"
+ },
+ {
+  "id": "15-10613",
+  "desc": "Sie sind im Burgruinenpark Shibata angekommen. Hier stand die Burg Shibata, in der Edo-Zeit Sitz des Mizoguchi-Klans; das Vordertor und der Eckturm des ehemaligen Ninomaru sind als originale Bauten erhalten. Der rekonstruierte dreistöckige Turm ist für sein ungewöhnliches Dach bekannt, auf dem drei Shachihoko, mythische Fischfiguren, sitzen. Der Anblick von Wassergräben, Steinmauern und weiß verputzten Türmen ist besonders schön, wenn im Frühling die Kirschbäume blühen.",
+  "quiz": "Wie viele Shachihoko sitzen insgesamt auf dem Dach des dreistöckigen Turms der Burg Shibata?"
+ },
+ {
+  "id": "15-10661",
+  "desc": "Sie sind an der Burgruine Ōida im Ortsteil Nakajō von Tōkamachi angekommen. Es handelt sich um die Reste einer mittelalterlichen Bergburg auf einem Hügel über dem Becken von Tōkamachi, durch das der Shinano fließt. Am bewaldeten Berg sind Geländeformen wie Burghöfe erhalten, und man kann beim Gehen die Verteidigungskunst von einst erahnen. Tōkamachi ist als Gegend mit tiefem Schnee bekannt, und die ländliche Landschaft verändert mit den Jahreszeiten ihr Gesicht stark.",
+  "quiz": "In welcher Jahreszeit wäre ein Spaziergang über die Bergburgruine im schneereichen Tōkamachi Ihrer Meinung nach am angenehmsten?"
+ },
+ {
+  "id": "15-10662",
+  "desc": "Sie sind am Tempel Jingū-ji im Ortsteil Yokkamachi von Tōkamachi angekommen. Tōkamachi ist als Herstellungsort von Kimonos bekannt und liegt in einem Starkschneegebiet, das im Winter von tiefem Schnee bedeckt ist. Der Tempel hat die Geschichte der Stadt begleitet, und sein stilles Gelände ist ein Ort des Gebets für die Menschen der Gegend. Im Winter zeigt sich die Halle schneebedeckt, im Sommer ist das Gelände in Grün gehüllt – jahreszeitliche Gesichter des Schneelands.",
+  "quiz": "Welches regionale Erzeugnis möchten Sie nach dem Tempelbesuch in Tōkamachi, dem bekannten Herstellungsort von Kimonos, sehen?"
+ },
+ {
+  "id": "15-10720",
+  "desc": "Sie sind beim Bergöffnungsfest an der Burgruine Fushiguro in Tōkamachi angekommen. Das Gebiet um die mittelalterliche Bergburgruine ist als naturreicher Ort zum Zelten und Wandern beliebt. Das Fest findet um die Zeit der Schneeschmelze statt und kündigt den Beginn der Saison an, in der man nach dem langen Winter wieder in die Berge geht. Spüren Sie in den frisch ergrünten Bergen die Freude der Menschen im Schneeland über den Frühling.",
+  "quiz": "Auf welche Gaben der Frühlingsberge würden Sie sich bei einem Bergöffnungsfest im Schneeland am meisten freuen?"
+ },
+ {
+  "id": "15-10738",
+  "desc": "Sie sind im Kiyotsukyō-Koide-Onsen in Tōkamachi angekommen. Die heiße Quelle liegt nahe dem Eingang der Kiyotsu-Schlucht, die zu den drei großen Schluchten Japans gezählt wird. In der Schlucht ragen gewaltige Felswände aus Säulenbasalt auf, und von den Aussichtspunkten des Schluchttunnels kann man diese eindrucksvolle Landschaft betrachten. Zur Zeit des frischen Grüns und des Herbstlaubs ist es hier besonders schön, und das Bad nach der Wanderung durch die Schlucht wärmt wunderbar.",
+  "quiz": "Wie nennt man die in säulenartige Formen gespaltenen Felsen, die an beiden Seiten der Kiyotsu-Schlucht aufragen?"
+ },
+ {
+  "id": "15-10739",
+  "desc": "Sie sind im Kiyotsukyō-Onsen im Ortsteil Nishitajiri von Tōkamachi angekommen. Die heiße Quelle entspringt im Tal des Kiyotsu-Flusses, und man badet umgeben von der Landschaft einer tiefen Bergschlucht. Der nahe Kiyotsu-Schluchttunnel wurde als Kunstwerk eines Kunstfestivals umgestaltet, und der Blick auf die Schlucht, die sich am Ausgang im Wasser spiegelt, ist sehr beliebt. Genießen Sie die ruhige Atmosphäre eines Kurbads in einer Gegend, die im Winter von tiefem Schnee eingeschlossen ist.",
+  "quiz": "Welches Foto würden Sie am Aussichtspunkt des Kiyotsu-Schluchttunnels machen, wenn Sie die im Wasser gespiegelte Schlucht sehen?"
+ },
+ {
+  "id": "15-10753",
+  "desc": "Sie sind im Burgruinenpark Matsudai im Ortsteil Matsudai von Tōkamachi angekommen. Die Burgruine liegt auf einem Berg über dem Ort Matsudai; hier steht ein einem Burgturm nachempfundenes Gebäude, von dem man die Aussicht genießen kann. Ringsum erstrecken sich Reisterrassen und ländliche Landschaften, und der Reiz liegt im Rundblick auf die Bergdörfer des Schneelands. In Matsudai sind zudem Werke eines Kunstfestivals verteilt, daher empfiehlt es sich, Landschaft und Kunst gemeinsam zu erkunden.",
+  "quiz": "Was haben Sie empfunden, als Sie von der Burgruine Matsudai auf die Reisterrassen in den verschneiten Bergen blickten?"
+ },
+ {
+  "id": "15-10765",
+  "desc": "Sie sind beim Matsudai-Kannon-Fest im Ortsteil Matsudai von Tōkamachi angekommen. Das Fest findet in der Hokuhoku-Straße im Zentrum von Matsudai statt; die Menschen der Gegend kommen zusammen, und die Straße ist bis in die Nacht voller Leben. Matsudai ist ein Bergort mit dem Bahnhof Matsudai an der Hokuhoku-Linie der Hokuetsu Express, in dem das Leben im Schneeland noch stark spürbar ist. Erleben Sie im Licht der Stände und den lachenden Gesichtern die Freude eines Sommerfests im Bergdorf.",
+  "quiz": "Was würden Sie bei einem Sommerfest in einem Bergort wie dem Matsudai-Kannon-Fest an den Ständen als Erstes kaufen?"
+ },
+ {
+  "id": "15-10773",
+  "desc": "Sie sind im Daigenji-Kōgen-Hochland im Ortsteil Matsunoyama von Tōkamachi angekommen. Das Hochland gehört zum Präfektur-Naturpark Naomine-Matsunoyama-Ōike und ist von Buchenwäldern, Teichen und weiten Wiesen geprägt. Es gibt einen Campingplatz, und im Sommer kann man in der kühlen Höhenluft Sternenhimmel und Waldspaziergänge genießen. Das Dorf Matsunoyama am Fuß ist für das Matsunoyama-Onsen bekannt, das zu den drei großen Heilquellen Japans zählt, und einen Besuch wert.",
+  "quiz": "Welche heiße Quelle am Fuß des Daigenji-Kōgen-Hochlands zählt zu den drei großen Heilquellen Japans?"
+ },
+ {
+  "id": "15-10805",
+  "desc": "Sie sind an der Burgruine Murakami in Murakami angekommen. Die Burg wurde auf dem Gipfel des Gagyū-Bergs östlich der Stadt errichtet, den die Einheimischen liebevoll „O-shiroyama“ nennen. Oben sind Steinmauern aus der Edo-Zeit erhalten, und vom Gipfel überblickt man die Burgstadt Murakami und das Japanische Meer. In den Straßen unten stehen noch Stadthäuser und Samurai-Residenzen, und man sieht mitunter die Spezialität Shiobiki-Lachs, gesalzenen Lachs, unter den Dachvorsprüngen hängen.",
+  "quiz": "Wie nennen die Einheimischen den Gagyū-Berg, auf dem die Burgruine Murakami liegt, liebevoll?"
+ },
+ {
+  "id": "15-10826",
+  "desc": "Sie sind im Ikoi-no-Mori und Shojō-ji-Park im Ortsteil Iwafune von Murakami angekommen. Der naturreiche Park liegt in den Hügeln von Iwafune, und auf den Waldwegen kann man Blumen und Bäume der Jahreszeiten genießen. Das nahe Iwafune ist eine Hafenstadt am Japanischen Meer – eine Gegend, die Meer und Berge zugleich zu bieten hat. Atmen Sie im Licht, das durch das Laub fällt, tief durch und erleben Sie die reiche Natur von Murakami.",
+  "quiz": "Welches Tier oder welche Pflanze würde Sie bei einem Spaziergang durch einen Waldpark besonders freuen, wenn Sie es entdecken?"
+ },
+ {
+  "id": "15-10835",
+  "desc": "Sie sind an der Burgruine Hirabayashi im Ortsteil Hirabayashi von Murakami angekommen. Hier soll der Sitz des Irobe-Klans gewesen sein, lokaler Herren, die diese Gegend in der Zeit der streitenden Reiche beherrschten; die Anlage besteht aus einer Bergburg und den Resten einer Residenz am Bergfuß. Erdwälle und Gräben sind gut erhalten und vermitteln ein Bild vom Stützpunkt mittelalterlicher Krieger. Spüren Sie beim Gang durch die stillen Berge die Geschichte Echigos in der Zeit der streitenden Reiche.",
+  "quiz": "Welcher Klan lokaler Herren beherrschte diese Gegend in der Zeit der streitenden Reiche von der Burg Hirabayashi in Murakami aus?"
+ },
+ {
+  "id": "15-10857",
+  "desc": "Sie sind am Suzugataki-Wasserfall im Ortsteil Takane von Murakami angekommen. Der Wasserfall liegt in den Bergen von Murakami, und das Rauschen des herabstürzenden Wassers hallt durch den tiefen Wald. Das Stadtgebiet von Murakami reicht weit vom Japanischen Meer bis zum Asahi-Gebirge, und in den Bergen sind reiche Bergbäche und Wälder erhalten. Zur Zeit des frischen Grüns ist der Fall ein weißer Strom inmitten von Grün, im Herbst wird er von buntem Laub eingerahmt.",
+  "quiz": "Wie würden Sie einen Wasserfall in den Bergen lieber sehen – umgeben von frischem Grün oder von Herbstlaub?"
+ },
+ {
+  "id": "15-10873",
+  "desc": "Sie sind beim Kirschblütenfest in Fuya, Murakami, angekommen. Fuya ist ein Ort am Japanischen Meer an der Nordspitze der Präfektur Niigata, nahe der Grenze zur Präfektur Yamagata. Bei diesem Fest, das stattfindet, wenn mit dem späten Frühling des Schneelands die Kirschbäume blühen, versammeln sich die Menschen der Gegend unter den Blüten und feiern die Ankunft des Frühlings. Genießen Sie den Frühling im nördlichen Echigo, wo sich das Blau des Meeres mit dem Rosa der Kirschblüten verbindet.",
+  "quiz": "Welche Köstlichkeit aus Echigo würden Sie zum Kirschblütenfest in Fuya nahe dem Japanischen Meer unter die Bäume mitnehmen?"
+ },
+ {
+  "id": "15-10877",
+  "desc": "Sie sind beim Großen Hachimangū-Fest in Gatsugi, Murakami, angekommen. Gatsugi ist eine kleine Siedlung am Japanischen Meer, in der sich die Häuser in einer Landschaft aneinanderreihen, in der die Berge bis dicht an die Küste reichen. Beim großen Fest des örtlichen Hachimangū-Schreins wirkt die ganze Gemeinschaft an den Riten mit und gibt das Fest an die nächste Generation weiter. Erleben Sie die schlichte, aber leidenschaftliche Stimmung eines Festes in einem Küstendorf.",
+  "quiz": "Welchen Moment würden Sie bei einem Fest in einem kleinen Küstendorf am liebsten miterleben?"
+ },
+ {
+  "id": "15-10903",
+  "desc": "Sie sind beim Tenmangū-Fest in Yoshida, Tsubame, angekommen. Es ist das Fest eines Tenmangū-Schreins, der Sugawara no Michizane geweiht ist, dem Gott der Gelehrsamkeit, und die Straßen von Yoshida sind festlich geschmückt. Tsubame ist weltweit für seine Handwerkskunst, etwa bei westlichem Besteck aus Metall, bekannt, während der Stadtteil Yoshida ein ruhiger Ort inmitten der Felder der Echigo-Ebene ist. Spüren Sie die Begeisterung eines von den Menschen der Gegend überlieferten Festes.",
+  "quiz": "Welche Persönlichkeit der Heian-Zeit wird in den Tenmangū-Schreinen als Gott der Gelehrsamkeit verehrt?"
+ },
+ {
+  "id": "15-10926",
+  "desc": "Sie sind am Fudō-Wasserfall im Ortsteil Ōyachi von Itoigawa angekommen. Wasserfälle mit dem Namen Fudō Myōōs gibt es überall in Japan, und seit alters dienen sie als Orte der Askese und des Gebets. Das Stadtgebiet von Itoigawa reicht vom Japanischen Meer bis zu den Nordalpen, und die Stadt ist als Fundort von Jade und als UNESCO-Global-Geopark bekannt. Spüren Sie im klaren Bergwasser den Reichtum der Erdgeschichte dieses Landes.",
+  "quiz": "Welcher grüne Edelstein wird in Itoigawa gefunden, das als UNESCO-Global-Geopark anerkannt ist?"
+ },
+ {
+  "id": "15-10996",
+  "desc": "Sie sind bei der Wanderung von Masekuchi in Itoigawa auf den Berg Gongen angekommen. Der Gongen ist ein Berg in der Gegend von Nō und zeichnet sich durch seine schroffe Gestalt mit steilen Felswänden aus. Der Wanderweg hat steile Abschnitte, doch nahe dem Gipfel öffnet sich der Blick auf das Japanische Meer. In Masekuchi am Fuß des Berges gibt es auch eine heiße Quelle, in der man sich nach der Wanderung erfrischen kann. Achten Sie gut auf Ihre Schritte und genießen Sie die Bergtour mit Blick auf das Japanische Meer.",
+  "quiz": "Was möchten Sie essen, nachdem Sie einen Berg mit Blick auf das Japanische Meer bestiegen und sich in der heißen Quelle am Fuß erfrischt haben?"
+ },
+ {
+  "id": "15-11019",
+  "desc": "Sie sind am Berg Myōkō in Myōkō angekommen. Der 2454 Meter hohe Vulkan wird wegen seiner stattlichen Gestalt auch „Echigo-Fuji“ genannt und zählt zu den 100 berühmten Bergen Japans. An seinem Fuß liegen zahlreiche heiße Quellen und Skigebiete wie Akakura und Ikenotaira, wo im Winter Schneevergnügen und im Sommer Bergwandern und Spaziergänge im Hochland locken. Genießen Sie den Anblick seiner majestätischen Gestalt in vollen Zügen.",
+  "quiz": "Welcher an den Fuji angelehnte Beiname wurde dem Berg Myōkō wegen seiner stattlichen Gestalt gegeben?"
+ },
+ {
+  "id": "15-11020",
+  "desc": "Sie sind im Myōkō-Kōgen-Onsengebiet angekommen. So heißen zusammenfassend die am Fuß des Berges Myōkō verstreuten Kurorte wie Akakura, Shin-Akakura, Ikenotaira, Suginosawa, Tsubame und Seki, die sich in Quellwasser und Atmosphäre unterscheiden. Im Winter reihen sich Skigebiete mit Pulverschnee aneinander, im Sommer ist die Gegend als kühler Hochlandferienort beliebt. Genießen Sie eine Tour durch die Quellen und die Gaben des Berges Myōkō.",
+  "quiz": "Welchen Kurort möchten Sie nach dem Skifahren im Myōkō-Kōgen-Onsengebiet bei einer Quellentour besuchen?"
+ },
+ {
+  "id": "15-11021",
+  "desc": "Sie sind im Tsubame-Onsen im Myōkō-Kōgen-Onsengebiet angekommen. In diesem Bergkurort auf halber Höhe des Berges Myōkō schmiegen sich die Gasthäuser an einen Hang über einem tiefen Tal. Typisch ist das milchig-weiße Schwefelwasser, und in der Nähe gibt es Freiluftbäder, in denen man mit Blick auf die Schlucht badet. Hier beginnt auch ein Wanderweg auf den Myōkō, und zusammen mit dem nahen Sōtaki-Wasserfall, dem frischen Grün und dem Herbstlaub erlebt man den Reiz einer versteckten Quelle.",
+  "quiz": "Welche Farbe hat das Wasser in den Freiluftbädern des Tsubame-Onsen auf halber Höhe des Berges Myōkō?"
+ },
+ {
+  "id": "15-11022",
+  "desc": "Sie sind im Seki-Onsen im Myōkō-Kōgen-Onsengebiet angekommen. Der kleine Kurort am Osthang des Berges Myōkō besticht durch seine schlichte Atmosphäre mit einer Reihe bescheidener Gasthäuser. Im Winter liegt tiefer Schnee, und da ein Skigebiet in der Nähe ist, lassen sich Baden und Skifahren verbinden. Tauchen Sie in dieser stillen Bergquelle in aller Ruhe in die Wärme einer Nacht im Schneeland ein.",
+  "quiz": "Welche Landschaft möchten Sie betrachten, während Sie nach dem Skifahren in einer heißen Quelle im tief verschneiten Bergland baden?"
+ },
+ {
+  "id": "15-11032",
+  "desc": "Sie sind am Naena-Wasserfall im Ortsteil Suginosawa von Myōkō angekommen. Der Wasserfall liegt am Fluss Seki, der an der Grenze zwischen der Präfektur Niigata und der Präfektur Nagano fließt, und zählt zu den 100 schönsten Wasserfällen Japans. Weil gewaltige Wassermassen donnernd über eine Wand aus Säulenbasalt stürzen, wird er auch „Jishin-daki“, Erdbebenfall, genannt. Folgt man dem Spazierweg über eine Hängebrücke, erscheint der Fall so nah, dass man die Gischt spürt.",
+  "quiz": "Unter welchem anderen Namen ist der Naena-Wasserfall wegen seines donnernden Tosens seit langem bekannt?"
+ },
+ {
+  "id": "15-11034",
+  "desc": "Sie sind am Sōtaki-Wasserfall im Ortsteil Sekiyama von Myōkō angekommen. Der Wasserfall nahe dem Tsubame-Onsen zählt zu den 100 schönsten Wasserfällen Japans. Der Anblick eines einzelnen Wasserstrahls, der tief im Tal von einer senkrechten Felswand in große Tiefe stürzt, ist überwältigend. Auf dem Spazierweg vom Tsubame-Onsen sieht man ihn von einem Aussichtspunkt aus, und im Herbst, wenn sich die Berghänge färben, ist er noch prächtiger.",
+  "quiz": "Wie heißt der Wasserfall nahe dem Tsubame-Onsen auf halber Höhe des Berges Myōkō, der zu den 100 schönsten Wasserfällen Japans zählt?"
+ },
+ {
+  "id": "15-11068",
+  "desc": "Sie sind am Berg Bodaiji und Berg Takadate in Gosen angekommen. Diese niedrigen Berge am Ostrand der Echigo-Ebene sind bei Einheimischen als leicht zu besteigende Wanderberge beliebt. Der Wanderweg führt durch ländlichen Mischwald, und von den Gipfeln überblickt man die weite Echigo-Ebene und die Stadt Niigata. Gosen ist zudem als Anbaugebiet von Tulpen und als Standort der Strickwarenherstellung bekannt.",
+  "quiz": "Welche Füllung möchten Sie in Ihrem Reisbällchen haben, wenn Sie auf dem Gipfel eines niedrigen Berges mit Blick über die Echigo-Ebene rasten?"
+ },
+ {
+  "id": "15-11102",
+  "desc": "Sie sind an der Burgruine Kasugayama in Jōetsu angekommen. Die große Bergburg ist als Sitz des Feldherrn Uesugi Kenshin bekannt und als nationale historische Stätte ausgewiesen. Am ganzen Berg sind Spuren von Burghöfen, Gräben und Erdwällen erhalten, und vom Platz des Hauptburghofs überblickt man die Takada-Ebene und das Japanische Meer. Auf halber Höhe steht der Kenshin geweihte Kasugayama-Schrein, wo man sich die Zeit der Kriege vorstellen kann, als seine Fahnen mit dem Zeichen „Bi“ wehten.",
+  "quiz": "Welches einzelne Schriftzeichen, abgeleitet von der von ihm verehrten Gottheit Bishamonten, führte Uesugi Kenshin auf seiner Kriegsfahne?"
+ },
+ {
+  "id": "15-11154",
+  "desc": "Sie sind an der Burgruine Naomine im Bezirk Yasuzuka-ku von Jōetsu angekommen. Es sind die Reste einer mittelalterlichen Bergburg auf einem Berg über dem Ort Yasuzuka, die vermutlich ein wichtiger Punkt zur Kontrolle des Weges zwischen der Burg Kasugayama und der Kantō-Region war. Nahe dem Gipfel sind Spuren von Burghöfen erhalten, und man hat einen Rundblick über die umliegenden Berge und Dörfer. Spüren Sie die Geschichte beim Blick auf die verschneite ländliche Landschaft von Yasuzuka.",
+  "quiz": "Was glauben Sie, welche Landschaft die Krieger von einst vom Gipfel einer Bergburg aus bewachten?"
+ },
+ {
+  "id": "15-11305",
+  "desc": "Sie sind bei den Japanischen Schopfibissen auf Sado angekommen. Der Toki, wie der Vogel auf Japanisch heißt, trägt den wissenschaftlichen Namen Nipponia nippon; die wildlebende Population Japans war einst ausgestorben, doch auf Sado wurde die Nachzucht vorangetrieben, und die Vögel wurden wieder in die Freiheit entlassen. Heute kann man sie wieder über den Reisfeldern fliegen sehen. Das zarte Rosa ihrer Flügel, das im Flug sichtbar wird, heißt „Tokiiro“, Ibisfarbe.",
+  "quiz": "Wie heißt die zartrosa Farbe, die man sieht, wenn ein Japanischer Schopfibis seine Flügel ausbreitet?"
+ },
+ {
+  "id": "15-11308",
+  "desc": "Sie sind im Ogi-Kaigan-Onsen im Ortsteil Ogi von Sado angekommen. Ogi im Südwesten der Insel Sado ist eine Hafenstadt, die einst als Anlaufhafen der Kitamae-Handelsschiffe aufblühte. Die Gegend hat eine felsige, stark zerklüftete Küste, und man kann mit den berühmten Tarai-bune, Bottichbooten, durch die Buchten fahren. Lindern Sie in einem Bad mit Meerblick in aller Ruhe die Müdigkeit Ihrer Inselreise.",
+  "quiz": "Wie heißt das kleine, einem Holzbottich ähnliche Boot, mit dem Besucher in Ogi auf Sado fahren können?"
+ },
+ {
+  "id": "15-11411",
+  "desc": "Sie sind bei der Wanderung auf den Berg Gongendō in Uonuma angekommen. Auf den Bergen von Uonuma häuft sich im Winter viel Schnee, und vom Frühling bis zum Frühsommer bieten sie eine wunderschöne Landschaft aus Restschnee und frischem Grün. Wer den Weg bis oben geht, hat einen weiten Blick über die Felder von Uonuma und die Berge von Echigo. Spüren Sie vom Gipfel aus die Quelle von Schnee und Wasser, die den berühmten Reis aus Uonuma gedeihen lässt.",
+  "quiz": "Was möchten Sie nach dem Abstieg vom Berg Gongendō mit dem berühmten Reis aus Uonuma essen?"
+ },
+ {
+  "id": "15-11478",
+  "desc": "Sie sind im Uenohara-Kōgen-Onsen in Minamiuonuma angekommen. Die heiße Quelle liegt auf einer Hochebene mit Blick auf die Berge von Uonuma; im Winter ist sie von Schneelandschaft umgeben, im Sommer weht ein kühler Hochlandwind. Minamiuonuma ist als eines der bedeutendsten Reisanbaugebiete Japans bekannt und Herkunftsort des Koshihikari-Reises aus Uonuma. Nach dem Bad mit frisch gekochtem Reis regionale Köstlichkeiten zu genießen, gibt es nur hier.",
+  "quiz": "Welche Beilage möchten Sie nach dem Bad im Reisanbaugebiet Minamiuonuma zu frisch gekochtem Reis essen?"
+ },
+ {
+  "id": "15-11498",
+  "desc": "Sie sind an der Burgruine Sakado in Minamiuonuma angekommen. Die Bergburg war Stammsitz des Ueda-Nagao-Klans und ist als Geburtsort von Uesugi Kagekatsu bekannt; auch Naoe Kanetsugu, der Kagekatsu zur Seite stand, soll hier aufgewachsen sein. Auf dem Gipfel des Sakado-Bergs liegt der Platz des Hauptburghofs mit Blick über die Felder von Uonuma und den Fluss Uono. Im Frühling steigen viele Menschen hinauf und freuen sich auch auf die Katakuri-Blüten, Hundszahnlilien, am Fuß des Berges.",
+  "quiz": "Welcher Feldherr der Zeit der streitenden Reiche wurde auf der Burg Sakado geboren und später Nachfolger von Uesugi Kenshin?"
+ },
+ {
+  "id": "15-11612",
+  "desc": "Sie sind im Biergarten Tainai-Kōgen in Tainai angekommen. Inmitten der reichen Natur des Tainai-Hochlands kann man hier vor Ort gebrautes Craft-Bier und dazu passende Gerichte genießen. Tainai liegt am Fuß des Iide-Gebirges und ist mit klarem Bergwasser gesegnet. Genießen Sie in der Hochlandbrise frisch gebrautes Bier und Gerichte aus regionalen Zutaten.",
+  "quiz": "Welches Gericht würden Sie zu frisch gebrautem lokalem Bier in einem Hochland-Biergarten wählen?"
+ },
+ {
+  "id": "15-11683",
+  "desc": "Sie sind am Berg Iide in Aga angekommen. Er ist einer der Hauptgipfel des Iide-Gebirges, das sich über die Präfekturen Niigata, Fukushima und Yamagata erstreckt, und zählt zu den 100 berühmten Bergen Japans. Sein Reiz liegt im reichlichen Restschnee mit Schneefeldern, die selbst im Sommer liegen bleiben, und in den Blumenwiesen mit Alpenpflanzen entlang der Grate. Da er tief im abgelegenen Bergland liegt, dauert die Besteigung mehrere Tage, doch dafür wartet eine überwältigende Landschaft.",
+  "quiz": "Worauf würden Sie sich bei einer Gratwanderung am Berg Iide mehr freuen – auf die Schneefelder im Sommer oder auf die Alpenpflanzen?"
+ },
+ {
+  "id": "15-11684",
+  "desc": "Sie sind im Mikagura-Onsen im Ortsteil Hirotani von Aga angekommen. Die heiße Quelle liegt in den Bergen am Fuß des Mikagura-Bergs, und man badet hier in stiller Natur. Aga ist ein Ort mit über das Ufer des Agano verstreuten Bergdörfern, der im Winter in tiefem Schnee liegt. Kehren Sie nach einer Bergwanderung oder einem Spaziergang am Bach hier ein und lassen Sie Ihren Körper in der Bergquelle zur Ruhe kommen.",
+  "quiz": "Welches Naturgeräusch würden Sie beim Baden in einer heißen Quelle in den Bergen am liebsten hören?"
+ },
+ {
+  "id": "15-11700",
+  "desc": "Sie sind an der Burgruine Kirinzan im Ortsteil Tsugawa von Aga angekommen. Es sind die Reste einer Bergburg auf dem Kirin-Berg, der am Zusammenfluss von Agano und Tokonami aufragt; sie kontrollierte einen wichtigen Verkehrsweg zwischen Aizu und Echigo. Der Berg mit seinen bis an den Fluss reichenden Steilwänden ist auch als landschaftlich reizvoller Ort bekannt. In Tsugawa sind Fuchslegenden überliefert, und jedes Frühjahr findet eine Fuchshochzeitsprozession statt.",
+  "quiz": "Welche Prozession rund um Füchse findet jedes Frühjahr in Tsugawa am Fuß des Kirin-Bergs statt?"
+ },
+ {
+  "id": "15-11735",
+  "desc": "Sie sind im Waldpark in der Nakanosawa-Schlucht in Aga angekommen. Der entlang einer Bergschlucht angelegte Waldpark lädt dazu ein, Zeit zwischen klarem Bachwasser und grünem Wald zu verbringen. Im Sommer locken Planschen im Fluss und Camping, im Herbst Spaziergänge durch das bunte Laub – ein Ort, an dem man der Natur ganz nah ist. Lauschen Sie dem Plätschern des Baches und genießen Sie die Stille der Bergdörfer von Aga.",
+  "quiz": "Was würden Sie in einem Waldpark in einer Schlucht lieber tun – im Fluss spielen oder zelten?"
+ },
+ {
+  "id": "15-11740",
+  "desc": "Sie sind am Berg Mikagura in Aga angekommen. Der Berg nahe der Grenze zwischen der Präfektur Niigata und der Präfektur Fukushima ist bei Bergsteigern wegen seiner schroffen Gestalt mit senkrechten Felswänden als Felsberg Echigos bekannt. Der Aufstieg zum Gipfel erfordert Ausdauer, doch von den Graten öffnet sich ein großartiges Panorama über die umliegenden Berge. Im Klang seines Namens, der von einem Berggott erzählt, der Kagura tanzte, spürt man das Geheimnisvolle dieses tiefen Berglands.",
+  "quiz": "Welche Aussicht möchten Sie vom Gipfel am liebsten sehen, wenn Sie einen Berg mit steil aufragenden Felswänden bestiegen haben?"
+ },
+ {
+  "id": "15-11752",
+  "desc": "Sie sind an der Burgruine Ogi in Izumozaki angekommen. Izumozaki ist eine Hafenstadt am Japanischen Meer, die in der Edo-Zeit als Hafen aufblühte, in dem Gold und Silber aus Sado auf das Festland gebracht wurden, und auch als Poststation an der Hokkoku-Kaidō belebt war. Zudem ist sie als Geburtsort von Ryōkan bekannt. Besuchen Sie die Burgruine in den Hügeln und spüren Sie die Tiefe der Geschichte dieser Hafenstadt.",
+  "quiz": "Welcher Mönch der Edo-Zeit wurde in Izumozaki geboren und soll mit Kindern Temari-Ball gespielt haben?"
+ },
+ {
+  "id": "15-11779",
+  "desc": "Sie sind am Berg Tanigawa in Yuzawa angekommen. Der Berg erhebt sich an der Grenze zwischen der Präfektur Niigata und der Präfektur Gunma und zählt zu den 100 berühmten Bergen Japans. Seine schroffen Felswände, allen voran die große Wand des Ichinokurasawa, ziehen seit jeher viele Kletterer an. Von der Seite Gunmas gelangt man mit einer Seilbahn auf halbe Höhe, und vom Doppelgipfel überblickt man die Bergkette an der Grenze zwischen Jōshū und Echigo.",
+  "quiz": "Der Gipfel des Berges Tanigawa besteht aus zwei nebeneinanderliegenden Spitzen. Wie nennt man einen Berg mit dieser Form?"
+ },
+ {
+  "id": "15-11780",
+  "desc": "Sie sind an den Mooren am Gipfel des Berges Naeba in Yuzawa angekommen. Der Gipfelbereich des Naeba bildet eine sanfte Hochfläche, die von Moor bedeckt und mit unzähligen kleinen Moorteichen übersät ist. Diese Teiche, die wie Reisfelder aussehen, sollen den Ursprung des Bergnamens Naeba – „Setzlingsfeld“ – bilden. Auf den Holzstegen sieht man im Sommer Alpenpflanzen blühen, und es eröffnet sich eine Landschaft wie ein Paradies im Himmel.",
+  "quiz": "Wie nennt man die kleinen, teichartigen Wasserstellen, die über die Moore am Gipfel des Berges Naeba verstreut sind?"
+ },
+ {
+  "id": "16-10001",
+  "desc": "Sie sind beim Owara-Kaze-no-Bon-Fest im Stadtteil Yatsuo von Toyama angekommen. Bei diesem jedes Jahr vom 1. bis 3. September stattfindenden Fest ziehen Tänzer mit tief ins Gesicht gezogenen Strohhüten still tanzend durch die hügeligen Straßen. Die wehmütigen Weisen des Etchū-Owara-bushi, gespielt auf Kokyū und Shamisen, hallen durch die nächtliche Stadt, und das Licht der Papierlaternen schafft eine traumhafte Atmosphäre.",
+  "quiz": "Welches mit dem Bogen gespielte Saiteninstrument erklingt beim Owara-Kaze-no-Bon-Fest zusammen mit der Shamisen in wehmütigen Tönen?"
+ },
+ {
+  "id": "16-10002",
+  "desc": "Sie sind bei den Luftspiegelungen in der Toyama-Bucht angekommen. Vom Frühling bis zum Frühsommer lässt der Temperaturunterschied zwischen kaltem Meerwasser und warmer Luft ein rätselhaftes Phänomen entstehen, bei dem Städte und Schiffe am gegenüberliegenden Ufer gestreckt oder auf dem Kopf stehend erscheinen. Die Toyama-Bucht ist seit alters als Ort für Luftspiegelungen bekannt, besonders die Küste von Uozu als Beobachtungspunkt. Mit etwas Glück begegnen Sie diesem Trugbild.",
+  "quiz": "In welcher Jahreszeit sind Luftspiegelungen über der Toyama-Bucht am ehesten zu sehen?"
+ },
+ {
+  "id": "16-10003",
+  "desc": "Sie sind auf dem Kumonotaira-Plateau in den Nordalpen angekommen. Die Lavahochfläche liegt tief in den Bergen, die das Quellgebiet des Kurobe-Flusses umgeben, und weil man von jedem Ausgangspunkt einen langen Weg zurücklegen muss, wird sie auch „Japans letzte unberührte Wildnis“ genannt. Holzstege führen über das Plateau, im Sommer blühen Alpenpflanzen, und berühmte Gipfel umringen es von allen Seiten. Es ist die Landschaft eines Paradieses über den Wolken, die nur sieht, wer es bis hierher schafft.",
+  "quiz": "Wie wird das tief in den Nordalpen gelegene und schwer erreichbare Kumonotaira-Plateau genannt?"
+ },
+ {
+  "id": "16-10004",
+  "desc": "Sie sind am Berg Yakushi in Toyama angekommen. Der 2926 Meter hohe Berg im zentralen Teil der Nordalpen zählt zu den 100 berühmten Bergen Japans. An seiner Ostflanke reihen sich mehrere von Gletschern ausgeschürfte Geländeformen, sogenannte Kare, die als besonderes nationales Naturdenkmal ausgewiesen sind. Seine massige Gestalt und die großartigen Gratwanderungen begeistern Bergsteiger.",
+  "quiz": "Wie nennt man die von Gletschern ausgeschürften, schüsselförmigen Geländeformen an der Ostflanke des Berges Yakushi?"
+ },
+ {
+  "id": "16-10005",
+  "desc": "Sie sind bei den Hakuba Sanzan im Norden der Nordalpen angekommen. Die drei Gipfel Shirouma-dake, Shakushi-dake und Hakuba-Yari-ga-take reihen sich entlang der Grenze zwischen der Präfektur Toyama und der Präfektur Nagano. Im Sommer breiten sich entlang der Grate Blumenwiesen mit Alpenpflanzen aus, und das große Schneefeld Hakuba Daisekkei auf der Seite Naganos ist eine beliebte Route. Wer alle drei Gipfel überschreitet, kann die großartigen Ausblicke der Nordalpen in vollen Zügen genießen.",
+  "quiz": "Die Hakuba Sanzan bestehen aus drei Gipfeln: Welcher ist neben dem Shirouma-dake und dem Hakuba-Yari-ga-take der dritte?"
+ },
+ {
+  "id": "16-10006",
+  "desc": "Sie sind an der Kurobe-Schlucht angekommen. Der Kurobe-Fluss hat sie tief in die Nordalpen gegraben; sie ist eine der bedeutendsten V-förmigen Schluchten Japans, mit senkrechten Felswänden an beiden Ufern. Von Unazuki-Onsen bis Keyakidaira fährt die Torokko-Bahn, und auf der Fahrt über Eisenbrücken und durch Tunnel blickt man auf den smaragdgrünen Fluss. Im Herbst färben sich die Berghänge bunt, und die ganze Schlucht erstrahlt in prächtigen Farben.",
+  "quiz": "Wie heißt die kleine Bahn, die Besucher von Unazuki-Onsen tief in die Kurobe-Schlucht bringt?"
+ },
+ {
+  "id": "16-10007",
+  "desc": "Sie sind beim Jōhana-Hikiyama-Fest in Nanto angekommen. Bei diesem jedes Jahr im Mai stattfindenden Fest des Jōhana-Shinmeigū-Schreins ziehen Festwagen mit prächtigen Schnitzereien und Lackarbeiten durch die Stadt. Von den Iori-Yatai, die vor den Wagen herziehen, erklingen elegante Iori-Lieder zu Flöte und Shamisen. Das Fest gehört zum UNESCO-Immateriellen Kulturerbe „Yama, Hoko, Yatai“ und ist das prächtige Fest einer Stadt, die durch Seidenweberei aufblühte.",
+  "quiz": "Wie heißen die Lieder, die beim Jōhana-Hikiyama-Fest von den Iori-Yatai zu Flöte und Shamisen erklingen?"
+ },
+ {
+  "id": "16-10008",
+  "desc": "Sie sind bei den Gasshō-zukuri-Dörfern von Gokayama in Nanto angekommen. Die beiden Dörfer Ainokura und Suganuma sind zusammen mit Shirakawa-gō in der Präfektur Gifu als Weltkulturerbe eingetragen. Häuser mit steilen Strohdächern schmiegen sich in die Berge, und im Winter wird daraus eine traumhafte, verschneite Szenerie. Gokayama ist auch für die Herstellung von Washi-Papier und das Volkslied „Kokiriko-bushi“ bekannt, und die überlieferte Lebensweisheit ist hier noch lebendig.",
+  "quiz": "Welches Volkslied aus Gokayama, zu dem man mit der Sasara-Klapper tanzt, gilt als eines der ältesten Japans?"
+ },
+ {
+  "id": "16-10009",
+  "desc": "Sie sind am Berg Tsurugi in Kamiichi angekommen. Der 2999 Meter hohe, schroffe Felsgipfel, auch „Tempel aus Fels und Schnee“ genannt, ist ein Sehnsuchtsberg japanischer Bergsteiger. Als ein Vermessungstrupp der Meiji-Zeit den Gipfel erreichte, soll er dort unter anderem den Kopf eines alten Mönchsstabs gefunden haben – eine Episode, die im Roman und im Film „Tsurugidake: Ten no Ki“ dargestellt wurde. Seine scharf aufragende Gestalt überwältigt jeden Betrachter.",
+  "quiz": "Wie heißt der Roman von Nitta Jirō über den Vermessungstrupp der Meiji-Zeit und die Erstbesteigung des Berges Tsurugi?"
+ },
+ {
+  "id": "16-10010",
+  "desc": "Sie sind am Kurobe-Staudamm in Tateyama angekommen. Der Bogenstaudamm wurde in den 1960er-Jahren nach äußerst schwierigen Bauarbeiten fertiggestellt und ist der höchste Damm Japans. Bei den touristischen Wasserabgaben von Sommer bis Herbst schießen mehr als zehn Tonnen Wasser pro Sekunde donnernd hervor, und in der Gischt zeigt sich manchmal ein Regenbogen. Als Höhepunkt der Tateyama-Kurobe-Alpenroute zieht er viele Reisende an.",
+  "quiz": "Wie heißt das Ereignis am Kurobe-Staudamm, bei dem von Sommer bis Herbst mit Wucht Wasser abgelassen wird?"
+ },
+ {
+  "id": "16-10011",
+  "desc": "Sie sind bei den Alpenschneehühnern am Tateyama angekommen. Das Alpenschneehuhn ist ein Vogel der Hochgebirgsstufe und ein besonderes nationales Naturdenkmal; die Gegend um Murodō am Tateyama ist als guter Ort bekannt, um ihm zu begegnen. Im Sommer trägt es ein braun geflecktes, im Winter ein schneeweißes Gefieder und schützt sich so vor Fressfeinden. Wenn es am Wanderweg aus dem Schatten der Kriechkiefern auftaucht, ist das eine Belohnung für jeden Besucher der Hochgebirgswelt.",
+  "quiz": "Welche Farbe nimmt das Gefieder des Alpenschneehuhns am Tateyama, eines besonderen Naturdenkmals, im Winter an?"
+ },
+ {
+  "id": "16-10012",
+  "desc": "Sie sind am Shōmyō-Wasserfall in Tateyama angekommen. Der Wasserfall stürzt von der Midagahara-Hochebene am Tateyama herab, hat mit rund 350 Metern die größte Fallhöhe Japans und zählt zu den 100 schönsten Wasserfällen des Landes. In vier Stufen fällt das Wasser donnernd herab, und zur Schneeschmelze steigt die Wassermenge, was ihn noch gewaltiger macht. Vom Frühling bis zum Frühsommer erscheint daneben der Hannoki-Wasserfall, und zwei Wasserfälle stürzen Seite an Seite herab.",
+  "quiz": "Wie viele Meter beträgt ungefähr die Fallhöhe des Shōmyō-Wasserfalls am Tateyama, die größte in Japan?"
+ },
+ {
+  "id": "16-10013",
+  "desc": "Sie sind am Berg Tateyama angekommen. Neben dem Fuji und dem Hakusan ist er einer der drei heiligen Berge Japans; der Name bezeichnet eine Gruppe von Gipfeln um den höchsten, den Ōnanji-yama, und den Oyama. Über die Tateyama-Kurobe-Alpenroute gelangt man mit Verkehrsmitteln bis nach Murodō auf etwa 2450 Metern, und im Frühling entsteht dort der „Yuki no Ōtani“ mit hoch aufragenden Schneewänden. Auf dem Gipfel des Oyama steht der Gipfelschrein des Oyama-Schreins.",
+  "quiz": "Wie heißt die Straße zwischen hohen Schneewänden, die man im Frühling auf der Tateyama-Kurobe-Alpenroute sieht?"
+ },
+ {
+  "id": "17-10003",
+  "desc": "Sie sind im Teehausviertel Higashi Chaya, Kanazawa, angekommen. Das Teehausviertel wurde in der Edo-Zeit mit Erlaubnis des Kaga-Lehens eröffnet; schöne Stadthäuser mit rotbraunen Holzgittern säumen die gepflasterten Gassen, und das Viertel ist als nationales Schutzgebiet für Gruppen traditioneller Bauten ausgewiesen. In der Abenddämmerung hört man mitunter Shamisen-Klänge. Ein Vergnügen ist auch der Blick in Läden mit Süßigkeiten und Kunsthandwerk aus dem berühmten Blattgold Kanazawas.",
+  "quiz": "Wie nennt man die feinen Holzgitter an den Fenstern der Stadthäuser im Teehausviertel Higashi Chaya?"
+ },
+ {
+  "id": "17-10006",
+  "desc": "Sie sind am Tempel Myōryū-ji im Stadtteil Nomachi von Kanazawa angekommen. Der Tempel der Nichiren-Schule wurde als Gebetsstätte der Maeda-Familie des Kaga-Lehens errichtet und ist unter dem Spitznamen „Ninja-Tempel“ bekannt. Das Innere ist weit verwinkelter, als das Äußere vermuten lässt, mit zahlreichen Vorrichtungen, die gegen eindringende Feinde gedacht gewesen sein sollen, etwa versteckte Treppen, Fallgruben und Wachposten. Besichtigungen erfolgen mit Führung und bieten eine Überraschung nach der anderen.",
+  "quiz": "Unter welchem Spitznamen ist der Myōryū-ji mit seinen versteckten Treppen und Fallgruben allgemein bekannt?"
+ },
+ {
+  "id": "17-10009",
+  "desc": "Sie sind am Tempel Fushimi-ji im Stadtteil Teramachi von Kanazawa angekommen. Er liegt in einem Winkel des Tempelviertels Teramachi südlich des Flusses Sai. Im Zuge der Anlage der Burgstadt durch das Kaga-Lehen wurden in Teramachi viele Tempel zusammengeführt, und bis heute zieht sich hier ein ruhiges Stadtbild mit zahlreichen Tempeln hin. Wandern Sie durch die stimmungsvollen Gassen von Tempel zu Tempel und spüren Sie die vielen Schichten der Geschichte der Burgstadt Kanazawa.",
+  "quiz": "Worauf würden Sie bei einem Spaziergang durch das Tempelviertel Teramachi in Kanazawa am meisten achten?"
+ },
+ {
+  "id": "17-10053",
+  "desc": "Sie sind im Yuwaku-Onsen in Kanazawa angekommen. Der Kurort liegt in den Bergen jenseits der Innenstadt von Kanazawa und wird „Kanazawas verborgenes Refugium“ genannt. Er ist mit Takehisa Yumeji verbunden, einem Maler und Dichter der Taishō-Zeit, der hier weilte, und im Ort gibt es ein Museum zu seinem Gedenken. Verbringen Sie in den heißen Quellen dieses stillen Bergdorfs entspannte Stunden.",
+  "quiz": "Welcher Maler, ein herausragender Vertreter der Taishō-Romantik, ist mit Yuwaku-Onsen verbunden und hat dort ein Gedenkmuseum?"
+ },
+ {
+  "id": "17-10054",
+  "desc": "Sie sind im Fukatani-Onsen im Stadtteil Fukatanimachi von Kanazawa angekommen. Die heiße Quelle liegt in einem ruhigen Vorort nördlich der Innenstadt von Kanazawa. Kanazawa ist eine geschichtsträchtige Stadt, die als Burgstadt des reichen Kaga-Lehens mit seinen „einer Million Koku“ aufblühte; wer von Sehenswürdigkeiten wie dem Kenroku-en oder den Teehausvierteln aus etwas weiter fährt, findet auch solche ruhigen Bäder. Entspannen Sie sich zwischen den Besichtigungen gemütlich im Bad.",
+  "quiz": "Welche Sehenswürdigkeit möchten Sie als Nächstes besuchen, nachdem Sie sich zwischen Besichtigungen in Kanazawa in einer Vorort-Quelle erholt haben?"
+ },
+ {
+  "id": "17-10055",
+  "desc": "Sie sind im Kyokusui-Onsen im Stadtteil Nanamagarimachi von Kanazawa angekommen. Die heiße Quelle liegt in den Hügeln am Stadtrand von Kanazawa, umgeben von Feldern und ländlicher Landschaft. Auch der Name Kyokusui, „gewundener Bach“, hat einen eleganten Klang. Gönnen Sie Ihren vom Bummel durch die Burgstadt müden Füßen eine Pause im warmen Wasser und genießen Sie die gelassene Luft des ländlichen Kaga.",
+  "quiz": "Welche typische Kanazawa-Süßigkeit, ein Wagashi, würden Sie sich nach dem Bad aussuchen?"
+ },
+ {
+  "id": "17-10091",
+  "desc": "Sie sind am Berg Akakura im Ortsteil Mihikimachi von Nanao angekommen. Der Berg im Süden von Nanao an der Nanao-Bucht wird seit alters von den Menschen der Gegend als Berg des Glaubens geschätzt. Beim Gang über den bewaldeten Berg umfängt einen die ruhige Atmosphäre der ländlichen Landschaft von Noto. Blicken Sie vom Berg auf die Dörfer hinab und spüren Sie die Verbindung von Natur und Glauben in Noto.",
+  "quiz": "Die Farben des Waldes welcher Jahreszeit möchten Sie bei einer Wanderung durch die ländliche Landschaft von Noto am meisten genießen?"
+ },
+ {
+  "id": "17-10092",
+  "desc": "Sie sind am Berg Bessho im Ortsteil Nakajima von Nanao angekommen. Auf dem Berg in der Mitte der Halbinsel Noto befindet sich eine Raststätte der Schnellstraße Noto-Satoyama-Kaidō. Von der Aussichtsplattform überblickt man die Insel Notojima in der Nanao-Bucht und das ruhige Wasser der Innenbucht, und viele legen hier während einer Autofahrt einen Halt ein. Genießen Sie den Rundblick auf eine typische Noto-Landschaft, in der ländliches Hügelland und Meer ineinander übergehen.",
+  "quiz": "Welche große Insel sieht man von der Aussichtsplattform am Berg Bessho in der Nanao-Bucht liegen?"
+ },
+ {
+  "id": "17-10095",
+  "desc": "Sie sind an der Burgruine Nanao in Nanao angekommen. Es sind die Reste einer riesigen Bergburg, die in der Zeit der streitenden Reiche vom Hatakeyama-Klan, den Militärgouverneuren von Noto, errichtet wurde; sie zählt zu den fünf großen Bergburgen Japans. Bekannt ist auch, dass Uesugi Kenshin sie eroberte, und auf dem Berg sind vielfach gestaffelte Steinmauern erhalten. Vom Platz des Hauptburghofs überblickt man die Nanao-Bucht und Notojima und erkennt gut, dass dies eine natürliche Festung war.",
+  "quiz": "Welcher Klan errichtete die Burg Nanao und herrschte dort in der Zeit der streitenden Reiche als Militärgouverneur von Noto?"
+ },
+ {
+  "id": "17-10110",
+  "desc": "Sie sind im Wakura-Onsen in Nanao angekommen. Der Überlieferung nach begann er damit, dass heißes Wasser aus dem Meer der Nanao-Bucht hervorquoll; er ist der bekannteste Kurort von Noto. Große Ryokan reihen sich am Ufer, und beim Baden blickt man auf die ruhige Nanao-Bucht und Notojima. Beim Erdbeben auf der Halbinsel Noto erlitt der Ort schwere Schäden, setzt seinen Weg zum Wiederaufbau aber fort.",
+  "quiz": "Zu welcher Tageszeit würden Sie im Wakura-Onsen an der Nanao-Bucht beim Baden am liebsten aufs Meer blicken?"
+ },
+ {
+  "id": "17-10111",
+  "desc": "Sie sind im Yukawa-Onsen im Ortsteil Yukawamachi von Nanao angekommen. Nanao ist eine Hafenstadt an der Nanao-Bucht nahe dem Ansatz der Halbinsel Noto und blühte seit alters als Zentrum von Noto auf. Neben Wakura-Onsen gibt es in der Stadt auch solche heißen Quellen, in denen man in ländlicher Stille baden kann. Genießen Sie die schlichte Wärme des Wassers zusammen mit den Meeresfrüchten von Noto.",
+  "quiz": "Über welche Meeresfrüchte aus der Nanao-Bucht würden Sie sich beim Abendessen in einem Onsen-Gasthaus in Noto am meisten freuen?"
+ },
+ {
+  "id": "17-10112",
+  "desc": "Sie sind im Akasaki-Onsen im Ortsteil Ōtamachi von Nanao angekommen. Die heiße Quelle liegt nahe der Nanao-Bucht, wo man der Landschaft des ruhigen Binnenmeers von Noto ganz nah ist. Die Nanao-Bucht hat sanfte Wellen und ist als reiches Meer bekannt, in dem unter anderem Austern gezüchtet werden. Wärmen Sie sich im Bad dieses Küstenorts in Ruhe auf und erleben Sie eine Lebensweise, die von Land und Meer Notos geprägt ist.",
+  "quiz": "Welche Muschel, die in der ruhigen Nanao-Bucht in Noto häufig gezüchtet wird, hat im Winter Saison?"
+ },
+ {
+  "id": "17-10158",
+  "desc": "Sie sind am Tempel Natadera in Komatsu angekommen. Der alte Tempel soll von Taichō gegründet worden sein, der in der Nara-Zeit den Hakusan erschloss, und auf seinem Gelände ragt ein weißer Felshügel namens „Kigan Yūsenkyō“ empor. Matsuo Bashō machte auf seiner Reise „Oku no Hosomichi“ hier Station und dichtete das Haiku „Weißer als die Steine von Ishiyama – der Herbstwind“. Im Herbst schmückt buntes Laub die bizarren Felsen, und das Gelände ist von atemberaubender Schönheit.",
+  "quiz": "Das Haiku, das Matsuo Bashō am Natadera dichtete, beginnt mit „Weißer als die Steine von Ishiyama“. Wie geht es weiter?"
+ },
+ {
+  "id": "17-10159",
+  "desc": "Sie sind im Ōkuradake-Kōgen-Hochland im Ortsteil Ogoya von Komatsu angekommen. Das Hochland im Süden von Komatsu nahe dem Hakusan-Gebirge ist als Freizeitort beliebt, mit Skifahren im Winter sowie Camping und Wandern im Sommer. Von der Hochebene blickt man auf die Kaga-Ebene und das Japanische Meer und verbringt in klarer Luft befreiende Stunden. Nachts ist auch der sternenübersäte Himmel ein Höhepunkt.",
+  "quiz": "Welches Sternbild würden Sie beim Camping in einem Hochland wie dem Ōkuradake-Kōgen am Nachthimmel suchen?"
+ },
+ {
+  "id": "17-10160",
+  "desc": "Sie sind an der Aramata-Schlucht im Ortsteil Akasemachi von Komatsu angekommen. Der Gōgo-Fluss hat diese Schlucht in die Berge gegraben; zwischen den Felsen fließt klares Wasser, und grüne Bäume bedecken beide Ufer. Im Sommer kommen viele Menschen auf der Suche nach Abkühlung, im Herbst färbt sich die Schlucht bunt. In der Nähe liegt auch der Akase-Staudamm – ein Ort, an dem man die Natur der Bergdörfer von Komatsu in Ruhe genießen kann.",
+  "quiz": "Wie würden Sie Ihre Zeit am Ufer des klaren Flusses verbringen, wenn Sie eine Bergschlucht wie die Aramata-Schlucht besuchen?"
+ },
+ {
+  "id": "17-10164",
+  "desc": "Sie sind am Komatsu-Tenmangū-Schrein im Stadtteil Tenjinmachi von Komatsu angekommen. Der Schrein wurde in der Edo-Zeit von Maeda Toshitsune, dem dritten Fürsten des Kaga-Lehens, gegründet und ist Sugawara no Michizane geweiht, dem Gott der Gelehrsamkeit. Er liegt am Ufer des Kakehashi-Flusses, und viele Prüflinge kommen hierher, um für bestandene Prüfungen zu beten. Auf dem Gelände stehen Pflaumenbäume, deren Blüten den Schrein im zeitigen Frühjahr schmücken.",
+  "quiz": "Welcher dritte Fürst des Kaga-Lehens gründete den Komatsu-Tenmangū-Schrein, der dem Gott der Gelehrsamkeit geweiht ist?"
+ },
+ {
+  "id": "17-10179",
+  "desc": "Sie sind im Awazu-Onsen in Komatsu angekommen. Der Überlieferung nach wurde die Quelle von Taichō erschlossen, der in der Nara-Zeit den Hakusan zugänglich machte; sie ist einer der alten Kurorte der Region Hokuriku, und traditionsreiche Ryokan mit langer Geschichte hüten bis heute das Wasser. Im Ort gibt es auch das öffentliche Bad Sōyu, in dem man unkompliziert baden kann. Spüren Sie, umhüllt vom Dampf Kagas, die Geschichte dieser über tausend Jahre alten Quellen.",
+  "quiz": "Welcher Mönch der Nara-Zeit, der den Hakusan erschloss, soll das Awazu-Onsen in Kaga gegründet haben?"
+ },
+ {
+  "id": "17-10180",
+  "desc": "Sie sind im Kiba-Onsen im Stadtteil Kibamachi von Komatsu angekommen. Die nahe Lagune Kibagata bewahrt eine reiche Natur am Wasser, wird von Spazierwegen umrundet, und an klaren Tagen sieht man jenseits der Wasserfläche den schneebedeckten Hakusan. Baden Sie am Ufer dieser Lagune, deren Landschaft man zu allen Jahreszeiten genießen kann, in aller Ruhe und lindern Sie die Müdigkeit der Reise.",
+  "quiz": "Welchen heiligen Berg sieht man an klaren Tagen vom Ufer der Kibagata in Komatsu jenseits der Wasserfläche?"
+ },
+ {
+  "id": "17-10182",
+  "desc": "Sie sind im Akoudani-Onsen im Ortsteil Nakaumimachi von Komatsu angekommen. Die heiße Quelle liegt am Stadtrand von Komatsu in einem Tal, das von der Kaga-Ebene in die Berge führt. Komatsu blühte als wichtige Stadt der Provinz Kaga auf und ist zudem als Herstellungsort von Kutani-Porzellan bekannt. Wärmen Sie sich in der Quelle dieses stillen Tals auf und setzen Sie Ihre Reise nach dem Bad mit dem traditionellen Kunsthandwerk Kagas fort.",
+  "quiz": "Welches Gefäß würden Sie sich wünschen, wenn Sie in Komatsu, der Heimat des Kutani-Porzellans, ein Stück als Mitbringsel auswählen?"
+ },
+ {
+  "id": "17-10208",
+  "desc": "Sie sind an den Reisterrassen Shiroyone Senmaida in Wajima angekommen. An einem steilen Hang über dem Japanischen Meer reihen sich unzählige kleine Reisfelder übereinander, und diese Landschaft, in der Meer und Felder eins werden, ist ein Sinnbild für Noto. Als Teil von „Notos Satoyama und Satoumi“ ist sie auch als Weltagrarerbe anerkannt. Beim Erdbeben auf der Halbinsel Noto wurden die Terrassen beschädigt, doch dank der Menschen, die sie pflegen, schreitet die Wiederherstellung voran.",
+  "quiz": "Als welches internationale Erbe ist „Notos Satoyama und Satoumi“ einschließlich der Reisterrassen Shiroyone Senmaida anerkannt?"
+ },
+ {
+  "id": "17-10209",
+  "desc": "Sie sind auf der Insel Hegurajima in Wajima angekommen. Die kleine Insel liegt weit nördlich des Hafens von Wajima im Japanischen Meer und ist seit langem als Stützpunkt der Ama-Taucherinnen bekannt. Obwohl sie klein und flach ist, dient sie im Frühling und Herbst Zugvögeln als Rastplatz und ist ein Sehnsuchtsziel für Vogelbeobachter, die hier viele seltene Arten sehen können. Genießen Sie das klare Meer und die ruhige Zeit.",
+  "quiz": "Wie heißt die auf Hegurajima seit alters überlieferte Fischerei, bei der man ins Meer taucht, um Abalonen und Turbanschnecken zu sammeln?"
+ },
+ {
+  "id": "17-10222",
+  "desc": "Sie sind im Wajima-Onsengebiet in Wajima angekommen. Wajima ist als Herstellungsort des robusten und schönen Lackwerks „Wajima-nuri“ bekannt, und die Unterkünfte liegen verstreut im Stadtzentrum, etwa in Kawaimachi. Das Erdbeben auf der Halbinsel Noto richtete in der Stadt, auch an der Straße des Morgenmarkts, schwere Schäden an, doch die Menschen arbeiten weiter am Wiederaufbau. Denken Sie beim Baden an die Handwerkskultur dieser Lackstadt.",
+  "quiz": "Wie heißt das robuste Lackwerk aus Wajima, bei dem viele Lackschichten auf einen Grund aus heimischer Kieselgur aufgetragen werden?"
+ },
+ {
+  "id": "17-10223",
+  "desc": "Sie sind im Nebuta-Onsen im Ortsteil Ōnomachi von Wajima angekommen. Die heiße Quelle liegt etwas abseits der Innenstadt von Wajima an der Seite des Japanischen Meeres, und man badet in ruhiger Küstenumgebung. Notos Außenküste, die Sotoura, ist eine abwechslungsreiche Küste, an die im Winter raue Wellen schlagen. Wärmen Sie sich in diesem bei Einheimischen beliebten Bad auf und spüren Sie die Meeresbrise von Noto.",
+  "quiz": "Welche winterlichen Meeresfrüchte möchten Sie nach dem Bad an der Außenküste von Noto vor Ort probieren?"
+ },
+ {
+  "id": "17-10241",
+  "desc": "Sie sind am Kap Saruyama im Ortsteil Monzen von Wajima angekommen. Das Kap an der Westseite der Halbinsel Noto ragt in die Sotoura hinaus und ist ein spektakulärer Ort mit Klippen, die steil ins Japanische Meer abfallen. Im zeitigen Frühjahr wachsen an den Hängen Leberblümchen, die „Yukiwarisō“, in Gruppen und öffnen ihre zarten Blüten, und auf dem Kap steht ein Leuchtturm. Spüren Sie beim Blick auf das weite Panorama des Japanischen Meeres die Strenge und die Schönheit der Natur Notos.",
+  "quiz": "Welche zarte Blume wächst im zeitigen Frühjahr in Gruppen an den Hängen des Kaps Saruyama und lugt aus dem Schnee hervor?"
+ },
+ {
+  "id": "17-10247",
+  "desc": "Sie sind beim großen Fest des Tsurugiji-Hachiman-Schreins im Ortsteil Tsurugiji von Monzen, Wajima, angekommen. Tsurugiji ist eine Siedlung am Japanischen Meer auf der Westseite der Halbinsel Noto. Bei den Festen in Noto werden oft große Laternen, sogenannte „Kiriko“, und tragbare Schreine mitgeführt, und die ganze Gemeinschaft trägt das Fest. Wenn in der Dunkelheit die Lichter leuchten und die Rufe widerhallen, spüren Sie die Leidenschaft der Menschen von Noto für ihre Feste.",
+  "quiz": "Wie nennt man bei den Festen in Noto die großen, hohen Laternen, die erleuchtet und von vielen Menschen getragen werden?"
+ },
+ {
+  "id": "17-10268",
+  "desc": "Sie sind im Suzu-Onsen im Ortsteil Hōryūmachi von Suzu angekommen. Suzu an der Spitze der Halbinsel Noto hat sowohl die ruhige Innenküste als auch die raue Außenküste. Vor Hōryūmachi liegt die Insel Mitsukejima, die wegen ihrer Form auch „Gunkanjima“, Kriegsschiffinsel, genannt wird und zu den bekanntesten Landschaften Notos zählt. Entspannen Sie in den Quellen dieses Ortes am Ende des Landes, wo man das Meer überall spürt.",
+  "quiz": "Wie heißt die Insel vor Hōryūmachi in Suzu, die wegen ihrer Form auch Kriegsschiffinsel genannt wird?"
+ },
+ {
+  "id": "17-10269",
+  "desc": "Sie sind im Yoshigaura-Onsen im Ortsteil Jike von Misaki, Suzu, angekommen. Die Küstenquelle an der Spitze der Halbinsel Noto liegt nahe dem Kap Rokkōzaki, und ihr von Lampen erleuchtetes Gasthaus vermittelt den Reiz einer versteckten Quelle. Sie liegt still im Inneren einer von Klippen umgebenen Bucht, und ihr Reiz ist eine Ruhe, in der nur das Rauschen der Wellen zu hören ist. Verbringen Sie eine Nacht am Ende des Landes im sanften Lampenlicht.",
+  "quiz": "Welches Geräusch möchten Sie in einer Nacht bei Lampenlicht in einer versteckten Quelle an der Spitze der Halbinsel Noto hören?"
+ },
+ {
+  "id": "17-10270",
+  "desc": "Sie sind im Hachigasaki-Onsen in Suzu angekommen. Die nahe Hachigasaki-Küste ist ein schöner Strand mit weißem Sand, an dem im Sommer viele Badegäste sind. Suzu an der Spitze der Halbinsel Noto ist auch für die Salzgewinnung nach der Agehama-Methode bekannt, bei der nach traditionellem Verfahren gearbeitet wird. Genießen Sie die offene Küstenlandschaft und lindern Sie in aller Ruhe Ihre Müdigkeit im Bad.",
+  "quiz": "Wie heißt das an der Küste von Suzu überlieferte traditionelle Verfahren, bei dem Meerwasser auf Sand verteilt und in der Sonne zu Salz getrocknet wird?"
+ },
+ {
+  "id": "17-10293",
+  "desc": "Sie sind beim Jike-Kiriko-Fest im Ortsteil Jike von Misaki, Suzu, angekommen. In Noto finden von Sommer bis Herbst vielerorts Kiriko-Feste statt, bei denen große Laternen, die „Kiriko“, von vielen Menschen durch die Straßen getragen werden. Die Kiriko von Jike sind für ihre besondere Größe bekannt, und der Anblick ihrer in den Nachthimmel ragenden Lichter, die das Dorf erhellen, ist überwältigend. Erleben Sie die Festnacht, in der die Menschen von Noto so leidenschaftlich sind wie sonst nie im Jahr.",
+  "quiz": "Was schätzen Sie, wie viele Menschen beim Jike-Kiriko-Fest eine der riesigen Kiriko tragen, die in den Nachthimmel ragen?"
+ },
+ {
+  "id": "17-10298",
+  "desc": "Sie sind im Yamashiro-Onsen in Kaga angekommen. Der Überlieferung nach wurde er in der Nara-Zeit vom Mönch Gyōki gegründet; er ist einer der bedeutendsten Kurorte der Region Hokuriku, mit dem öffentlichen Bad Sōyu und dem in seiner Meiji-Gestalt rekonstruierten Kosōyu im Zentrum. Das Ortsbild, in dem Ryokan und Läden die Bäder umgeben, wird „Yu no Kuruwa“ genannt. Der Ort ist auch mit Kitaōji Rosanjin verbunden, und eine Kultur der Gefäße, etwa des Kutani-Porzellans, ist hier lebendig.",
+  "quiz": "Wie heißt das Ortsbild im Zentrum von Yamashiro-Onsen, in dem Gasthäuser und Läden rund um das öffentliche Bad angeordnet sind?"
+ },
+ {
+  "id": "17-10299",
+  "desc": "Sie sind im Yamanaka-Onsen in Kaga angekommen. Der Kurort erstreckt sich entlang der Kakusenkei, der Schlucht des Daishōji-Flusses; Matsuo Bashō verweilte hier auf seiner Reise „Oku no Hosomichi“ lange und rühmte die vortrefflichen Quellen. Über die Schlucht spannen sich die ganz aus Zypressenholz gebaute Kōrogi-Brücke und die S-förmige Ayatori-Brücke, und man kann auf dem Spazierweg wandern. Der Ort ist zudem Heimat des Yamanaka-Lackwerks, in dem die Kunst des Holzdrechselns glänzt.",
+  "quiz": "Wie heißt die stimmungsvolle, ganz aus Zypressenholz gebaute Brücke über die Kakusenkei-Schlucht im Yamanaka-Onsen?"
+ },
+ {
+  "id": "17-10303",
+  "desc": "Sie sind am Tempel Zenshō-ji im Ortsteil Daishōji von Kaga angekommen. Der Tempel der Sōtō-Zen-Schule ist mit der Yamaguchi-Familie verbunden, den Fürsten des Daishōji-Lehens; in seiner Rakan-Halle stehen Statuen der Fünfhundert Arhats, deren unterschiedliche Gesichter einen in ihren Bann ziehen. Bekannt ist er auch als der Tempel, in dem Matsuo Bashō und sein Schüler Sora auf ihrer Reise „Oku no Hosomichi“ übernachteten. Besuchen Sie ihn zusammen mit den ruhigen Straßen der Burgstadt Daishōji.",
+  "quiz": "Wie viele Arhat-Statuen stehen der Überlieferung nach insgesamt in der Rakan-Halle des Zenshō-ji?"
+ },
+ {
+  "id": "17-10316",
+  "desc": "Sie sind im Katayamazu-Onsen in Kaga angekommen. Der Kurort erstreckt sich am Ufer der Lagune Shibayamagata; Ryokan säumen das Ufer, und über das Wasser hinweg sieht man den heiligen Hakusan. An klaren Tagen spiegelt sich der schneebedeckte Hakusan im See, und der Reiz liegt in der Landschaft, die vom Morgen bis zum Abend ihr Gesicht wechselt. Spazieren Sie auf dem Uferweg und genießen Sie die Stimmung eines Kurorts am Wasser.",
+  "quiz": "Wie heißt der See, an dessen Ufer sich Katayamazu-Onsen mit Blick auf den Hakusan erstreckt?"
+ },
+ {
+  "id": "17-10317",
+  "desc": "Sie sind im Shibayama-Onsen im Ortsteil Shibayamamachi von Kaga angekommen. Die heiße Quelle liegt am Ufer der Lagune Shibayamagata, und man badet inmitten einer ruhigen Uferlandschaft. Auf der Lagune versammeln sich Wasservögel, und an klaren Tagen sieht man in der Ferne den Hakusan. Die Quelle liegt nah am Zentrum des Kaga-Onsengebiets und hat eine gelassene Atmosphäre, in der man mit Blick auf den See entspannen kann.",
+  "quiz": "Welche Szenerie würden Sie in der heißen Quelle am Ufer der Shibayamagata am liebsten auf der Wasserfläche gespiegelt sehen?"
+ },
+ {
+  "id": "17-10346",
+  "desc": "Sie sind an der Ochigata-Lagune in Hakui angekommen. Die Lagune liegt am Ansatz der Halbinsel Noto, umgeben von Ebene und Feldern. Im Winter kommen viele Zwergschwäne aus dem Norden hierher, und der Ort ist als Überwinterungsgebiet bekannt, in dem man sie in den Reisfeldern und auf dem Wasser rasten sieht. Der winterliche Anblick der in Schwärmen fliegenden weißen Vögel gehört zu den jahreszeitlichen Bildern von Hakui.",
+  "quiz": "Welcher große weiße Zugvogel kommt im Winter in Schwärmen aus dem Norden zur Ochigata-Lagune?"
+ },
+ {
+  "id": "17-10348",
+  "desc": "Sie sind am Keta-Taisha-Schrein in Hakui angekommen. Als Ichinomiya, ranghöchster Schrein der Provinz Noto, wird er seit alters verehrt; er ist Ōkuninushi no Mikoto geweiht, und viele Besucher kommen, weil die Gottheit als Stifter guter Verbindungen gilt. Hinter den Schreingebäuden erstreckt sich der „Irazu no Mori“, ein Wald, den Menschen seit alters nicht betreten dürfen, und eine heilige Stimmung erfüllt den Ort. Das Gelände liegt nahe dem Japanischen Meer.",
+  "quiz": "Wie heißt der Wald hinter den Gebäuden des Keta-Taisha-Schreins, den Menschen seit alters nicht betreten dürfen?"
+ },
+ {
+  "id": "17-10350",
+  "desc": "Sie sind am Tempel Yōkō-ji im Ortsteil Sakaimachi von Hakui angekommen. Der alte Tempel wurde in der Kamakura-Zeit von Keizan Jōkin der Sōtō-Zen-Schule gegründet, und seine Gebäude stehen still in den Bergen von Noto. Auf dem von Zedernhainen gesäumten Zugangsweg spürt man die klare, strenge Luft eines Zen-Tempels. Genießen Sie die Stimmung eines Bergtempels, der mit frischem Grün, Herbstlaub und Schneelandschaft zu jeder Jahreszeit ein anderes Gesicht zeigt.",
+  "quiz": "Welcher Mönch der Kamakura-Zeit gründete den Yōkō-ji und spielte eine große Rolle bei der Entwicklung der Sōtō-Zen-Schule?"
+ },
+ {
+  "id": "17-10366",
+  "desc": "Sie sind beim Pagodenfest am Tempel Myōjō-ji im Ortsteil Takidanimachi von Hakui angekommen. Der Myōjō-ji ist ein bedeutender Tempel der Nichiren-Schule, dessen Hallen und Pagode unter der Schirmherrschaft der Maeda-Familie des Kaga-Lehens ausgebaut wurden; die fünfstöckige Pagode, die aus dem Grün aufragt, ist sein Wahrzeichen. Am Festtag versammeln sich viele Menschen auf dem Gelände, und es herrscht ein ungewohnt lebhaftes Treiben. Genießen Sie die Festatmosphäre vor der Kulisse der historischen Tempelbauten.",
+  "quiz": "Aus welchem Blickwinkel würden Sie die fünfstöckige Pagode des Myōjō-ji fotografieren, wenn Sie zu ihr hinaufschauen?"
+ },
+ {
+  "id": "17-10385",
+  "desc": "Sie sind am Berg Hakusan in Hakusan angekommen. Der 2702 Meter hohe Berg erhebt sich an der Grenze zwischen der Präfektur Ishikawa und der Präfektur Gifu und zählt zusammen mit dem Fuji und dem Tateyama zu den drei heiligen Bergen Japans. Er soll in der Nara-Zeit von Taichō erschlossen worden sein und ist der Ursprung der Verehrung in den Hakusan-Schreinen ganz Japans. Im Sommer blühen im Gipfelbereich Alpenpflanzen, die den Namen Hakusan tragen, und viele Bergsteiger kommen, um den Sonnenaufgang zu erleben.",
+  "quiz": "Welcher Berg, der sich über die Präfektur Ishikawa und die Präfektur Gifu erstreckt, zählt zusammen mit dem Fuji und dem Tateyama zu den drei heiligen Bergen Japans?"
+ }
+]
