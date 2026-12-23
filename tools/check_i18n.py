@@ -127,7 +127,9 @@ def check(lang, strict):
             check_text(lang, f"{s['id']} desc", g.get("desc"), s["desc_en"], errs)
             check_text(lang, f"{s['id']} quiz", g.get("quiz"), s["quiz_en"], errs)
             d = g.get("desc") or ""
-            if s["desc"] and len(d) < len(s["desc_en"]) * 0.25:
+            # 漢字・ハングルの言語は英語より字数がずっと少ないので、日本語の字数と比べる
+            short = len(d) < len(s["desc"]) * 0.4 if lang in ("zh-TW", "ko") else len(d) < len(s["desc_en"]) * 0.25
+            if s["desc"] and short:
                 errs.append(f"{s['id']} desc: 短すぎる（訳し落とし？）")
     if strict:
         errs += [f"未作成: {m}" for m in missing]
