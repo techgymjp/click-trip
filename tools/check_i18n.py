@@ -29,7 +29,7 @@ LATIN_WORD = re.compile(r"[A-Za-z]{2,}")
 SHINJITAI = set("広沢駅県区気浜桜竜国関辺峡湾鉄売読発転円図団属戦払変恵栄営覚観歓権顕験剣険検径経軽継芸鶏渓穏価画会絵拡楽学巻勧陥帰犠旧拠挙狭尭暁駆勲薫茎掲蛍撃倹圏献厳効恒黄鉱号黒砕済斎剤雑参蚕惨賛残糸歯児辞湿実写釈寿収従渋獣縦粛処叙奨将称渉焼証乗剰条浄状畳譲醸嘱触寝晋尽粋酔随髄数枢瀬声静窃摂専浅践銭潜繊禅双壮争荘捜挿巣装総騒増蔵臓続堕対体帯滞滝択担単胆断弾遅昼虫鋳庁徴聴勅逓点伝灯当党盗稲闘徳独届縄弐悩脳覇拝廃麦髪抜蛮仏塀弁舗歩宝豊訳薬与誉揺様謡来頼乱覧両猟緑涙塁励礼霊齢暦歴恋炉労楼禄録")
 # 英語が残っているかの目安（ラテン文字の言語用）
 EN_WORDS = re.compile(r"\b(the|and|of|with|which|is|are|was|were|this|that|from|its|for|known|built|famous|visitors)\b", re.I)
-JUNK = re.compile(r"\*\*|<[a-z/]|\\n|TODO|TBD|\[\[|\]\]|```|\{\{|\}\}|^\s|\s$|\s{2,}|undefined|null|N/A")
+JUNK = re.compile(r"\*\*|<[a-z/]|\\n|TODO|TBD|\[\[|\]\]|```|\{\{|\}\}|^\s|\s$|\s{2,}|\bundefined\b|\bnull\b|\bN/A\b")
 SCRIPT = {"ko": HANGUL, "zh-TW": HAN, "ru": CYR, "th": THAI, "ar": ARAB}
 
 

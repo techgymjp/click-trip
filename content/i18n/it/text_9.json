@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "43-10177",
+  "desc": "Benvenuti a Kikuchi Onsen, le terme che sgorgano a Waifu, nel cuore della città di Kikuchi. Famose per l'acqua morbida e delicata sulla pelle, contano numerosi ryokan e hotel raccolti nel centro abitato. Nel Medioevo questa città storica fu la roccaforte del clan Kikuchi, e con una breve deviazione si raggiunge la gola di Kikuchi, splendida per i suoi corsi d'acqua limpidi e il verde. Dopo il bagno è piacevole passeggiare cogliendo le tracce dell'antica città castello.",
+  "quiz": "Dopo un bagno a Kikuchi Onsen, quale specialità locale vorreste assaggiare in città?"
+ },
+ {
+  "id": "43-10198",
+  "desc": "Benvenuti al Santuario Awashima, a Shinkai-machi, nella città di Uto. Sorge in una zona tranquilla vicino al mare di Ariake ed è noto per un torii (portale shintoista) piccolissimo attraverso cui i visitatori passano esprimendo un desiderio. Vederli piegarsi per infilarsi sotto il portale è una scena che strappa un sorriso, e qui arrivano fedeli che pregano per la salute e per un parto sereno. Godetevi con calma la visita in questo recinto semplice e raccolto.",
+  "quiz": "Come passereste sotto il minuscolo torii del Santuario Awashima? Se l'avete già fatto, com'è andata?"
+ },
+ {
+  "id": "43-10201",
+  "desc": "Benvenuti al Santuario Nishioka, a Jinme-machi, nella città di Uto. Venerato da lungo tempo dagli abitanti di Uto, ha un recinto circondato dagli alberi dove si respira un'atmosfera quieta. Uto si trova alla base della penisola omonima ed è una città disseminata di luoghi storici, come le tracce dell'antica città castello e l'acquedotto in pietra di Todoroki. Dopo la visita, fate una passeggiata in città per scoprire la storia di Uto.",
+  "quiz": "Uto, la città del Santuario Nishioka, ha un acquedotto in pietra costruito nel periodo Edo. Come si chiama?"
+ },
+ {
+  "id": "43-10216",
+  "desc": "Benvenuti a Matsushima Onsen, a Matsushima-machi, nella città di Kamiamakusa. Si trova nell'area panoramica di Amakusa Matsushima, dove isole grandi e piccole punteggiano il mare, e dalle finestre delle locande e dai bagni all'aperto si ammira questo arcipelago. Il paesaggio dei Cinque Ponti di Amakusa che collegano le isole è particolarmente bello al tramonto, e immergersi nell'acqua calda guardando il sole che scende nel mare è un'esperienza speciale. Anche i piatti di pesce freschissimo sono uno dei piaceri del viaggio.",
+  "quiz": "Tra i Cinque Ponti di Amakusa che collegano le isole, quale soprannome è stato dato al Ponte n. 1?"
+ },
+ {
+  "id": "43-10217",
+  "desc": "Benvenuti a Oyano Onsen, sull'isola di Oyano, nella città di Kamiamakusa. L'isola si raggiunge con un ponte appena oltre la penisola di Uto, e le sue sorgenti termali sono sparse in un paesaggio tranquillo circondato dal mare. Oyano è nota anche per il legame con Amakusa Shiro e ospita strutture che ne ripercorrono la storia. Dopo aver respirato la brezza marina, riscaldatevi con calma alle terme e gustate i frutti del mare.",
+  "quiz": "Chi era il ragazzo legato all'isola di Oyano che divenne il capo supremo della rivolta di Shimabara-Amakusa?"
+ },
+ {
+  "id": "43-10223",
+  "desc": "Benvenuti al Parco Nishiko, a Misumi-machi, nella città di Uki. Il porto ovest di Misumi, costruito in epoca Meiji, conserva ancora le banchine in pietra, i canali e gli edifici in stile occidentale di allora, ed è iscritto nel Patrimonio culturale mondiale come parte dei Siti della rivoluzione industriale Meiji in Giappone. Passeggiate senza fretta tra i muri di pietra ordinatamente allineati lungo il mare e gli edifici dal fascino retrò.",
+  "quiz": "Ingegneri di quale Paese parteciparono al progetto delle banchine in pietra del porto ovest di Misumi?"
+ },
+ {
+  "id": "43-10235",
+  "desc": "Benvenuti al Monte Aso, nella città di Aso. All'interno di una delle caldere più grandi del mondo si innalzano vette come il Nakadake e il Takadake, e dal cratere del Nakadake si leva ancora oggi il fumo vulcanico. Dentro la caldera si estendono paesi e campi coltivati, in un paesaggio unico dove la gente vive da sempre accanto al vulcano. Verificate lo stato dell'attività vulcanica e godetevi questo panorama grandioso.",
+  "quiz": "Tra i Cinque Picchi di Aso che svettano al centro del Monte Aso, qual è il più alto?"
+ },
+ {
+  "id": "43-10236",
+  "desc": "Benvenuti a Kusasenri, ad Aso. È una vasta prateria ai piedi del monte Eboshi, dove intorno agli stagni formati dall'acqua piovana si vedono i cavalli brucare in tutta tranquillità. Alle spalle si scorge il Nakadake che sbuffa fumo, in un panorama aperto tipico di Aso. Si può anche andare a cavallo, e dalla primavera all'estate la prateria verdeggiante diventa ancora più bella.",
+  "quiz": "Quali animali si vedono pascolare tranquilli sulla prateria di Kusasenri?"
+ },
+ {
+  "id": "43-10239",
+  "desc": "Benvenuti al Santuario Aso, a Ichinomiya-machi, nella città di Aso. Dedicato alle divinità del Monte Aso, è l'ichinomiya (santuario di rango più alto) dell'antica provincia di Higo ed è noto per il suo raro viale d'accesso laterale. L'imponente portale a torre crollò nel terremoto di Kumamoto del 2016, ma dopo il restauro è tornato in piedi. Nel borgo davanti al santuario sgorgano numerose sorgenti, e si può fare il giro delle fontane assaggiando qualche specialità lungo la strada.",
+  "quiz": "Il viale d'accesso al Santuario Aso non arriva di fronte all'edificio di culto, ma di lato. Come si chiama questo insolito viale?"
+ },
+ {
+  "id": "43-10289",
+  "desc": "Benvenuti a Samata Onsen, nella cittadina di Misato. È una tranquilla località termale immersa tra montagne verdissime, molto amata anche dalla gente del posto. Misato è nota per i numerosi ponti in pietra del periodo Edo giunti fino a oggi, e si può fare un giro dei ponti ad arco in pietra, a cominciare dal ponte Reidai. Ammirando il paesaggio di campagna, lasciate che le terme sciolgano la stanchezza del viaggio.",
+  "quiz": "Come si chiama un ponte costruito con pietre incastrate tra loro, come il ponte Reidai di Misato?"
+ },
+ {
+  "id": "43-10305",
+  "desc": "Benvenuti a Mikawa Onsen, a Otaguro, nella cittadina di Nagomi. Sono terme di campagna in un paesaggio tranquillo di colline, nella parte settentrionale della prefettura di Kumamoto. Nagomi è nota anche come città dei kofun (antichi tumuli funerari), con luoghi che evocano la storia antica, come il kofun di Eta Funayama. Immergetevi nell'acqua calda tra i campi e godetevi lo scorrere lento del tempo.",
+  "quiz": "Dopo esservi scaldati a Mikawa Onsen, quale paesaggio vorreste vedere nelle campagne di Nagomi?"
+ },
+ {
+  "id": "43-10307",
+  "desc": "Benvenuti alla Festa dei kofun di Nagomi, che si svolge nel parco del kofun di Eta Funayama. Questo tumulo è famoso per il ritrovamento di una spada con un'iscrizione incisa, e i reperti scavati sono stati dichiarati Tesoro nazionale. È una festa ambientata in un tumulo carico di fascino antico, che riunisce con allegria gli abitanti della zona. Passeggiate intorno al tumulo e lasciate correre il pensiero a epoche lontane.",
+  "quiz": "La spada ritrovata nel kofun di Eta Funayama, oggi Tesoro nazionale, è famosa per ciò che vi era inciso. Che cosa?"
+ },
+ {
+  "id": "43-10325",
+  "desc": "Benvenuti al Parco Kyorakuen, ad Akababa, nella cittadina di Minamioguni. Minamioguni si trova sul lato nord della cinta esterna della caldera di Aso ed è un paese di montagna con località termali come Kurokawa Onsen, boschi di cedri e praterie. È un luogo di relax dove godersi con calma la natura delle quattro stagioni nell'aria fresca dell'altopiano. Abbinatelo alle vicine località termali per un giro senza fretta.",
+  "quiz": "Viaggiando a Minamioguni, quale specialità locale vorreste gustare insieme alle terme?"
+ },
+ {
+  "id": "43-10326",
+  "desc": "Benvenuti a Kurokawa Onsen, nella cittadina di Minamioguni. Lungo il fiume Tanoharu i ryokan si stringono uno accanto all'altro, e il vanto della località sono i suggestivi bagni all'aperto avvolti dagli alberi. Molto popolare è il giro dei bagni all'aperto di più locande con il lasciapassare «Nyuto Tegata» in mano. La sera si accendono le luci lungo il fiume e si respira l'atmosfera raccolta del paese termale.",
+  "quiz": "A Kurokawa Onsen, come si chiama la tavoletta di legno che si usa per fare il giro dei bagni all'aperto delle locande?"
+ },
+ {
+  "id": "43-10327",
+  "desc": "Benvenuti a Oda Onsen, a Mangan-ji Oda, nella cittadina di Minamioguni. Queste sorgenti sgorgano tra i monti vicino a Kurokawa Onsen, e il loro fascino è potersi godere le terme nel silenzio. Tutt'intorno si estendono boschi di cedri e campi, nel semplice paesaggio montano tipico del nord di Aso. Diversamente da un vivace paese termale, qui si assapora l'atmosfera rilassata di un soggiorno curativo d'altri tempi.",
+  "quiz": "In una tranquilla terma di montagna come Oda Onsen, che cosa vi piacerebbe fare dopo il bagno?"
+ },
+ {
+  "id": "43-10329",
+  "desc": "Benvenuti a Shirakawa Onsen, a Mangan-ji, nella cittadina di Minamioguni. Sono terme di un villaggio di montagna sul lato nord della cinta esterna della caldera di Aso, a breve distanza da Kurokawa Onsen. La zona è ricca di boschi di cedri di Oguni e di fiumi limpidi, con una natura che cambia volto a ogni stagione. Concedetevi un lungo bagno nell'atmosfera tranquilla che solo una piccola località termale sa offrire.",
+  "quiz": "Come si chiama il cedro coltivato nei dintorni di Minamioguni e noto come materiale da costruzione?"
+ },
+ {
+  "id": "43-10332",
+  "desc": "Benvenuti alla Gola di Yusuikyo, a Nishizato, nella cittadina di Oguni. Questa gola si trova tra i monti di Oguni, a nord di Aso, dove l'acqua limpida scorre tra le rocce in un paesaggio rinfrescante. È un luogo da visitare d'estate per trovare refrigerio vicino all'acqua e d'autunno per ammirare gli alberi colorati. Ascoltate il mormorio del torrente e godetevi con calma la ricca natura di Oguni.",
+  "quiz": "In una gola fresca come Yusuikyo, quali giochi d'acqua o attività vorreste provare d'estate?"
+ },
+ {
+  "id": "43-10355",
+  "desc": "Benvenuti alla Festa Fuchinsai, nella cittadina di Takamori. È una festa tradizionale estiva che si tiene a Takamori, ai piedi della cinta esterna meridionale della caldera di Aso. In tutto il paese vengono esposte le «tsukurimono», figure che rappresentano persone e paesaggi combinando oggetti d'uso quotidiano, e il bello è andare in giro ad ammirarne l'originalità. La sera il paese si anima, colorando l'estate della valle di Nango ad Aso.",
+  "quiz": "Alla Festa Fuchinsai di Takamori, come si chiamano le opere fatte con oggetti d'uso quotidiano ed esposte per il paese?"
+ },
+ {
+  "id": "43-10362",
+  "desc": "Benvenuti alle Cascate Shiraito, nel villaggio di Nishihara. Sul lato ovest della cinta esterna della caldera di Aso, sottili rivoli d'acqua scendono come fili bianchi lungo una parete rocciosa circondata dal verde. Anche d'estate l'aria è fresca e gli spruzzi d'acqua sono piacevoli. Nishihara è un villaggio ricco di natura sulla strada per Aso, dove si possono ammirare anche le praterie e le montagne circostanti.",
+  "quiz": "In Giappone ci sono molte cascate chiamate Shiraito («filo bianco»). Quale aspetto della cascata ha dato origine a questo nome?"
+ },
+ {
+  "id": "43-10373",
+  "desc": "Benvenuti al Santuario Tozeni, a Kawakage, nel villaggio di Minamiaso. Minamiaso si trova nella valle di Nango, sul lato sud dei Cinque Picchi di Aso, una zona nota per l'abbondanza di acqua sorgiva. Il santuario sorge in un quieto borgo rurale ed è stato custodito con cura dagli abitanti. Dopo la visita, fate un giro tra le sorgenti e i paesaggi di campagna per assaporare il ritmo tranquillo del sud di Aso.",
+  "quiz": "A Minamiaso, noto come terra di acque sorgive, quale sorgente vorreste visitare?"
+ },
+ {
+  "id": "43-10389",
+  "desc": "Benvenuti al Parco Isshingyo, a Nakamatsu, nel villaggio di Minamiaso. Il protagonista è un ciliegio solitario chiamato il Grande ciliegio di Isshingyo: quando in primavera i suoi ampi rami raggiungono la piena fioritura, compongono un panorama straordinario con i monti di Aso sullo sfondo. Quando fioriscono anche le colze lo spettacolo è ancora più vivace e arrivano numerosi visitatori per l'hanami. Venite a sentire da vicino la forza di questo singolo albero.",
+  "quiz": "Quando il Grande ciliegio di Isshingyo è in piena fioritura, quali fiori colorano di giallo i campi intorno?"
+ },
+ {
+  "id": "43-10438",
+  "desc": "Benvenuti al Parco della gola di Tategami, nella cittadina di Hikawa. In questa gola si innalzano pareti di roccia calcarea lungo il fiume Hikawa, e le scogliere a picco che incombono sull'acqua offrono un panorama imponente. Dal ponte sospeso che attraversa il fiume si abbraccia con lo sguardo tutta la gola, e il luogo è amato d'estate per i giochi in acqua e d'autunno per il foliage. Passeggiate con calma tra i paesaggi creati dall'acqua e dalla roccia.",
+  "quiz": "Quale roccia, usata anche come materia prima del cemento, forma le pareti della gola di Tategami?"
+ },
+ {
+  "id": "43-10440",
+  "desc": "Benvenuti al Parco Ryuhoku, a Ono, nella cittadina di Hikawa. Questo parco nella parte settentrionale della pianura di Yatsushiro è un luogo di svago molto amato dagli abitanti. Hikawa è una cittadina dove la frutticoltura, come pere e cachi, è fiorente, e tutt'intorno si estendono frutteti e campi. Passeggiate ammirando i fiori di stagione e respirate l'atmosfera rilassata del paese.",
+  "quiz": "A Hikawa, dove la frutticoltura è fiorente, quale frutto vorreste assaggiare durante il viaggio?"
+ },
+ {
+  "id": "43-10445",
+  "desc": "Benvenuti al Parco Otachimisaki, a Tanoura, nella cittadina di Ashikita. Il parco si estende su un capo che si protende nel mare di Yatsushiro (mare di Shiranui) ed è un'apprezzata meta di svago con terme, alloggi e aree gioco. D'estate si anima con i bagni di mare e le piscine, e dall'altura si vedono le isole di Amakusa che galleggiano sul mare. Trascorrete una giornata rilassante accarezzati dalla brezza marina.",
+  "quiz": "Il mare di Yatsushiro, visibile dal Parco Otachimisaki, è noto per un fenomeno di luci che tremolano sul mare di notte. Come si chiama?"
+ },
+ {
+  "id": "43-10453",
+  "desc": "Benvenuti alla Grande festa d'autunno del santuario Ebisu, nella cittadina di Taragi. Taragi si trova nella parte orientale del bacino di Hitoyoshi-Kuma, una cittadina di campi lungo il corso del fiume Kuma. La grande festa autunnale riunisce tutta la comunità nella stagione del raccolto per rendere grazie a Ebisu, divinità amata come portatrice di prosperità negli affari e di buoni raccolti. Godetevi la calda atmosfera di festa di questa terra dello shochu di Kuma.",
+  "quiz": "Ebisu, amato come dio della prosperità negli affari, tiene un pesce sotto il braccio. Quale pesce è?"
+ },
+ {
+  "id": "43-10471",
+  "desc": "Benvenuti al Parco Maruoka, nel villaggio di Yamae. Il parco si trova su un'altura di Yamae, a nord del bacino di Hitoyoshi, e offre la vista sulle strade di Hitoyoshi e sulle montagne circostanti. In primavera fioriscono i ciliegi e il parco si anima di persone venute per l'hanami. Yamae è nota per la produzione di castagne, e in autunno le golosità a base di castagne dolci sono uno dei piaceri del luogo.",
+  "quiz": "Qual è la delizia autunnale, specialità del villaggio di Yamae, che matura dolce con l'arrivo della stagione?"
+ },
+ {
+  "id": "43-10473",
+  "desc": "Benvenuti alla Grotta Kyusendo, a Ose, nel villaggio di Kuma. Questa grotta calcarea si apre sulle rive del fiume Kuma ed è una delle più grandi del Kyushu. All'interno si susseguono stalattiti e stalagmiti formatesi nel corso di lunghissimo tempo, e il rumore dell'acqua che scorre sottoterra risuona in modo misterioso. Percorrete la grotta, fresca tutto l'anno, sentendovi veri esploratori.",
+  "quiz": "In una grotta calcarea le stalattiti pendono dal soffitto. Come si chiamano invece le formazioni che crescono dal pavimento?"
+ },
+ {
+  "id": "44-10010",
+  "desc": "Benvenuti al Santuario Kasuga, a Seie-machi, nella città di Oita. Sorge vicino al centro di Oita ed è chiamato affettuosamente «Kasuga-san» dagli abitanti. Pur trovandosi in città, ha un recinto folto di alberi dove si respira un'aria tranquilla. Fermatevi qui durante una passeggiata nei dintorni della stazione di Oita e concedetevi un momento di quiete.",
+  "quiz": "Quale santuario, famoso per i suoi numerosi cervi, è noto come santuario principale di tutti i santuari Kasuga?"
+ },
+ {
+  "id": "44-10011",
+  "desc": "Benvenuti al Santuario Hayasuhime, a Saganoseki, nella città di Oita. Questo antico santuario sorge in un paese di porto della penisola di Saganoseki, affacciato sullo stretto di Hoyo, ed è da sempre venerato da chi vive del mare. È legato a leggende sul polpo ed è noto per l'usanza di pregare per un desiderio astenendosi dal mangiare polpo finché non si avvera. Saganoseki è famosa anche come porto di sbarco del Seki-aji e del Seki-saba.",
+  "quiz": "Quali due pesci, pescati con la lenza singola al largo di Saganoseki, sono noti come pesci di marca pregiati?"
+ },
+ {
+  "id": "44-10017",
+  "desc": "Benvenuti al Parco botanico di Sano, nel quartiere di Sano, nella città di Oita. Situato sulle colline alla periferia di Oita, permette di osservare piante di ogni tipo nella serra e nelle aiuole. I fiori cambiano a ogni stagione, e il bello è passeggiare godendo dei loro colori e profumi. È un angolo verde e rilassante, apprezzato anche dalle famiglie: prendetevi tutto il tempo.",
+  "quiz": "Quali fiori tropicali o piante rare vorreste vedere nella serra del parco botanico?"
+ },
+ {
+  "id": "44-10018",
+  "desc": "Benvenuti al Museo dei kofun di Ama e parco del kofun di Kamezuka, a Sato, nella città di Oita. Il kofun di Kamezuka è uno dei più grandi tumuli a forma di buco della serratura della prefettura di Oita, costruito su un altopiano che domina il mare. Il tumulo è stato ripristinato in modo da avvicinarsi al suo aspetto originario, e nel museo accanto i reperti raccontano la vita degli antichi popoli del mare. Salite sul tumulo e ammirate insieme il mare e la tomba.",
+  "quiz": "Come si chiama un tumulo come il kofun di Kamezuka, la cui forma unisce un cerchio e un quadrato?"
+ },
+ {
+  "id": "44-10024",
+  "desc": "Benvenuti a Beppu Onsen, l'area termale di Beppu. Vanta il maggior numero di sorgenti e la maggiore portata d'acqua termale del Giappone, e riunisce località dal carattere diverso chiamate «Beppu Hatto», le otto terme di Beppu. A Kannawa il vapore si alza da ogni angolo del paese, e il giro dei «jigoku» (inferni) è molto popolare. Poter provare i bagni pubblici di una volta e modi diversi di fare il bagno, come i bagni di sabbia e di fango, è un'esperienza tipica di Beppu.",
+  "quiz": "A Kannawa, a Beppu, come si chiama il metodo di cottura che cuoce i cibi al vapore delle fumarole termali?"
+ },
+ {
+  "id": "44-10030",
+  "desc": "Benvenuti al Lago Kagurame, nella città di Beppu. Questo piccolo lago si trova in un bosco sulle alture sopra il centro di Beppu, e a inizio estate nel giardino di iris sulla riva fioriscono insieme iris giapponesi di mille colori. I fiori viola e bianchi che ornano la riva sono uno spettacolo, e nella stagione della fioritura arrivano molti visitatori. In questo angolo d'acqua quieto, circondato dagli alberi, scoprite un altro volto di Beppu.",
+  "quiz": "Quale pianta colora la riva del Lago Kagurame a inizio estate con i suoi fiori viola e bianchi?"
+ },
+ {
+  "id": "44-10033",
+  "desc": "Benvenuti alla Gola di Yabakei, a Honyabakei-machi, nella città di Nakatsu. In questa gola, bizzarre formazioni rocciose si innalzano lungo il fiume Yamakuni, e il foliage autunnale è considerato tra i più belli del Giappone. A Honyabakei si trova Ao-no-Domon, una galleria che, secondo la tradizione, un monaco scavò nella roccia con lo scalpello nel corso di molti anni; la sua storia è stata raccontata in un romanzo di Kikuchi Kan. Non perdetevi la vista dei picchi rocciosi di Kyoshuho.",
+  "quiz": "Qual è il titolo del romanzo di Kikuchi Kan ispirato alla galleria Ao-no-Domon di Yabakei?"
+ },
+ {
+  "id": "44-10049",
+  "desc": "Benvenuti al Santuario Komo, a Ohsada, nella città di Nakatsu. Questo antico santuario, strettamente legato all'Usa Jingu, è noto perché venera come corpo stesso della divinità lo stagno Misumi che si trova nel suo recinto. Si dice che il makomo (riso selvatico) che cresce nello stagno sia stato usato nei riti, e il torii e il portale che si ergono sulla riva hanno un aspetto sereno. Prendetevi il tempo per la visita, contemplando il paesaggio misterioso dello stagno.",
+  "quiz": "Al Santuario Komo è lo stagno stesso a essere venerato come divinità. Che cosa vorreste vedere o sentire di più sulle sue rive?"
+ },
+ {
+  "id": "44-10066",
+  "desc": "Benvenuti ad Amagase Onsen, ad Amagase-machi, nella città di Hita. Qui i ryokan si allineano su entrambe le rive del fiume Kusu, e una particolarità sono i bagni all'aperto comuni lungo il fiume, aperti a tutti. Immergersi in una vasca all'aperto ascoltando il mormorio dell'acqua è un piacere che si trova solo qui. Nei dintorni ci sono anche molte cascate e gole: godetevi il fascino del paese termale insieme alla natura di montagna.",
+  "quiz": "Che impressione vi hanno fatto i bagni all'aperto in riva al fiume di Amagase Onsen? Avete qualche consiglio per chi vuole provarli?"
+ },
+ {
+  "id": "44-10067",
+  "desc": "Benvenuti a Tsuetate Onsen, che sgorga lungo il fiume Tsuetate, al confine tra Oita e Kumamoto. Le locande si sovrappongono a terrazze sullo stretto fondovalle, creando un paesaggio urbano unico, ed è piacevole perdersi tra i suoi vicoli. In primavera lo spettacolo di innumerevoli koinobori (stendardi a forma di carpa) che nuotano sopra il fiume è un'attrazione famosa, e si possono gustare anche piatti cotti al vapore termale. Passeggiate con calma tra i vicoli avvolti dal vapore.",
+  "quiz": "Quali decorazioni della Festa dei bambini nuotano numerosissime sopra il fiume di Tsuetate Onsen in primavera?"
+ },
+ {
+  "id": "44-10072",
+  "desc": "Benvenuti alle Cascate Jion, ad Amagase-machi, nella città di Hita. Questa cascata a due salti è nota come «urami-no-taki», perché si può girarle dietro e osservare l'acqua dall'interno. Si trova lungo una strada statale, il che la rende facile da raggiungere. Sentite gli spruzzi sulla pelle e godetevi la vista da dietro la cascata. In alcuni periodi viene anche illuminata di notte.",
+  "quiz": "Come si chiama una cascata come quella di Jion, dietro la quale si può passare per osservarne il flusso?"
+ },
+ {
+  "id": "44-10077",
+  "desc": "Benvenuti al Museo sotterraneo della miniera d'oro di Taio, a Nakatsue, nella città di Hita. La struttura sfrutta le gallerie di una miniera che un tempo vantava una delle maggiori produzioni d'oro del Giappone: camminando nei freschi cunicoli sotterranei si scopre come si estraeva il metallo. Si può anche provare a cercare l'oro nella sabbia, un'attività che diverte grandi e piccini. Esplorate la storia dell'oro nascosta tra le montagne di Nakatsue.",
+  "quiz": "Alla miniera d'oro di Taio, come si chiama l'attività in cui si raccoglie la sabbia nell'acqua alla ricerca di granelli d'oro?"
+ },
+ {
+  "id": "44-10085",
+  "desc": "Benvenuti alla Festa Gion di Hita. Tramandata dal periodo Edo, questa festa estiva vede sfilare per le strade di Hita i carri yamaboko riccamente decorati. È iscritta nel Patrimonio culturale immateriale dell'UNESCO come una delle feste dei carri «Yama, Hoko, Yatai». La sera i carri illuminati dalle lanterne avanzano per le vie, e le musiche della festa risuonano in questa città che prosperò come territorio dello shogunato.",
+  "quiz": "Come si chiamano i carri riccamente decorati che sfilano per la città durante la Festa Gion di Hita?"
+ },
+ {
+  "id": "44-10089",
+  "desc": "Benvenuti alla Festa Tenryo di Hita. La festa racconta la storia di Hita, che nel periodo Edo prosperò come «tenryo», territorio governato direttamente dallo shogunato, e si svolge tra le vecchie strade del quartiere di Mameda e nei dintorni del parco Tsukikuma. Mameda-machi, con le sue case di mercanti dai muri bianchi e i magazzini, è piacevole da esplorare, e nei giorni di festa si anima ancora di più. Godetevi la festa insieme al paesaggio storico della città.",
+  "quiz": "Come si chiamavano in generale i territori governati direttamente dallo shogunato, come Hita nel periodo Edo?"
+ },
+ {
+  "id": "44-10097",
+  "desc": "Benvenuti alla Grotta calcarea di Ogaki, a Honjo, nella città di Saiki. La grotta si trova tra i monti della zona di Honjo, lungo il corso superiore del fiume Bansho, e nel vuoto che si apre sotto il calcare si susseguono le stalattiti. All'interno fa fresco tutto l'anno, ed è ideale per sfuggire al caldo nelle giornate estive. La zona è ricca di torrenti limpidi e di verde, e la visita si può abbinare a giochi in acqua o escursioni in montagna.",
+  "quiz": "In una grotta calcarea, come si chiama una stalattite che si è unita a una stalagmite formando un pilastro?"
+ },
+ {
+  "id": "44-10105",
+  "desc": "Benvenuti a Shiroyama, nella città di Saiki. In cima restano le mura in pietra del castello di Saiki, costruito all'inizio del periodo Edo, e dalle rovine si domina con lo sguardo la città, il porto e il canale di Bungo. Ai piedi del colle corre la «Via della storia e della letteratura», che conserva tracce delle residenze dei samurai, e c'è anche una struttura legata a Kunikida Doppo, che da giovane visse a Saiki. Percorrete il sentiero del castello e respirate la storia della città castello.",
+  "quiz": "Quale scrittore dell'epoca Meiji visse da giovane a Saiki come insegnante e descrisse poi Saiki nelle sue opere?"
+ },
+ {
+  "id": "44-10109",
+  "desc": "Benvenuti al Parco Bansho, a Yayoi, nella città di Saiki. Il parco si estende lungo le sponde del fiume Bansho, un corso d'acqua limpido che attraversa Saiki, dove ci si può rilassare guardando la corrente placida e le montagne. Il Bansho è noto per la purezza delle sue acque, e d'estate le famiglie vengono a giocare sulla riva. Godetevi una passeggiata o un picnic accarezzati dalla brezza del fiume.",
+  "quiz": "Quale gioco d'acqua vorreste provare nel limpido fiume che scorre accanto al Parco Bansho?"
+ },
+ {
+  "id": "44-10110",
+  "desc": "Benvenuti al Santuario Shakuma, a Yayoi, nella città di Saiki. Il santuario sorge in cima al monte Shakuma e da sempre è oggetto della devozione degli abitanti della zona. Il sentiero di montagna che si percorre per raggiungerlo ha un'atmosfera solenne, degna di un luogo di culto delle montagne. Vicino alla vetta si possono ammirare le catene montuose di Saiki, unendo la visita al piacere del panorama.",
+  "quiz": "Visitando un santuario in cima a un monte come il Santuario Shakuma, che cosa vorreste portare con voi?"
+ },
+ {
+  "id": "44-10115",
+  "desc": "Benvenuti alla Gola di Fujikawachi, a Ume, nella città di Saiki. Questa gola si apre ai piedi dei monti Sobo-Katamuki: l'acqua limpida scorre su un liscio letto di granito, e cascate e pozze si susseguono una dopo l'altra. D'estate molti giocano nell'acqua sulle rocce, che fanno da scivoli naturali, e in autunno il foliage colora la gola. Assaporate la bellezza di questo torrente cristallino avvolto in una foresta primordiale.",
+  "quiz": "Come si chiama la catena montuosa al confine tra Oita e Miyazaki dove si trova la Gola di Fujikawachi?"
+ },
+ {
+  "id": "44-10117",
+  "desc": "Benvenuti a Sora no Koen (Parco del cielo), a Yonozu, nella città di Saiki. Il parco si trova su un'altura sopra la costa a rias affacciata sul canale di Bungo, e il suo fascino è la vista dall'alto su insenature frastagliate e mare blu. Yonozu è un paese di porto dove la pesca è fiorente, con piccoli villaggi di pescatori sparsi lungo la costa. Fate una pausa in questo panorama aperto di cielo e mare, accarezzati dalla brezza marina.",
+  "quiz": "Come si chiama una costa sommersa con insenature frastagliate, come quella di Yonozu?"
+ },
+ {
+  "id": "44-10118",
+  "desc": "Benvenuti alla Spiaggia di Magoshi, a Yonozu, nella città di Saiki. Questa spiaggia si trova in un'insenatura affacciata sul canale di Bungo, in un paesaggio tranquillo di mare calmo e montagne a ridosso. L'acqua limpidissima è perfetta d'estate per nuotare ed esplorare le pozze tra gli scogli. La zona è un paese di pescatori, e gustare pesce e frutti di mare freschi è un altro dei piaceri. Ascoltate il rumore delle onde su questa spiaggia rilassante.",
+  "quiz": "Su una spiaggia del canale di Bungo come quella di Magoshi, quale attività al mare vorreste provare d'estate?"
+ },
+ {
+  "id": "44-10119",
+  "desc": "Benvenuti alla Spiaggia di Motozaru, a Kamae, nella città di Saiki. Kamae è un paese dalla costa a rias molto frastagliata, e la Spiaggia di Motozaru si trova in una delle sue insenature. Circondata da un mare limpido e da monti verdi, d'estate si anima di bagnanti. Kamae è nota per l'abbondanza di prodotti del mare: non perdete l'occasione di assaggiare piatti di pesce freschissimo.",
+  "quiz": "Visitando il paese di mare di Kamae, quale prodotto del mare fresco vorreste assaggiare?"
+ },
+ {
+  "id": "44-10120",
+  "desc": "Benvenuti alla Spiaggia di Hatozu, a Kamae, nella città di Saiki. Questa spiaggia sabbiosa si trova in un'insenatura vicino al confine con la prefettura di Miyazaki, con una bianca distesa di sabbia ad arco e un mare limpido. D'estate è una spiaggia balneare frequentata dalle famiglie. In questa insenatura tranquilla circondata dai monti, passeggiate lungo la battigia e concedetevi un po' di tempo senza fretta.",
+  "quiz": "Se passaste un'intera giornata sulla sabbia bianca della Spiaggia di Hatozu, che cosa fareste per divertirvi?"
+ },
+ {
+  "id": "44-10135",
+  "desc": "Benvenuti ai Buddha di pietra di Usuki, a Fukata, nella città di Usuki. Si tratta di un gruppo di Buddha scolpiti direttamente nelle pareti di tufo vulcanico, realizzati probabilmente tra la fine del periodo Heian e il periodo Kamakura. Furono i primi Buddha scolpiti nella roccia del Giappone a essere dichiarati Tesoro nazionale, e le loro figure dall'espressione serena si allineano in una tranquilla valle. La statua di Dainichi Nyorai del gruppo di Furuzono è considerata il simbolo dei Buddha di pietra di Usuki.",
+  "quiz": "Come si chiamano le immagini del Buddha scolpite direttamente in una parete di roccia naturale, come i Buddha di pietra di Usuki?"
+ },
+ {
+  "id": "44-10136",
+  "desc": "Benvenuti sull'isola di Kuroshima, al largo di Sashiu, nella città di Usuki. Questa piccola isola nella baia di Usuki è circondata da spiagge di sabbia bianca e acque limpide, e d'estate si anima di bagnanti. Nel 1600 la nave olandese De Liefde approdò qui alla deriva, e un membro dell'equipaggio, William Adams, entrò poi al servizio di Tokugawa Ieyasu con il nome di Miura Anjin. Passeggiate sulle spiagge di quest'isola che fu teatro della storia.",
+  "quiz": "Chi era il membro dell'equipaggio della De Liefde, la nave approdata alla deriva a Kuroshima, che in seguito prese il nome di Miura Anjin?"
+ },
+ {
+  "id": "44-10142",
+  "desc": "Benvenuti alla Festa Akaneko, che si svolge al santuario Fukura Tenmangu, a Fukura, nella città di Usuki. Usuki è una città castello legata al signore dell'epoca Sengoku Otomo Sorin, dove sopravvivono antichi scorci come la via storica lastricata di Ninoza. È una festa locale ambientata nel santuario, dove si radunano gli abitanti e l'atmosfera si fa vivace. Insieme alla festa, godetevi una passeggiata nell'affascinante città castello di Usuki.",
+  "quiz": "Visitando la città castello di Usuki, quali sapori locali vorreste gustare insieme alla Festa Akaneko?"
+ },
+ {
+  "id": "44-10153",
+  "desc": "Benvenuti tra le Azalee Miyama Kirishima del monte Taisen, nella città di Taketa. Sul monte Taisen, che si innalza sul lato est dei monti Kuju, a inizio estate i pendii si tingono del rosso violaceo delle Miyama Kirishima. Nella stagione della fioritura molti escursionisti puntano alla vetta, ed è molto apprezzata anche la vista dalla zona umida di Bogatsuru, ai piedi del monte. Salite con le vostre gambe e godetevi questo panorama straordinario, un vero giardino fiorito in cima a una montagna.",
+  "quiz": "La Miyama Kirishima tinge di rosso violaceo il monte Taisen a inizio estate. A quale gruppo di piante appartiene?"
+ },
+ {
+  "id": "44-10155",
+  "desc": "Benvenuti al Monte Kuju, a Kuju-machi, nella città di Taketa. È la vetta principale dei monti Kuju, e dalla cima si vedono i monti di Aso, il monte Sobo e, nelle giornate limpide, perfino il mare lontano. Ai suoi piedi si estende l'altopiano di Kuju, con scene bucoliche di mucche che pascolano tranquille. I sentieri sono amati da molti escursionisti tutto l'anno e offrono i fiori di inizio estate, il foliage d'autunno e la galaverna d'inverno.",
+  "quiz": "Qual è il nome collettivo della catena montuosa di Oita che comprende il Monte Kuju, scritto sia «Kokonoe» sia «Kuju»?"
+ },
+ {
+  "id": "44-10156",
+  "desc": "Benvenuti alle Cascate Shiramizu, a Ogi-machi Kashiwabara, nella città di Taketa. Taketa è una città ricca di acque sorgive alimentate dai monti di Aso e Kuju, con sorgenti famose e cascate sparse ovunque. Il bianco getto d'acqua che scende sulle rocce circondate dagli alberi accoglie i viaggiatori d'estate con freschi spruzzi. Godetevi lo scorrere di quest'acqua purissima, fedele al suo nome, in una tranquilla valle di montagna.",
+  "quiz": "Viaggiando a Taketa, ricca di acque sorgive, quale luogo d'acqua vorreste visitare insieme alle Cascate Shiramizu?"
+ },
+ {
+  "id": "44-10158",
+  "desc": "Benvenuti a Oginosato Onsen, a Ogi-machi, nella città di Taketa. Questo impianto termale si trova sull'altopiano di Ogi, sul lato est della cinta esterna della caldera di Aso, e permette di fare il bagno in un paesaggio aperto. Ogi è una zona dove si coltivano molto gli ortaggi d'altura come i pomodori, e tutt'intorno si stende un paesaggio tranquillo di campi. Rilassatevi nell'acqua calda contemplando le montagne lontane.",
+  "quiz": "A Ogi, nota per la coltivazione di ortaggi d'altura, quale ortaggio vorreste gustare d'estate?"
+ },
+ {
+  "id": "44-10169",
+  "desc": "Benvenuti alla Festa dell'altopiano di Kuju, a Kuju-machi, nella città di Taketa. La festa si svolge sull'altopiano di Kuju, ai piedi dei monti Kuju, dove gli abitanti si riuniscono allegramente tra vasti prati e panorami montani. L'altopiano di Kuju è una zona fresca e ariosa punteggiata di fattorie e campi fioriti, e tra un evento e l'altro si possono gustare latticini e altre delizie d'altura.",
+  "quiz": "Se andaste alla Festa dell'altopiano di Kuju, che cosa vorreste mangiare sotto l'ampio cielo dell'altopiano?"
+ },
+ {
+  "id": "44-10171",
+  "desc": "Benvenuti alla Festa di Capodanno del santuario Ogimori Inari, a Haitabaru, nella città di Taketa. Il santuario Ogimori Inari è chiamato affettuosamente «Komori Inari» ed è visitato da molti fedeli che pregano per la prosperità degli affari e la serenità della famiglia. I suoi edifici sorgono a metà del pendio di un monte, e i torii vermigli colorano il viale d'accesso. Nell'animazione di questa festa che invoca la buona sorte per il nuovo anno, fate la vostra visita con raccoglimento.",
+  "quiz": "Con quale soprannome affettuoso è conosciuto dalla gente del posto il santuario Ogimori Inari di Taketa?"
+ },
+ {
+  "id": "44-10175",
+  "desc": "Benvenuti al Monte Sobo, a Kanbaru, nella città di Taketa. È la vetta principale dei monti Sobo-Katamuki, al confine tra le prefetture di Oita e Miyazaki, ed è noto come una montagna avvolta da una fitta foresta primordiale. Il sentiero che parte da Kanbaru sale costeggiando gole e cascate, e dalla cima lo sguardo spazia sui monti del Kyushu. Godetevi in ogni stagione una natura profonda, con le azalee akebono in primavera e il foliage in autunno.",
+  "quiz": "Se foste sulla vetta del Monte Sobo, in quale direzione vorreste guardare per prima?"
+ },
+ {
+  "id": "44-10176",
+  "desc": "Benvenuti al Gruppo di kofun di Nanatsumori, a Sugyu, nella città di Taketa. È un insieme di kofun (antichi tumuli funerari) allineati su un altopiano, ritenuti le tombe di chi governava questa terra nell'antichità. In primavera intorno ai tumuli fioriscono le colze e in autunno i cosmos, e il paesaggio pacifico di fiori e tombe è molto amato. Con i monti Kuju sullo sfondo, ammirate con calma i tumuli in mezzo ai campi fioriti.",
+  "quiz": "Quali fiori colorano di rosa tenue e di bianco i dintorni dei kofun di Nanatsumori in autunno?"
+ },
+ {
+  "id": "44-10177",
+  "desc": "Benvenuti a Miyagi Onsen, a Kamisakata, nella città di Taketa. Taketa unisce una città castello raccolta intorno alle rovine del castello di Oka a paesi termali come Nagayu Onsen. Immergendovi nell'acqua nell'atmosfera tranquilla di un villaggio di montagna, la stanchezza del viaggio si scioglierà. Scoprite il fascino di Taketa visitando anche il castello di Oka, legato a Taki Rentaro, e facendo il giro delle sorgenti.",
+  "quiz": "Quale celebre brano di Taki Rentaro si dice sia stato ispirato dalle rovine del castello di Oka, a Taketa?"
+ },
+ {
+  "id": "44-10181",
+  "desc": "Benvenuti alla Strada panoramica dell'altopiano di Kuju, a Kuju-machi, nella città di Taketa. Questo luogo di svago si trova in mezzo alle vaste praterie dell'altopiano di Kuju, con ampie vedute sui monti Kuju. Nell'aria limpida dell'altopiano potete trascorrere il tempo come preferite, facendo attività fisica o rilassandovi davanti al panorama. Concedetevi qui una pausa rigenerante durante un giro in auto sull'altopiano.",
+  "quiz": "Sulle vaste praterie dell'altopiano di Kuju, quale attività vorreste provare più di tutte?"
+ },
+ {
+  "id": "44-10184",
+  "desc": "Benvenuti ai Cottage dell'altopiano di Kuju, a Shiraniu, Kuju-machi, nella città di Taketa. Questa struttura ricettiva sorge nella natura dell'altopiano di Kuju e permette di soggiornare circondati da praterie e montagne. Di notte si apre un cielo stellato tipico dell'altopiano, lontano dalle luci della città, e al mattino ci si sveglia nell'aria fresca. È anche una base perfetta per salire sui monti Kuju o passeggiare sull'altopiano.",
+  "quiz": "Guardando il cielo notturno da un cottage sull'altopiano di Kuju, quale costellazione cerchereste?"
+ },
+ {
+  "id": "44-10187",
+  "desc": "Benvenuti a Ramune Onsen, a Nagayu, Naoiri-machi, nella città di Taketa. Nagayu Onsen è nota per le sue acque termali ricche di anidride carbonica, e qui si può provare un'acqua in cui, immergendosi, minuscole bollicine si attaccano alla pelle, proprio come nella bibita ramune. Da vedere anche l'originale edificio progettato dall'architetto Fujimori Terunobu, con piante che crescono sul tetto. Godetevi questo curioso bagno frizzante.",
+  "quiz": "A Ramune Onsen tante piccole bollicine si attaccano alla pelle. Di quale gas sono fatte?"
+ },
+ {
+  "id": "44-10193",
+  "desc": "Benvenuti sugli Altopiani di Kuju e di Handa, che si estendono tra la città di Taketa e la cittadina di Kokonoe. Questi altopiani si aprono a sud e a nord dei monti Kuju, e il loro fascino è il grandioso paesaggio di praterie che sembrano arrivare fino all'orizzonte. Le praterie sono mantenute ogni primavera con l'incendio controllato, e sull'altopiano di Handa si stendono anche preziose zone umide. D'estate sono un tappeto verde e d'autunno ondeggiano mari di erba argentata: ogni stagione mostra un volto diverso.",
+  "quiz": "Per preservare le praterie dell'altopiano di Kuju, come si chiama il lavoro tradizionale di bruciare l'erba secca ogni primavera?"
+ },
+ {
+  "id": "44-10194",
+  "desc": "Benvenuti al Tempio Choan-ji, a Karegawa, nella città di Bungotakada. È uno dei templi del Rokugo Manzan, una forma di buddhismo montano sviluppatasi in modo unico nella penisola di Kunisaki, e sorge in un luogo appartato tra i monti. Salendo la scalinata di pietra si viene accolti da Buddha di pietra coperti di muschio e dagli alberi, e in autunno il foliage colora il recinto. Prendetevi il tempo per sentire l'atmosfera raccolta della penisola di Kunisaki, dove vive ancora la fusione tra shintoismo e buddhismo.",
+  "quiz": "Come si chiama nel suo insieme la cultura buddhista montana fiorita in modo unico nella penisola di Kunisaki?"
+ },
+ {
+  "id": "44-10198",
+  "desc": "Benvenuti a Hanairo Onsen, a Miwa, nella città di Bungotakada. Bungotakada si trova nel nord-ovest della penisola di Kunisaki ed è nota per «Showa no Machi», una via commerciale che ricrea il paesaggio urbano dell'epoca Showa. Dopo esservi scaldati alle terme, vi consigliamo una passeggiata lungo la via fiancheggiata da negozi dal sapore nostalgico. Gustate anche i sapori locali, come i frutti del mare di Suo e la soba.",
+  "quiz": "Come si chiama la zona di Bungotakada le cui vie commerciali sono dedicate a un'epoca nostalgica?"
+ },
+ {
+  "id": "44-10201",
+  "desc": "Benvenuti a Ebisudani Onsen, a Ebisu, nella città di Bungotakada. Ebisudani, tra i monti della penisola di Kunisaki, è noto per il paesaggio della sua gola, dominata da rocce dalle forme bizzarre. Immergersi nell'acqua calda tra picchi rocciosi selvaggi e vegetazione mette di buon umore. In autunno il foliage colora le montagne di roccia, ed è una stagione particolarmente bella. Abbinate la visita a un giro dei templi del Rokugo Manzan.",
+  "quiz": "Guardando i picchi rocciosi dalle forme bizzarre intorno a Ebisudani Onsen, a che cosa vi fanno pensare?"
+ },
+ {
+  "id": "44-10202",
+  "desc": "Benvenuti al Tempio Fuki-ji, a Tashibu, nella città di Bungotakada. Il Grande Padiglione (Odo) del recinto è una sala di Amida della fine del periodo Heian, considerata il più antico edificio in legno del Kyushu giunto fino a noi e dichiarata Tesoro nazionale. Questa sala semplice, con il suo bel tetto a piramide, si armonizza con gli alberi circostanti e trasmette un'eleganza silenziosa. Soprattutto in autunno, quando il grande ginkgo e gli aceri si colorano, il paesaggio è ancora più bello.",
+  "quiz": "Come si chiama una sala costruita per custodire Amida Nyorai, come il Grande Padiglione del Tempio Fuki-ji?"
+ },
+ {
+  "id": "44-10212",
+  "desc": "Benvenuti al Castello di Kitsuki, nella città di Kitsuki. Il castello sorge su un'altura affacciata sul fiume Yasaka e sulla baia di Morie, e dal mastio si dominano il mare, il fiume e la città castello. La città ha una conformazione unica, con le residenze dei samurai sulle alture a nord e a sud e il quartiere dei mercanti nella valle in mezzo, e le sue strade in salita sono uno dei punti forti. Molti passeggiano in kimono: camminate anche voi respirando l'atmosfera del periodo Edo.",
+  "quiz": "La città castello di Kitsuki ha il quartiere dei mercanti in una valle stretta tra i quartieri dei samurai su due alture. Come viene chiamata?"
+ },
+ {
+  "id": "44-10225",
+  "desc": "Benvenuti al Parco naturale di Yokodake, a Yamaga-machi, nella città di Kitsuki. Yamaga si trova nell'entroterra di Kitsuki, una zona tranquilla circondata da montagne e campi. Nel parco naturale si può passeggiare nel bosco e fare campeggio, e i colori degli alberi, che cambiano a ogni stagione, accolgono i visitatori. Respirate a pieni polmoni l'aria pulita e trascorrete qui un po' di tempo in tutta calma.",
+  "quiz": "Passando del tempo nel bosco del Parco naturale di Yokodake, preferireste il campeggio o le passeggiate?"
+ },
+ {
+  "id": "44-10234",
+  "desc": "Benvenuti al Santuario Usa Jingu, nella città di Usa. È il santuario principale dei numerosissimi santuari Hachiman del Giappone, e il suo padiglione principale vermiglio, in stile Hachiman-zukuri, è dichiarato Tesoro nazionale. Un fitto bosco si estende nel vasto recinto, e l'omaggio segue un'etichetta particolare: due inchini, quattro battiti di mani e un inchino. Da sempre strettamente legato alla Famiglia imperiale, è un santuario dove si avverte il peso della storia.",
+  "quiz": "All'Usa Jingu l'omaggio segue l'etichetta «due inchini, ◯ battiti di mani, un inchino». Quanti battiti di mani ci vanno al posto di ◯?"
+ },
+ {
+  "id": "44-10236",
+  "desc": "Benvenuti al Parco del ponte sospeso di Takasu, a Kamihaita, nella città di Usa. Questo parco tra i monti di Usa ruota intorno a un ponte sospeso, dal quale si abbracciano con lo sguardo il fiume e il verde circostante. Attraversare il ponte che oscilla dà un piccolo brivido, e si può passeggiare sentendo il vento della stagione. Abbinatelo alla visita all'Usa Jingu per scoprire anche la natura di Usa.",
+  "quiz": "Quando attraversate un ponte sospeso che oscilla, siete tipi da guardare il panorama o da fissare i piedi?"
+ },
+ {
+  "id": "44-10238",
+  "desc": "Benvenuti alle Cascate Higashi-Shiiya, ad Ajimu-machi, nella città di Usa. Un unico getto d'acqua precipita con forza lungo una parete di basalto colonnare, uno spettacolo che le ha valso il soprannome di «Kegon del Kyushu». Percorrendo il sentiero fino a ridosso della pozza, si viene avvolti dal fragore e dagli spruzzi dell'acqua. Ajimu è nota anche per l'uva e il vino, da gustare durante la visita.",
+  "quiz": "Le Cascate Higashi-Shiiya vengono paragonate a una celebre cascata della prefettura di Tochigi. Quale soprannome hanno ricevuto?"
+ },
+ {
+  "id": "44-10245",
+  "desc": "Benvenuti al Lago Kinrin e a Shitan-yu, a Yufuin Onsen, nella città di Yufu. Il Kinrin è un piccolo lago alimentato da acqua termale e acqua dolce che sgorgano dal fondo, e nelle mattine fredde si può assistere allo spettacolo fiabesco della nebbia che si alza dalla superficie. Sulla riva, Shitan-yu è un semplice bagno comune con il tetto di paglia che tramanda la tradizione termale di Yufuin. Passeggiate tranquillamente ammirando il monte Yufu.",
+  "quiz": "Si dice che il nome del Lago Kinrin derivi da qualcosa di un pesce che, saltando nel lago, brillò d'oro. Di che cosa si trattava?"
+ },
+ {
+  "id": "44-10260",
+  "desc": "Benvenuti al Santuario Tomiku, a Tomiku, Kunisaki-machi, nella città di Kunisaki. Sorge a Tomiku, sul lato est della penisola di Kunisaki, affacciato sul mare di Suo, e da sempre raccoglie la devozione degli abitanti. La penisola di Kunisaki conserva in modo marcato una cultura di fusione tra shintoismo e buddhismo, con antichi santuari, templi e monumenti in pietra sparsi ovunque. Fate la vostra visita respirando l'aria tranquilla di questo villaggio vicino al mare.",
+  "quiz": "Facendo il giro della penisola di Kunisaki, quali templi, santuari o luoghi famosi vorreste visitare insieme al Santuario Tomiku?"
+ },
+ {
+  "id": "44-10264",
+  "desc": "Benvenuti alla Festa Kawafune, ad Aki-machi, nella città di Kunisaki. Aki si trova nel sud-est della penisola di Kunisaki: è un paese di mare, attraversato da fiumi che scendono dai monti verso la costa, affacciato sui mari di Suo e di Iyo. Questa festa ambientata sul fiume trasmette i sentimenti di una comunità che da sempre vive accanto all'acqua. Prendetevi il tempo di osservare l'animazione che si diffonde sulle acque del fiume.",
+  "quiz": "In una festa sull'acqua come la Festa Kawafune, quale momento vorreste vedere più di tutti?"
+ },
+ {
+  "id": "44-10269",
+  "desc": "Benvenuti al Tempio Rurikoji, a Itonaga, Aki-machi, nella città di Kunisaki. Questo tempio tra i monti della penisola di Kunisaki è stato tramandato come luogo di preghiera in una terra dove vive ancora la cultura del Rokugo Manzan. Il nome «Ruriko» (luce di lapislazzuli) richiama la Terra Pura di Yakushi Nyorai. Nel recinto silenzioso, avvolto dal verde delle campagne circostanti, ritrovate la calma e fate la vostra visita.",
+  "quiz": "La parola «Ruriko» (luce di lapislazzuli) nel nome del tempio è strettamente legata a quale Buddha?"
+ },
+ {
+  "id": "44-10274",
+  "desc": "Benvenuti al Tempio Futago-ji, ad Aki-machi, nella città di Kunisaki. Si trova a metà del pendio del monte Futago, che svetta al centro della penisola di Kunisaki, ed è noto come il tempio centrale che coordinava i templi del Rokugo Manzan. All'ingresso del viale si ergono le statue in pietra dei guardiani Nio, e oltre la scalinata coperta di muschio si apre un recinto silenzioso. In autunno il foliage è splendido e il tempio è avvolto in un'atmosfera solenne da santuario di montagna.",
+  "quiz": "Come si chiama la coppia di statue in pietra che accoglie i visitatori all'ingresso del viale del Tempio Futago-ji?"
+ },
+ {
+  "id": "44-10279",
+  "desc": "Benvenuti al Santuario Atago, a Ogami, nella cittadina di Hiji. Hiji è un'affascinante città castello affacciata sulla baia di Beppu, dove le mura in pietra del castello di Hiji si ergono ancora in riva al mare. Il santuario è custodito con cura dalla comunità, e nel recinto circondato dagli alberi regna la quiete. Hiji è nota per lo «Shiroshita karei», una passera pescata nel mare sotto il castello: nella stagione giusta non perdete l'occasione di assaggiarla.",
+  "quiz": "Come si chiama il pesce pescato nel mare sotto il castello di Hiji e noto come specialità della cittadina?"
+ },
+ {
+  "id": "45-10001",
+  "desc": "Benvenuti al Parco Heiwadai, nella città di Miyazaki. Il parco si estende su una collina a nord del centro, e nel suo cuore svetta l'alta Torre della Pace. Nel «Giardino degli haniwa» del parco, numerose riproduzioni di haniwa, le statuette di terracotta ritrovate negli antichi tumuli, si allineano nel bosco creando un paesaggio unico. Passeggiate sulla collina verdeggiante e respirate la storia di Miyazaki.",
+  "quiz": "Come si chiama la zona del Parco Heiwadai dove numerose statuette haniwa sono allineate nel bosco?"
+ },
+ {
+  "id": "45-10003",
+  "desc": "Benvenuti al Santuario Miyazaki Jingu, a Jingu, nella città di Miyazaki. Il santuario è dedicato all'imperatore Jinmu, considerato il primo imperatore, e la gente del posto lo chiama affettuosamente «Jinmu-sama». Il recinto, avvolto da un fitto bosco, ha un'atmosfera tranquilla, e percorrendo il viale d'accesso si avverte un senso di raccoglimento. La grande festa autunnale di Jinmu-sama è nota per animare tutta la città di Miyazaki.",
+  "quiz": "Chi è venerato al Santuario Miyazaki Jingu, la figura considerata il primo imperatore del Giappone?"
+ },
+ {
+  "id": "45-10004",
+  "desc": "Benvenuti al Santuario Aoshima, nella città di Miyazaki. Sorge su Aoshima, un'isoletta di circa 1,5 km di circonferenza ricoperta di piante subtropicali come la palma biro. Intorno all'isola si estende l'«asse da bucato del demone», dove rocce erose dalle onde si allineano come le scanalature di un'asse per lavare, e con la bassa marea si svela un panorama spettacolare. Attraversate il ponte fino all'isola e godetevi la sua atmosfera tropicale.",
+  "quiz": "Come si chiama il curioso tratto di costa intorno all'isola di Aoshima, dove rocce a forma di onda si allineano in lunghe file?"
+ },
+ {
+  "id": "45-10039",
+  "desc": "Benvenuti al Parco Mochio, a Yokoichi-cho, nella città di Miyakonojo. I ciliegi fiancheggiano il viale che sale sulla collina, e il parco è noto come luogo celebre per la fioritura, dove in primavera si cammina in una galleria di fiori di ciliegio. Nel periodo di piena fioritura si riempie di visitatori, e la sera si possono ammirare anche i ciliegi illuminati. Visitate il santuario in cima alla collina e godetevi la primavera di Miyakonojo.",
+  "quiz": "Preferireste percorrere di giorno la galleria di ciliegi del Parco Mochio o ammirare la sera i fiori illuminati?"
+ },
+ {
+  "id": "45-10040",
+  "desc": "Benvenuti al Parco Sekinoo, a Sekinoo-cho, nella città di Miyakonojo. La cascata di Sekinoo, su un affluente del fiume Oyodo, è ampia e precipita in modo spettacolare. A monte della cascata si susseguono numerose marmitte, grandi e piccole, scavate nella roccia dalla corrente e dichiarate Monumento naturale nazionale. Ci sono molti modi per godersela: ammirare la cascata dal ponte sospeso o passeggiare nella stagione del verde nuovo o del foliage.",
+  "quiz": "Come si chiamano i buchi tondi scavati nella roccia dalla corrente, visibili sul letto del fiume al Parco Sekinoo?"
+ },
+ {
+  "id": "45-10044",
+  "desc": "Benvenuti all'Area di sosta Miyakonojo (michi-no-eki), a Tohoku-cho, nella città di Miyakonojo. Miyakonojo è una città dove l'allevamento è fiorente, nota per la produzione di carne e famosa anche per lo shochu. Nell'area di sosta si trovano in abbondanza verdure fresche locali, carne e prodotti trasformati, ed è sempre animata da chi viene a fare acquisti o a mangiare. Fate una pausa durante il viaggio e andate alla scoperta dei sapori tipici di Miyakonojo.",
+  "quiz": "All'area di sosta di Miyakonojo, città dove l'allevamento è fiorente, quale specialità locale vorreste comprare e portare a casa?"
+ },
+ {
+  "id": "45-10049",
+  "desc": "Benvenuti al Parco dello stagno Kannon, a Takajo-cho, nella città di Miyakonojo. Questo ampio parco ruota intorno allo stagno Kannon, e in primavera i ciliegi colorano le sue rive, rendendolo un luogo molto amato per l'hanami. Nel parco ci sono anche aree gioco con attrazioni e un trenino, ideali per far divertire le famiglie tutto il giorno. Passeggiate lungo l'acqua e concedetevi un momento di relax.",
+  "quiz": "Passando un'intera giornata al Parco dello stagno Kannon, cosa fareste prima: l'hanami o le aree gioco?"
+ },
+ {
+  "id": "45-10057",
+  "desc": "Benvenuti al Santuario Tsumakirishima, a Takazaki-cho, nella città di Miyakonojo. Questo antico santuario sorge ai piedi dei monti Kirishima ed è annoverato tra i Sei santuari Gongen di Kirishima. Nel recinto si trova una lunga scalinata di pietra che, secondo la leggenda, fu costruita da un oni (demone) in una sola notte, e i visitatori la salgono per raggiungere gli edifici del santuario. Fate la vostra visita agli dèi di Kirishima nell'atmosfera misteriosa del bosco.",
+  "quiz": "Si dice che la lunga scalinata di pietra del Santuario Tsumakirishima sia stata costruita in una notte da un essere leggendario. Quale?"
+ },
+ {
+  "id": "45-10063",
+  "desc": "Benvenuti al Parco Imayama, a Yamashita-machi, nella città di Nobeoka. Su questa bassa collina nel centro di Nobeoka sorge il santuario Imayama Hachimangu, e dalla cima si dominano le strade della città. La grande statua di Kobo Daishi sull'altura è uno dei simboli della città, affettuosamente chiamata «Imayama Daishi» dalla gente del posto. In primavera fioriscono i ciliegi e il parco si anima di cittadini venuti per l'hanami.",
+  "quiz": "La grande statua del Parco Imayama raffigura quale monaco, fondatore della scuola buddhista Shingon?"
+ },
+ {
+  "id": "45-10067",
+  "desc": "Benvenuti al Giardino botanico di Nobeoka, a Tenka-machi, nella città di Nobeoka. Questo giardino botanico alla periferia di Nobeoka permette di passeggiare tra fiori e alberi di stagione. In primavera fioriscono insieme le azalee e altri fiori, in un paesaggio pieno di colori. Camminare nel verde rigenera corpo e mente, ed è un luogo di relax molto amato dagli abitanti.",
+  "quiz": "Passeggiando nel Giardino botanico di Nobeoka, i fiori di quale stagione vorreste vedere di più?"
+ },
+ {
+  "id": "45-10070",
+  "desc": "Benvenuti al Monte Atago, nella città di Nobeoka. Questo monte si innalza accanto al centro di Nobeoka, e dalla terrazza panoramica in vetta si abbracciano con un solo sguardo la città, il fiume Gokase e il mare di Hyuga. È famoso soprattutto per la bellezza del panorama notturno: dopo il tramonto si apre una vista romantica di luci cittadine scintillanti. Si può arrivare in auto fino quasi alla cima, quindi è consigliabile venire tra il crepuscolo e la sera.",
+  "quiz": "Se doveste ammirare il panorama notturno dalla terrazza del Monte Atago, con chi vorreste andarci?"
+ },
+ {
+  "id": "45-10077",
+  "desc": "Benvenuti al Santuario Udo Jingu, nella città di Nichinan. Il suo padiglione principale si trova dentro una grotta a metà di una scogliera affacciata sul mare di Hyuga, il che lo rende un santuario raro in tutto il Giappone. Poiché per raggiungere gli edifici si scende lungo il viale d'accesso, è chiamato anche «kudari-miya», il santuario in discesa. Molto popolare è l'usanza di lanciare le palline portafortuna «undama» in una cavità a forma di tartaruga tra le rocce davanti al padiglione, esprimendo un desiderio.",
+  "quiz": "All'Udo Jingu, come si chiamano le palline di terracotta non smaltata che si lanciano mirando alla cavità a forma di tartaruga nella roccia?"
+ },
+ {
+  "id": "45-10084",
+  "desc": "Benvenuti al Parco Hachinosu, a Kitago-cho, nella città di Nichinan. Kitago è una zona verdeggiante nell'entroterra di Nichinan, dove si estendono i boschi di cedro di Obi. Il parco si trova lungo un fiume, e d'estate si anima di persone che giocano in acqua o fanno campeggio. Circondati da un torrente limpido e dal verde dei monti, trascorrete qualche ora spensierata nella natura.",
+  "quiz": "Come si chiama il cedro coltivato nella zona di Kitago, a Nichinan, usato da sempre anche per costruire imbarcazioni?"
+ },
+ {
+  "id": "45-10085",
+  "desc": "Benvenuti al Parco Hanatate, a Kitago-cho, nella città di Nichinan. Il parco si trova in cima a un monte, e in primavera i ciliegi fioriscono tutti insieme, facendone un luogo dell'hanami molto amato dagli abitanti. Dall'altura si dominano i monti e le strade di Nichinan, accarezzati da una brezza fresca. Nel verde tipico di Kitago, con i suoi boschi di cedro di Obi, godetevi insieme i fiori e il panorama.",
+  "quiz": "Ammirando i ciliegi in piena fioritura al Parco Hanatate, che cosa vorreste mettere nel vostro bento?"
+ },
+ {
+  "id": "45-10087",
+  "desc": "Benvenuti al Santuario Yoibara, a Yoibara, Nango-cho, nella città di Nichinan. Il santuario è strettamente legato al feudo di Obi del periodo Edo, e il suo recinto, con il portale a torre e gli edifici di un vermiglio brillante, è uno dei punti forti. Sorge nella tranquilla zona di Nango, vicino alla costa di Nichinan, e raccoglie la devozione degli abitanti. Godetevi il contrasto tra gli edifici colorati e il verde mentre visitate il santuario con calma.",
+  "quiz": "Nella città di Nichinan, dove si trova il Santuario Yoibara, quale località è nota come città castello e chiamata «piccola Kyoto del Kyushu»?"
+ },
+ {
+  "id": "45-10094",
+  "desc": "Benvenuti tra le Azalee Miyama Kirishima del Kirishima, nella città di Kobayashi. I monti Kirishima sono una catena di vulcani, e a inizio estate qua e là i pendii si colorano del rosa e del rosso violaceo delle Miyama Kirishima. La vista di questi fiori delicati che sbocciano a grappoli in un paesaggio vulcanico dove aleggiano fumi sulfurei ha una bellezza unica. Percorrete i sentieri dell'altopiano e godetevi i fiori che tingono le montagne.",
+  "quiz": "Il nome della Miyama Kirishima contiene la parola «Kirishima». Da quali monti deriva?"
+ },
+ {
+  "id": "45-10095",
+  "desc": "Benvenuti a Hana no Eki, sull'altopiano di Ikoma, nella città di Kobayashi. Questi campi fioriti si estendono su un altopiano con vista ravvicinata sui monti Kirishima, e a ogni stagione si coprono di fiori, come i papaveri in primavera e i cosmos in autunno. L'abbinamento tra i fiori e le vette del Kirishima che si innalzano sullo sfondo è così bello da far venire voglia di fotografarlo. Passeggiate tra i fiori variopinti accarezzati dal vento dell'altopiano.",
+  "quiz": "Ammirando i campi fioriti dell'altopiano di Ikoma, preferireste i papaveri primaverili o i cosmos autunnali?"
+ },
+ {
+  "id": "45-10108",
+  "desc": "Benvenuti al Distretto storico protetto di Mimitsu, nella città di Hyuga. Questo paese di porto alla foce del fiume Mimi conserva un insieme di case di mercanti che prosperarono con il trasporto marittimo costiero dal periodo Edo all'epoca Meiji, ed è stato selezionato come Importante distretto di conservazione per gruppi di edifici tradizionali. Le vie fiancheggiate da case con porte a grata sono piene di fascino, e il paese è noto anche per la leggenda secondo cui l'imperatore Jinmu salpò da qui. Passeggiate in questo borgo storico accarezzati dalla brezza marina.",
+  "quiz": "Mimitsu è considerata il luogo di nascita di una certa organizzazione moderna e vi sorge un monumento commemorativo. Di che cosa è il luogo di nascita?"
+ },
+ {
+  "id": "45-10110",
+  "desc": "Benvenuti al Santuario Ogami, a Hichiya, nella città di Hyuga. Il santuario sorge su una scogliera affacciata sul mare di Hyuga, con un'ampia vista sull'oceano Pacifico. Nel recinto si trova una «sazare-ishi» ritenuta tra le più grandi del Giappone, che attira molti visitatori. Ascoltate il rumore delle onde che si infrangono e respirate l'aria tersa di un santuario in riva al mare.",
+  "quiz": "Come si chiama la pietra nel recinto del Santuario Ogami citata anche nell'inno nazionale «Kimigayo»?"
+ },
+ {
+  "id": "45-10115",
+  "desc": "Benvenuti al Parco Bokusui, a Tsubiya, Togo-cho, nella città di Hyuga. Il parco si trova nel paese natale di Wakayama Bokusui, poeta di tanka che amava i viaggi e il sake, e nelle vicinanze ci sono la sua casa natale e un museo commemorativo dove scoprire la sua vita e le sue opere. Il paesaggio del villaggio, circondato dal limpido fiume Tsubiya e dai monti, conserva ancora l'aspetto di quando Bokusui vi trascorse l'infanzia. Passeggiate canticchiando qualche verso.",
+  "quiz": "Nel celebre tanka di Wakayama Bokusui che comincia con «L'uccello bianco non è forse triste…», l'uccello non si lascia tingere dall'azzurro del cielo e dall'azzurro di che cosa?"
+ },
+ {
+  "id": "45-10119",
+  "desc": "Benvenuti a Capo Toi, nella città di Kushima. Il capo si protende come a separare il mare di Hyuga dalla baia di Shibushi, e sulle sue dolci praterie vivono liberi i cavalli selvatici «Misaki». I cavalli Misaki sono Monumento naturale nazionale, e si possono osservare da vicino mentre vivono quasi senza alcun aiuto dell'uomo. Sulla punta del capo si erge un faro bianco, da cui lo sguardo spazia sull'immensità dell'oceano Pacifico.",
+  "quiz": "Come si chiamano i cavalli selvatici che vivono sulle praterie di Capo Toi, dichiarati Monumento naturale nazionale?"
+ },
+ {
+  "id": "45-10124",
+  "desc": "Benvenuti ai Tumuli di Saitobaru, nella città di Saito. È uno dei più importanti gruppi di kofun (antichi tumuli funerari) del Giappone, con oltre 300 tumuli, tra cui quelli a buco della serratura e quelli circolari, sparsi su un altopiano. In primavera i ciliegi e le colze colorano i dintorni dei tumuli, in un paesaggio sereno e bellissimo. Nel museo archeologico dell'altopiano si può scoprire la storia antica di Hyuga attraverso i reperti, abbinando la visita alla passeggiata.",
+  "quiz": "Ai Tumuli di Saitobaru, quali due fiori colorano di rosa e di giallo i dintorni dei tumuli in primavera?"
+ },
+ {
+  "id": "45-10128",
+  "desc": "Benvenuti al Santuario Tsuma, a Tsuma, nella città di Saito. Questo antico santuario della provincia di Hyuga è noto per essere dedicato a Konohanasakuya-hime, che divenne la sposa di Ninigi-no-Mikoto, il nipote celeste. Venerato come divinità dei legami amorosi e dei parti sereni, ha un grande albero di canfora che svetta nel recinto. Insieme ai vicini Tumuli di Saitobaru, respirate l'atmosfera della terra di Hyuga, teatro della mitologia giapponese.",
+  "quiz": "Chi è la dea venerata al Santuario Tsuma, divenuta la sposa di Ninigi-no-Mikoto?"
+ },
+ {
+  "id": "45-10129",
+  "desc": "Benvenuti al Santuario Hayakawa, a Minamikata, nella città di Saito. Saito si estende lungo il bacino del fiume Hitotsuse ed è una terra ricca di storia, con molti tumuli e leggende mitologiche. Il santuario è stato custodito dagli abitanti, e nel suo recinto silenzioso si respira una devozione semplice. Dopo la visita, contemplate i campi e i paesaggi lungo il fiume e assaporate il ritmo tranquillo di Saito.",
+  "quiz": "Viaggiando a Saito, ricca di leggende mitologiche, quali luoghi vorreste visitare insieme al Santuario Hayakawa?"
+ },
+ {
+  "id": "45-10133",
+  "desc": "Benvenuti all'Altopiano di Ebino, nella città di Ebino. Questo altopiano si estende ad alta quota tra i monti Kirishima ed è il punto di partenza per salire su vette come il monte Karakuni. Qua e là si trovano laghi vulcanici formati dall'attività dei vulcani, come lo stagno Fudo, e in autunno l'erba argentata si tinge di rosso colorando l'altopiano. Si dice che proprio da qui derivi il nome Ebino, e il paesaggio di fine autunno è straordinario.",
+  "quiz": "Di quale colore si tingono in autunno le piante dell'Altopiano di Ebino, un colore da cui si dice derivi il nome Ebino?"
+ },
+ {
+  "id": "45-10134",
+  "desc": "Benvenuti a Kyomachi Onsen, nella città di Ebino. Questo paese termale si estende intorno alla stazione JR di Kyomachi Onsen, nel bacino di Ebino, ed è punteggiato di locande tradizionali e bagni pubblici. È una cittadina tranquilla con vista sui monti Kirishima, dove godersi le terme con calma in un'atmosfera alla buona. È anche una base comoda per escursioni all'Altopiano di Ebino e sui monti Kirishima.",
+  "quiz": "Passeggiando nel paese termale davanti alla stazione di Kyomachi Onsen, in che tipo di negozio vi fermereste dopo il bagno?"
+ },
+ {
+  "id": "45-10135",
+  "desc": "Benvenuti a Shiratori Onsen, a Suenaga, nella città di Ebino. Queste terme di montagna si trovano a metà del pendio dei monti Kirishima, e il loro fascino è la vista dall'alto sul bacino di Ebino. Sono note per il bagno di vapore naturale che sfrutta il vapore geotermico, e si tramanda che vi soggiornò Saigo Takamori. Nella quiete del bosco, assaporate il senso di libertà tipico delle terme di montagna.",
+  "quiz": "Shiratori Onsen ha un insolito tipo di bagno che sfrutta il vapore geotermico. Come si chiama?"
+ },
+ {
+  "id": "45-10137",
+  "desc": "Benvenuti al Parco Shiibae, a Osada, nella cittadina di Mimata. In questo parco le azalee sono piantate su tutto il pendio di un monte, e nella stagione della fioritura primaverile il versante si tinge di rosso e di rosa in uno spettacolo straordinario. Nel periodo dei fiori arrivano in tanti per passeggiare tra le corolle dai colori vivaci. Mimata è una cittadina ricca di natura sul lato est del bacino di Miyakonojo, e anche il contrasto con il verde dei monti è bellissimo.",
+  "quiz": "Quali fiori tingono di rosso e di rosa i pendii del Parco Shiibae ogni primavera?"
+ },
+ {
+  "id": "45-10138",
+  "desc": "Benvenuti alla Gola di Osada, a Osada, nella cittadina di Mimata. Questa gola è stata scavata da un fiume che scorre tra i monti, e si può ammirare l'acqua limpida che scorre tra le rocce. È un luogo da visitare d'estate per il fresco dell'acqua e d'autunno per gli alberi colorati. Passeggiando lungo il fiume, avvolti dal mormorio della corrente, trascorrerete momenti di quiete lontano dal trambusto del bacino di Miyakonojo.",
+  "quiz": "Visitando la Gola di Osada, preferireste camminarci nella stagione del verde nuovo o in quella del foliage?"
+ },
+ {
+  "id": "45-10139",
+  "desc": "Benvenuti al Parco Kanme, a Kabayama, nella cittadina di Mimata. Il parco si trova su un'altura che domina il paese, e in primavera i ciliegi sono in piena fioritura, facendone un luogo dell'hanami molto amato dalla gente del posto. Nelle giornate limpide si vedono il bacino di Miyakonojo e i monti Kirishima, ed è un luogo piacevole accarezzato da una brezza fresca. Godetevi fiori di stagione e panorami passeggiando, e trascorrete qui qualche ora di relax.",
+  "quiz": "Quale spuntino vorreste mangiare ammirando i monti Kirishima dall'altura del Parco Kanme?"
+ },
+ {
+  "id": "45-10142",
+  "desc": "Benvenuti al Santuario Sano, a Kamamuta, nella cittadina di Takaharu. Il santuario sorge nel luogo dove, secondo la tradizione, nacque l'imperatore Jinmu, ed è annoverato tra i Sei santuari Gongen di Kirishima. Lungo il viale d'accesso si susseguono splendidi cedri, e camminare nella luce filtrata dalle fronde dà un senso di sacralità. Takaharu si trova ai piedi del Takachiho-no-mine, nei monti Kirishima, ed è nota come terra dei miti.",
+  "quiz": "Il Santuario Sano sorge nel luogo che la tradizione indica come luogo di nascita di un imperatore. Di chi si tratta?"
+ },
+ {
+  "id": "45-10143",
+  "desc": "Benvenuti al Santuario Kirishima Higashi, nella cittadina di Takaharu. Il santuario sorge a metà del pendio del Takachiho-no-mine, nei monti Kirishima, e la lancia «Ama-no-Sakahoko» piantata sulla vetta è considerata il suo tesoro. Dal recinto si abbraccia il paesaggio che si apre ai piedi del monte, e nei giorni di nebbia aleggia un'atmosfera misteriosa. Fate una visita raccolta a questo santuario di montagna, ritenuto teatro dei miti.",
+  "quiz": "Come si chiama la lancia piantata sulla vetta del Takachiho-no-mine e considerata un tesoro del Santuario Kirishima Higashi?"
+ },
+ {
+  "id": "45-10144",
+  "desc": "Benvenuti al Santuario Kasumi, a Ushirogawachi, nella cittadina di Takaharu. Il santuario sorge in cima a un'altura rocciosa ed è noto per un serpente bianco che vive tra le rocce del recinto: si dice che vederlo porti fortuna. In cima alla scalinata di pietra si dominano i campi di Takaharu e i monti Kirishima. È un santuario dal fascino un po' misterioso, visitato da molti fedeli che sperano nella buona sorte.",
+  "quiz": "Al Santuario Kasumi, quale creatura si ritiene porti fortuna a chi riesce a vederla?"
+ },
+ {
+  "id": "45-10145",
+  "desc": "Benvenuti a Gokuraku Onsen, a Kamamuta, nella cittadina di Takaharu. Queste terme si trovano a Takaharu, ai piedi dei monti Kirishima, con vista sul Takachiho-no-mine. In questa cittadina nota come terra dei miti, ci si rilassa nell'acqua calda tra tranquilli paesaggi montani. Come promette il nome, che significa «paradiso», abbandonatevi a una beatitudine celestiale e sciogliete la stanchezza delle visite al Santuario Sano e al Santuario Kirishima Higashi.",
+  "quiz": "In quale momento, immersi nell'acqua di Gokuraku Onsen, avete pensato «questo è il paradiso»?"
+ },
+ {
+  "id": "45-10152",
+  "desc": "Benvenuti al Parco Hokkedake, a Fukatoshi, nella cittadina di Kunitomi. Il parco si estende ai piedi del monte Hokke, con uno stagno, un prato, un campeggio e altro ancora, per rilassarsi nella natura. Anche la vista sulla pianura di Miyazaki dall'altura è un'attrattiva. Nelle vicinanze c'è anche un antico tempio, che permette di unire natura e storia. Godetevi qui una giornata tranquilla in famiglia.",
+  "quiz": "Passando una giornata rilassante al Parco Hokkedake, preferireste il campeggio o un'escursione?"
+ },
+ {
+  "id": "45-10155",
+  "desc": "Benvenuti al Castello internazionale dell'artigianato, a Kitamata, nella cittadina di Aya. Il luogo unisce il castello di Aya, ricostruzione di un castello di montagna medievale, a strutture dove si espongono e vendono oggetti di artigianato. Aya è una cittadina dove l'artigianato fatto a mano è fiorente, e si possono ammirare opere in legno, tessuti tinti e lavorati, e ceramiche. Dal mastio del castello si dominano le strade di Aya e la foresta sempreverde di latifoglie circostante, in un panorama verdissimo.",
+  "quiz": "Al Castello internazionale dell'artigianato di Aya, quale oggetto di artigianato fatto a mano vorreste prendere in mano?"
+ },
+ {
+  "id": "45-10156",
+  "desc": "Benvenuti al Parco naturale di Chihiro, a Minamimata, nella cittadina di Aya. Aya conserva una delle foreste sempreverdi di latifoglie più estese del Giappone ed è registrata come Riserva della biosfera UNESCO. Il parco è un luogo di relax immerso nella natura, dove passeggiare circondati dal verde degli alberi e dall'aria pura. Ad Aya, nota anche come città dell'agricoltura biologica, scoprite uno stile di vita in armonia con la natura.",
+  "quiz": "Come si chiama la foresta di Aya composta da alberi sempreverdi dalle foglie lucide, come querce e castagni del Giappone?"
+ },
+ {
+  "id": "45-10158",
+  "desc": "Benvenuti alla Locanda Teruha no Mori di Aya, a Kitamata, nella cittadina di Aya. La struttura è avvolta dalla foresta sempreverde di latifoglie di Aya e permette di soggiornare nel silenzio del bosco profondo. Nelle vicinanze si trova il grande ponte sospeso Teruha, che scavalca una valle della foresta e offre una passeggiata da brivido con il bosco sotto i piedi. Ascoltate i suoni della foresta di notte e svegliatevi al canto degli uccelli: un'esperienza tutta immersa nella natura.",
+  "quiz": "Come si chiama il grande ponte sospeso pedonale che scavalca una valle della foresta sempreverde di Aya?"
+ },
+ {
+  "id": "45-10160",
+  "desc": "Benvenuti al Parco Maizuru, a Kamie, nella cittadina di Takanabe. Il parco sorge sulle rovine del castello di Takanabe, residenza della famiglia Akizuki che governava il feudo di Takanabe, e i resti di mura in pietra e fossati raccontano la storia della città castello. Con i ciliegi in primavera e le azalee e le ortensie a inizio estate, è un amato luogo di fioriture. Takanabe è anche la città della famiglia Akizuki da cui uscì Uesugi Yozan: abbinate la visita a una passeggiata storica.",
+  "quiz": "Chi, nato nella famiglia Akizuki del feudo di Takanabe, divenne poi signore del feudo di Yonezawa e ne riformò il governo?"
+ },
+ {
+  "id": "45-10161",
+  "desc": "Benvenuti al Takanabe Daishi e ai tumuli di Mochida, a Mochida, nella cittadina di Takanabe. Il gruppo di Mochida riunisce numerosi kofun (antichi tumuli funerari) su un altopiano e racconta la storia antica di Hyuga. In un angolo, il Takanabe Daishi ospita file di statue in pietra scolpite da una sola persona nel corso di molti anni, e la vista di tante figure dalle espressioni particolari è impressionante. In primavera fioriscono anche i ciliegi, e si può passeggiare tra tumuli e statue.",
+  "quiz": "Tra le tante statue di pietra allineate al Takanabe Daishi, quale espressione vi ha colpito di più?"
+ },
+ {
+  "id": "45-10173",
+  "desc": "Benvenuti al Parco delle rovine del castello di Ogawa, a Murasho, nel villaggio di Nishimera. Nishimera, nel cuore dei monti del Kyushu, è un villaggio di montagna un tempo governato dal clan Mera, e sulle rovine del castello sono stati ricostruiti edifici che evocano l'epoca passata. Nelle vicinanze c'è una struttura che espone materiali etnografici, dove scoprire la storia della vita in montagna. Assaporate il tempo quieto di questo villaggio circondato dai monti lungo il fiume Hitotsuse.",
+  "quiz": "Visitando Nishimera, villaggio tra i monti del Kyushu, quali prodotti della montagna vorreste assaggiare?"
+ },
+ {
+  "id": "45-10179",
+  "desc": "Benvenuti al Santuario Hiki, a Shiiki, nella cittadina di Kijo. Il santuario è legato a leggende sulla famiglia reale di Baekje, antico regno coreano, ed è noto per la «Festa di Shiwasu» che si svolge tra questo santuario e il santuario Mikado della cittadina di Misato. La festa si ispira alla storia di un re padre e di suo figlio, separati, che si ritrovano una volta all'anno: è un rito di antica tradizione in cui la divinità percorre un lungo tragitto. Fate la vostra visita lasciandovi avvolgere dal fascino dei tempi antichi.",
+  "quiz": "Come si chiama la festa che si svolge tra il Santuario Hiki e il santuario Mikado, ispirata alla leggenda dei re di Baekje?"
+ },
+ {
+  "id": "45-10180",
+  "desc": "Benvenuti al Parco naturale di Kawara, a Kawara, nella cittadina di Kijo. Questo parco naturale si estende lungo il fiume Omaru, dove si può fare campeggio e giocare in acqua circondati da fiume e bosco. D'estate si anima di famiglie che giocano nel torrente limpido, e di notte si apre un cielo pieno di stelle. Kijo è una cittadina tranquilla tra i monti del centro della prefettura di Miyazaki, dove trascorrere ore spensierate nella natura.",
+  "quiz": "Campeggiando lungo il torrente limpido del Parco naturale di Kawara, che cosa vi piacerebbe fare di notte?"
+ },
+ {
+  "id": "45-10182",
+  "desc": "Benvenuti al Parco verde di Nakahae, a Ishikawauchi, nella cittadina di Kijo. Il parco si trova tra i monti lungo il fiume Omaru, un luogo sereno circondato dall'acqua che scorre e dal verde delle montagne. Ishikawauchi è nota anche come il luogo dove, in epoca Taisho, lo scrittore Mushanokoji Saneatsu fondò la comunità ideale «Atarashiki Mura» (Villaggio nuovo). Godetevi qualche ora senza fretta nel paesaggio di un tranquillo villaggio di montagna.",
+  "quiz": "Come si chiama la comunità ideale fondata dallo scrittore Mushanokoji Saneatsu a Ishikawauchi, nella cittadina di Kijo?"
+ },
+ {
+  "id": "45-10183",
+  "desc": "Benvenuti al Parco naturale di Ikurahama, nella cittadina di Kawaminami. Questo parco naturale in riva al mare si affaccia sul mare di Hyuga, con un ampio paesaggio di spiagge sabbiose e pinete. Passeggiando lungo la costa e ascoltando le onde che si infrangono, il cuore si alleggerisce. Kawaminami è una cittadina dove allevamento e agricoltura sono fiorenti: respirate l'atmosfera di una terra ricca dei doni del mare e della terra.",
+  "quiz": "Sulla riva di Ikurahama, affacciata sul mare di Hyuga, quale paesaggio del mattino vorreste vedere?"
+ },
+ {
+  "id": "45-10184",
+  "desc": "Benvenuti al Parco culturale Furusato, a Hirata, nella cittadina di Kawaminami. Questo ampio parco è un punto d'incontro per gli abitanti, dove rilassarsi passeggiando tra prati e vialetti. Kawaminami si estende su un altopiano nel centro della prefettura di Miyazaki, ha alle spalle una storia di bonifiche e colonizzazione, e vi prosperano agricoltura e allevamento. Godetevi fiori di stagione e alberi verdi facendo una pausa in questo luogo di relax vicino alla vita quotidiana del posto.",
+  "quiz": "Se faceste un picnic al Parco culturale Furusato di Kawaminami, che cosa portereste?"
+ },
+ {
+  "id": "45-10189",
+  "desc": "Benvenuti al Santuario Nakayama, a Omatsu, nella cittadina di Kadogawa. Kadogawa è un paese di pescatori affacciato sul mare di Hyuga, e la baia di Kadogawa offre un tranquillo paesaggio marino punteggiato di isolette. Il santuario è stato custodito con cura dalla comunità, e nel recinto circondato dal verde aleggia un'aria quieta. Dopo la visita, spingetevi fino al mare e assaggiate i piatti di pesce freschissimo che solo un paese di porto sa offrire.",
+  "quiz": "Visitando il paese di pescatori di Kadogawa, quale prodotto del mare vorreste assolutamente assaggiare?"
+ },
+ {
+  "id": "45-10192",
+  "desc": "Benvenuti al Parco forestale di Tomiyama, nella cittadina di Kadogawa. Questo parco forestale si trova su un piccolo monte che domina il paese, e dal belvedere si abbracciano con un solo sguardo la baia di Kadogawa e le isole del mare di Hyuga. Come suggerisce il nome, «monte da cui si vede lontano», il suo fascino è una vista che arriva lontanissimo, e nelle giornate limpide il mare blu scintilla. Percorrete i sentieri nel bosco e godetevi insieme il mare e il verde.",
+  "quiz": "Ammirando la baia di Kadogawa dal belvedere del Tomiyama, preferireste venire all'alba o al tramonto?"
+ },
+ {
+  "id": "45-10203",
+  "desc": "Benvenuti alla Gola di Takachiho, nella cittadina di Takachiho. Questa gola si è formata quando la lava dell'attività vulcanica di Aso è stata erosa dal fiume Gokase, e il suo paesaggio di scogliere di basalto colonnare è dichiarato Luogo di bellezza paesaggistica e Monumento naturale nazionale. La cascata Manai, che precipita dalle pareti, è il simbolo della gola, e la vista dal basso, da una barca a noleggio sul fiume, è straordinaria. Lasciatevi avvolgere dal mistero di questa terra dei miti.",
+  "quiz": "Come si chiama la cascata che precipita dalle pareti della Gola di Takachiho e si può ammirare da vicino in barca?"
+ },
+ {
+  "id": "45-10204",
+  "desc": "Benvenuti allo Yokagura di Takachiho, nella cittadina di Takachiho. Ogni anno, dall'autunno all'inverno, nelle case private e nelle sale di quartiere dei vari borghi, che fungono da sedi del kagura, si eseguono danze sacre per tutta la notte. Vengono offerte trentatré danze ispirate a miti come quello di Amano-Iwato, dichiarate Importante bene culturale popolare immateriale nazionale. Ogni sera si tiene anche una rappresentazione per i visitatori, che permette di entrare nel mondo del mito.",
+  "quiz": "Nello Yokagura di Takachiho, quante danze vengono offerte in tutto nel corso di una notte intera?"
+ },
+ {
+  "id": "45-10207",
+  "desc": "Benvenuti a Takachiho Onsen, a Mitai, nella cittadina di Takachiho. Queste terme si trovano nel centro di Takachiho, nota come terra dei miti, e vi si può fare tappa insieme alla visita della gola e del santuario di Takachiho. Immergendosi nell'acqua calda in questa cittadina di conca circondata dai monti, la stanchezza della camminata nella gola si scioglie. È consigliabile anche un bagno prima o dopo aver assistito allo yokagura notturno.",
+  "quiz": "Dopo un bagno rilassante a Takachiho Onsen, quale piatto locale vorreste assaggiare a Takachiho?"
+ },
+ {
+  "id": "45-10208",
+  "desc": "Benvenuti ad Amano-Iwato Onsen, a Iwato, nella cittadina di Takachiho. Queste terme si trovano vicino al santuario Amano-Iwato, teatro del mito in cui la dea del sole Amaterasu si nascose in una grotta. Nei dintorni c'è anche Ama-no-Yasukawara, una grotta sulla riva del fiume dove, secondo la tradizione, le innumerevoli divinità si radunarono per consultarsi; dopo aver visitato i luoghi del mito, ci si può rilassare nell'acqua calda. Riposate corpo e mente nella quiete del villaggio di montagna.",
+  "quiz": "Nel mito di Amano-Iwato, quale dea danzò per far uscire Amaterasu, nascosta nella grotta di roccia?"
+ },
+ {
+  "id": "45-10210",
+  "desc": "Benvenuti all'Area di sosta Seiun-kyo (michi-no-eki), a Nanaori, nella cittadina di Hinokage. Il ponte Seiun, che scavalca una valle profonda, è un ponte ad arco così alto che dal fondovalle bisogna guardarlo con il naso all'insù, e dall'area di sosta se ne può ammirare la mole imponente. Hinokage è una cittadina tra i monti lungo il fiume Gokase, circondata da torrenti limpidi e montagne verdissime. Fate una pausa curiosando tra le specialità locali.",
+  "quiz": "Da quale angolazione preferireste ammirare l'alto ponte ad arco che si vede dall'Area di sosta Seiun-kyo?"
+ },
+ {
+  "id": "45-10215",
+  "desc": "Benvenuti al Tempio Josen-ji, a Sangasho, nella cittadina di Gokase. Gokase è un paese di montagna nel cuore dei monti del Kyushu, noto anche per ospitare la stazione sciistica più meridionale del Giappone. Il tempio sorge in un borgo montano e ha accompagnato la vita degli abitanti nel corso del tempo. Dopo la visita nel recinto silenzioso, godetevi l'aria pura e i paesaggi di Gokase, circondata dalle montagne.",
+  "quiz": "Come si chiama la stazione sciistica più meridionale del Giappone, che si trova a Gokase, dove sorge il Tempio Josen-ji?"
+ },
+ {
+  "id": "46-10001",
+  "desc": "Benvenuti al Sengan-en, nella città di Kagoshima. Questo giardino feudale fu realizzato come villa della famiglia Shimadzu, signori del feudo di Satsuma, e il suo fascino è un paesaggio grandioso che usa il maestoso Sakurajima come collina artificiale e la baia di Kinko come laghetto. Nel parco si trovano una residenza e lanterne di pietra, e restano siti storici legati a Shimadzu Nariakira, promotore della modernizzazione. Passeggiate come un signore di Satsuma, ammirando il Sakurajima che sbuffa fumo.",
+  "quiz": "Nel giardino del Sengan-en, quale maestoso vulcano fa da collina artificiale del giardino?"
+ },
+ {
+  "id": "46-10002",
+  "desc": "Benvenuti a Sakurajima, nella città di Kagoshima. Questo vulcano attivo nella baia di Kinko, che ancora oggi emette pennacchi di fumo, è il simbolo di Kagoshima. La lava fuoriuscita nella grande eruzione dell'epoca Taisho lo ha collegato via terra alla penisola di Osumi. Ci si arriva facilmente in traghetto, e l'isola è piena di attrattive vulcaniche, come i belvedere sui campi di lava, i pediluvi termali e il daikon di Sakurajima, ritenuto il ravanello più grande del mondo.",
+  "quiz": "Come si chiama la specialità coltivata a Sakurajima e ritenuta il ravanello più grande del mondo?"
+ },
+ {
+  "id": "46-10003",
+  "desc": "Benvenuti tra le Gru di Izumi, nella zona di svernamento della città di Izumi. Ogni autunno numerose gru arrivano dalla Siberia e passano l'inverno nelle risaie della pianura di Izumi. Più di diecimila gru, soprattutto gru monache e gru dalla nuca bianca, si radunano in uno dei più grandi siti di svernamento del Giappone, dichiarato Monumento naturale speciale. Lo spettacolo degli stormi che si alzano in volo tutti insieme all'alba è mozzafiato.",
+  "quiz": "Tra le gru che arrivano a Izumi per l'inverno, quale specie si dice sia la più numerosa?"
+ },
+ {
+  "id": "46-10004",
+  "desc": "Benvenuti ai Bagni di sabbia calda di Ibusuki, nell'area termale della città di Ibusuki. Sulle spiagge di Ibusuki si tramanda da tempo un modo unico di fare il bagno chiamato «sunamushi», in cui ci si fa seppellire nella sabbia riscaldata dal calore geotermico. Sdraiati sulla spiaggia in yukata (kimono di cotone), mentre vi ricoprono di sabbia calda, vi scalderete fino alle ossa. Alla spiaggia di Fushime, a Yamakawa, si possono provare i bagni di sabbia con una splendida vista sul monte Kaimon.",
+  "quiz": "Come si chiama il monte detto «Fuji di Satsuma», visibile dai bagni di sabbia di Ibusuki?"
+ },
+ {
+  "id": "46-10005",
+  "desc": "Benvenuti alla Località termale di Kirishima, nella città di Kirishima. Le sorgenti sono sparse a metà del pendio dei monti Kirishima, dove qua e là si levano fumi bianchi e odore di zolfo, e si sentono sulla pelle i doni del vulcano. Le acque sono di molti tipi diversi, e ogni locanda offre bagni dal carattere particolare. Noto anche come il luogo dove Sakamoto Ryoma venne in viaggio di nozze, permette di passare da un bagno all'altro ammirando i monti Kirishima.",
+  "quiz": "Quale patriota della fine del periodo Edo è famoso per aver visitato Kirishima in viaggio di nozze?"
+ },
+ {
+  "id": "46-10006",
+  "desc": "Benvenuti tra le Azalee Miyama Kirishima del Kirishima, nei monti Kirishima della città omonima. A inizio estate, fiori rosa e rosso violaceo sbocciano tutti insieme sui pendii vulcanici, ravvivando l'aspro paesaggio del vulcano. Intorno a Takachiho-gawara e al monte Karakuni si può fare trekking ammirando le distese fiorite. Nei giorni di nebbia, può capitare di assistere alla scena fiabesca dei fiori che affiorano dalla foschia.",
+  "quiz": "In quale mese, all'incirca, le azalee Miyama Kirishima che colorano i monti Kirishima raggiungono di solito la piena fioritura?"
+ },
+ {
+  "id": "46-10007",
+  "desc": "Benvenuti alle Residenze dei samurai di Chiran, nella città di Minamikyushu. Sopravvivono vie fiancheggiate da case di samurai del periodo Edo, e il paesaggio di muri in pietra e siepi è stato selezionato come Importante distretto di conservazione per gruppi di edifici tradizionali. I giardini delle residenze aperti al pubblico sono composti da arbusti potati e composizioni di pietre, e alcuni sfruttano con grande effetto come sfondo il lontano monte Hahagatake. Passeggiate nella città chiamata la «piccola Kyoto di Satsuma».",
+  "quiz": "Nei giardini delle residenze dei samurai di Chiran, come si chiama la tecnica che inserisce un monte lontano nella vista del giardino?"
+ },
+ {
+  "id": "46-10008",
+  "desc": "Benvenuti nelle Foreste di Yakushima. Su quest'isola di vette aspre, tra cui il monte Miyanoura, il più alto del Kyushu, vivono cedri Yakusugi di oltre mille anni nelle foreste nutrite da piogge abbondanti. I boschi coperti di muschio sono pervasi da un'atmosfera misteriosa, e l'isola è iscritta nel Patrimonio naturale mondiale. Sentite il respiro di foreste antichissime in luoghi come il Jomon Sugi e Shiratani Unsuikyo.",
+  "quiz": "A Yakushima, come vengono chiamati in generale i cedri di oltre mille anni?"
+ },
+ {
+  "id": "46-10009",
+  "desc": "Benvenuti alla spiaggia di Inakahama, a Nagata, nella cittadina di Yakushima, celebre per le sue tartarughe marine. Su questa spiaggia di sabbia bianca nel nord-ovest dell'isola, da inizio estate fino all'estate le tartarughe marine risalgono a riva per deporre le uova. È uno dei principali siti di nidificazione del Giappone, soprattutto per le tartarughe comuni, e la vicina spiaggia di Nagata è anche registrata come zona umida della Convenzione di Ramsar. Rispettate le regole durante l'osservazione e assistete al momento misterioso in cui nasce la vita.",
+  "quiz": "Quale specie di tartaruga marina, comune in Giappone, viene alla spiaggia di Nagata Inakahama per deporre le uova?"
+ },
+ {
+  "id": "46-10010",
+  "desc": "Benvenuti al Monte Miyanoura, a Yakushima. È la montagna più alta del Kyushu e svetta al centro di Yakushima. Vicino alla vetta si estendono enormi massi di granito e praterie di bambù nano yakuzasa, e pur trovandosi su un'isola circondata dal mare si gode un paesaggio quasi alpino. Il sentiero per la cima è lungo, e salendo dalla foresta profonda si può osservare come cambia la vegetazione con l'altitudine.",
+  "quiz": "Il Monte Miyanoura è la vetta più alta di una certa regione del Giappone. Di quale regione si tratta?"
+ },
+ {
+  "id": "46-10011",
+  "desc": "Benvenuti alla Spiaggia di Okinkyu e a Yurigahama, nella cittadina di Yoron. Il mare poco profondo che si stende sul lato est dell'isola di Yoron è famoso per la sua bellezza scintillante color smeraldo. Al largo si trova Yurigahama, una lingua di sabbia bianca che emerge solo con la bassa marea, e durante le maree sizigiali, dalla primavera all'estate, si può raggiungere con una barca dal fondo trasparente o con altri mezzi. Cercate la sabbia a stella su questa spiaggia fantasma.",
+  "quiz": "A Yurigahama, quale sabbia si dice porti felicità se se ne raccolgono tanti granelli quanti sono i propri anni?"
+ },
+ {
+  "id": "47-10001",
+  "desc": "Benvenuti al Castello di Shuri, a Shuri, nella città di Naha. Era il castello reale del Regno delle Ryukyu, durato circa 450 anni, e testimonia una cultura architettonica unica influenzata dalla Cina e dal Giappone. Il sito del castello fa parte del Patrimonio mondiale «Siti gusuku e beni associati del Regno delle Ryukyu». Il padiglione principale e altri edifici sono andati distrutti in un incendio nel 2019, ma da allora proseguono i lavori di ricostruzione. Varcate la porta Shureimon e toccate con mano la storia del regno.",
+  "quiz": "Come si chiama la porta all'ingresso del Castello di Shuri raffigurata anche sulla banconota da 2.000 yen?"
+ },
+ {
+  "id": "47-10002",
+  "desc": "Benvenuti al Giardino Shikina-en, a Maji, nella città di Naha. Costruito come villa della famiglia reale delle Ryukyu, è un giardino da passeggio in cui si cammina intorno al laghetto godendo delle vedute che cambiano. Sul laghetto si trovano un padiglione esagonale in stile cinese e ponti ad arco in pietra, che rivelano la cultura dei giardini propria delle Ryukyu. È registrato anche come parte di un sito del Patrimonio mondiale: godetevi il paesaggio sereno della residenza dalle tegole rosse e del giardino verde.",
+  "quiz": "Come si chiama il padiglione esagonale in stile cinese che sorge su un'isoletta nel laghetto dello Shikina-en?"
+ },
+ {
+  "id": "47-10003",
+  "desc": "Benvenuti al Mercato pubblico di Makishi, a Matsuo, nella città di Naha. In fondo alle gallerie commerciali che partono da Kokusai-dori, il mercato espone in abbondanza ingredienti di Okinawa come pesci dai colori vivaci, carne di maiale e verdure delle isole, tanto da essere chiamato la «cucina di Naha». La sua specialità è il «mochiage»: il pesce acquistato al piano terra viene cucinato per voi nei ristoranti al primo piano. Scoprite la cultura gastronomica di Okinawa in questo mercato pieno di vita.",
+  "quiz": "Al Mercato pubblico di Makishi, come si chiama il sistema per cui il pesce comprato al piano terra viene cucinato nei ristoranti al piano di sopra?"
+ },
+ {
+  "id": "47-10004",
+  "desc": "Benvenuti all'Eisa di Okinawa. Quest'arte tradizionale viene danzata dai gruppi giovanili e da altre associazioni di ogni zona durante l'Obon del calendario lunare, per accogliere e congedare gli spiriti degli antenati. I danzatori sfilano in formazione battendo tamburi grandi e piccoli al ritmo del sanshin (liuto a tre corde) e del canto, in uno spettacolo davvero travolgente. Il suono dei tamburi e dei fischi fatti con le dita che risuona nelle notti d'estate è un'immagine simbolo dell'estate di Okinawa.",
+  "quiz": "Nell'Eisa, quali strumenti suonano i danzatori e quale strumento a corde li accompagna?"
+ },
+ {
+  "id": "47-10005",
+  "desc": "Benvenuti alla Festa del grande tiro alla fune di Naha. Sulla Strada nazionale 58, una folla immensa divisa in due squadre, est e ovest, tira una gigantesca fune di paglia, certificata dal Guinness dei primati come la più grande fune di paglia del mondo. Prima della sfida si esibiscono gli stendardi hatagashira e figuranti in costume da guerriero, e chiunque può partecipare al tiro alla fune. Vivete l'autunno di Naha avvolti da un entusiasmo travolgente.",
+  "quiz": "La grande fune del tiro alla fune di Naha è certificata come la più grande del mondo tra le funi fatte di quale materiale?"
+ },
+ {
+  "id": "47-10006",
+  "desc": "Benvenuti alla Soba di Okinawa, piatto tipico dell'isola. Spaghetti spessi di farina di frumento vengono serviti in un brodo leggero di ossa di maiale e katsuobushi (tonnetto essiccato), guarniti con pancetta di maiale, kamaboko (pasta di pesce), zenzero rosso in salamoia e altro ancora. Molto popolare è anche la soki soba, con costine di maiale con l'osso. Se vi piace, aggiungete un condimento a base di peperoncini dell'isola macerati nell'awamori (distillato di Okinawa) per un gusto diverso.",
+  "quiz": "Come si chiama il condimento di peperoncini dell'isola macerati nell'awamori che si versa sulla soba di Okinawa?"
+ },
+ {
+  "id": "47-10022",
+  "desc": "Benvenuti alla Baia di Kabira, nella città di Ishigaki. Questa baia nel nord-ovest dell'isola di Ishigaki offre un paesaggio di acque color smeraldo che cambiano tonalità con l'ora e la luce, spiagge bianche e isolotti verdi: uno dei panorami simbolo di Ishigaki. Nella baia si coltivano perle nere, e a bordo di una barca dal fondo trasparente si possono osservare barriere coralline e pesci tropicali. Qui non si può fare il bagno, quindi godetevi la vista dalla riva e dalla barca.",
+  "quiz": "Quale gemma nera e lucente è famosa per essere coltivata nelle acque calme della Baia di Kabira?"
+ },
+ {
+  "id": "47-10025",
+  "desc": "Benvenuti al Festival pirotecnico Ryukyu Kaiensai, nella città di Ginowan. Questo spettacolo di fuochi d'artificio si tiene al parco sul mare di Ginowan e, poiché ha luogo ogni primavera, è noto come «i primi fuochi d'estate del Giappone». I fuochi, lanciati uno dopo l'altro a ritmo di musica, tingono di colori brillanti il mare e il cielo notturni. Accarezzati dalla tiepida brezza tropicale, godetevi questo sfavillante spettacolo di luci.",
+  "quiz": "Per via del periodo dell'anno così precoce in cui si svolge, come viene chiamato il festival pirotecnico Ryukyu Kaiensai?"
+ },
+ {
+  "id": "47-10029",
+  "desc": "Benvenuti alla Festa del raccolto di Yaeyama. Si svolge d'estate, intorno al sesto mese del calendario lunare, nei villaggi delle isole, per ringraziare del raccolto dell'anno e propiziare quello dell'anno seguente. Dopo le preghiere negli utaki, si susseguono riti tramandati in ogni villaggio, come gli stendardi hatagashira, le danze del leone e un poderoso tiro alla fune. Nel fervore di una festa che unisce gli isolani, scoprite la profondità della cultura di Yaeyama.",
+  "quiz": "Alla Festa del raccolto di Yaeyama, come si chiama il tipo di luogo sacro proprio di Okinawa usato per la preghiera?"
+ },
+ {
+  "id": "47-10030",
+  "desc": "Benvenuti sull'Isola di Ishigaki. È l'isola principale dell'arcipelago Yaeyama e la porta d'accesso alle isole vicine come Taketomi e Iriomote. Sull'isola svetta il monte Omoto, la vetta più alta della prefettura di Okinawa, e si estende una natura varia fatta di mari corallini, della baia di Kabira e di mangrovie. È un'isola piena di fascino, dove gustare specialità come il manzo di Ishigaki e la soba di Yaeyama e, di notte, ammirare un cielo pieno di stelle.",
+  "quiz": "Come si chiama il monte che svetta al centro dell'isola di Ishigaki, il più alto di tutta la prefettura di Okinawa?"
+ },
+ {
+  "id": "47-10036",
+  "desc": "Benvenuti sulle Spiagge della costa occidentale di Okinawa centrale e settentrionale, la serie di spiagge che si susseguono lungo la costa ovest dell'isola principale. Affacciato sul Mar Cinese Orientale, questo litorale alterna spiagge di sabbia bianca e acque limpide, punteggiato di resort e stabilimenti. Il mare basso circondato da barriere coralline è perfetto per lo snorkeling, e la sera il sole che scende sotto l'orizzonte tinge d'oro il mare.",
+  "quiz": "Per ammirare il tramonto da una spiaggia della costa occidentale dell'isola di Okinawa, quale spiaggia consigliereste?"
+ },
+ {
+  "id": "47-10047",
+  "desc": "Benvenuti al Parco marino di Busena, a Kise, nella città di Nago. Il parco si trova sulla punta di capo Busena, e dall'osservatorio sottomarino, raggiungibile con un ponte che si spinge in mare, si guarda attraverso le finestre il fondale a qualche metro di profondità. Il bello è osservare pesci tropicali colorati e coralli senza bagnarsi. Uscite al largo con una barca dal fondo trasparente per scoprire un altro volto del mare.",
+  "quiz": "Dalle finestre dell'osservatorio sottomarino del Parco marino di Busena, quale creatura marina vorreste avvistare?"
+ },
+ {
+  "id": "47-10049",
+  "desc": "Benvenuti al Parco centrale di Nago, nella città di Nago. Questo parco collinare comprende le rovine del castello di Nago ed è famoso per i ciliegi kanhizakura che fioriscono in inverno. Ogni anno, tra gennaio e febbraio, ospita una delle prime feste dei ciliegi del Giappone, e i fiori di un rosa intenso colorano la collina. Dall'altura si dominano le strade di Nago e la baia omonima, unendo la vista all'hanami.",
+  "quiz": "Quale varietà di ciliegio fiorisce d'inverno al Parco centrale di Nago, con fiori di un rosa intenso rivolti verso il basso?"
+ },
+ {
+  "id": "47-10056",
+  "desc": "Benvenuti al Parco del memoriale della pace di Okinawa, a Mabuni, nella città di Itoman. Il parco sorge sulla collina di Mabuni, considerata il luogo in cui terminò la battaglia di Okinawa, e ospita la «Pietra angolare della pace», su cui sono incisi i nomi dei caduti senza distinzione di nazionalità o tra militari e civili, e il Museo del memoriale della pace. Il 23 giugno, Giorno della commemorazione, vi si tiene una cerimonia in ricordo delle vittime. Su questa collina affacciata sul mare blu, riflettete sul valore della pace.",
+  "quiz": "Come si chiama il monumento del Parco del memoriale della pace su cui sono incisi i nomi delle persone morte nella battaglia di Okinawa?"
+ },
+ {
+  "id": "47-10081",
+  "desc": "Benvenuti alle Rovine del castello di Katsuren, a Katsuren, nella città di Uruma. Questa gusuku (castello di Okinawa) fu costruita su una collina della penisola di Katsuren ed è nota come residenza del signore locale Amawari; fa anche parte di un sito del Patrimonio mondiale. Mura in pietra dalle linee curve salgono a terrazze, e dalla cima si vedono la baia di Nakagusuku e le isole del Pacifico. Salite i gradini di pietra nella brezza marina e immaginate la prosperità di un tempo.",
+  "quiz": "Come si chiama il signore noto come padrone del castello di Katsuren, la cui storia è tramandata anche nei drammi danzati kumiodori?"
+ },
+ {
+  "id": "47-10083",
+  "desc": "Benvenuti alla Spiaggia di Yonaha Maehama, nella città di Miyakojima. Questa spiaggia di sabbia bianca si estende per circa 7 km lungo il sud-ovest dell'isola di Miyako ed è talvolta lodata come «la più bella d'Oriente». Il contrasto tra la sabbia finissima e il mare trasparente detto «blu di Miyako» è stupendo. Al largo si allunga il ponte di Kurima verso l'isola di Kurima, e si possono praticare sport acquatici e ammirare il tramonto.",
+  "quiz": "Il ponte che si allunga al largo di Yonaha Maehama collega l'isola di Miyako con quale altra isola?"
+ },
+ {
+  "id": "47-10084",
+  "desc": "Benvenuti a Capo Higashi-Hennazaki, nella città di Miyakojima. Questo capo lungo e sottile si protende dall'estremità orientale dell'isola di Miyako verso il Pacifico, e il suo fascino è la grandiosa vista del mare blu intenso su entrambi i lati. Sulla punta si erge un faro bianco, e salendoci si abbraccia con lo sguardo tutto il capo e il mare. In primavera i gigli di Pasqua fioriscono su tutto il capo, e l'accostamento tra fiori bianchi e mare blu è splendido.",
+  "quiz": "Come si chiama il giglio che fiorisce in primavera a Capo Higashi-Hennazaki, ricoprendo di bianco tutto il capo?"
+ },
+ {
+  "id": "47-10085",
+  "desc": "Benvenuti alle Barriere coralline di Yabiji, nella città di Miyakojima. Situato a nord dell'isola di Ikema, è uno dei più grandi complessi di barriere coralline del Giappone, dove numerose scogliere si riuniscono a formare un immenso paesaggio sottomarino. Con la bassa marea delle maree sizigiali di primavera, le barriere affiorano sopra la superficie del mare, tanto che Yabiji è chiamato anche il «continente fantasma». Con lo snorkeling e le immersioni si scopre un mondo di coralli colorati e pesci tropicali.",
+  "quiz": "Intorno a quale giorno di quale mese del calendario lunare la marea sizigiale fa emergere gran parte di Yabiji sopra il mare?"
+ },
+ {
+  "id": "47-10086",
+  "desc": "Benvenuti sull'Isola di Miyako. Poiché quest'isola pianeggiante non ha grandi fiumi né montagne, pochi sedimenti finiscono in mare, e tutt'intorno si estende un mare trasparentissimo chiamato «blu di Miyako». Il ponte di Irabu, che porta all'isola di Irabu, è tra i più lunghi ponti a pedaggio gratuito del Giappone, e guidare sopra il mare è entusiasmante. Fate il giro dei tranquilli paesaggi di campi di canna da zucchero e delle splendide spiagge.",
+  "quiz": "Come si chiama il lungo ponte sul mare che collega l'isola di Miyako all'isola di Irabu?"
+ },
+ {
+  "id": "47-10088",
+  "desc": "Benvenuti alla Grotta Gyokusendo, a Tamagusuku, nella città di Nanjo. Questa grotta calcarea si trova all'interno del parco a tema «Okinawa World», dove innumerevoli stalattiti e stalagmiti formatesi nel corso di lunghissimo tempo affiorano in modo fiabesco sotto le luci. La grotta è una delle più grandi del Giappone, e le meraviglie si susseguono, come gli specchi d'acqua alimentati dalle acque sotterranee e i grappoli di stalattiti simili a ghiaccioli.",
+  "quiz": "Come si chiama il parco a tema, dove si può scoprire anche la cultura di Okinawa, che ospita la grotta Gyokusendo a Nanjo?"
+ },
+ {
+  "id": "47-10089",
+  "desc": "Benvenuti sull'Isola di Kudaka, nella città di Nanjo. Questa piccola isola nel mare a est dell'estremità meridionale dell'isola di Okinawa è venerata da tempo come «isola degli dèi», presente nel mito della creazione delle Ryukyu. Sull'isola ci sono molti luoghi considerati sacri, ancora oggi protetti con cura. Facendo il giro dell'isola in bicicletta, rispettate le regole e lasciatevi avvolgere dalle spiagge bianche, dal villaggio silenzioso e dall'atmosfera di preghiera che vi si respira.",
+  "quiz": "Quale luogo sacro Patrimonio mondiale, nella città di Nanjo, è noto anche come luogo da cui si venera a distanza l'isola di Kudaka?"
+ },
+ {
+  "id": "47-10094",
+  "desc": "Benvenuti alla Flora di Yanbaru, nel villaggio di Kunigami. A Yanbaru, la parte settentrionale dell'isola di Okinawa, si estende una foresta subtropicale fitta di latifoglie sempreverdi come l'itajii, iscritta nel Patrimonio naturale mondiale. La foresta ospita creature che non vivono in nessun altro luogo, come il rallo di Okinawa, un uccello che non vola. Sentite il respiro della vita in questa foresta rigogliosa.",
+  "quiz": "Come si chiama l'uccello della foresta di Yanbaru che non è quasi in grado di volare?"
+ },
+ {
+  "id": "47-10095",
+  "desc": "Benvenuti alle Cascate Hiji, a Hiji, nel villaggio di Kunigami. Questa cascata si trova nel cuore della foresta di Yanbaru e vanta uno dei salti più alti dell'isola di Okinawa. Il sentiero che dall'ingresso attraversa la foresta subtropicale è un percorso di trekking che passa su un ponte sospeso e segue un torrente limpido. La vista della cascata che scende lungo la parete rocciosa, all'arrivo, è emozionante, e si può fare il pieno di aria fresca e rigenerante.",
+  "quiz": "Percorrendo il sentiero nella foresta di Yanbaru fino alle Cascate Hiji, quali creature avete incontrato?"
+ },
+ {
+  "id": "47-10097",
+  "desc": "Benvenuti a Daisekirinzan, a Hedo, nel villaggio di Kunigami. Vicino a capo Hedo, sulla punta settentrionale dell'isola di Okinawa, questa montagna di rocce bizzarre si è formata con l'erosione del calcare nel corso di lunghissimo tempo, e mostra un paesaggio carsico tropicale. Percorrendo i sentieri dove le rocce aguzze si ergono come una foresta, si incontrano una dopo l'altra pietre dalle forme curiose. Dal belvedere si dominano il Mar Cinese Orientale e l'oceano Pacifico.",
+  "quiz": "Come si chiamano le forme del terreno come quelle di Daisekirinzan, create dal calcare disciolto dall'acqua piovana?"
+ },
+ {
+  "id": "47-10106",
+  "desc": "Benvenuti alle Rovine del castello di Nakijin, nel villaggio di Nakijin. Durante il periodo dei Tre Regni, quando le Ryukyu erano divise in tre potenze, questa gusuku era la residenza del re di Hokuzan, ed è parte di un sito del Patrimonio mondiale. Le lunghe mura in pietra che si snodano come onde sono davvero imponenti, e dalle rovine si domina il Mar Cinese Orientale. Da gennaio a febbraio fioriscono i ciliegi kanhizakura, la stagione in cui mura e fiori compongono un'accoppiata bellissima.",
+  "quiz": "Durante il periodo dei Tre Regni delle Ryukyu, come si chiamava la potenza che governava il nord dell'isola di Okinawa dal castello di Nakijin?"
+ },
+ {
+  "id": "47-10109",
+  "desc": "Benvenuti all'Ocean Expo Park, nella cittadina di Motobu. Questo vasto parco è stato realizzato sull'area che ospitò l'Esposizione internazionale oceanica di Okinawa, e la sua attrazione principale è l'Acquario Churaumi di Okinawa. Nell'enorme vasca che ricrea il mare della corrente di Kuroshio si possono ammirare squali balena e mante che nuotano placidi. Con spettacoli di delfini, esposizioni di piante tropicali, Emerald Beach e altro ancora, offre attrazioni per un'intera giornata.",
+  "quiz": "Come si chiama il pesce più grande del mondo, che nuota nella grande vasca dell'Acquario Churaumi?"
+ },
+ {
+  "id": "47-10111",
+  "desc": "Benvenuti alla Festa dei ciliegi in fiore del Yaedake di Motobu, nella cittadina di Motobu. Lungo la strada di montagna del monte Yaedake sono piantati numerosi ciliegi kanhizakura, che da fine gennaio a febbraio fioriscono insieme in un rosa intenso. È una delle prime feste dei ciliegi del Giappone, e il viale che sale sulla montagna è una vera galleria di fiori. A Okinawa, mite anche d'inverno, assaporate una primavera in anticipo.",
+  "quiz": "Quale varietà di ciliegio, che a Okinawa fiorisce d'inverno, adorna il viale fiorito del Yaedake di Motobu?"
+ },
+ {
+  "id": "47-10112",
+  "desc": "Benvenuti a Capo Maeda, a Maeda, nel villaggio di Onna. Questo capo a strapiombo si affaccia sul Mar Cinese Orientale, e la grotta marina ai suoi piedi, la «Grotta blu», è un luogo misterioso dove la luce che filtra fa brillare l'acqua di blu. È un luogo molto amato per snorkeling e immersioni, con tanti pesci tropicali che nuotano nel mare limpido. Dal belvedere in cima al capo si domina il mare color smeraldo.",
+  "quiz": "Come si chiama la grotta ai piedi di Capo Maeda, dove la luce che filtra fa brillare di blu la superficie del mare?"
+ },
+ {
+  "id": "47-10121",
+  "desc": "Benvenuti sull'Isola di Ie. Quest'isola pianeggiante si trova al largo della penisola di Motobu, e al centro svetta il monte Gusuku, chiamato «Tacchu». Dalla vetta si abbracciano l'intera isola e il mare circostante, e nelle giornate limpide si vedono perfino le montagne dell'isola principale. In primavera i gigli di Pasqua fioriscono in un parco dell'isola, e un tappeto di fiori bianchi accoglie i visitatori.",
+  "quiz": "Con quale soprannome affettuoso è chiamato dalla gente del posto il monte Gusuku, che svetta al centro dell'isola di Ie?"
+ },
+ {
+  "id": "47-10122",
+  "desc": "Benvenuti a Capo Zanpa, nel villaggio di Yomitan. Lungo questo capo si susseguono per circa 2 km scogliere alte una trentina di metri, contro cui si infrangono onde impetuose in un paesaggio di grande potenza. Sulla punta si erge il bianco faro di Capo Zanpa, e salendoci si abbraccia con lo sguardo il Mar Cinese Orientale. Nel parco del capo c'è anche una grande statua di shisa, e al crepuscolo il sole che tramonta nel mare offre uno spettacolo stupendo.",
+  "quiz": "La grande statua nel parco di Capo Zanpa raffigura quale animale, considerato a Okinawa un protettore contro il male?"
+ },
+ {
+  "id": "47-10123",
+  "desc": "Benvenuti alle Rovine del castello di Zakimi, a Zakimi, nel villaggio di Yomitan. Si ritiene che questa gusuku sia stata costruita all'inizio del XV secolo da Gosamaru, maestro nella costruzione di castelli, ed è parte di un sito del Patrimonio mondiale. Le eleganti mura dalle linee curve e la porta ad arco con la pietra di chiave incastrata sono considerate tra le più belle delle gusuku rimaste a Okinawa. Dalle rovine sull'altura si dominano il villaggio di Yomitan e il mare.",
+  "quiz": "Chi è il signore, noto come maestro nella costruzione di castelli, a cui si attribuisce la costruzione del castello di Zakimi?"
+ },
+ {
+  "id": "47-10136",
+  "desc": "Benvenuti tra i Girasoli a Kitanakagusuku, l'evento «Himawari in Kitanakagusuku» a Kisaba, nel villaggio di Kitanakagusuku. È un campo di girasoli che fiorisce in inverno, e permette di godersi una scena possibile solo nel clima mite di Okinawa: distese di fiori gialli in pieno inverno. Camminando tra i girasoli rivolti al sole sotto il cielo azzurro, ci si sente così allegri da dimenticare la stagione. È un campo fiorito perfetto anche per le fotografie.",
+  "quiz": "A «Himawari in Kitanakagusuku», in quale sorprendente stagione dell'anno fioriscono i girasoli?"
+ },
+ {
+  "id": "47-10137",
+  "desc": "Benvenuti alle Rovine del castello di Nakagusuku, a Ogusuku, nel villaggio di Kitanakagusuku. Questa gusuku è nota per aver avuto come signore Gosamaru ed è parte di un sito del Patrimonio mondiale. Mura costruite con abilità in pietre tagliate formano sei recinti, e si tramanda che la qualità di questa tecnica fu lodata anche dalla spedizione di Perry, giunta qui alla fine del periodo Edo. Dall'altura la vista spazia sia sulla baia di Nakagusuku sia sul Mar Cinese Orientale.",
+  "quiz": "Quale commodoro americano visitò le rovine del castello di Nakagusuku alla fine del periodo Edo e ne lodò la tecnica muraria?"
+ },
+ {
+  "id": "47-10140",
+  "desc": "Benvenuti sull'Isola di Tokashiki. Raggiungibile in barca dal porto di Tomari, a Naha, quest'isola delle Kerama è circondata da un mare cristallino chiamato «blu di Kerama». Alle spiagge di Aharen e di Tokashiku, facendo snorkeling si incontrano pesci colorati e coralli. Dall'inverno alla primavera si può anche fare whale watching, perché le megattere arrivano nelle acque vicine.",
+  "quiz": "Come viene chiamato il colore del mare trasparentissimo delle isole Kerama, di cui fa parte Tokashiki?"
+ },
+ {
+  "id": "47-10141",
+  "desc": "Benvenuti sulle Coste delle isole Kerama, che si estendono tra i villaggi di Tokashiki e Zamami. Queste acque, punteggiate di isole grandi e piccole, sono famose per il «blu di Kerama», un mare di una trasparenza sorprendente, e sono state dichiarate parco nazionale. Spiagge bianche e barriere coralline si susseguono, e la zona è celebre come meta sognata dai subacquei. In inverno le megattere arrivano qui per allevare i piccoli.",
+  "quiz": "Quale specie di grande balena arriva in inverno nel mare delle isole Kerama per allevare i piccoli?"
+ },
+ {
+  "id": "47-10142",
+  "desc": "Benvenuti sull'Isola di Zamami. È una delle isole Kerama ed è punteggiata di splendide spiagge dall'acqua cristallina, come quella di Furuzamami. Dall'inverno alla primavera le megattere compaiono nelle acque vicine, e l'isola è una base molto apprezzata per il whale watching. Dai belvedere dell'isola si aprono panorami straordinari sulle isole circostanti e sul mare, e si può vivere il tempo lento dell'isola.",
+  "quiz": "Come si chiamano le escursioni per osservare le balene intorno all'isola di Zamami dall'inverno alla primavera?"
+ },
+ {
+  "id": "47-10143",
+  "desc": "Benvenuti sull'Isola di Minamidaito. Quest'isola si trova nel Pacifico, molto a est dell'isola di Okinawa, e la sua colonizzazione iniziò in epoca Meiji con persone giunte da Hachijojima. Poiché è circondata da scogliere, al porto capita che le persone vengano fatte salire e scendere dalle navi con una gru. Campi di canna da zucchero si estendono su quest'isola dalla cultura unica, dove si può gustare anche la specialità locale, il «Daito sushi».",
+  "quiz": "Da quale isola provenivano le persone che iniziarono la colonizzazione di Minamidaito?"
+ },
+ {
+  "id": "47-10144",
+  "desc": "Benvenuti sull'Isola di Iheya. È l'isola abitata più settentrionale della prefettura di Okinawa, con montagne verdi, belle spiagge e tranquille campagne. Qui si coltiva il riso fin dai tempi antichi, e il ritmo sereno della vita isolana è ancora vivo. Non mancano le attrattive, come una grotta legata alla leggenda di Amano-Iwato e un celebre pino dai rami ampiamente distesi, per godersi con calma la natura del mare e dei monti.",
+  "quiz": "Tra le isole abitate della prefettura di Okinawa, Iheya si trova all'estremità in quale direzione?"
+ },
+ {
+  "id": "47-10145",
+  "desc": "Benvenuti sulle Coste di Iheya e Izena (capo Nohokome, Futamigaura). Queste due isole a nord dell'isola di Okinawa sono punteggiate di splendidi litorali dove sabbia bianca, scogli e acque limpide si fondono, come il capo Kome sull'isola di Noho e Futamigaura sull'isola di Izena. I visitatori sono pochi, e il fascino sta nel trascorrere il tempo su una spiaggia silenziosa ascoltando solo il rumore delle onde.",
+  "quiz": "Su una spiaggia tranquilla e poco affollata di un'isola remota, qual è la cosa che vorreste fare più di tutte?"
+ },
+ {
+  "id": "47-10146",
+  "desc": "Benvenuti sull'Isola di Izena. Quest'isola a nord dell'isola di Okinawa è nota come luogo di nascita del re Sho En, fondatore della seconda dinastia Sho del Regno delle Ryukyu. Restano siti storici legati al re Sho En, e il paesaggio dei villaggi tradizionali, con case dalle tegole rosse, muri di pietra e frangivento di alberi fukugi, è conservato con cura. È un'isola dove scoprire insieme un mare splendido e la storia.",
+  "quiz": "Chi era il re, nato sull'isola di Izena, che fondò la seconda dinastia Sho del Regno delle Ryukyu?"
+ },
+ {
+  "id": "47-10147",
+  "desc": "Benvenuti alla Spiaggia di Hatenohama, nella cittadina di Kumejima. Al largo della costa orientale dell'isola di Kume, questa lingua di sola sabbia bianca si allunga per diversi chilometri. Circondata da un mare verde smeraldo, la vista di una spiaggia candida senza edifici né alberi sembra un altro mondo. Ci si arriva con le barche delle escursioni organizzate, per fare snorkeling o passeggiare sulla sabbia. Non dimenticate di proteggervi dal sole intenso.",
+  "quiz": "Come si chiama una forma come Hatenohama, una spiaggia lunga e stretta fatta solo di sabbia che si allunga nel mare?"
+ },
+ {
+  "id": "47-10148",
+  "desc": "Benvenuti sull'Isola di Kume. Quest'isola verdeggiante a ovest dell'isola di Okinawa è ricca di acque sorgive e da tempo è chiamata «isola di Kumi» (della bellezza). Il Kumejima tsumugi, tramandato sull'isola, è un tessuto tradizionale caratterizzato da colori sobri ottenuti con tinture vegetali. L'isola è ricca di attrattive, come Tatami-ishi, dove si allineano rocce simili a gusci di tartaruga, e Hatenohama al largo.",
+  "quiz": "Come si chiama il tessuto tradizionale dell'isola di Kume, tessuto con fili tinti con piante?"
+ },
+ {
+  "id": "47-10149",
+  "desc": "Benvenuti alla Festa dei ciliegi in fiore di Yaese, a Tomori, nella cittadina di Yaese. La festa si svolge al parco di Yaese, dove i ciliegi kanhizakura, che fioriscono d'inverno, tingono il parco di un rosa intenso. Durante la festa si accendono luci per ammirare i fiori di notte, e il parco si anima di spettacoli tradizionali locali e bancarelle. Anche la vista dal parco, che sorge su un'altura, è bella: una festa dei fiori del sud di Okinawa in cui sentire l'arrivo anticipato della primavera.",
+  "quiz": "Ammirando i ciliegi illuminati di notte alla Festa dei ciliegi in fiore di Yaese, quale piatto di Okinawa vorreste mangiare?"
+ },
+ {
+  "id": "47-10150",
+  "desc": "Benvenuti sull'Isola di Minna, nella cittadina di Motobu. Questa piccola isola piatta al largo della penisola di Motobu è chiamata anche «Croissant Island» per la forma che ha vista dall'alto. Si raggiunge in poco tempo con un traghetto veloce, e sulle sue spiagge bianche e nel mare limpido si può fare snorkeling e il bagno. Nell'atmosfera rilassata dell'isola, godetevi fino in fondo il mare tropicale.",
+  "quiz": "Per la forma che ha vista dall'alto, l'isola di Minna viene paragonata a quale tipo di pane?"
+ },
+ {
+  "id": "47-10151",
+  "desc": "Benvenuti al Fiume Urauchi, sull'isola di Iriomote. È il fiume più lungo della prefettura di Okinawa, e vicino alla foce si estendono foreste di mangrovie. Risalendo il fiume con un battello turistico si susseguono paesaggi di giungla subtropicale, e a monte si può arrivare con un trekking alle cascate Mariyudu e Kanpire. Pagaiando in canoa sul fiume, si sente da vicino la ricca natura di Iriomote.",
+  "quiz": "Come si chiama la foresta che cresce vicino alla foce del Fiume Urauchi, dove acqua di mare e acqua dolce si mescolano?"
+ },
+ {
+  "id": "47-10152",
+  "desc": "Benvenuti sulle Coste dell'isola di Hateruma. Nota come l'isola abitata più meridionale del Giappone, Hateruma è circondata da un mare dai colori vivaci, lodato come «blu di Hateruma». Le sfumature del mare viste dalla sabbia bianca della spiaggia di Nishihama sono di una bellezza che toglie il fiato. All'estremità sud dell'isola si trova il monumento che segna il punto più meridionale del Giappone, e quando le condizioni sono favorevoli si può vedere la Croce del Sud nel cielo notturno.",
+  "quiz": "Quale costellazione, simbolo dell'emisfero australe, si può vedere dall'isola di Hateruma quando le condizioni sono favorevoli?"
+ },
+ {
+  "id": "47-10153",
+  "desc": "Benvenuti sulle Coste dell'isola di Aragusuku, nella cittadina di Taketomi. Aragusuku è formata da due isole, Kamiji e Shimoji, ed è chiamata anche «Panari». È circondata da acque trasparentissime cinte da barriere coralline, e conserva una natura incontaminata con spiagge candide. Sulle isole ci sono molti luoghi sacri protetti con cura: durante la visita rispettate le regole locali e godetevi in silenzio la bellezza del mare.",
+  "quiz": "L'isola di Aragusuku è formata dalle isole di Kamiji e Shimoji. Con quale soprannome la chiamano gli abitanti?"
+ },
+ {
+  "id": "47-10154",
+  "desc": "Benvenuti alla Flora del bacino del fiume Nakama, sull'isola di Iriomote. Lungo il corso inferiore del Nakama si estende una delle più grandi foreste di mangrovie del Giappone, dichiarata Monumento naturale nazionale. Risalendo il fiume con un battello turistico, si vedono boschi di mangrovie coprire entrambe le rive, e più a monte si erge un grande albero di sakishima suou dalle radici a forma di tavola. Scoprite le forme sorprendenti della foresta subtropicale.",
+  "quiz": "Come si chiama il grande albero sul corso superiore del Nakama, noto per le sue caratteristiche radici a forma di tavola?"
+ },
+ {
+  "id": "47-10155",
+  "desc": "Benvenuti tra le Case dai tetti di tegole rosse dell'isola di Taketomi. In questo villaggio, case con tetti di tegole rosse cinte da muri di pietra corallina si allineano lungo strade di sabbia bianca, ed è stato selezionato come Importante distretto di conservazione per gruppi di edifici tradizionali. Sui tetti siedono gli shisa, figure protettrici, e fiori come le bougainvillee aggiungono colore. Salite su un lento carro trainato da un bufalo d'acqua e godetevi il paesaggio tradizionale dell'isola.",
+  "quiz": "Nel villaggio dell'isola di Taketomi, come si chiama il carro trainato da un animale che cammina lentamente portando i turisti?"
+ },
+ {
+  "id": "47-10156",
+  "desc": "Benvenuti sull'Isola di Taketomi. A breve distanza in barca dall'isola di Ishigaki, questa piccola isola ha un villaggio di case dalle tegole rosse e strade di sabbia bianca considerato il paesaggio originario di Okinawa. La spiaggia di Kaiji è famosa per la sabbia a forma di stella, e anche il mare basso della spiaggia di Kondoi è splendido. Girate l'isola con calma in bicicletta o sul carro trainato dal bufalo d'acqua, e la sera ammirate il tramonto dal molo Nishi.",
+  "quiz": "Come si chiama la sabbia a forma di stella che si può cercare sulla spiaggia di Kaiji, sull'isola di Taketomi?"
+ },
+ {
+  "id": "47-10157",
+  "desc": "Benvenuti sull'Isola di Iriomote. Gran parte di quest'isola, la seconda più grande della prefettura di Okinawa, è coperta da foresta primordiale subtropicale ed è iscritta nel Patrimonio naturale mondiale. Qui vivono creature rare, tra cui il gatto di Iriomote, presente solo su quest'isola. Che sia risalendo in canoa i fiumi tra le mangrovie o puntando alle cascate nel cuore della giungla, è un'isola che risveglia lo spirito d'avventura.",
+  "quiz": "Qual è il gatto selvatico che vive solo sull'isola di Iriomote, dichiarato Monumento naturale speciale del Giappone?"
+ },
+ {
+  "id": "47-10158",
+  "desc": "Benvenuti sull'Isola di Kohama. Situata quasi al centro dell'arcipelago Yaeyama, dal monte Ufudaki, al centro dell'isola, offre una vista panoramica sulle isole circostanti e sul mare corallino. La «Sugar Road», che corre dritta tra i campi di canna da zucchero, è una strada famosa che ha fatto anche da set a una serie televisiva mattutina della NHK. Girate l'isola con calma, assaporando il ritmo tranquillo della vita isolana.",
+  "quiz": "Qual è il titolo della serie televisiva mattutina della NHK ambientata sull'isola di Kohama?"
+ },
+ {
+  "id": "47-10159",
+  "desc": "Benvenuti sull'Isola di Kuroshima, nella cittadina di Taketomi. Quest'isola piatta è famosa per la sua forma che ricorda un cuore, e con i suoi ampi pascoli è un'«isola delle mucche», dove si dice che i bovini siano più numerosi degli abitanti. Il paesaggio di mucche che pascolano tranquille, prati a perdita d'occhio e mare corallino è la pace in persona. D'estate è nota anche come luogo di nidificazione delle tartarughe marine.",
+  "quiz": "Kuroshima è nota perché qualcosa vi è più numeroso degli abitanti. Che cosa?"
+ },
+ {
+  "id": "47-10161",
+  "desc": "Benvenuti sull'Isola di Yonaguni. Situata nel punto più occidentale del Giappone, quest'isola di confine offre talvolta, nelle giornate limpide, la vista di Taiwan oltre il mare da capo Irizaki. Sull'isola vivono tranquilli i cavalli autoctoni di Yonaguni, e il suo fascino è il paesaggio grandioso di scogliere e praterie. Sul fondale giacciono enormi formazioni rocciose, molto amate dai subacquei.",
+  "quiz": "Dal capo all'estremità occidentale dell'isola di Yonaguni, quale luogo si può talvolta vedere nelle giornate limpide?"
+ }
+]
