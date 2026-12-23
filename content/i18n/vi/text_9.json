@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "43-10177",
+  "desc": "Chào mừng bạn đến Suối nước nóng Kikuchi, nằm ở khu Waifu giữa trung tâm thành phố Kikuchi. Nơi đây nổi tiếng với làn nước mềm mại, êm dịu trên da, cùng nhiều ryokan và khách sạn tập trung trong phố. Đây là thị trấn giàu lịch sử, từng là đại bản doanh của gia tộc Kikuchi thời trung cổ, và chỉ cần đi thêm một chút là đến hẻm núi Kikuchi với dòng suối trong vắt và cây xanh tuyệt đẹp. Sau khi tắm, hãy thong thả dạo bộ và cảm nhận dấu tích của thị trấn thành cổ.",
+  "quiz": "Sau khi ngâm mình ở Suối nước nóng Kikuchi, bạn muốn thưởng thức món đặc sản nào của thị trấn Kikuchi?"
+ },
+ {
+  "id": "43-10198",
+  "desc": "Chào mừng bạn đến Đền Awashima ở khu Shinkai, thành phố Uto. Ngôi đền nằm trên vùng đất yên bình gần biển Ariake, nổi tiếng với một cổng torii rất nhỏ mà người ta chui qua để cầu nguyện. Dáng người khom lưng chui qua cổng trông thật dễ thương, và nhiều khách đến đây cầu sức khỏe hay sinh nở bình an. Hãy thong thả tham quan khuôn viên mộc mạc của ngôi đền.",
+  "quiz": "Nếu là bạn, bạn sẽ chui qua cổng torii nhỏ ở Đền Awashima với tư thế nào? Mời chia sẻ trải nghiệm, cảm giác ra sao?"
+ },
+ {
+  "id": "43-10201",
+  "desc": "Chào mừng bạn đến Đền Nishioka ở khu Jinme, thành phố Uto. Đây là ngôi đền được người dân Uto tôn kính từ xa xưa, khuôn viên bao quanh bởi cây cối mang bầu không khí tĩnh lặng. Uto nằm ở chân bán đảo Uto, là thị trấn rải rác nhiều điểm lịch sử như dấu vết thị trấn thành cổ và đường dẫn nước bằng đá Todoroki. Sau khi tham quan đền, hãy dạo quanh phố để khám phá lịch sử Uto.",
+  "quiz": "Ở thành phố Uto, nơi có Đền Nishioka, đường dẫn nước bằng đá được xây dựng vào thời Edo có tên là gì?"
+ },
+ {
+  "id": "43-10216",
+  "desc": "Chào mừng bạn đến Suối nước nóng Matsushima ở thị trấn Matsushima, thành phố Kamiamakusa. Nằm giữa thắng cảnh “Amakusa Matsushima” với những hòn đảo lớn nhỏ nổi trên biển, từ cửa sổ phòng hay bồn tắm lộ thiên bạn có thể ngắm vùng biển nhiều đảo. Khung cảnh năm cây cầu Amakusa nối các đảo đặc biệt đẹp lúc hoàng hôn, và được ngâm mình ngắm mặt trời lặn xuống biển là trải nghiệm tuyệt vời. Các món hải sản tươi ngon cũng là niềm vui của chuyến đi.",
+  "quiz": "Trong năm cây cầu Amakusa nối các hòn đảo, cây cầu số 1 có biệt danh là gì?"
+ },
+ {
+  "id": "43-10217",
+  "desc": "Chào mừng bạn đến Suối nước nóng Oyano trên đảo Oyano, thành phố Kamiamakusa. Hòn đảo nằm ngay sau cây cầu từ bán đảo Uto, các điểm tắm suối nằm rải rác giữa khung cảnh thanh bình bao quanh bởi biển. Oyano còn được biết đến là vùng đất gắn với Amakusa Shiro, và có cả cơ sở giúp tìm hiểu lịch sử. Sau khi đón gió biển, hãy ngâm mình trong suối nước nóng thật thư thả và thưởng thức hải sản.",
+  "quiz": "Nhân vật gắn với đảo Oyano, cậu thiếu niên đã trở thành tổng chỉ huy cuộc nổi dậy Shimabara–Amakusa là ai?"
+ },
+ {
+  "id": "43-10223",
+  "desc": "Chào mừng bạn đến Công viên Nishiko ở thị trấn Misumi, thành phố Uki. Cảng Tây Misumi được xây dựng vào thời Minh Trị, đến nay vẫn còn bến cảng xếp đá, kênh nước và các công trình kiến trúc kiểu phương Tây của thời ấy, và đã được công nhận là Di sản Văn hóa Thế giới trong quần thể “Các di sản Cách mạng Công nghiệp thời Minh Trị của Nhật Bản”. Hãy thong thả dạo bước ngắm những bờ đá ngay ngắn bên biển cùng các tòa nhà mang nét hoài cổ.",
+  "quiz": "Bến cảng xếp đá ở cảng Tây Misumi được thiết kế với sự tham gia của kỹ sư đến từ nước nào?"
+ },
+ {
+  "id": "43-10235",
+  "desc": "Chào mừng bạn đến Núi Aso ở thành phố Aso. Bên trong miệng núi lửa dạng caldera thuộc loại lớn nhất thế giới, các ngọn núi như Nakadake và Takadake sừng sững, và miệng núi Nakadake đến nay vẫn còn bốc khói. Phía trong caldera trải rộng thị trấn và ruộng đồng, tạo nên khung cảnh độc đáo nơi con người sống chung với núi lửa từ bao đời. Hãy kiểm tra tình hình hoạt động núi lửa trước khi đi để tận hưởng cảnh quan hùng vĩ.",
+  "quiz": "Trong “Aso Godake” (năm đỉnh Aso) sừng sững ở trung tâm Núi Aso, ngọn núi nào cao nhất?"
+ },
+ {
+  "id": "43-10236",
+  "desc": "Chào mừng bạn đến Đồng cỏ Kusasenri (Kusasenri-ga-hama) ở Aso. Đây là đồng cỏ mênh mông dưới chân núi Eboshidake, quanh những ao nước mưa đọng lại có thể thấy những chú ngựa thong thả gặm cỏ. Phía sau là núi Nakadake đang bốc khói, cho bạn phóng tầm mắt ngắm trọn khung cảnh khoáng đạt đặc trưng của Aso. Bạn có thể thử cưỡi ngựa, và từ mùa xuân sang mùa hè đồng cỏ xanh mướt càng thêm đẹp.",
+  "quiz": "Loài vật thong thả nhàn nhã trên Đồng cỏ Kusasenri là gì?"
+ },
+ {
+  "id": "43-10239",
+  "desc": "Chào mừng bạn đến Đền Aso ở thị trấn Ichinomiya, thành phố Aso. Đây là ngôi đền Ichinomiya (đền đứng đầu) của xứ Higo, thờ các vị thần của núi Aso, và nổi tiếng với lối vào nằm ngang hiếm thấy trên cả nước. Cổng lầu đồ sộ đã đổ sập trong trận động đất Kumamoto năm 2016, nhưng sau khi trùng tu đã đứng vững trở lại. Khu phố trước đền có nhiều điểm nước suối, bạn có thể vừa đi ngắm các điểm lấy nước vừa ăn vặt.",
+  "quiz": "Lối vào Đền Aso không nằm ở chính diện sảnh lễ mà kéo dài từ bên hông. Lối vào hiếm có này được gọi là gì?"
+ },
+ {
+  "id": "43-10289",
+  "desc": "Chào mừng bạn đến Suối nước nóng Samata ở thị trấn Misato. Đây là điểm tắm suối yên tĩnh nằm giữa vùng núi xanh thẳm, được người dân địa phương yêu mến. Misato nổi tiếng là thị trấn còn lưu giữ nhiều cầu đá từ thời Edo, và bạn có thể đi ngắm các cây cầu vòm bằng đá, tiêu biểu là cầu Reidai. Hãy ngâm mình thư thả trong suối nước nóng, vừa ngắm cảnh làng quê miền núi vừa xua tan mệt mỏi.",
+  "quiz": "Những cây cầu được xây bằng cách xếp đá như cầu Reidai ở thị trấn Misato được gọi là gì?"
+ },
+ {
+  "id": "43-10305",
+  "desc": "Chào mừng bạn đến Suối nước nóng Mikawa ở khu Otaguro, thị trấn Nagomi. Đây là suối nước nóng của một làng quê thanh bình trên vùng đồi phía bắc Tỉnh Kumamoto. Nagomi còn được biết đến là thị trấn của các cổ mộ, với nhiều điểm gợi nhớ lịch sử cổ đại như cổ mộ Eta-Funayama. Hãy ngâm mình giữa khung cảnh đồng quê và tận hưởng nhịp thời gian chậm rãi.",
+  "quiz": "Sau khi ngâm mình ấm áp ở Suối nước nóng Mikawa, bạn muốn ngắm cảnh gì ở vùng quê thị trấn Nagomi?"
+ },
+ {
+  "id": "43-10307",
+  "desc": "Chào mừng bạn đến Lễ hội cổ mộ Nagomi, tổ chức tại Công viên cổ mộ Eta-Funayama, thị trấn Nagomi. Cổ mộ Eta-Funayama nổi tiếng vì đã khai quật được thanh đại đao có khắc chữ, và các hiện vật khai quật đã được công nhận là Bảo vật Quốc gia. Đây là lễ hội lấy cổ mộ đầy lãng mạn cổ xưa làm sân khấu, nơi người dân địa phương tụ họp náo nhiệt. Hãy dạo quanh cổ mộ và thả hồn về thời đại xa xưa.",
+  "quiz": "Thanh đại đao Bảo vật Quốc gia khai quật từ cổ mộ Eta-Funayama nổi tiếng vì có khắc gì trên đó?"
+ },
+ {
+  "id": "43-10325",
+  "desc": "Chào mừng bạn đến Công viên Kyorakuen ở khu Akababa, thị trấn Minamioguni. Minamioguni nằm ở phía bắc vành núi ngoài của Aso, là thị trấn miền núi với các khu suối nước nóng như Kurokawa, cùng rừng tuyết tùng và đồng cỏ trải rộng. Đây là nơi thư giãn để thong thả tận hưởng thiên nhiên bốn mùa trong không khí trong lành của cao nguyên. Hãy kết hợp ghé thăm các khu suối nước nóng gần đó.",
+  "quiz": "Nếu du lịch Minamioguni, bạn muốn thưởng thức món ăn địa phương nào cùng với suối nước nóng?"
+ },
+ {
+  "id": "43-10326",
+  "desc": "Chào mừng bạn đến Suối nước nóng Kurokawa ở thị trấn Minamioguni. Các ryokan nép mình san sát dọc sông Tanoharu, và niềm tự hào của nơi đây là những bồn tắm lộ thiên đầy phong vị giữa cây cối. Rất được ưa chuộng là cầm “nyuto tegata” (thẻ tắm) để đi tắm lần lượt ở nhiều bồn lộ thiên của các ryokan. Về đêm, đèn hai bên bờ sông thắp sáng, mang lại không khí khu suối nước nóng trầm lắng, dịu dàng.",
+  "quiz": "Ở Suối nước nóng Kurokawa, tấm thẻ gỗ dùng để đi tắm lần lượt ở các bồn lộ thiên của ryokan được gọi là gì?"
+ },
+ {
+  "id": "43-10327",
+  "desc": "Chào mừng bạn đến Suối nước nóng Oda ở khu Manganji Oda, thị trấn Minamioguni. Đây là điểm tắm suối giữa vùng núi gần Suối nước nóng Kurokawa, hấp dẫn bởi có thể tận hưởng suối nước nóng trong yên tĩnh. Xung quanh là rừng tuyết tùng và ruộng vườn, nối tiếp cảnh làng quê miền núi mộc mạc đặc trưng phía bắc Aso. Hãy tận hưởng cảm giác nghỉ dưỡng chữa bệnh thong thả, khác hẳn những khu suối nước nóng sầm uất.",
+  "quiz": "Ở một suối nước nóng yên tĩnh trên núi như Suối nước nóng Oda, bạn muốn làm gì sau khi tắm?"
+ },
+ {
+  "id": "43-10329",
+  "desc": "Chào mừng bạn đến Suối nước nóng Shirakawa ở khu Manganji, thị trấn Minamioguni. Đây là suối nước nóng của làng quê miền núi phía bắc vành núi ngoài Aso, cũng rất gần Suối nước nóng Kurokawa. Xung quanh có rừng tuyết tùng Oguni và những dòng sông trong lành, thiên nhiên thay đổi sắc thái theo từng mùa. Hãy thong thả ngâm mình trong bầu không khí tĩnh lặng chỉ có ở một điểm tắm suối nhỏ.",
+  "quiz": "Loại tuyết tùng được trồng quanh thị trấn Minamioguni và nổi tiếng làm vật liệu xây dựng được gọi là gì?"
+ },
+ {
+  "id": "43-10332",
+  "desc": "Chào mừng bạn đến Hẻm núi Yusuikyo ở khu Nishizato, thị trấn Oguni. Đây là hẻm núi nằm giữa vùng núi của thị trấn Oguni phía bắc Aso, với khung cảnh mát mẻ của dòng nước trong vắt chảy giữa những tảng đá. Mùa hè hãy đến tìm hơi mát bên dòng nước, mùa thu thì đến ngắm cây lá đổi màu. Hãy lắng nghe tiếng suối rì rào và thong thả tận hưởng thiên nhiên phong phú của Oguni.",
+  "quiz": "Ở một hẻm núi mát mẻ như Hẻm núi Yusuikyo, bạn muốn chơi đùa dưới suối hay làm gì vào mùa hè?"
+ },
+ {
+  "id": "43-10355",
+  "desc": "Chào mừng bạn đến lễ hội Fuchinsai ở thị trấn Takamori. Đây là lễ hội truyền thống tổ chức vào mùa hè tại Takamori, thị trấn dưới chân vành núi ngoài phía nam Aso. Khắp thị trấn trưng bày những “tsukurimono”, tác phẩm ghép từ đồ dùng hằng ngày để thể hiện nhân vật hay phong cảnh, và đi ngắm sự sáng tạo độc đáo của chúng là niềm vui chính. Về đêm thị trấn rộn ràng, tô điểm cho mùa hè ở thung lũng Nangodani của Aso.",
+  "quiz": "Ở lễ hội Fuchinsai của Takamori, các tác phẩm làm từ đồ dùng hằng ngày được trưng bày khắp thị trấn gọi là gì?"
+ },
+ {
+  "id": "43-10362",
+  "desc": "Chào mừng bạn đến Thác Shiraito ở làng Nishihara. Nằm ở phía tây vành núi ngoài Aso, đây là ngọn thác với những dòng nước mảnh như sợi chỉ trắng chảy xuống vách đá bao quanh bởi cây xanh. Ngay cả mùa hè nơi đây cũng mát lạnh, những bụi nước bắn lên thật dễ chịu. Nishihara là ngôi làng giàu thiên nhiên trên đường đến Aso, bạn có thể ngắm cả cảnh đồng cỏ và núi non xung quanh.",
+  "quiz": "Khắp Nhật Bản có rất nhiều thác mang tên “Shiraito no Taki” (thác Sợi Chỉ Trắng). Hình dáng nào của thác đã tạo nên cái tên ấy?"
+ },
+ {
+  "id": "43-10373",
+  "desc": "Chào mừng bạn đến Đền Tozeni ở khu Kawakage, làng Minamiaso. Làng Minamiaso nằm trong thung lũng Nangodani trải rộng phía nam năm đỉnh Aso, là vùng đất nổi tiếng với nguồn nước suối dồi dào. Ngôi đền tọa lạc giữa xóm làng thanh bình, được người dân địa phương gìn giữ trân trọng. Sau khi tham quan, hãy đi ngắm các nguồn nước và cảnh đồng quê để tận hưởng nhịp sống yên ả của Minamiaso.",
+  "quiz": "Ở làng Minamiaso, nơi nổi tiếng là quê hương của nước suối, bạn muốn ghé thăm nguồn nước nào?"
+ },
+ {
+  "id": "43-10389",
+  "desc": "Chào mừng bạn đến Công viên Isshingyo ở khu Nakamatsu, làng Minamiaso. Nhân vật chính ở đây là cây anh đào đơn độc được gọi là “Isshingyo no Ozakura” (cây anh đào lớn Isshingyo); khi mùa xuân đến, tán cây xòe rộng nở rộ tạo nên khung cảnh tuyệt đẹp cùng dãy núi Aso phía sau. Vào mùa hoa cải nở, cảnh sắc càng rực rỡ hơn, thu hút đông đảo người đến ngắm hoa. Hãy đến gần để cảm nhận sức hút mạnh mẽ của một cây anh đào duy nhất.",
+  "quiz": "Khi cây anh đào lớn Isshingyo nở rộ, loài hoa nào nhuộm vàng những cánh đồng xung quanh?"
+ },
+ {
+  "id": "43-10438",
+  "desc": "Chào mừng bạn đến Công viên hẻm núi Tategami ở thị trấn Hikawa. Đây là hẻm núi nơi những vách đá vôi dựng đứng dọc theo dòng sông Hikawa, điểm nhấn là cảnh quan hùng vĩ với vách đá dốc đứng sát mặt sông. Từ cây cầu treo bắc qua sông có thể nhìn bao quát cả hẻm núi; nơi đây được yêu thích để chơi đùa dưới sông vào mùa hè và ngắm lá đỏ vào mùa thu. Hãy thong thả dạo bước giữa khung cảnh do nước và đá tạo nên.",
+  "quiz": "Vách đá ở hẻm núi Tategami được tạo thành từ loại đá nào, vốn cũng là nguyên liệu làm xi măng?"
+ },
+ {
+  "id": "43-10440",
+  "desc": "Chào mừng bạn đến Công viên Ryuhoku ở khu Ono, thị trấn Hikawa. Đây là công viên của thị trấn Hikawa phía bắc đồng bằng Yatsushiro, được người dân yêu mến như một nơi thư giãn. Hikawa là thị trấn phát triển nghề trồng cây ăn quả như lê và hồng, xung quanh trải rộng vườn cây và đồng ruộng. Hãy vừa dạo bộ ngắm hoa theo mùa vừa cảm nhận không khí thanh bình của thị trấn.",
+  "quiz": "Ở thị trấn Hikawa nổi tiếng trồng cây ăn quả, bạn muốn nếm thử loại trái cây nào trên đường du lịch?"
+ },
+ {
+  "id": "43-10445",
+  "desc": "Chào mừng bạn đến Công viên Otachimisaki ở khu Taura, thị trấn Ashikita. Công viên trải rộng trên mũi đất nhô ra biển Yatsushiro (biển Shiranui), là điểm vui chơi được ưa chuộng với đầy đủ suối nước nóng, chỗ lưu trú và khu vui chơi. Mùa hè nơi đây nhộn nhịp với tắm biển và hồ bơi, và từ trên cao có thể ngắm các hòn đảo Amakusa nổi trên biển. Hãy thong thả tận hưởng cả ngày trong làn gió biển.",
+  "quiz": "Biển Yatsushiro nhìn từ Công viên Otachimisaki còn nổi tiếng với hiện tượng ánh sáng lung linh trên mặt biển ban đêm. Hiện tượng đó tên là gì?"
+ },
+ {
+  "id": "43-10453",
+  "desc": "Chào mừng bạn đến Đại lễ mùa thu đền Ebisu ở thị trấn Taragi. Taragi nằm ở phía đông bồn địa Hitoyoshi-Kuma, là thị trấn có dòng sông Kuma chảy qua cùng những cánh đồng trải rộng. Đại lễ mùa thu là dịp cả vùng cùng chung tay vào mùa thu hoạch, bày tỏ lòng biết ơn đến thần Ebisu, vị thần quen thuộc gắn với buôn bán thịnh vượng và mùa màng bội thu. Hãy cảm nhận không khí lễ hội ấm áp đặc trưng của quê hương rượu shochu Kuma.",
+  "quiz": "Thần Ebisu, vị thần quen thuộc của sự buôn bán thịnh vượng, thường ôm con cá gì bên mình?"
+ },
+ {
+  "id": "43-10471",
+  "desc": "Chào mừng bạn đến Công viên Maruoka ở làng Yamae. Công viên nằm trên vùng đất cao của làng Yamae, phía bắc bồn địa Hitoyoshi, từ đây có thể phóng tầm mắt ngắm phố phường Hitoyoshi và núi non xung quanh. Mùa xuân hoa anh đào nở, nơi đây rộn ràng người đến ngắm hoa. Làng Yamae nổi tiếng là vùng trồng hạt dẻ, và vào mùa thu, những món ngon từ hạt dẻ ngọt bùi cũng là một niềm vui.",
+  "quiz": "Đặc sản nổi tiếng của làng Yamae, chín ngọt vào mùa thu, là gì?"
+ },
+ {
+  "id": "43-10473",
+  "desc": "Chào mừng bạn đến Hang Kyusendo ở khu Ose, làng Kuma. Đây là hang động đá vôi mở ra bên bờ sông Kuma, thuộc loại lớn nhất Kyushu. Trong hang, các nhũ đá và măng đá hình thành qua năm tháng dài nối tiếp nhau, tiếng nước chảy ngầm vang vọng đầy huyền bí. Hãy dạo bước trong lòng hang mát lạnh quanh năm với cảm giác như đang thám hiểm.",
+  "quiz": "Trong hang động đá vôi, đối lập với nhũ đá rủ xuống từ trần hang, khối đá mọc lên từ nền hang gọi là gì?"
+ },
+ {
+  "id": "44-10010",
+  "desc": "Chào mừng bạn đến Đền Kasuga ở khu Seike, thành phố Oita. Ngôi đền tọa lạc gần trung tâm thành phố Oita, được người dân thân mật gọi là “Kasuga-san”. Dù nằm giữa đô thị, khuôn viên vẫn rợp cây xanh và tràn ngập bầu không khí tĩnh lặng. Hãy ghé vào khi dạo quanh khu vực ga Oita để tận hưởng những phút giây yên bình.",
+  "quiz": "Ngôi đền được biết đến là đền chính của các Đền Kasuga, nổi tiếng với rất nhiều hươu, là đền nào?"
+ },
+ {
+  "id": "44-10011",
+  "desc": "Chào mừng bạn đến Đền Hayasuhime ở Saganoseki, thành phố Oita. Đây là ngôi đền cổ tọa lạc tại thị trấn cảng trên bán đảo Saganoseki nhìn ra eo biển Hoyo, được những người sống gắn bó với biển tôn kính. Nơi đây có truyền thuyết liên quan đến bạch tuộc và nổi tiếng với tục kiêng ăn bạch tuộc trong suốt thời gian cầu nguyện một điều ước. Saganoseki cũng nổi tiếng là nơi cập bến của cá sòng Seki-aji và cá thu Seki-saba.",
+  "quiz": "Hai loại cá được câu bằng cần đơn ngoài khơi Saganoseki và nổi tiếng là cá thương hiệu là gì?"
+ },
+ {
+  "id": "44-10017",
+  "desc": "Chào mừng bạn đến Công viên thực vật Sano ở khu Sano, thành phố Oita. Đây là công viên thực vật trên vùng đồi ngoại ô thành phố Oita, nơi bạn có thể quan sát nhiều loài cây trong nhà kính và các bồn hoa. Hoa thay đổi theo từng mùa, sức hấp dẫn nằm ở việc vừa dạo bộ vừa thưởng thức màu sắc và hương thơm của cây cỏ. Hãy thong thả nghỉ ngơi ở chốn xanh mát được các gia đình yêu thích này.",
+  "quiz": "Trong nhà kính của công viên thực vật, bạn muốn ngắm loài hoa nhiệt đới hay cây quý hiếm nào?"
+ },
+ {
+  "id": "44-10018",
+  "desc": "Chào mừng bạn đến công viên cổ mộ Kamezuka và Bảo tàng cổ mộ Ama ở khu Sato, thành phố Oita. Cổ mộ Kamezuka là một trong những cổ mộ hình lỗ khóa (tiền phương hậu viên) lớn nhất Tỉnh Oita, được đắp trên vùng cao nguyên nhìn xuống biển. Cổ mộ đã được chỉnh trang gần với dáng vẻ lúc mới xây, và ở bảo tàng bên cạnh bạn có thể tìm hiểu cuộc sống của cư dân biển thời cổ qua các hiện vật khai quật. Hãy leo lên gò mộ để ngắm cả biển lẫn cổ mộ.",
+  "quiz": "Những cổ mộ có hình dạng kết hợp giữa hình tròn và hình vuông như cổ mộ Kamezuka được gọi là gì?"
+ },
+ {
+  "id": "44-10024",
+  "desc": "Chào mừng bạn đến Suối nước nóng Beppu. Đây là vùng suối nước nóng đứng đầu Nhật Bản về số nguồn suối và lượng nước phun trào, quy tụ những khu suối nước nóng giàu cá tính được gọi là “Beppu Hatto” (tám suối Beppu). Ở Kannawa, hơi nước bốc lên từ khắp nơi trong phố, và tour tham quan các “địa ngục” cũng rất được ưa chuộng. Được trải nghiệm nhiều cách tắm khác nhau như nhà tắm công cộng kiểu xưa, tắm cát, tắm bùn chính là nét đặc trưng chỉ có ở Beppu.",
+  "quiz": "Ở Kannawa, Beppu, món ăn được hấp chín bằng hơi nước phun lên từ suối nước nóng được gọi là gì?"
+ },
+ {
+  "id": "44-10030",
+  "desc": "Chào mừng bạn đến Hồ Kagurame ở thành phố Beppu. Đây là hồ nhỏ nằm giữa rừng, đi từ trung tâm Beppu lên phía núi; đầu hè, vườn diên vĩ bên hồ nở rộ đủ màu sắc. Khung cảnh những bông hoa tím, trắng tô điểm bên mặt nước thật tuyệt đẹp, thu hút nhiều người đến vào mùa hoa. Hãy khám phá một gương mặt khác của Beppu bên mặt nước tĩnh lặng giữa cây rừng.",
+  "quiz": "Loài cây nở hoa tím và trắng tô điểm cho Hồ Kagurame vào đầu hè là gì?"
+ },
+ {
+  "id": "44-10033",
+  "desc": "Chào mừng bạn đến Hẻm núi Yabakei ở thị trấn Honyabakei, thành phố Nakatsu. Đây là hẻm núi với những khối đá kỳ lạ sừng sững dọc sông Yamakuni, nổi tiếng là một trong những điểm ngắm lá đỏ mùa thu hàng đầu cả nước. Ở Honyabakei có đường hầm “Ao no Domon”, tương truyền do một nhà sư dùng đục khoét đá suốt nhiều năm trời, và câu chuyện này đã được Kikuchi Kan đưa vào tiểu thuyết. Đừng bỏ lỡ cảnh quan quần thể đỉnh đá “Kyoshuho”.",
+  "quiz": "Tiểu thuyết của Kikuchi Kan lấy đề tài từ đường hầm “Ao no Domon” ở Yabakei có tên là gì?"
+ },
+ {
+  "id": "44-10049",
+  "desc": "Chào mừng bạn đến Đền Komo ở khu Ohada, thành phố Nakatsu. Đây là ngôi đền cổ có quan hệ mật thiết với Đền Usa, nổi tiếng vì chính hồ Misumi (Tam Giác Trì) trong khuôn viên được xem là thần thể. Tương truyền cỏ makomo mọc trong hồ đã được dùng trong các nghi lễ thần đạo, và cổng torii cùng cổng đền bên mặt nước mang dáng vẻ trầm mặc. Hãy thong thả tham quan, ngắm cảnh hồ đầy huyền bí.",
+  "quiz": "Hồ nước trong khuôn viên Đền Komo, được xem là thần thể, có tên đọc là gì?"
+ },
+ {
+  "id": "44-10066",
+  "desc": "Chào mừng bạn đến Suối nước nóng Amagase ở thị trấn Amagase, thành phố Hita. Đây là khu suối nước nóng với các ryokan nằm dọc hai bờ sông Kusu, đặc trưng là những bồn tắm lộ thiên công cộng bên bờ sông mà ai cũng có thể dùng. Ngâm mình giữa không gian thoáng đãng và nghe tiếng suối rì rào là niềm vui chỉ có ở nơi này. Xung quanh có nhiều thác và hẻm núi, hãy cảm nhận phong vị thị trấn suối nước nóng cùng thiên nhiên miền núi.",
+  "quiz": "Bồn tắm lộ thiên bên bờ sông ở Suối nước nóng Amagase, cảm nhận của bạn khi tắm hoặc bí quyết để vào tắm là gì?"
+ },
+ {
+  "id": "44-10067",
+  "desc": "Chào mừng bạn đến Suối nước nóng Tsuetate, nằm dọc sông Tsuetate trên ranh giới giữa Oita và Kumamoto. Phố suối nước nóng có nét độc đáo với các ryokan xếp tầng tầng lớp lớp trên dải đất hẹp giữa thung lũng, và dạo quanh những con hẻm nhỏ là một thú vui. Mùa xuân, cảnh vô số cờ cá chép koinobori bay trên sông là nét đặc trưng, bạn còn có thể thưởng thức các món hấp bằng hơi nước suối nóng. Hãy thong thả dạo bước trong những con hẻm phảng phất hơi nước.",
+  "quiz": "Vật trang trí cho Ngày Thiếu nhi tung bay rất nhiều trên sông ở Suối nước nóng Tsuetate vào mùa xuân là gì?"
+ },
+ {
+  "id": "44-10072",
+  "desc": "Chào mừng bạn đến Thác Jion ở thị trấn Amagase, thành phố Hita. Đây là ngọn thác chảy xuống thành hai tầng, nổi tiếng là “thác nhìn từ phía sau”, nơi bạn có thể đi vòng ra sau thác để ngắm dòng nước từ bên trong. Thác nằm ngay cạnh quốc lộ nên dễ ghé thăm. Hãy vừa cảm nhận bụi nước vừa ngắm cảnh từ phía sau thác. Vào một số thời điểm, thác còn được chiếu sáng về đêm.",
+  "quiz": "Những ngọn thác như Thác Jion, nơi có thể đi vòng ra phía sau để ngắm dòng nước, được gọi là gì?"
+ },
+ {
+  "id": "44-10077",
+  "desc": "Chào mừng bạn đến Bảo tàng dưới lòng đất mỏ vàng Taio ở làng Nakatsue, thành phố Hita. Cơ sở này tận dụng đường hầm của mỏ vàng từng có sản lượng vàng hàng đầu cả nước, cho phép bạn vừa đi trong đường hầm mát lạnh dưới lòng đất vừa xem cảnh khai thác thời bấy giờ. Bạn còn có thể thử đãi vàng sa khoáng, cả trẻ em lẫn người lớn đều thích thú. Hãy khám phá lịch sử vàng ẩn sâu trong làng núi Nakatsue.",
+  "quiz": "Trò chơi trải nghiệm ở mỏ vàng Taio, xúc cát trong nước để tìm hạt vàng, được gọi là gì?"
+ },
+ {
+  "id": "44-10085",
+  "desc": "Chào mừng bạn đến Lễ hội Hita Gion ở thành phố Hita. Đây là lễ hội mùa hè được truyền lại từ thời Edo, những cỗ xe yamaboko trang trí lộng lẫy diễu hành khắp phố Hita. Lễ hội đã được UNESCO công nhận là Di sản Văn hóa Phi vật thể, là một trong các “lễ hội rước xe Yama, Hoko, Yatai”. Về đêm, những cỗ xe thắp đèn lồng tiến bước trên phố, tiếng nhạc lễ hội vang vọng khắp thị trấn từng phồn thịnh với tư cách lãnh địa trực thuộc Mạc phủ.",
+  "quiz": "Những cỗ xe trang trí lộng lẫy diễu hành khắp phố trong Lễ hội Hita Gion được gọi là gì?"
+ },
+ {
+  "id": "44-10089",
+  "desc": "Chào mừng bạn đến Lễ hội Tenryo ở thành phố Hita. Lễ hội kể lại lịch sử Hita, nơi từng phồn thịnh vào thời Edo với tư cách “tenryo”, lãnh địa do Mạc phủ trực tiếp cai quản; khu phố cổ Mameda và quanh công viên Tsukikuma là nơi tổ chức. Phố Mameda còn giữ những nhà buôn tường trắng và kho đất, rất thú vị để dạo bộ, và vào ngày lễ hội càng thêm rộn ràng, rực rỡ. Hãy tận hưởng lễ hội cùng những dãy phố giàu lịch sử.",
+  "quiz": "Những vùng đất do Mạc phủ trực tiếp cai quản như Hita thời Edo thường được gọi là gì?"
+ },
+ {
+  "id": "44-10097",
+  "desc": "Chào mừng bạn đến Hang đá vôi Ogaki ở khu Honjo, thành phố Saiki. Đây là hang đá vôi nằm giữa vùng núi khu Honjo, thượng nguồn sông Bansho, với những nhũ đá nối tiếp trong không gian ngầm dưới lớp đá vôi. Trong hang mát lạnh quanh năm, rất thích hợp để tìm chút mát mẻ vào những ngày hè oi bức. Xung quanh có suối trong và cây xanh, bạn có thể kết hợp chơi dưới sông hay đi bộ leo núi.",
+  "quiz": "Trong hang động đá vôi, khi nhũ đá và măng đá nối liền thành hình cây cột thì được gọi là gì?"
+ },
+ {
+  "id": "44-10105",
+  "desc": "Chào mừng bạn đến núi Shiroyama ở thành phố Saiki. Trên đỉnh núi còn lại tường đá của thành Saiki được xây vào đầu thời Edo, và từ di tích thành có thể ngắm phố phường, bến cảng Saiki cùng eo biển Bungo. Dưới chân núi là “Con đường Lịch sử và Văn học” còn lưu dáng dấp khu nhà võ sĩ, cùng cơ sở gắn với Kunikida Doppo, người từng sống ở Saiki thời trẻ. Hãy đi theo đường lên thành để cảm nhận lịch sử thị trấn thành cổ.",
+  "quiz": "Nhà văn thời Minh Trị từng sống ở Saiki làm giáo viên khi còn trẻ và miêu tả Saiki trong tác phẩm của mình là ai?"
+ },
+ {
+  "id": "44-10109",
+  "desc": "Chào mừng bạn đến Công viên Bansho ở khu Yayoi, thành phố Saiki. Công viên trải rộng trên bãi ven sông Bansho, dòng sông trong lành chảy qua thành phố Saiki, nơi bạn có thể thư thả ngắm dòng nước lững lờ và núi non. Sông Bansho nổi tiếng với làn nước sạch, mùa hè nhộn nhịp các gia đình đến chơi bên bờ nước. Hãy tận hưởng dạo bộ hay picnic trong làn gió sông.",
+  "quiz": "Ở dòng sông trong lành chảy cạnh Công viên Bansho, bạn muốn chơi trò gì dưới sông?"
+ },
+ {
+  "id": "44-10110",
+  "desc": "Chào mừng bạn đến Đền Shakuma ở khu Yayoi, thành phố Saiki. Ngôi đền tọa lạc trên đỉnh núi Shakuma, từ xưa đã được người dân trong vùng tôn kính. Con đường núi dẫn lên đền mang bầu không khí trang nghiêm đặc trưng của nơi tín ngưỡng thờ núi. Từ gần đỉnh núi có thể phóng tầm mắt ngắm dãy núi của Saiki, vừa tham quan vừa thưởng ngoạn cảnh đẹp.",
+  "quiz": "Khi lên thăm một ngôi đền trên núi như Đền Shakuma, bạn muốn mang theo thứ gì?"
+ },
+ {
+  "id": "44-10115",
+  "desc": "Chào mừng bạn đến Hẻm núi Fujikawachi ở khu Ume, thành phố Saiki. Hẻm núi trải dài dưới chân dãy núi Sobo-Katamuki, dòng nước trong vắt chảy trên nền đá hoa cương nhẵn mịn, lần lượt hiện ra những thác nước và vực sâu. Mùa hè nhiều người đến chơi nước trên những phiến đá như cầu trượt tự nhiên, mùa thu lá đỏ tô điểm cho hẻm núi. Hãy tận hưởng vẻ đẹp của dòng suối trong giữa rừng nguyên sinh.",
+  "quiz": "Dãy núi trải dài trên ranh giới Oita và Miyazaki, nơi có Hẻm núi Fujikawachi, được gọi là gì?"
+ },
+ {
+  "id": "44-10117",
+  "desc": "Chào mừng bạn đến Sora no Koen (Công viên Bầu trời) ở khu Yonouzu, thành phố Saiki. Công viên nằm trên vùng đất cao của bờ biển dạng ria nhìn ra eo biển Bungo, hấp dẫn với tầm nhìn xuống những vịnh nhỏ khúc khuỷu và biển xanh. Yonouzu là thị trấn cảng nghề cá phát triển, dọc bờ biển rải rác những làng chài nhỏ. Hãy nghỉ chân giữa khung cảnh trời biển bao la và cảm nhận làn gió biển.",
+  "quiz": "Dạng địa hình bờ biển chìm với những vịnh nhỏ khúc khuỷu nối tiếp như ở Yonouzu được gọi là gì?"
+ },
+ {
+  "id": "44-10118",
+  "desc": "Chào mừng bạn đến Bãi biển Magoshi ở khu Yonouzu, thành phố Saiki. Đây là bãi biển trong một vịnh nhỏ nhìn ra eo biển Bungo, với khung cảnh yên tĩnh của biển hiền hòa và núi áp sát. Làn nước trong vắt rất thích hợp để tắm biển hay chơi ở bãi đá vào mùa hè. Xung quanh là thị trấn nghề cá, thưởng thức hải sản tươi ngon cũng là một niềm vui. Hãy lắng nghe tiếng sóng trên bãi biển thanh bình.",
+  "quiz": "Ở một bãi biển bên eo biển Bungo như Bãi biển Magoshi, bạn muốn chơi trò gì trên biển vào mùa hè?"
+ },
+ {
+  "id": "44-10119",
+  "desc": "Chào mừng bạn đến Bãi biển Motozaru ở khu Kamae, thành phố Saiki. Kamae là thị trấn có đường bờ biển khúc khuỷu kiểu ria trải dài, và Bãi biển Motozaru nằm trong một vịnh nhỏ ở đó. Được bao quanh bởi biển trong và núi xanh, mùa hè nơi đây nhộn nhịp người đến tắm biển. Kamae nổi tiếng với hải sản phong phú, nhất định hãy thưởng thức các món cá tươi.",
+  "quiz": "Khi đến thị trấn biển Kamae, bạn nhất định muốn thưởng thức hải sản tươi nào?"
+ },
+ {
+  "id": "44-10120",
+  "desc": "Chào mừng bạn đến Bãi biển Hatozu ở khu Kamae, thành phố Saiki. Đây là bãi cát trong một vịnh nhỏ gần ranh giới với Tỉnh Miyazaki, đẹp với dải cát trắng uốn cong như cánh cung và làn nước trong vắt. Mùa hè nơi đây trở thành bãi tắm, đông vui các gia đình. Hãy thong thả dạo bước bên mép sóng trong vịnh nhỏ yên tĩnh bao quanh bởi núi.",
+  "quiz": "Nếu dành cả ngày trên bãi cát trắng của Bãi biển Hatozu, bạn sẽ vui chơi thế nào?"
+ },
+ {
+  "id": "44-10135",
+  "desc": "Chào mừng bạn đến Tượng Phật đá Usuki ở khu Fukata, thành phố Usuki. Đây là quần thể tượng Phật tạc vào vách đá tuf núi lửa, được cho là tạo tác từ cuối thời Heian đến thời Kamakura. Đây là những tượng Phật khắc vào vách đá đầu tiên trên cả nước được công nhận là Bảo vật Quốc gia, với những gương mặt hiền hòa xếp hàng trong thung lũng tĩnh lặng. Tượng Đại Nhật Như Lai ở nhóm Furuzono được biết đến như biểu tượng của Tượng Phật đá Usuki.",
+  "quiz": "Những tượng Phật được tạc trực tiếp vào vách đá tự nhiên như Tượng Phật đá Usuki được gọi là gì?"
+ },
+ {
+  "id": "44-10136",
+  "desc": "Chào mừng bạn đến Đảo Kuroshima ngoài khơi khu Sashiu, thành phố Usuki. Đây là hòn đảo nhỏ trên vịnh Usuki, bao quanh bởi bãi cát trắng và biển trong xanh, mùa hè đông vui người tắm biển. Năm 1600, con tàu Hà Lan Liefde trôi dạt vào vùng này, và thủy thủ William Adams sau đó phục vụ Tokugawa Ieyasu với tên gọi Miura Anjin. Hãy dạo bước trên bãi biển của hòn đảo từng là sân khấu lịch sử.",
+  "quiz": "Thủy thủ của tàu Liefde trôi dạt đến Đảo Kuroshima, người sau này lấy tên “Miura Anjin”, là ai?"
+ },
+ {
+  "id": "44-10142",
+  "desc": "Chào mừng bạn đến Lễ hội Akaneko tổ chức tại đền Fukura Tenmangu, khu Fukura, thành phố Usuki. Usuki là thị trấn thành cổ gắn với lãnh chúa thời Chiến Quốc Otomo Sorin, còn lưu giữ những dãy phố xưa như con đường lịch sử Niozamichi lát đá. Đây là lễ hội địa phương lấy đền Tenmangu làm sân khấu, người dân tụ họp rộn ràng. Hãy kết hợp lễ hội với việc dạo quanh thị trấn thành cổ Usuki đầy phong vị.",
+  "quiz": "Khi đến thị trấn thành cổ Usuki, bạn muốn thưởng thức món ăn quê hương nào cùng với Lễ hội Akaneko?"
+ },
+ {
+  "id": "44-10153",
+  "desc": "Chào mừng bạn đến ngắm hoa đỗ quyên Miyama Kirishima nở trên núi Taisen, thành phố Taketa. Trên núi Taisen sừng sững ở phía đông dãy núi Kuju, đầu hè sườn núi nhuộm sắc đỏ tím của hoa Miyama Kirishima. Vào mùa hoa, rất nhiều người leo núi hướng lên đỉnh, và cảnh nhìn từ đầm lầy Bogatsuru dưới chân núi cũng được ưa chuộng. Hãy tự mình leo lên để chiêm ngưỡng tuyệt cảnh tựa vườn hoa trên đỉnh núi.",
+  "quiz": "Hoa Miyama Kirishima tô điểm sắc đỏ tím cho núi Taisen vào đầu hè thuộc họ hàng của loài cây nào?"
+ },
+ {
+  "id": "44-10155",
+  "desc": "Chào mừng bạn đến Núi Kuju ở thị trấn Kuju, thành phố Taketa. Đây là đỉnh chính của dãy núi Kuju, từ đỉnh núi có thể nhìn thấy dãy núi Aso, núi Sobo, và vào ngày trời quang còn thấy cả biển xa. Dưới chân núi trải rộng cao nguyên Kuju với khung cảnh đồng quê bò thong thả gặm cỏ. Đường leo núi được nhiều người yêu thích quanh năm, với hoa đầu hè, lá đỏ mùa thu và băng giá đọng trên cây mùa đông, mỗi mùa một vẻ.",
+  "quiz": "Dãy núi ở Tỉnh Oita bao gồm Núi Kuju, có tên được viết cả bằng chữ Hán lẫn chữ kana, có tên gọi chung là gì?"
+ },
+ {
+  "id": "44-10156",
+  "desc": "Chào mừng bạn đến Thác Shiramizu ở khu Kashiwabara, thị trấn Ogi, thành phố Taketa. Taketa là thành phố dồi dào nước suối được nuôi dưỡng bởi núi non Aso và Kuju, rải rác khắp nơi những nguồn nước nổi tiếng và thác nước. Ngọn thác với dòng nước trắng đổ xuống vách đá giữa rừng cây, vào mùa hè chào đón du khách bằng làn bụi nước mát lạnh. Hãy tận hưởng dòng nước trong lành đúng như tên gọi giữa vùng núi yên tĩnh.",
+  "quiz": "Nếu du lịch thành phố Taketa giàu nước suối, bạn muốn ghé thăm nơi có nước nào cùng với Thác Shiramizu?"
+ },
+ {
+  "id": "44-10158",
+  "desc": "Chào mừng bạn đến Suối nước nóng Oginosato ở thị trấn Ogi, thành phố Taketa. Đây là cơ sở suối nước nóng trên vùng cao nguyên thị trấn Ogi, phía đông vành núi ngoài Aso, nơi bạn có thể ngâm mình giữa khung cảnh thoáng đãng. Ogi là vùng phát triển trồng rau cao nguyên như cà chua, xung quanh là cảnh đồng ruộng thanh bình. Hãy thư thả ngâm mình và ngắm dãy núi phía xa.",
+  "quiz": "Ở thị trấn Ogi, vùng nổi tiếng trồng rau cao nguyên, bạn muốn thưởng thức loại rau nào vào mùa hè?"
+ },
+ {
+  "id": "44-10169",
+  "desc": "Chào mừng bạn đến Lễ hội cao nguyên Kuju ở thị trấn Kuju, thành phố Taketa. Lễ hội lấy cao nguyên Kuju dưới chân dãy núi Kuju làm sân khấu, người dân địa phương tụ họp rộn ràng giữa khung cảnh đồng cỏ bao la và núi non. Cao nguyên Kuju là vùng đất trong lành với những trang trại và vườn hoa rải rác, giữa các hoạt động lễ hội bạn có thể thưởng thức sản phẩm sữa và đặc sản cao nguyên.",
+  "quiz": "Nếu đến Lễ hội cao nguyên Kuju, bạn muốn ăn gì dưới bầu trời cao nguyên?"
+ },
+ {
+  "id": "44-10171",
+  "desc": "Chào mừng bạn đến lễ hội năm mới tổ chức tại đền Ogimori Inari, khu Haitabaru, thành phố Taketa. Đền Ogimori Inari được người dân yêu mến gọi bằng cái tên “Komori Inari”, thu hút nhiều khách đến cầu buôn bán thịnh vượng và gia đình bình an. Các điện thờ nằm lưng chừng núi, những cổng torii đỏ son tô điểm cho lối vào. Hãy tham quan đền giữa không khí náo nhiệt của lễ hội cầu phúc cho năm mới.",
+  "quiz": "Đền Ogimori Inari ở thành phố Taketa được người địa phương gọi thân mật bằng biệt danh gì?"
+ },
+ {
+  "id": "44-10175",
+  "desc": "Chào mừng bạn đến Núi Sobo ở khu Kohara, thành phố Taketa. Đây là đỉnh chính của dãy núi Sobo-Katamuki sừng sững trên ranh giới Tỉnh Oita và Tỉnh Miyazaki, nổi tiếng là ngọn núi được bao phủ bởi rừng nguyên sinh rậm rạp. Đường leo núi từ khu Kohara vừa đi vừa ngắm hẻm núi và thác nước, từ đỉnh núi có thể nhìn bao quát núi non Kyushu. Thiên nhiên sâu thẳm có thể tận hưởng quanh năm, như hoa đỗ quyên Akebono mùa xuân hay lá đỏ mùa thu.",
+  "quiz": "Khi đứng trên đỉnh Núi Sobo, bạn muốn ngắm cảnh theo hướng nào trước tiên?"
+ },
+ {
+  "id": "44-10176",
+  "desc": "Chào mừng bạn đến Quần thể cổ mộ Nanatsumori ở khu Sugao, thành phố Taketa. Đây là nhóm cổ mộ xếp hàng trên vùng cao nguyên, được cho là mộ của những người từng cai quản vùng đất này thời cổ đại. Mùa xuân hoa cải, mùa thu hoa cúc vạn thọ tây (cosmos) nở rộ quanh cổ mộ, khung cảnh thanh bình giữa hoa và cổ mộ rất được yêu thích. Hãy thong thả ngắm những cổ mộ giữa vườn hoa với dãy núi Kuju làm nền.",
+  "quiz": "Loài hoa tô điểm sắc hồng nhạt và trắng quanh Quần thể cổ mộ Nanatsumori vào mùa thu là gì?"
+ },
+ {
+  "id": "44-10177",
+  "desc": "Chào mừng bạn đến Suối nước nóng Miyagi ở khu Kamisakata, thành phố Taketa. Taketa là vùng đất có cả thị trấn thành cổ xoay quanh di tích thành Oka lẫn những làng suối nước nóng như Nagayu. Ngâm mình trong bầu không khí trầm lắng của làng quê miền núi, mọi mệt mỏi của chuyến đi sẽ dần tan biến. Hãy khám phá sức hấp dẫn của Taketa cùng với thành Oka gắn với Taki Rentaro và hành trình ngắm các nguồn nước.",
+  "quiz": "Ca khúc nổi tiếng của Taki Rentaro, được cho là sáng tác dựa trên hình ảnh di tích thành Oka ở Taketa, là bài gì?"
+ },
+ {
+  "id": "44-10181",
+  "desc": "Chào mừng bạn đến Công viên đường cao nguyên Kuju ở thị trấn Kuju, thành phố Taketa. Đây là điểm vui chơi giữa đồng cỏ hùng vĩ của cao nguyên Kuju, với khung cảnh thoáng đãng nhìn ra dãy núi Kuju. Trong bầu không khí trong lành của cao nguyên, bạn có thể vận động hay thong thả ngắm cảnh tùy thích. Hãy dừng chân tại đây trong chuyến lái xe trên cao nguyên để tận hưởng khoảng thời gian sảng khoái.",
+  "quiz": "Trên đồng cỏ mênh mông của cao nguyên Kuju, hoạt động nào bạn muốn thử nhất?"
+ },
+ {
+  "id": "44-10184",
+  "desc": "Chào mừng bạn đến Nhà gỗ cao nguyên Kuju ở khu Shirani, thị trấn Kuju, thành phố Taketa. Đây là cơ sở lưu trú giữa thiên nhiên cao nguyên Kuju, nơi bạn được bao quanh bởi cảnh đồng cỏ và núi non. Về đêm, bầu trời sao đặc trưng của cao nguyên, xa ánh đèn phố thị, trải rộng trên đầu, và buổi sáng bạn thức dậy trong không khí trong lành. Đây cũng là điểm dừng chân lý tưởng để leo dãy núi Kuju hay dạo quanh cao nguyên.",
+  "quiz": "Khi ngước nhìn bầu trời đêm từ nhà gỗ ở cao nguyên Kuju, bạn muốn tìm chòm sao nào?"
+ },
+ {
+  "id": "44-10187",
+  "desc": "Chào mừng bạn đến Suối nước nóng Ramune ở khu Nagayu, thị trấn Naoiri, thành phố Taketa. Suối nước nóng Nagayu nổi tiếng với nước chứa nhiều khí carbonic, và ở đây khi ngâm mình bạn sẽ thấy những bọt khí li ti bám lên da, hệt như nước soda ramune. Tòa nhà độc đáo với cây cỏ trồng trên mái do kiến trúc sư Fujimori Terunobu thiết kế cũng là điểm đáng xem. Hãy tận hưởng làn nước sủi bọt kỳ lạ này.",
+  "quiz": "Những bọt khí nhỏ bám đầy trên da ở Suối nước nóng Ramune thực chất là khí gì?"
+ },
+ {
+  "id": "44-10193",
+  "desc": "Chào mừng bạn đến cao nguyên Kuju và cao nguyên Handa, trải dài qua thành phố Taketa và thị trấn Kokonoe. Đây là những cao nguyên trải rộng ở phía nam và phía bắc dãy núi Kuju, hấp dẫn với cảnh quan hùng vĩ của đồng cỏ như kéo dài đến tận chân trời. Đồng cỏ được gìn giữ nhờ việc đốt đồng vào mỗi mùa xuân, và trên cao nguyên Handa còn có vùng đất ngập nước quý hiếm. Mùa hè là thảm xanh, mùa thu là những đợt sóng cỏ susuki lay động, mỗi mùa một dáng vẻ khác nhau.",
+  "quiz": "Công việc truyền thống đốt cỏ khô mỗi mùa xuân để bảo vệ đồng cỏ cao nguyên Kuju được gọi là gì?"
+ },
+ {
+  "id": "44-10194",
+  "desc": "Chào mừng bạn đến Chùa Choan-ji ở khu Karekawa, thành phố Bungotakada. Đây là một trong những ngôi chùa thuộc “Rokugo Manzan”, Phật giáo miền núi phát triển riêng biệt trên bán đảo Kunisaki, tọa lạc ở nơi yên tĩnh giữa núi. Leo lên bậc đá, bạn sẽ được đón chào bởi những tượng Phật đá phủ rêu và cây cối, mùa thu lá đỏ tô điểm khuôn viên. Hãy thong thả cảm nhận không khí linh thiêng của bán đảo Kunisaki, nơi văn hóa thần Phật dung hợp vẫn còn sống động.",
+  "quiz": "Nền văn hóa Phật giáo miền núi phát triển riêng biệt trên bán đảo Kunisaki được gọi chung là gì?"
+ },
+ {
+  "id": "44-10198",
+  "desc": "Chào mừng bạn đến Suối nước nóng Hanairo ở khu Miwa, thành phố Bungotakada. Bungotakada nằm ở phía tây bắc bán đảo Kunisaki, nổi tiếng với khu phố mua sắm “Showa no Machi” tái hiện phố phường thời Showa. Sau khi ngâm mình ấm áp, bạn nên dạo bước trên con phố với những cửa hàng hoài cổ. Hãy thưởng thức cả hải sản biển Suo-nada và các đặc sản địa phương như mì soba.",
+  "quiz": "Tên của khu phố mua sắm ở thành phố Bungotakada lấy chủ đề về một thời đại hoài cổ là gì?"
+ },
+ {
+  "id": "44-10201",
+  "desc": "Chào mừng bạn đến Suối nước nóng Ebisudani ở khu Ebisu, thành phố Bungotakada. Ebisudani nằm giữa vùng núi bán đảo Kunisaki, nổi tiếng với cảnh quan hẻm núi có những khối đá kỳ lạ sừng sững. Ngâm mình giữa khung cảnh những đỉnh đá gồ ghề hòa cùng màu xanh cây lá, bạn sẽ thấy lòng thư thái. Mùa thu lá đỏ tô điểm cho núi đá, là mùa đặc biệt đẹp. Hãy kết hợp với hành trình thăm các chùa của Rokugo Manzan.",
+  "quiz": "Dãy núi đá kỳ lạ sừng sững quanh Suối nước nóng Ebisudani, trong mắt bạn trông giống hình gì?"
+ },
+ {
+  "id": "44-10202",
+  "desc": "Chào mừng bạn đến Chùa Fuki-ji ở khu Tashibu, thành phố Bungotakada. Odo (đại đường) trong khuôn viên là một điện A Di Đà cuối thời Heian, được xem là công trình kiến trúc gỗ cổ nhất còn tồn tại ở Kyushu và được công nhận là Bảo vật Quốc gia. Tòa điện giản dị với mái kiểu hogyo-zukuri tuyệt đẹp hài hòa cùng cây cối xung quanh, toát lên vẻ thanh nhã tĩnh lặng. Đặc biệt vào mùa thu, cây bạch quả lớn và lá phong chuyển màu, cảnh sắc càng thêm đẹp.",
+  "quiz": "Những tòa điện được xây để thờ A Di Đà Như Lai như Odo của Chùa Fuki-ji được gọi là gì?"
+ },
+ {
+  "id": "44-10212",
+  "desc": "Chào mừng bạn đến Lâu đài Kitsuki ở thành phố Kitsuki. Tòa thành đứng trên vùng đất cao hướng ra sông Yasaka và vịnh Morie, từ tháp thành có thể ngắm biển, sông và thị trấn thành cổ. Thị trấn thành cổ có địa hình độc đáo, với khu nhà võ sĩ trên hai dải đất cao phía bắc và nam, còn khu phố thương nhân nằm ở thung lũng giữa, cảnh quan những con dốc là điểm nhấn. Nhiều người mặc kimono đi dạo, hãy bước đi và cảm nhận không khí thời Edo.",
+  "quiz": "Thị trấn thành cổ Kitsuki, với khu thương nhân trong thung lũng bị kẹp giữa các khu nhà võ sĩ trên cao, được gọi là gì?"
+ },
+ {
+  "id": "44-10225",
+  "desc": "Chào mừng bạn đến Công viên thiên nhiên Yokodake ở thị trấn Yamaga, thành phố Kitsuki. Yamaga nằm ở vùng nội địa của thành phố Kitsuki, là vùng đất yên tĩnh được bao quanh bởi núi non và đồng ruộng. Trong công viên thiên nhiên, bạn có thể dạo bộ trong rừng hay cắm trại, sắc màu cây lá thay đổi theo từng mùa chào đón du khách. Hãy hít thật sâu bầu không khí trong lành và thong thả nghỉ ngơi.",
+  "quiz": "Nếu dành thời gian trong rừng của Công viên thiên nhiên Yokodake, bạn muốn cắm trại hay đi dạo?"
+ },
+ {
+  "id": "44-10234",
+  "desc": "Chào mừng bạn đến Đền Usa Jingu ở thành phố Usa. Đây là đền chính của vô số đền Hachiman trên khắp cả nước, chính điện sơn son được xây theo phong cách kiến trúc Hachiman-zukuri và được công nhận là Bảo vật Quốc gia. Khuôn viên rộng lớn có rừng cây rậm rạp, và nghi thức viếng đền ở đây độc đáo với hai lần cúi chào, bốn lần vỗ tay, một lần cúi chào. Đây là ngôi đền từ xưa đã có mối liên hệ sâu sắc với Hoàng gia, hãy tham quan và cảm nhận sức nặng của lịch sử.",
+  "quiz": "Nghi thức viếng đền đặc trưng của Đền Usa Jingu là “hai lần cúi chào, ◯ lần vỗ tay, một lần cúi chào”. Số lần vỗ tay ở ◯ là bao nhiêu?"
+ },
+ {
+  "id": "44-10236",
+  "desc": "Chào mừng bạn đến Công viên cầu treo Takasu ở khu Kamihaida, thành phố Usa. Đây là công viên lấy cây cầu treo giữa vùng núi thành phố Usa làm trung tâm, từ trên cầu có thể nhìn bao quát dòng sông và cây xanh xung quanh. Đi qua cây cầu treo đung đưa mang lại chút cảm giác hồi hộp, bạn có thể vừa dạo bộ vừa cảm nhận làn gió của mùa. Hãy kết hợp với Đền Usa Jingu để tận hưởng cả thiên nhiên Usa.",
+  "quiz": "Khi đi qua cầu treo đung đưa, bạn thuộc phe ngắm cảnh hay phe nhìn chằm chằm xuống chân?"
+ },
+ {
+  "id": "44-10238",
+  "desc": "Chào mừng bạn đến Thác Higashi-Shiiya ở thị trấn Ajimu, thành phố Usa. Đây là ngọn thác với một dòng nước đổ mạnh xuống vách đá dạng cột trụ (khe nứt hình cột), vì dáng vẻ ấy mà còn được gọi là “Kegon của Kyushu”. Đi theo đường dạo bộ đến gần hồ dưới chân thác, bạn sẽ bị bao trùm bởi tiếng nước ầm ầm và bụi nước. Ajimu còn nổi tiếng là vùng sản xuất nho và rượu vang, có thể kết hợp thưởng thức.",
+  "quiz": "Thác Higashi-Shiiya được ví với ngọn thác nổi tiếng ở Tỉnh Tochigi và được gọi là gì?"
+ },
+ {
+  "id": "44-10245",
+  "desc": "Chào mừng bạn đến Hồ Kinrin và Shitan-yu ở thị trấn Yufuin, thành phố Yufu. Hồ Kinrin là hồ nhỏ có cả nước suối nóng lẫn nước suối lạnh trong vắt phun lên từ đáy, vào những buổi sáng se lạnh có thể thấy cảnh sương mù bốc lên từ mặt hồ đầy huyền ảo. “Shitan-yu” bên hồ là nhà tắm công cộng mộc mạc mái tranh, lưu giữ văn hóa tắm suối xưa của Yufuin. Hãy vừa ngắm núi Yufu vừa tận hưởng cuộc dạo chơi.",
+  "quiz": "Tên Hồ Kinrin (Hồ Vảy Vàng) được cho là bắt nguồn từ việc bộ phận nào của con cá nhảy lên khỏi hồ ánh lên màu vàng?"
+ },
+ {
+  "id": "44-10260",
+  "desc": "Chào mừng bạn đến Đền Tomiku ở khu Tomiku, thị trấn Kunisaki, thành phố Kunisaki. Ngôi đền tọa lạc tại vùng Tomiku phía đông bán đảo Kunisaki, hướng ra biển Suo-nada, được người dân địa phương tôn kính. Bán đảo Kunisaki là vùng đất còn đậm nét văn hóa thần Phật dung hợp, khắp nơi rải rác đền chùa cổ và các công trình bằng đá. Hãy tham quan đền và cảm nhận bầu không khí yên bình của xóm làng gần biển.",
+  "quiz": "Khi khám phá bán đảo Kunisaki, bạn muốn ghé thăm đền chùa hay danh thắng nào cùng với Đền Tomiku?"
+ },
+ {
+  "id": "44-10264",
+  "desc": "Chào mừng bạn đến Lễ hội Kawafune ở thị trấn Aki, thành phố Kunisaki. Aki nằm ở phía đông nam bán đảo Kunisaki, là thị trấn ven biển có những dòng sông chảy từ núi ra biển, hướng ra biển Suo-nada và Iyo-nada. Lễ hội lấy dòng sông làm sân khấu, truyền tải tâm tư của người dân địa phương vốn sống gắn bó với nước. Hãy thong thả ngắm không khí lễ hội rộn ràng lan tỏa trên mặt sông.",
+  "quiz": "Ở một lễ hội diễn ra bên mặt nước như Lễ hội Kawafune, khung cảnh nào bạn muốn xem nhất?"
+ },
+ {
+  "id": "44-10269",
+  "desc": "Chào mừng bạn đến Chùa Rurikoji ở khu Itonaga, thị trấn Aki, thành phố Kunisaki. Đây là ngôi chùa giữa vùng núi bán đảo Kunisaki, được gìn giữ như một nơi cầu nguyện của vùng đất còn sống động văn hóa Rokugo Manzan. Chữ “Rurikō” (Lưu Ly Quang) trong tên chùa là từ gắn với cõi Tịnh độ của Dược Sư Như Lai. Hãy tĩnh tâm tham quan khuôn viên yên ắng giữa màu xanh của núi đồi làng quê.",
+  "quiz": "“Rurikō” (Lưu Ly Quang) trong tên chùa là từ gắn bó mật thiết với vị Phật nào?"
+ },
+ {
+  "id": "44-10274",
+  "desc": "Chào mừng bạn đến Chùa Futago-ji ở thị trấn Aki, thành phố Kunisaki. Chùa nằm ở lưng chừng núi Futago sừng sững giữa bán đảo Kunisaki, được biết đến là ngôi chùa trung tâm từng quản lý các chùa thuộc Rokugo Manzan. Ở lối vào có đôi tượng Nio (Nhân Vương) bằng đá, và phía cuối những bậc đá phủ rêu là khuôn viên tĩnh lặng. Mùa thu lá đỏ tuyệt đẹp, cả ngôi chùa chìm trong bầu không khí trang nghiêm đặc trưng của chùa trên núi.",
+  "quiz": "Cặp tượng bằng đá đón khách ở lối vào Chùa Futago-ji được gọi là gì?"
+ },
+ {
+  "id": "44-10279",
+  "desc": "Chào mừng bạn đến Đền Atago ở khu Ogami, thị trấn Hiji. Hiji là thị trấn thành cổ hướng ra vịnh Beppu, đầy phong vị với tường đá của thành Hiji còn lại bên bờ biển. Ngôi đền được người dân địa phương gìn giữ trân trọng, khuôn viên bao quanh bởi cây cối tràn ngập không khí tĩnh lặng. Hiji nổi tiếng với đặc sản “Shiroshita karei”, cá bơn đánh bắt ở vùng biển dưới chân thành, nhất định hãy thưởng thức khi vào mùa.",
+  "quiz": "Loài cá đánh bắt ở vùng biển dưới chân thành Hiji, nổi tiếng là đặc sản của thị trấn Hiji, được gọi là gì?"
+ },
+ {
+  "id": "45-10001",
+  "desc": "Chào mừng bạn đến Công viên Heiwadai ở thành phố Miyazaki. Công viên trải rộng trên ngọn đồi phía bắc khu phố, ở trung tâm là “Tháp Hòa bình” cao sừng sững. Trong “Haniwa-en” của công viên, vô số tượng haniwa mô phỏng tượng đất nung khai quật từ cổ mộ xếp hàng giữa rừng, tạo nên khung cảnh độc đáo. Hãy dạo quanh ngọn đồi xanh mát và cảm nhận lịch sử Miyazaki.",
+  "quiz": "Khu vực có rất nhiều tượng haniwa xếp hàng trong rừng ở Công viên Heiwadai được gọi là gì?"
+ },
+ {
+  "id": "45-10003",
+  "desc": "Chào mừng bạn đến Đền Miyazaki Jingu ở khu Jingu, thành phố Miyazaki. Đền thờ Thiên hoàng Jimmu, người được xem là vị Thiên hoàng đầu tiên, và được người dân địa phương thân mật gọi là “Jimmu-sama”. Khuôn viên được bao bọc bởi rừng sâu mang bầu không khí trầm lắng, bước trên lối vào đền khiến lòng người trở nên nghiêm trang. Đại lễ Jimmu-sama tổ chức vào mùa thu nổi tiếng là sự kiện làm cả thành phố Miyazaki náo nhiệt.",
+  "quiz": "Nhân vật được thờ tại Đền Miyazaki Jingu, được xem là vị Thiên hoàng đầu tiên của Nhật Bản, là ai?"
+ },
+ {
+  "id": "45-10004",
+  "desc": "Chào mừng bạn đến Đền Aoshima ở thành phố Miyazaki. Ngôi đền tọa lạc trên Aoshima, hòn đảo nhỏ có chu vi khoảng 1,5 km, phủ kín các loài thực vật cận nhiệt đới như cây cọ biro. Quanh đảo là “Oni no Sentakuita” (tấm ván giặt của quỷ), những dải đá bị sóng bào mòn xếp như ván giặt, hiện ra tuyệt đẹp khi thủy triều xuống. Hãy đi qua cầu sang đảo để cảm nhận không khí miền nhiệt đới.",
+  "quiz": "Bờ biển kỳ lạ với những dải đá hình gợn sóng xếp hàng quanh đảo Aoshima được gọi là gì?"
+ },
+ {
+  "id": "45-10039",
+  "desc": "Chào mừng bạn đến Công viên Mochio ở khu Yokoichi, thành phố Miyakonojo. Hàng anh đào trải dài dọc lối đi lên đỉnh đồi, nơi đây nổi tiếng là điểm ngắm hoa, nơi bạn có thể đi bộ trong đường hầm hoa anh đào vào mùa xuân. Vào mùa hoa nở rộ, rất đông người đến ngắm hoa, và ban đêm còn có thể thưởng thức anh đào lên đèn. Hãy viếng ngôi đền trên đồi và tận hưởng mùa xuân Miyakonojo.",
+  "quiz": "Tên Công viên Mochio được viết bằng ba chữ Hán khá khó đọc. Bạn có đọc đúng được không? Cách đọc là gì?"
+ },
+ {
+  "id": "45-10040",
+  "desc": "Chào mừng bạn đến Công viên Sekinoo ở khu Sekinoo, thành phố Miyakonojo. Thác Sekinoo trên một nhánh của sông Oyodo là ngọn thác rộng, dòng nước đổ xuống hùng tráng tuyệt đẹp. Phía thượng nguồn thác có vô số hố lớn nhỏ được dòng sông khoét trên nền đá, gọi là “oketsu” (ổ gà sông), được công nhận là Di tích Thiên nhiên Quốc gia. Có nhiều cách thưởng ngoạn, như ngắm thác từ cầu treo hay dạo bộ vào mùa lá non và lá đỏ.",
+  "quiz": "Những hố tròn bị dòng nước khoét vào đá dưới lòng sông ở Công viên Sekinoo được gọi là gì?"
+ },
+ {
+  "id": "45-10044",
+  "desc": "Chào mừng bạn đến Trạm dừng chân Michi-no-Eki Miyakonojo ở khu Tohoku, thành phố Miyakonojo. Miyakonojo là thành phố chăn nuôi phát triển, nổi tiếng về sản xuất thịt và cũng là vùng sản xuất rượu shochu nổi tiếng. Trạm dừng chân bày bán đủ loại rau tươi, thịt và sản phẩm chế biến của địa phương, luôn đông người đến mua sắm và ăn uống. Hãy nghỉ chân giữa hành trình và tìm kiếm hương vị đặc trưng của Miyakonojo.",
+  "quiz": "Ở trạm dừng chân của thành phố Miyakonojo, nơi chăn nuôi phát triển, bạn muốn mua đặc sản nào mang về?"
+ },
+ {
+  "id": "45-10049",
+  "desc": "Chào mừng bạn đến Công viên ao Kannon ở thị trấn Takajo, thành phố Miyakonojo. Đây là công viên rộng lấy ao Kannon làm trung tâm, mùa xuân hoa anh đào tô điểm quanh ao, là điểm ngắm hoa được yêu thích. Trong công viên còn có khu vui chơi với các trò chơi và tàu hỏa mini, là nơi gia đình có thể vui chơi cả ngày. Hãy dạo bộ bên mặt nước và tận hưởng những giờ phút thư thả ngày nghỉ.",
+  "quiz": "Nếu chơi cả ngày ở Công viên ao Kannon, bạn sẽ ngắm hoa hay chơi các trò chơi trước?"
+ },
+ {
+  "id": "45-10057",
+  "desc": "Chào mừng bạn đến Đền Tsumakirishima ở thị trấn Takazaki, thành phố Miyakonojo. Đây là ngôi đền cổ tọa lạc dưới chân dãy núi Kirishima, được xếp vào một trong sáu đền Kirishima Rokusha Gongen. Trong khuôn viên có những bậc đá dài, tương truyền do quỷ xếp lên chỉ trong một đêm, và khách viếng đền leo những bậc đá này để lên điện thờ. Hãy viếng đền thờ các vị thần Kirishima giữa bầu không khí huyền bí bao bọc bởi cây cối.",
+  "quiz": "Những bậc đá dài ở Đền Tsumakirishima được cho là do một nhân vật huyền thoại xếp lên trong một đêm. Đó là ai?"
+ },
+ {
+  "id": "45-10063",
+  "desc": "Chào mừng bạn đến Công viên Imayama ở khu Yamashita, thành phố Nobeoka. Đây là ngọn đồi nhỏ giữa phố Nobeoka, nơi có đền Imayama Hachimangu, từ trên đồi có thể ngắm toàn cảnh phố phường Nobeoka. Bức tượng lớn của Kobo Daishi đứng trên cao là một trong những biểu tượng của thành phố, được người dân gọi thân mật là “Imayama Daishi”. Mùa xuân hoa anh đào nở, nơi đây cũng nhộn nhịp người dân đến ngắm hoa.",
+  "quiz": "Bức tượng lớn ở Công viên Imayama là tượng của vị cao tăng nào, người khai sáng tông Chân Ngôn (Shingon)?"
+ },
+ {
+  "id": "45-10067",
+  "desc": "Chào mừng bạn đến Vườn thực vật Nobeoka ở khu Tenka, thành phố Nobeoka. Đây là vườn thực vật ở ngoại ô thành phố Nobeoka, nơi bạn có thể dạo quanh và thưởng thức hoa và cây theo mùa. Mùa xuân, đỗ quyên và nhiều loài hoa khác nở rộ, tạo nên khung cảnh muôn màu. Đi bộ giữa màu xanh giúp cả thân lẫn tâm được thư giãn, đây là chốn nghỉ ngơi được người dân địa phương yêu mến.",
+  "quiz": "Khi dạo Vườn thực vật Nobeoka, bạn muốn ngắm hoa nở vào mùa nào nhất?"
+ },
+ {
+  "id": "45-10070",
+  "desc": "Chào mừng bạn đến Núi Atago ở thành phố Nobeoka. Ngọn núi sừng sững cạnh khu phố Nobeoka, từ đài quan sát trên đỉnh có thể ngắm trọn phố phường, sông Gokase và biển Hyuga-nada. Nơi đây đặc biệt nổi tiếng với cảnh đêm đẹp, sau hoàng hôn là khung cảnh lãng mạn với ánh đèn phố lấp lánh. Có thể đi ô tô đến gần đỉnh, nên hãy đến vào khoảng chiều tối đến đêm.",
+  "quiz": "Nếu ngắm cảnh đêm từ đài quan sát Núi Atago, bạn muốn đi cùng ai?"
+ },
+ {
+  "id": "45-10077",
+  "desc": "Chào mừng bạn đến Đền Udo Jingu ở thành phố Nichinan. Đây là ngôi đền hiếm có trên cả nước, với chính điện nằm trong một hang động ở lưng chừng vách đá hướng ra biển Hyuga-nada. Vì điện thờ nằm ở cuối con đường đi xuống nên đền còn được gọi là “Kudari-miya” (đền đi xuống). Rất được ưa chuộng là ném “undama” (viên đá may mắn) vào chỗ lõm hình con rùa trên phiến đá trước chính điện để cầu nguyện.",
+  "quiz": "Ở Đền Udo Jingu, những viên đất nung được ném nhắm vào chỗ lõm hình con rùa trên đá được gọi là gì?"
+ },
+ {
+  "id": "45-10084",
+  "desc": "Chào mừng bạn đến Công viên Hachinosu ở thị trấn Kitago, thành phố Nichinan. Kitago nằm ở vùng nội địa thành phố Nichinan, là vùng xanh tươi với những cánh rừng tuyết tùng Obi trải rộng. Công viên nằm dọc bờ sông, mùa hè nhộn nhịp người đến chơi nước và cắm trại. Hãy tận hưởng khoảng thời gian thư thái giữa thiên nhiên, bao quanh bởi dòng nước trong lành và màu xanh của núi.",
+  "quiz": "Loại tuyết tùng được trồng ở vùng Kitago, thành phố Nichinan, từng được dùng làm vật liệu đóng thuyền, được gọi là gì?"
+ },
+ {
+  "id": "45-10085",
+  "desc": "Chào mừng bạn đến Công viên Hanatate ở thị trấn Kitago, thành phố Nichinan. Đây là công viên trên núi, mùa xuân hoa anh đào nở rộ, được người dân địa phương yêu thích như một điểm ngắm hoa. Từ trên cao có thể nhìn bao quát núi non và phố phường Nichinan, làn gió mát thổi qua. Hãy cùng thưởng thức hoa và cảnh đẹp giữa màu xanh đặc trưng của Kitago, nơi những rừng tuyết tùng Obi trải rộng.",
+  "quiz": "Khi ngắm hoa anh đào nở rộ ở Công viên Hanatate, bạn muốn mang theo món gì trong hộp cơm?"
+ },
+ {
+  "id": "45-10087",
+  "desc": "Chào mừng bạn đến Đền Yoibara ở khu Yoibara, thị trấn Nango, thành phố Nichinan. Đây là ngôi đền có quan hệ mật thiết với phiên Obi thời Edo, điểm nhấn là khuôn viên rực rỡ với cổng lầu và điện thờ sơn son. Đền nằm ở vùng đất yên bình của thị trấn Nango gần bờ biển Nichinan, được người dân địa phương tôn kính. Hãy thong thả tham quan, tận hưởng sự tương phản giữa các công trình rực rỡ sắc màu và màu xanh cây lá.",
+  "quiz": "Ở thành phố Nichinan, nơi có Đền Yoibara, thị trấn thành cổ nào còn được gọi là “Tiểu Kyoto của Kyushu”?"
+ },
+ {
+  "id": "45-10094",
+  "desc": "Chào mừng bạn đến ngắm hoa đỗ quyên Miyama Kirishima nở trên núi Kirishima, thành phố Kobayashi. Dãy núi Kirishima là những ngọn núi lửa, và vào đầu hè, khắp sườn núi được tô điểm bởi sắc hồng và đỏ tím của hoa Miyama Kirishima. Hình ảnh những bông hoa xinh xắn nở thành từng đám giữa cảnh quan núi lửa phảng phất khói lưu huỳnh mang vẻ đẹp độc đáo. Hãy dạo trên đường mòn cao nguyên để ngắm cảnh hoa nhuộm sắc cả ngọn núi.",
+  "quiz": "Chữ “Kirishima” trong tên hoa Miyama Kirishima được đặt theo ngọn núi ở đâu?"
+ },
+ {
+  "id": "45-10095",
+  "desc": "Chào mừng bạn đến Trạm hoa Hana no Eki cao nguyên Ikoma ở thành phố Kobayashi. Đây là cánh đồng hoa trải rộng trên cao nguyên nhìn gần dãy núi Kirishima, mỗi mùa lại phủ kín một loài hoa như anh túc mùa xuân hay cúc cosmos mùa thu. Sự kết hợp giữa cánh đồng hoa và dãy núi Kirishima sừng sững phía sau đẹp đến mức khiến ai cũng muốn chụp ảnh. Hãy dạo bước giữa muôn sắc hoa trong làn gió cao nguyên.",
+  "quiz": "Khi ngắm cánh đồng hoa trên cao nguyên Ikoma, bạn thuộc phe hoa anh túc mùa xuân hay cúc cosmos mùa thu?"
+ },
+ {
+  "id": "45-10108",
+  "desc": "Chào mừng bạn đến Khu bảo tồn phố cổ Mimitsu ở thành phố Hyuga. Đây là thị trấn cảng ở cửa sông Mimi, còn lưu giữ dãy phố nhà buôn từng phồn thịnh nhờ nghề vận tải đường biển từ thời Edo đến thời Minh Trị, và được chọn là Khu bảo tồn quần thể kiến trúc truyền thống quan trọng. Con phố với những ngôi nhà cửa chấn song gỗ đầy phong vị, nơi đây còn nổi tiếng với truyền thuyết Thiên hoàng Jimmu đã giương buồm ra khơi từ chính vùng đất này. Hãy dạo bước trong thị trấn giàu lịch sử giữa làn gió biển.",
+  "quiz": "Mimitsu được xem là “nơi khai sinh” của một tổ chức thời cận đại và có bia kỷ niệm. Đó là nơi khai sinh của tổ chức nào?"
+ },
+ {
+  "id": "45-10110",
+  "desc": "Chào mừng bạn đến Đền Ogami ở khu Hichiya, thành phố Hyuga. Ngôi đền tọa lạc trên bãi đá hướng ra biển Hyuga-nada, với khung cảnh thoáng đãng nhìn ra Thái Bình Dương. Trong khuôn viên có khối “sazare-ishi” được cho là thuộc loại lớn nhất Nhật Bản, thu hút nhiều khách đến xem. Hãy lắng nghe tiếng sóng vỗ và cảm nhận bầu không khí trong lành đặc trưng của ngôi đền bên biển.",
+  "quiz": "Tên loại đá trong khuôn viên Đền Ogami, cũng được nhắc đến trong quốc ca “Kimigayo”, là gì?"
+ },
+ {
+  "id": "45-10115",
+  "desc": "Chào mừng bạn đến Công viên Bokusui ở khu Tsuboya, thị trấn Togo, thành phố Hyuga. Công viên nằm ở quê hương của nhà thơ tanka Wakayama Bokusui, người yêu những chuyến đi và rượu; gần đó có ngôi nhà nơi ông sinh ra và nhà tưởng niệm, giúp bạn tìm hiểu cuộc đời và tác phẩm của ông. Khung cảnh làng quê bao quanh bởi dòng sông Tsuboya trong vắt và núi non vẫn lưu giữ dáng dấp thời thơ ấu của Bokusui. Hãy vừa dạo bước vừa ngân nga những vần thơ của ông.",
+  "quiz": "Trong bài tanka nổi tiếng của Wakayama Bokusui “Shiratori wa kanashikarazu ya…”, chim trắng không nhuộm màu xanh của bầu trời và màu xanh của gì?"
+ },
+ {
+  "id": "45-10119",
+  "desc": "Chào mừng bạn đến Mũi Toi ở thành phố Kushima. Mũi đất nhô ra như chia cắt biển Hyuga-nada và vịnh Shibushi, trên những đồng cỏ thoai thoải, đàn ngựa hoang “Misaki-uma” sống tự do. Ngựa Misaki là Di tích Thiên nhiên Quốc gia, bạn có thể ngắm cận cảnh chúng sống gần như không cần đến bàn tay con người. Ở đầu mũi đất có ngọn hải đăng trắng, từ đây có thể ngắm trọn đại dương Thái Bình Dương bao la.",
+  "quiz": "Loài ngựa hoang sống trên đồng cỏ Mũi Toi, được công nhận là Di tích Thiên nhiên Quốc gia, được gọi là gì?"
+ },
+ {
+  "id": "45-10124",
+  "desc": "Chào mừng bạn đến Quần thể cổ mộ Saitobaru ở thành phố Saito. Đây là một trong những quần thể cổ mộ hàng đầu Nhật Bản, với hơn 300 cổ mộ gồm cả mộ hình lỗ khóa và mộ tròn nằm rải rác trên vùng cao nguyên. Mùa xuân, hoa anh đào và hoa cải tô điểm quanh các cổ mộ, tạo nên khung cảnh thanh bình tuyệt đẹp. Bảo tàng khảo cổ trên cao nguyên giúp bạn tìm hiểu lịch sử Hyuga cổ đại qua các hiện vật khai quật, có thể kết hợp khi dạo chơi.",
+  "quiz": "Hai loài hoa tô điểm sắc hồng và vàng quanh Quần thể cổ mộ Saitobaru vào mùa xuân là gì?"
+ },
+ {
+  "id": "45-10128",
+  "desc": "Chào mừng bạn đến Đền Tsuma ở khu Tsuma, thành phố Saito. Đây là ngôi đền cổ của xứ Hyuga, nổi tiếng là nơi thờ Konohanasakuya-hime, người đã trở thành phi của Thiên tôn Ninigi-no-Mikoto. Đền được tôn kính như nơi thờ vị thần của nhân duyên và sinh nở bình an, trong khuôn viên có cây long não lớn sừng sững. Hãy kết hợp với Quần thể cổ mộ Saitobaru gần đó để cảm nhận vùng đất Hyuga, nơi được xem là sân khấu của thần thoại.",
+  "quiz": "Nữ thần được thờ tại Đền Tsuma, người đã trở thành phi của Ninigi-no-Mikoto, là ai?"
+ },
+ {
+  "id": "45-10129",
+  "desc": "Chào mừng bạn đến Đền Hayakawa ở khu Minamikata, thành phố Saito. Saito là thành phố trải dài theo lưu vực sông Hitotsuse, là vùng đất lịch sử còn lưu giữ nhiều cổ mộ và truyền thuyết thần thoại. Ngôi đền được người dân địa phương gìn giữ, khuôn viên yên tĩnh phảng phất không khí tín ngưỡng mộc mạc. Sau khi viếng đền, hãy ngắm đồng ruộng và cảnh ven sông để tận hưởng nhịp sống yên ả của Saito.",
+  "quiz": "Nếu du lịch thành phố Saito, nơi còn lưu giữ truyền thuyết thần thoại, bạn muốn ghé thăm nơi nào cùng với Đền Hayakawa?"
+ },
+ {
+  "id": "45-10133",
+  "desc": "Chào mừng bạn đến Cao nguyên Ebino ở thành phố Ebino. Đây là cao nguyên trải rộng ở vùng cao của dãy núi Kirishima, là điểm khởi đầu để leo núi Karakunidake và các đỉnh khác. Rải rác các hồ miệng núi lửa do hoạt động núi lửa tạo nên như ao Fudo, và vào mùa thu cỏ susuki chuyển đỏ nhuộm cả cao nguyên. Người ta nói đó cũng là nguồn gốc của địa danh “Ebino”, cảnh sắc cuối thu thật đặc biệt.",
+  "quiz": "Màu sắc của loài cây đổi màu vào mùa thu, được cho là nguồn gốc của địa danh Cao nguyên Ebino, gọi là màu gì?"
+ },
+ {
+  "id": "45-10134",
+  "desc": "Chào mừng bạn đến Suối nước nóng Kyomachi ở thành phố Ebino. Đây là phố suối nước nóng trải rộng quanh ga JR Kyomachi-Onsen trong bồn địa Ebino, rải rác những ryokan và nhà tắm công cộng kiểu xưa. Đây là thị trấn thanh bình nhìn ra dãy núi Kirishima, nơi bạn có thể thư thả tắm suối trong bầu không khí giản dị. Đây cũng là điểm dừng chân thuận tiện để đi Cao nguyên Ebino hay dãy núi Kirishima.",
+  "quiz": "Khi dạo phố suối nước nóng trước ga ở Suối nước nóng Kyomachi, bạn muốn ghé cửa hàng nào sau khi tắm?"
+ },
+ {
+  "id": "45-10135",
+  "desc": "Chào mừng bạn đến Suối nước nóng Shiratori ở khu Suenaga, thành phố Ebino. Đây là suối nước nóng trên núi, nằm ở lưng chừng dãy núi Kirishima, hấp dẫn với tầm nhìn từ trên cao xuống bồn địa Ebino. Nơi đây nổi tiếng với phòng xông hơi tự nhiên dùng hơi nước địa nhiệt, và được truyền lại là suối nước nóng gắn với Saigo Takamori, người từng lưu lại đây. Hãy cảm nhận sự khoáng đạt đặc trưng của suối nước nóng trên núi trong không gian yên tĩnh giữa rừng.",
+  "quiz": "Ở Suối nước nóng Shiratori có kiểu tắm hiếm thấy dùng hơi nước địa nhiệt. Nó được gọi là gì?"
+ },
+ {
+  "id": "45-10137",
+  "desc": "Chào mừng bạn đến Công viên Shiibae ở khu Osada, thị trấn Mimata. Đây là công viên có đỗ quyên được trồng phủ kín sườn núi, vào mùa hoa nở mùa xuân, cả sườn núi nhuộm đỏ và hồng tạo nên cảnh sắc tuyệt đẹp. Vào mùa hoa, rất nhiều người đến đây để dạo bước giữa muôn hoa rực rỡ. Mimata là thị trấn giàu thiên nhiên ở phía đông bồn địa Miyakonojo, sự tương phản với màu xanh của núi cũng rất đẹp.",
+  "quiz": "Loài hoa nhuộm đỏ và hồng sườn núi ở Công viên Shiibae vào mùa xuân là gì?"
+ },
+ {
+  "id": "45-10138",
+  "desc": "Chào mừng bạn đến Hẻm núi Osada ở khu Osada, thị trấn Mimata. Đây là hẻm núi do dòng sông chảy giữa vùng núi tạo nên, với cảnh quan dòng nước trong vắt chảy giữa những tảng đá. Mùa hè hãy đến tìm hơi mát bên dòng nước, mùa thu thì đến ngắm cây lá đổi màu. Dạo bước dọc bờ sông trong tiếng suối rì rào, bạn sẽ có những phút giây yên tĩnh, xa rời sự ồn ã của bồn địa Miyakonojo.",
+  "quiz": "Nếu đến Hẻm núi Osada, bạn muốn đi dạo vào mùa lá non hay mùa lá đỏ?"
+ },
+ {
+  "id": "45-10139",
+  "desc": "Chào mừng bạn đến Công viên Kanme ở khu Kabayama, thị trấn Mimata. Công viên nằm trên vùng đất cao nhìn bao quát thị trấn, mùa xuân hoa anh đào nở rộ, là điểm ngắm hoa được người địa phương yêu thích. Vào ngày trời quang có thể ngắm bồn địa Miyakonojo và dãy núi Kirishima, làn gió mát thật dễ chịu. Hãy dạo bộ thưởng thức hoa theo mùa và cảnh đẹp, tận hưởng khoảng thời gian thư thả.",
+  "quiz": "Vừa ngắm dãy núi Kirishima từ trên cao ở Công viên Kanme, bạn muốn ăn món ăn vặt gì?"
+ },
+ {
+  "id": "45-10142",
+  "desc": "Chào mừng bạn đến Đền Sano ở khu Kamuta, thị trấn Takaharu. Ngôi đền được dựng tại nơi tương truyền là nơi Thiên hoàng Jimmu chào đời, và được xếp vào một trong sáu đền Kirishima Rokusha Gongen. Lối vào đền có hàng tuyết tùng tuyệt đẹp, đi dưới những tia nắng xuyên qua tán lá khiến lòng người thêm thanh tịnh. Takaharu nằm dưới chân đỉnh Takachiho-no-mine của dãy Kirishima, nổi tiếng là quê hương của thần thoại.",
+  "quiz": "Đền Sano được dựng tại nơi tương truyền là nơi sinh của một vị Thiên hoàng. Đó là ai?"
+ },
+ {
+  "id": "45-10143",
+  "desc": "Chào mừng bạn đến Đền Kirishima Higashi ở thị trấn Takaharu. Ngôi đền tọa lạc ở lưng chừng đỉnh Takachiho-no-mine thuộc dãy núi Kirishima, và “Ama no Sakahoko” cắm trên đỉnh Takachiho-no-mine được xem là bảo vật của đền. Từ khuôn viên có thể nhìn bao quát cảnh vật dưới chân núi, vào những ngày sương mù bao phủ, nơi đây phảng phất vẻ huyền bí. Hãy lặng lẽ viếng ngôi đền trên ngọn núi được xem là sân khấu của thần thoại.",
+  "quiz": "Cây giáo cắm trên đỉnh Takachiho-no-mine, được xem là bảo vật của Đền Kirishima Higashi, được gọi là gì?"
+ },
+ {
+  "id": "45-10144",
+  "desc": "Chào mừng bạn đến Đền Kasumi ở khu Ushirogawachi, thị trấn Takaharu. Ngôi đền tọa lạc trên một ngọn núi đá, nổi tiếng vì có rắn trắng sống trong các hốc đá của khuôn viên, và người ta nói ai nhìn thấy nó sẽ gặp may mắn. Leo hết bậc đá, bạn có thể ngắm đồng ruộng Takaharu và dãy núi Kirishima. Đây là ngôi đền có sức hút hơi kỳ lạ, thu hút nhiều khách đến cầu vận may.",
+  "quiz": "Ở Đền Kasumi, sinh vật nào được cho là mang lại điềm lành nếu bạn nhìn thấy?"
+ },
+ {
+  "id": "45-10145",
+  "desc": "Chào mừng bạn đến Suối nước nóng Gokuraku ở khu Kamuta, thị trấn Takaharu. Đây là suối nước nóng ở thị trấn Takaharu dưới chân dãy núi Kirishima, nhìn ra đỉnh Takachiho-no-mine. Bạn có thể thư thả tắm suối giữa khung cảnh núi non thanh bình của thị trấn được biết đến là quê hương thần thoại. Đúng như tên gọi “Gokuraku” (cực lạc), hãy đắm mình trong cảm giác thiên đường và xua tan mệt mỏi sau khi viếng Đền Sano hay Đền Kirishima Higashi.",
+  "quiz": "Khoảnh khắc nào khi ngâm mình ở Suối nước nóng Gokuraku khiến bạn thốt lên “cực lạc, cực lạc”?"
+ },
+ {
+  "id": "45-10152",
+  "desc": "Chào mừng bạn đến Công viên Hokkedake ở khu Fukatoshi, thị trấn Kunitomi. Công viên trải rộng dưới chân núi Hokkedake, có ao, bãi cỏ, khu cắm trại, nơi bạn có thể thong thả nghỉ ngơi giữa thiên nhiên. Tầm nhìn bao quát đồng bằng Miyazaki từ trên cao cũng là một điểm hấp dẫn. Gần đó còn có ngôi chùa cổ, là nơi có thể tiếp xúc với cả thiên nhiên lẫn lịch sử. Hãy cùng gia đình tận hưởng một ngày thư thả.",
+  "quiz": "Nếu thư giãn ở Công viên Hokkedake, bạn muốn cắm trại hay đi bộ đường dài?"
+ },
+ {
+  "id": "45-10155",
+  "desc": "Chào mừng bạn đến Lâu đài Thủ công Quốc tế ở khu Kitamata, thị trấn Aya. Đây là nơi kết hợp thành Aya, phục dựng một thành trên núi thời trung cổ, với cơ sở trưng bày và bán đồ thủ công mỹ nghệ. Aya là thị trấn phát triển nghề thủ công, bạn có thể chiêm ngưỡng các tác phẩm đồ gỗ, dệt nhuộm, gốm sứ và nhiều thứ khác. Từ tháp thành có thể nhìn bao quát phố xá Aya và rừng cây lá bóng xung quanh, khung cảnh xanh tươi trải rộng.",
+  "quiz": "Ở Lâu đài Thủ công Quốc tế tại thị trấn Aya, bạn muốn cầm thử món đồ thủ công nào?"
+ },
+ {
+  "id": "45-10156",
+  "desc": "Chào mừng bạn đến Công viên thiên nhiên Chihiro ở khu Minamimata, thị trấn Aya. Aya là thị trấn còn lưu giữ rừng cây lá bóng thuộc quy mô lớn nhất Nhật Bản, và được UNESCO công nhận là Khu dự trữ sinh quyển (Eco Park). Công viên là nơi nghỉ ngơi được chỉnh trang giữa thiên nhiên, bạn có thể dạo bộ trong màu xanh cây lá và bầu không khí trong lành. Hãy trải nghiệm lối sống hài hòa với thiên nhiên ở Aya, thị trấn còn nổi tiếng với nông nghiệp hữu cơ.",
+  "quiz": "Khu rừng cây thường xanh với lá bóng như sồi kashi và dẻ shii trải rộng ở thị trấn Aya được gọi là gì?"
+ },
+ {
+  "id": "45-10158",
+  "desc": "Chào mừng bạn đến Nhà nghỉ Aya Teruha no Mori no Yado ở khu Kitamata, thị trấn Aya. Nhà nghỉ nằm trong vòng tay của rừng cây lá bóng Aya, nơi bạn có thể nghỉ ngơi trong sự tĩnh lặng của rừng sâu. Gần đó có “cầu treo lớn Teruha” bắc qua thung lũng rừng cây lá bóng, cho bạn cuộc dạo chơi hồi hộp khi nhìn xuống cánh rừng dưới chân. Hãy tận hưởng những giờ phút giữa thiên nhiên: ban đêm lắng nghe âm thanh của rừng, buổi sáng thức dậy cùng tiếng chim hót.",
+  "quiz": "Cây cầu treo lớn bắc qua thung lũng rừng cây lá bóng ở thị trấn Aya, người có thể đi bộ qua, có tên là gì?"
+ },
+ {
+  "id": "45-10160",
+  "desc": "Chào mừng bạn đến Công viên Maizuru ở khu Kamie, thị trấn Takanabe. Công viên được chỉnh trang trên di tích thành Takanabe, nơi ở của gia tộc Akizuki thuộc phiên Takanabe, những dấu tích tường đá và hào nước kể lại lịch sử thị trấn thành cổ. Mùa xuân có hoa anh đào, đầu hè có đỗ quyên và cẩm tú cầu nở, nơi đây cũng được yêu thích như một điểm ngắm hoa. Takanabe còn là thị trấn của gia tộc Akizuki, nơi sản sinh ra Uesugi Yozan, có thể kết hợp dạo chơi tìm hiểu lịch sử.",
+  "quiz": "Nhân vật xuất thân từ gia tộc Akizuki của phiên Takanabe, sau này trở thành lãnh chúa phiên Yonezawa và tiến hành cải cách chính sự, là ai?"
+ },
+ {
+  "id": "45-10161",
+  "desc": "Chào mừng bạn đến Takanabe Daishi và quần thể cổ mộ Mochida ở khu Mochida, thị trấn Takanabe. Quần thể cổ mộ Mochida là nhóm nhiều cổ mộ tập trung trên vùng cao nguyên, kể lại lịch sử Hyuga cổ đại. Ở Takanabe Daishi, nằm ở một góc của quần thể, có hàng loạt tượng đá do một người tạc suốt nhiều năm trời, khung cảnh vô số bức tượng với nét mặt độc đáo đứng san sát thật ấn tượng. Mùa xuân hoa anh đào cũng nở, bạn có thể dạo bộ ngắm cả cổ mộ lẫn tượng đá.",
+  "quiz": "Trong hàng loạt tượng đá đứng san sát ở Takanabe Daishi, nét mặt nào khiến bạn chú ý nhất?"
+ },
+ {
+  "id": "45-10173",
+  "desc": "Chào mừng bạn đến Công viên di tích lâu đài Ogawa ở khu Murasho, làng Nishimera. Làng Nishimera nằm sâu trong dãy núi Kyushu, là làng núi từng do gia tộc Mera cai quản, và tại di tích thành có các công trình được phục dựng gợi nhớ thời xưa. Xung quanh còn có cơ sở trưng bày tư liệu dân gian, giúp bạn tìm hiểu lịch sử đời sống miền núi. Hãy tận hưởng thời gian yên tĩnh của làng núi bao quanh bởi những dãy núi dọc sông Hitotsuse.",
+  "quiz": "Khi đến làng Nishimera giữa dãy núi Kyushu, bạn muốn nếm thử sản vật núi rừng nào?"
+ },
+ {
+  "id": "45-10179",
+  "desc": "Chào mừng bạn đến Đền Hiki ở khu Shiiki, thị trấn Kijo. Đây là ngôi đền có truyền thuyết liên quan đến hoàng tộc Bách Tế (Baekje), nổi tiếng với “lễ hội Shiwasu” diễn ra giữa đền này và đền Mikado ở thị trấn Misato. Lễ hội gắn với câu chuyện cha con hai vị vua bị chia cách gặp lại nhau mỗi năm một lần, là một nghi lễ cổ kính trong đó thần linh đi qua một hành trình dài. Hãy viếng đền và cảm nhận nét lãng mạn của thời cổ đại.",
+  "quiz": "Tên của lễ hội diễn ra giữa Đền Hiki và đền Mikado, gắn với truyền thuyết về vua Bách Tế, là gì?"
+ },
+ {
+  "id": "45-10180",
+  "desc": "Chào mừng bạn đến Công viên thiên nhiên Kawara ở khu Kawara, thị trấn Kijo. Đây là công viên thiên nhiên trải rộng theo lưu vực sông Omaru, nơi bạn có thể cắm trại và chơi nước giữa sông và rừng. Mùa hè nhộn nhịp các gia đình đến chơi ở dòng suối trong, và ban đêm là bầu trời đầy sao. Kijo là thị trấn yên tĩnh giữa vùng núi miền trung Tỉnh Miyazaki, nơi bạn có thể tận hưởng thời gian thư thái giữa thiên nhiên.",
+  "quiz": "Nếu cắm trại bên dòng suối trong ở Công viên thiên nhiên Kawara, bạn muốn làm gì vào ban đêm?"
+ },
+ {
+  "id": "45-10182",
+  "desc": "Chào mừng bạn đến Công viên cây xanh Nakahae ở khu Ishikawauchi, thị trấn Kijo. Công viên nằm giữa vùng núi dọc sông Omaru, là nơi thanh bình bao quanh bởi dòng sông và màu xanh của núi. Ishikawauchi còn được biết đến là nơi nhà văn Mushanokoji Saneatsu đã lập nên cộng đồng lý tưởng “Atarashiki Mura” (Làng Mới) vào thời Taisho. Hãy tận hưởng khoảng thời gian thư thả giữa khung cảnh làng núi yên tĩnh.",
+  "quiz": "Cộng đồng lý tưởng do Mushanokoji Saneatsu lập nên ở khu Ishikawauchi, thị trấn Kijo, được gọi là gì?"
+ },
+ {
+  "id": "45-10183",
+  "desc": "Chào mừng bạn đến Công viên thiên nhiên Ikurahama ở thị trấn Kawaminami. Đây là công viên thiên nhiên ven biển hướng ra biển Hyuga-nada, với khung cảnh thoáng đãng của bãi cát và rừng thông nối tiếp nhau. Dạo bước dọc bờ biển trong tiếng sóng vỗ, lòng bạn sẽ trở nên nhẹ nhõm. Kawaminami là thị trấn phát triển chăn nuôi và nông nghiệp, hãy cảm nhận không khí của vùng đất tràn đầy sản vật từ biển và đất liền.",
+  "quiz": "Trên bãi biển Ikurahama hướng ra biển Hyuga-nada, bạn muốn ngắm cảnh buổi sáng như thế nào?"
+ },
+ {
+  "id": "45-10184",
+  "desc": "Chào mừng bạn đến Công viên văn hóa tổng hợp Furusato ở khu Hirata, thị trấn Kawaminami. Đây là công viên rộng nơi người dân thị trấn tụ họp, bạn có thể thong thả đi dạo trên bãi cỏ và đường mòn. Kawaminami là thị trấn trải rộng trên vùng cao nguyên miền trung Tỉnh Miyazaki, có lịch sử khai hoang, nông nghiệp và chăn nuôi phát triển. Hãy nghỉ chân tại chốn thư giãn gắn bó với đời sống người dân, vừa ngắm hoa theo mùa và màu xanh cây lá.",
+  "quiz": "Nếu đi picnic ở Công viên văn hóa tổng hợp Furusato tại thị trấn Kawaminami, bạn sẽ mang theo gì?"
+ },
+ {
+  "id": "45-10189",
+  "desc": "Chào mừng bạn đến Đền Nakayama ở khu Omatsu, thị trấn Kadogawa. Kadogawa là thị trấn nghề cá hướng ra biển Hyuga-nada, vịnh Kadogawa có những hòn đảo nhỏ nổi trên mặt biển hiền hòa. Ngôi đền được người dân địa phương trân trọng, khuôn viên bao quanh bởi cây xanh phảng phất không khí tĩnh lặng. Sau khi viếng đền, hãy ra bờ biển và thưởng thức các món cá tươi đặc trưng của thị trấn cảng.",
+  "quiz": "Khi đến thị trấn nghề cá Kadogawa, bạn nhất định muốn thử hải sản nào?"
+ },
+ {
+  "id": "45-10192",
+  "desc": "Chào mừng bạn đến Công viên rừng Tomiyama ở thị trấn Kadogawa. Đây là công viên rừng trên ngọn núi nhỏ nhìn xuống thị trấn, từ đài quan sát có thể ngắm trọn vịnh Kadogawa và những hòn đảo trên biển Hyuga-nada. Đúng như tên gọi “Tomi” (nhìn xa), tầm nhìn bao quát tận nơi xa là điểm hấp dẫn, ngày nắng đẹp biển xanh lấp lánh. Hãy dạo trên đường mòn trong rừng để tận hưởng cả biển lẫn màu xanh cây lá.",
+  "quiz": "Nếu ngắm vịnh Kadogawa từ đài quan sát núi Tomiyama, bạn muốn đến lúc bình minh hay hoàng hôn?"
+ },
+ {
+  "id": "45-10203",
+  "desc": "Chào mừng bạn đến Hẻm núi Takachiho ở thị trấn Takachiho. Đây là hẻm núi được hình thành khi sông Gokase bào mòn dung nham từ hoạt động núi lửa Aso, cảnh quan vách đá dạng cột trụ nối tiếp nhau đã được công nhận là Danh thắng và Di tích Thiên nhiên Quốc gia. Thác Manai đổ xuống từ vách đá là biểu tượng của Hẻm núi Takachiho, và khung cảnh ngước nhìn từ mặt sông trên thuyền thuê thật đặc biệt. Hãy cảm nhận sự huyền bí của quê hương thần thoại.",
+  "quiz": "Tên của ngọn thác đổ xuống từ vách đá Hẻm núi Takachiho, có thể ngắm cận cảnh từ thuyền, là gì?"
+ },
+ {
+  "id": "45-10204",
+  "desc": "Chào mừng bạn đến Takachiho Yokagura ở thị trấn Takachiho. Hằng năm từ mùa thu sang mùa đông, nhà dân hay nhà văn hóa của mỗi xóm trở thành “kagura-yado”, nơi điệu múa kagura được trình diễn suốt đêm. Các điệu múa lấy đề tài từ thần thoại Amano-Iwato cùng nhiều tích khác được dâng lên qua 33 tiết mục, và đã được công nhận là Di sản Văn hóa Dân gian Phi vật thể Quan trọng của quốc gia. Mỗi tối còn có buổi biểu diễn kagura dành cho du khách, giúp bạn chạm đến thế giới thần thoại.",
+  "quiz": "Trong Takachiho Yokagura, tổng cộng có bao nhiêu tiết mục múa được dâng lên suốt một đêm?"
+ },
+ {
+  "id": "45-10207",
+  "desc": "Chào mừng bạn đến Suối nước nóng Takachiho ở khu Mitai, thị trấn Takachiho. Đây là suối nước nóng ở trung tâm Takachiho, vùng đất nổi tiếng là quê hương thần thoại, có thể ghé vào khi tham quan Hẻm núi Takachiho hay đền Takachiho. Thư thả ngâm mình trong thị trấn bồn địa bao quanh bởi núi non, mệt mỏi sau khi đi bộ trong hẻm núi sẽ tan biến. Bạn cũng nên tắm trước hoặc sau khi xem múa kagura đêm.",
+  "quiz": "Sau khi tắm ở Suối nước nóng Takachiho, bạn muốn thưởng thức món ăn quê hương nào của Takachiho?"
+ },
+ {
+  "id": "45-10208",
+  "desc": "Chào mừng bạn đến Suối nước nóng Amano-Iwato ở khu Iwato, thị trấn Takachiho. Đây là suối nước nóng gần đền Amano-Iwato, sân khấu của thần thoại Amano-Iwato kể về việc nữ thần Amaterasu ẩn mình trong hang đá. Xung quanh còn có “Ama-no-Yasukawara”, hang động bên bãi sông, nơi tương truyền tám trăm vạn vị thần đã tụ họp bàn bạc, bạn có thể thư thả tắm suối sau khi đi thăm các địa điểm gắn với thần thoại. Hãy nghỉ ngơi thân tâm trong sự tĩnh lặng của làng núi.",
+  "quiz": "Trong thần thoại Amano-Iwato, nữ thần nào đã nhảy múa để dụ nữ thần Amaterasu đang ẩn mình ra khỏi hang đá?"
+ },
+ {
+  "id": "45-10210",
+  "desc": "Chào mừng bạn đến Trạm dừng chân Michi-no-Eki Seiun-kyo ở khu Nanaore, thị trấn Hinokage. Cầu Seiun bắc qua thung lũng sâu là cây cầu vòm cao đến mức phải ngước nhìn từ đáy thung lũng, và bạn có thể ngắm dáng vẻ hùng vĩ của nó từ trạm dừng chân. Hinokage là thị trấn giữa vùng núi dọc sông Gokase, bao quanh bởi dòng nước trong và những ngọn núi xanh tươi. Hãy nghỉ chân và xem qua các đặc sản địa phương.",
+  "quiz": "Cây cầu vòm cao nhìn từ Trạm dừng chân Michi-no-Eki Seiun-kyo, bạn thích ngắm nó từ góc nào?"
+ },
+ {
+  "id": "45-10215",
+  "desc": "Chào mừng bạn đến Chùa Josen-ji ở khu Sangasho, thị trấn Gokase. Gokase là thị trấn miền núi nằm sâu trong dãy núi Kyushu, còn nổi tiếng là nơi có khu trượt tuyết cực nam Nhật Bản. Ngôi chùa nằm trong xóm làng miền núi, đã đồng hành cùng đời sống của người dân địa phương. Sau khi tham quan khuôn viên yên tĩnh, hãy tận hưởng bầu không khí trong lành và cảnh sắc Gokase giữa núi non bao quanh.",
+  "quiz": "Tên của khu trượt tuyết cực nam Nhật Bản ở thị trấn Gokase, nơi có Chùa Josen-ji, là gì?"
+ },
+ {
+  "id": "46-10001",
+  "desc": "Chào mừng bạn đến Vườn Sengan-en ở thành phố Kagoshima. Đây là khu vườn của lãnh chúa, được xây làm biệt thự của gia tộc Shimazu, lãnh chúa phiên Satsuma, hấp dẫn với cảnh quan hoành tráng lấy núi lửa Sakurajima hùng vĩ làm núi giả và vịnh Kinko làm hồ nước. Trong vườn có dinh thự và đèn lồng đá, còn lưu giữ di tích gắn với Shimazu Nariakira, người thúc đẩy công cuộc cận đại hóa. Hãy dạo bước như một lãnh chúa Satsuma, vừa ngắm Sakurajima đang bốc khói.",
+  "quiz": "Trong khu vườn Sengan-en, ngọn núi lửa hùng vĩ nào được xem như núi giả của vườn?"
+ },
+ {
+  "id": "46-10002",
+  "desc": "Chào mừng bạn đến Núi lửa Sakurajima ở thành phố Kagoshima. Đây là núi lửa đang hoạt động nằm giữa vịnh Kinko, dáng vẻ hùng vĩ vẫn còn bốc khói là biểu tượng của Kagoshima. Dung nham tuôn ra trong đợt phun trào lớn thời Taisho đã nối liền hòn đảo với bán đảo Osumi. Có thể dễ dàng sang đảo bằng phà, nơi đây tràn đầy sức hấp dẫn đặc trưng của đảo núi lửa như đài quan sát trên cánh đồng dung nham, bể ngâm chân, hay củ cải Sakurajima được cho là củ cải lớn nhất thế giới.",
+  "quiz": "Tên của đặc sản được trồng ở Sakurajima, được cho là củ cải lớn nhất thế giới, là gì?"
+ },
+ {
+  "id": "46-10003",
+  "desc": "Chào mừng bạn đến vùng trú đông của Sếu ở Izumi, thành phố Izumi. Mỗi năm vào mùa thu, rất nhiều sếu từ phía Siberia bay đến và trải qua mùa đông trên những cánh đồng lúa của đồng bằng Izumi. Đây là một trong những vùng trú đông lớn nhất cả nước, với hơn mười nghìn con sếu tụ về, chủ yếu là sếu gáy trắng (nabezuru) và sếu cổ trắng (manazuru), và đã được công nhận là Di tích Thiên nhiên Đặc biệt của quốc gia. Cảnh cả đàn đồng loạt cất cánh vào sáng sớm thật ngoạn mục.",
+  "quiz": "Trong các loài sếu bay đến Izumi, loài nào được cho là có số lượng đông nhất?"
+ },
+ {
+  "id": "46-10004",
+  "desc": "Chào mừng bạn đến khu suối nước nóng Ibusuki ở thành phố Ibusuki. Trên bờ biển Ibusuki, phương pháp tắm độc đáo gọi là “sunamushi” (tắm cát hơi nước), vùi mình trong cát được làm ấm bằng địa nhiệt, đã được lưu truyền từ xa xưa. Mặc yukata nằm trên bãi cát và được phủ cát ấm lên người, bạn sẽ ấm áp đến tận xương tủy. Ở bờ biển Fushime thuộc Yamakawa, bạn có thể tắm cát giữa tuyệt cảnh nhìn ra núi Kaimon.",
+  "quiz": "Tên ngọn núi được gọi là “Phú Sĩ của Satsuma”, có thể ngắm từ suối nước nóng tắm cát ở Ibusuki, là gì?"
+ },
+ {
+  "id": "46-10005",
+  "desc": "Chào mừng bạn đến Khu suối nước nóng Kirishima ở thành phố Kirishima. Các điểm suối nước nóng nằm rải rác ở lưng chừng dãy núi Kirishima, khói trắng và mùi lưu huỳnh bốc lên khắp nơi, là khu suối nước nóng nơi bạn cảm nhận rõ ân huệ của núi lửa. Có nhiều loại nước với chất khoáng khác nhau, mỗi nơi lưu trú lại có làn nước mang cá tính riêng. Nơi đây còn nổi tiếng là vùng đất Sakamoto Ryoma đã đến trong chuyến du lịch tuần trăng mật, bạn có thể đi tắm nhiều suối vừa ngắm dãy núi Kirishima.",
+  "quiz": "Chí sĩ thời Mạc mạt nổi tiếng vì đã đến Kirishima trong chuyến du lịch tuần trăng mật là ai?"
+ },
+ {
+  "id": "46-10006",
+  "desc": "Chào mừng bạn đến ngắm hoa đỗ quyên Miyama Kirishima nở trên dãy núi Kirishima, thành phố Kirishima. Đầu hè, những bông hoa hồng và đỏ tím đồng loạt nở trên sườn núi lửa, tô điểm rực rỡ cho cảnh quan núi lửa hoang sơ. Ở Takachiho-gawara hay quanh núi Karakunidake, bạn có thể vừa leo núi vừa ngắm những quần thể hoa. Vào những ngày sương mù dày đặc, bạn còn bắt gặp cảnh tượng huyền ảo khi hoa hiện lên giữa màn sương.",
+  "quiz": "Hoa đỗ quyên Miyama Kirishima tô điểm cho núi Kirishima đẹp nhất chủ yếu vào khoảng tháng mấy?"
+ },
+ {
+  "id": "46-10007",
+  "desc": "Chào mừng bạn đến Khu nhà samurai Chiran ở Chiran, thành phố Minamikyushu. Nơi đây còn lưu giữ con phố với những dinh thự võ sĩ thời Edo, dãy phố với tường đá và hàng rào cây xanh nối tiếp đã được chọn là Khu bảo tồn quần thể kiến trúc truyền thống quan trọng. Những khu vườn dinh thự võ sĩ mở cửa cho khách tham quan được tạo nên từ cây cảnh cắt tỉa và đá sắp đặt, có vườn còn mượn cảnh núi Hahagatake phía xa đầy phong vị. Hãy dạo bước trong thị trấn được mệnh danh là “Tiểu Kyoto của Satsuma”.",
+  "quiz": "Kỹ thuật đưa ngọn núi phía xa vào làm cảnh của khu vườn trong các dinh thự võ sĩ ở Chiran được gọi là gì?"
+ },
+ {
+  "id": "46-10008",
+  "desc": "Chào mừng bạn đến Rừng Yakushima. Đây là hòn đảo có nhiều ngọn núi hiểm trở, đứng đầu là núi Miyanoura, đỉnh cao nhất Kyushu, và trong những cánh rừng được nuôi dưỡng bởi lượng mưa dồi dào là những cây tuyết tùng Yakusugi hơn nghìn năm tuổi. Rừng phủ rêu tràn ngập không khí huyền bí, và hòn đảo đã được công nhận là Di sản Thiên nhiên Thế giới. Hãy cảm nhận hơi thở của khu rừng tồn tại từ thời thái cổ, như cây Jomon Sugi hay hẻm núi Shiratani Unsuikyo.",
+  "quiz": "Ở Yakushima, những cây tuyết tùng hơn nghìn năm tuổi thường được gọi là gì?"
+ },
+ {
+  "id": "46-10009",
+  "desc": "Chào mừng bạn đến bãi biển Inakahama ở khu Nagata, thị trấn Yakushima. Đây là bãi cát trắng ở phía tây bắc đảo, từ đầu hè đến mùa hè, rùa biển lên bờ để đẻ trứng. Nơi đây đặc biệt là một trong những bãi đẻ hàng đầu cả nước của rùa quản đồng (rùa đầu to), và bãi biển Nagata xung quanh cũng được đăng ký là vùng đất ngập nước theo Công ước Ramsar. Hãy tuân thủ quy định khi tham quan và lặng lẽ dõi theo khoảnh khắc thiêng liêng khi sự sống ra đời.",
+  "quiz": "Loài rùa biển thường gặp ở Nhật Bản đến bãi biển Nagata Inakahama để đẻ trứng là loài gì?"
+ },
+ {
+  "id": "46-10010",
+  "desc": "Chào mừng bạn đến Núi Miyanoura trên đảo Yakushima. Đây là ngọn núi cao nhất Kyushu, sừng sững ở trung tâm đảo Yakushima. Gần đỉnh núi là những tảng đá hoa cương khổng lồ và đồng cỏ tre Yakuzasa, cho bạn ngắm cảnh như vùng núi cao dù đang ở trên một hòn đảo giữa biển. Đường lên đỉnh khá dài, bắt đầu từ rừng sâu, và bạn có thể thưởng thức sự thay đổi của thảm thực vật theo độ cao.",
+  "quiz": "Núi Miyanoura là đỉnh cao nhất của một vùng. Đó là vùng nào?"
+ },
+ {
+  "id": "46-10011",
+  "desc": "Chào mừng bạn đến Bãi biển Okinkyu và Yurigahama ở thị trấn Yoron. Vùng biển nông trải rộng phía đông đảo Yoron nổi tiếng với vẻ đẹp lấp lánh sắc xanh ngọc lục bảo. Ngoài khơi có “Yurigahama”, bãi cát trắng chỉ hiện ra khi thủy triều rút, vào lúc triều xuống thấp của những kỳ triều cường từ mùa xuân đến mùa hè, bạn có thể sang đó bằng thuyền đáy kính hay các phương tiện khác. Hãy thử tìm cát hình ngôi sao trên bãi biển huyền ảo này.",
+  "quiz": "Ở Yurigahama, loại cát nào được cho là nhặt đủ số bằng tuổi mình sẽ mang lại hạnh phúc?"
+ },
+ {
+  "id": "47-10001",
+  "desc": "Chào mừng bạn đến Lâu đài Shuri ở khu Shuri, thành phố Naha. Đây là hoàng thành của Vương quốc Lưu Cầu kéo dài khoảng 450 năm, lưu giữ văn hóa kiến trúc độc đáo chịu ảnh hưởng của Trung Quốc và Nhật Bản. Di tích thành là một phần của Di sản Thế giới “Các gusuku và di sản liên quan của Vương quốc Lưu Cầu”. Trận hỏa hoạn năm 2019 đã thiêu rụi chính điện và các công trình khác, nhưng công cuộc phục dựng đã và đang được tiến hành. Hãy đi qua cổng Shureimon và chạm vào lịch sử vương quốc.",
+  "quiz": "Tên của cánh cổng ở lối vào Lâu đài Shuri, cũng là hình in trên tờ tiền 2.000 yên, là gì?"
+ },
+ {
+  "id": "47-10002",
+  "desc": "Chào mừng bạn đến Vườn Shikina-en ở khu Maaji, thành phố Naha. Đây là khu vườn được xây làm biệt thự của hoàng gia Lưu Cầu, theo lối vườn dạo quanh hồ để thưởng ngoạn cảnh sắc thay đổi. Trong hồ có đình lục giác kiểu Trung Hoa và cầu vòm bằng đá, cho bạn cảm nhận văn hóa vườn cảnh độc đáo của Lưu Cầu. Khu vườn cũng là một phần của Di sản Thế giới, hãy thưởng thức khung cảnh yên bình do dinh thự mái ngói đỏ và khu vườn xanh tạo nên.",
+  "quiz": "Đình hình lục giác kiểu Trung Hoa dựng trên hòn đảo giữa hồ ở Vườn Shikina-en được gọi là gì?"
+ },
+ {
+  "id": "47-10003",
+  "desc": "Chào mừng bạn đến Chợ công cộng Makishi ở khu Matsuo, thành phố Naha. Chợ nằm ở cuối dãy phố mái vòm nối từ đường Kokusai, bày bán la liệt nguyên liệu Okinawa như cá đủ màu sắc, thịt lợn, rau đảo, và được gọi là “nhà bếp của Naha”. Đặc sắc nhất là “mochiage”, mang hải sản mua ở tầng 1 lên nhờ quán ăn tầng 2 chế biến. Hãy trải nghiệm văn hóa ẩm thực Okinawa trong khu chợ tràn đầy sức sống.",
+  "quiz": "Ở Chợ công cộng Makishi, cách mang cá mua ở tầng 1 lên nhờ quán ăn tầng 2 nấu được gọi là gì?"
+ },
+ {
+  "id": "47-10004",
+  "desc": "Chào mừng bạn đến với điệu múa Eisa Okinawa. Đây là loại hình nghệ thuật truyền thống do các hội thanh niên ở từng địa phương trình diễn vào dịp lễ Obon theo âm lịch để đón và tiễn linh hồn tổ tiên. Hình ảnh những đoàn người xếp hàng diễu hành, đánh trống lớn và trống shime theo tiếng đàn sanshin và lời ca, thật hào hùng. Tiếng trống và tiếng huýt sáo bằng ngón tay vang lên trong đêm hè là khung cảnh tượng trưng cho mùa hè Okinawa.",
+  "quiz": "Nhạc cụ mà các vũ công gõ trong điệu Eisa và nhạc cụ dây dùng để đệm là gì?"
+ },
+ {
+  "id": "47-10005",
+  "desc": "Chào mừng bạn đến Lễ hội kéo co lớn Naha ở thành phố Naha. Lấy quốc lộ 58 làm nơi tổ chức, đông đảo người dân chia thành hai phe Đông và Tây cùng kéo một sợi dây rơm khổng lồ, và sợi dây này đã được Guinness công nhận là sợi dây rơm lớn nhất thế giới. Trước khi so tài có màn biểu diễn cờ hatagashira và võ sĩ trong trang phục chiến binh, và bất kỳ ai cũng có thể tham gia kéo co. Hãy trải nghiệm mùa thu Naha cuồng nhiệt.",
+  "quiz": "Sợi dây lớn dùng trong Lễ hội kéo co lớn Naha được công nhận lớn nhất thế giới với tư cách là sợi dây làm từ vật liệu gì?"
+ },
+ {
+  "id": "47-10006",
+  "desc": "Chào mừng bạn đến với Mì soba Okinawa, món ăn quê hương của Okinawa. Sợi mì to làm từ bột mì được dùng với nước dùng thanh nhẹ ninh từ xương lợn và cá bào katsuobushi, bên trên có thịt ba chỉ, chả cá kamaboko, gừng đỏ ngâm. Món soki soba với thịt lợn có xương cũng rất được ưa chuộng. Tùy khẩu vị, thêm loại gia vị làm từ ớt đảo ngâm rượu awamori, bạn sẽ có một hương vị khác hẳn.",
+  "quiz": "Loại gia vị làm từ ớt đảo ngâm rượu awamori, dùng để rưới lên Mì soba Okinawa, được gọi là gì?"
+ },
+ {
+  "id": "47-10022",
+  "desc": "Chào mừng bạn đến Vịnh Kabira ở thành phố Ishigaki. Đây là vịnh nằm ở phía tây bắc đảo Ishigaki, cảnh sắc kết hợp từ làn nước xanh ngọc lục bảo đổi màu theo thời gian và ánh sáng, bãi cát trắng và những hòn đảo nhỏ xanh tươi là tuyệt cảnh tiêu biểu của đảo Ishigaki. Trong vịnh có nghề nuôi ngọc trai đen, và đi thuyền đáy kính bạn có thể ngắm rạn san hô và cá nhiệt đới. Vì không được bơi ở đây, hãy tận hưởng cảnh đẹp và khung cảnh từ trên thuyền.",
+  "quiz": "Loại đá quý ánh đen nổi tiếng được nuôi cấy ở Vịnh Kabira là gì?"
+ },
+ {
+  "id": "47-10025",
+  "desc": "Chào mừng bạn đến Lễ hội pháo hoa Ryukyu Kaiensai ở thành phố Ginowan. Đây là lễ hội pháo hoa tổ chức tại công viên bãi biển Ginowan, vì diễn ra vào mùa xuân hằng năm nên được biết đến như “pháo hoa mùa hè sớm nhất Nhật Bản”. Những chùm pháo hoa nối tiếp nhau bắn lên theo nhạc, nhuộm rực rỡ biển và trời đêm. Hãy tận hưởng màn trình diễn ánh sáng lộng lẫy trong làn gió đêm ấm áp miền nhiệt đới.",
+  "quiz": "Vì được tổ chức sớm, Lễ hội pháo hoa Ryukyu Kaiensai được gọi là lễ hội pháo hoa gì?"
+ },
+ {
+  "id": "47-10029",
+  "desc": "Chào mừng bạn đến Lễ hội mùa màng Yaeyama trên quần đảo Yaeyama. Đây là lễ hội diễn ra vào mùa hè, khoảng tháng sáu âm lịch, tại các xóm làng trên đảo, để tạ ơn mùa màng bội thu năm đó và cầu mong mùa màng năm sau. Bắt đầu bằng nghi lễ cầu nguyện ở utaki, các nghi thức được truyền lại riêng ở từng xóm như cờ hatagashira, múa lân, kéo co hào hùng lần lượt diễn ra. Hãy cảm nhận chiều sâu văn hóa Yaeyama qua sức nóng của lễ hội nơi người dân trên đảo đồng lòng.",
+  "quiz": "Trong Lễ hội mùa màng Yaeyama, thánh địa đặc trưng của Okinawa, nơi diễn ra nghi lễ cầu nguyện, được gọi là gì?"
+ },
+ {
+  "id": "47-10030",
+  "desc": "Chào mừng bạn đến Đảo Ishigaki. Đây là hòn đảo trung tâm của quần đảo Yaeyama, đồng thời là cửa ngõ đến các đảo xung quanh như Taketomi hay Iriomote. Trên đảo có núi Omoto, đỉnh cao nhất Tỉnh Okinawa, cùng thiên nhiên đa dạng như biển san hô, Vịnh Kabira và rừng ngập mặn. Đây là hòn đảo đầy sức hút, nơi bạn có thể thưởng thức ẩm thực như bò Ishigaki, mì soba Yaeyama, và cả bầu trời đầy sao vào ban đêm.",
+  "quiz": "Tên ngọn núi cao nhất Tỉnh Okinawa, sừng sững ở trung tâm Đảo Ishigaki, là gì?"
+ },
+ {
+  "id": "47-10036",
+  "desc": "Chào mừng bạn đến các bãi biển nối tiếp nhau trên bờ tây đảo chính Okinawa, từ miền trung đến miền bắc. Dọc đường bờ biển hướng ra biển Hoa Đông là những bãi cát trắng và làn nước trong vắt, rải rác các khách sạn nghỉ dưỡng và bãi tắm. Vùng biển nông bao quanh bởi rạn san hô rất thích hợp để lặn ống thở, và chiều tà, mặt trời lặn xuống đường chân trời nhuộm vàng cả mặt biển.",
+  "quiz": "Nếu ngắm hoàng hôn trên bãi cát bờ tây đảo chính Okinawa, bạn gợi ý bãi biển nào?"
+ },
+ {
+  "id": "47-10047",
+  "desc": "Chào mừng bạn đến Công viên biển Busena ở khu Kise, thành phố Nago. Công viên nằm ở đầu mũi Busena, từ tháp quan sát dưới nước ở cuối cây cầu vươn ra biển, bạn có thể ngắm lòng biển sâu vài mét qua ô cửa kính. Điểm hấp dẫn là được quan sát cá nhiệt đới đủ màu và san hô mà không bị ướt. Đi thuyền đáy kính ra khơi, bạn sẽ thấy một gương mặt khác của biển.",
+  "quiz": "Qua cửa sổ tháp quan sát dưới nước ở Công viên biển Busena, bạn muốn tìm sinh vật biển nào?"
+ },
+ {
+  "id": "47-10049",
+  "desc": "Chào mừng bạn đến Công viên trung tâm Nago ở khu Nago, thành phố Nago. Đây là công viên trên vùng đồi bao gồm cả di tích thành Nago, nổi tiếng là điểm ngắm hoa anh đào Kanhizakura nở vào mùa đông. Từ tháng 1 đến tháng 2 hằng năm, nơi đây là địa điểm của lễ hội hoa anh đào được tổ chức sớm nhất Nhật Bản, những bông hoa hồng đậm tô điểm cả ngọn đồi. Từ trên cao có thể nhìn bao quát phố phường Nago và vịnh Nago, vừa ngắm cảnh vừa thưởng hoa.",
+  "quiz": "Loài anh đào nở vào mùa đông ở Công viên trung tâm Nago, với những bông hoa hồng đậm rủ xuống, là loài gì?"
+ },
+ {
+  "id": "47-10056",
+  "desc": "Chào mừng bạn đến Công viên Tưởng niệm Hòa bình Okinawa ở khu Mabuni, thành phố Itoman. Công viên được xây dựng trên đồi Mabuni, nơi được xem là điểm kết thúc của Trận Okinawa, có “Heiwa no Ishiji” (Nền đá Hòa bình) khắc tên những người tử nạn không phân biệt quốc tịch, quân nhân hay dân thường, cùng bảo tàng tư liệu tưởng niệm hòa bình. Vào Ngày Tưởng niệm 23 tháng 6, lễ truy điệu được tổ chức tại đây. Trên ngọn đồi nhìn ra biển xanh, hãy suy ngẫm về giá trị quý báu của hòa bình.",
+  "quiz": "Tấm bia khắc tên những người đã mất trong Trận Okinawa tại Công viên Tưởng niệm Hòa bình được gọi là gì?"
+ },
+ {
+  "id": "47-10081",
+  "desc": "Chào mừng bạn đến Tàn tích lâu đài Katsuren ở khu Katsuren, thành phố Uruma. Đây là gusuku (thành) xây trên ngọn đồi của bán đảo Katsuren, nổi tiếng là nơi ở của aji (lãnh chúa) Amawari, và là một phần của Di sản Thế giới. Những bức tường đá uốn lượn nối tiếp nhau thành nhiều tầng, từ đỉnh có thể ngắm trọn vịnh Nakagusuku và những hòn đảo trên Thái Bình Dương. Hãy cảm nhận gió biển khi leo bậc đá và hồi tưởng về thời phồn thịnh xưa.",
+  "quiz": "Tên của vị aji nổi tiếng là thành chủ thành Katsuren, được kể lại qua kịch múa kumiodori, là gì?"
+ },
+ {
+  "id": "47-10083",
+  "desc": "Chào mừng bạn đến Bãi biển Yonaha Maehama ở thành phố Miyakojima. Đây là bãi cát trắng trải dài khoảng 7 km ở phía tây nam đảo Miyako, đôi khi được mệnh danh là “đẹp nhất phương Đông”. Sự tương phản giữa cát mịn và làn nước trong vắt được gọi là “Miyako Blue” thật tuyệt vời. Ngoài khơi là cầu Kurima vươn ra nối sang đảo Kurima, và bạn có thể chơi thể thao biển hay ngắm hoàng hôn.",
+  "quiz": "Cây cầu vươn ra ngoài khơi Bãi biển Yonaha Maehama nối đảo Miyako với đảo nào?"
+ },
+ {
+  "id": "47-10084",
+  "desc": "Chào mừng bạn đến Mũi Higashi-Hennazaki ở thành phố Miyakojima. Đây là mũi đất nhô dài và hẹp từ cực đông đảo Miyako ra Thái Bình Dương, hấp dẫn với cảnh sắc hùng vĩ của biển xanh thẳm trải rộng hai bên. Ở đầu mũi có ngọn hải đăng trắng, leo lên hải đăng bạn có thể ngắm toàn bộ mũi đất và biển cả. Mùa xuân, hoa loa kèn teppo-yuri nở khắp mũi đất, sự kết hợp giữa hoa trắng và biển xanh thật tuyệt đẹp.",
+  "quiz": "Tên loài hoa loa kèn nở vào mùa xuân, phủ trắng khắp Mũi Higashi-Hennazaki, là gì?"
+ },
+ {
+  "id": "47-10085",
+  "desc": "Chào mừng bạn đến Rạn san hô Yabiji ở thành phố Miyakojima. Đây là một trong những quần thể rạn san hô lớn nhất cả nước, trải rộng phía bắc đảo Ikema, nơi nhiều rạn tụ lại tạo nên cảnh quan khổng lồ dưới biển. Vào lúc triều xuống thấp của kỳ triều cường mùa xuân, rạn san hô nổi lên mặt nước, nên còn được gọi là “lục địa huyền ảo”. Khi lặn ống thở hay lặn biển, bạn có thể tận hưởng thế giới san hô và cá nhiệt đới muôn màu.",
+  "quiz": "Rạn san hô Yabiji nổi lên lớn trên mặt biển vào kỳ triều cường khoảng ngày nào, tháng nào âm lịch?"
+ },
+ {
+  "id": "47-10086",
+  "desc": "Chào mừng bạn đến Đảo Miyako. Hòn đảo bằng phẳng không có sông lớn hay núi cao nên đất cát khó chảy ra biển, tạo nên vùng biển trong vắt được gọi là “Miyako Blue”. Cầu Irabu nối sang đảo Irabu thuộc loại dài nhất cả nước trong số các cây cầu miễn phí, lái xe trên biển thật sảng khoái. Hãy khám phá khung cảnh thanh bình với những cánh đồng mía trải rộng và những bãi biển tuyệt đẹp.",
+  "quiz": "Tên của cây cầu dài chạy trên biển nối Đảo Miyako với đảo Irabu là gì?"
+ },
+ {
+  "id": "47-10088",
+  "desc": "Chào mừng bạn đến Hang Gyokusendo ở khu Tamagusuku, thành phố Nanjo. Đây là hang động đá vôi nằm trong công viên chủ đề “Okinawa World”, vô số nhũ đá và măng đá được tạo thành qua năm tháng dài hiện lên huyền ảo dưới ánh đèn. Hang có quy mô thuộc hàng lớn nhất cả nước, lần lượt hiện ra những điểm đáng xem như hồ nước ngầm hay những chùm nhũ đá như cột băng.",
+  "quiz": "Tên của công viên chủ đề nơi có Hang Gyokusendo ở thành phố Nanjo, nơi bạn cũng có thể trải nghiệm văn hóa Okinawa, là gì?"
+ },
+ {
+  "id": "47-10089",
+  "desc": "Chào mừng bạn đến Đảo Kudaka ở thành phố Nanjo. Đây là hòn đảo nhỏ trên vùng biển phía đông miền nam đảo chính Okinawa, từ xưa đã được tôn kính như “hòn đảo của thần linh” xuất hiện trong thần thoại sáng thế của Lưu Cầu. Trên đảo có nhiều nơi được xem là thánh địa, đến nay vẫn được gìn giữ cẩn thận. Hãy đạp xe quanh đảo, tuân thủ quy định, để cảm nhận bãi cát trắng, những xóm làng yên tĩnh và bầu không khí linh thiêng của hòn đảo.",
+  "quiz": "Thánh địa Di sản Thế giới ở thành phố Nanjo, còn được biết đến là nơi hướng về Đảo Kudaka để bái vọng, là nơi nào?"
+ },
+ {
+  "id": "47-10094",
+  "desc": "Chào mừng bạn đến Quần thể thực vật Yanbaru ở làng Kunigami. Ở “Yanbaru” phía bắc đảo chính Okinawa trải rộng khu rừng cận nhiệt đới với những cây lá rộng thường xanh như dẻ itajii mọc dày, đã được công nhận là Di sản Thiên nhiên Thế giới. Trong rừng có những sinh vật chỉ sống ở đây, như loài chim không biết bay Yanbaru kuina (gà nước Okinawa). Hãy cảm nhận hơi thở của sự sống giữa khu rừng phong phú.",
+  "quiz": "Tên loài chim gần như không thể bay sống trong rừng Yanbaru là gì?"
+ },
+ {
+  "id": "47-10095",
+  "desc": "Chào mừng bạn đến Thác Hiji ở khu Hiji, làng Kunigami. Đây là ngọn thác nằm sâu trong rừng Yanbaru, có độ cao thuộc hàng lớn nhất đảo chính Okinawa. Đường mòn từ lối vào xuyên qua rừng cận nhiệt đới là tuyến đi bộ đường dài băng qua cầu treo và men theo dòng suối trong. Cảnh thác đổ xuống vách đá khi bạn đến nơi thật xúc động, và bạn có thể tắm mình trong thật nhiều ion âm.",
+  "quiz": "Trên đường mòn xuyên rừng Yanbaru đến Thác Hiji, bạn đã gặp những sinh vật nào?"
+ },
+ {
+  "id": "47-10097",
+  "desc": "Chào mừng bạn đến Công viên Daisekirinzan ở khu Hedo, làng Kunigami. Gần mũi Hedo, cực bắc đảo chính Okinawa, đây là ngọn núi với những khối đá kỳ lạ do đá vôi bị xói mòn qua năm tháng dài, tạo nên cảnh quan địa hình karst nhiệt đới. Đi trên đường mòn giữa những mỏm đá nhọn đứng san sát như rừng, bạn sẽ lần lượt gặp những khối đá hình thù kỳ lạ. Từ đài quan sát có thể nhìn bao quát biển Hoa Đông và Thái Bình Dương.",
+  "quiz": "Dạng địa hình hình thành khi đá vôi bị nước mưa hòa tan, như ở Daisekirinzan, được gọi là gì?"
+ },
+ {
+  "id": "47-10106",
+  "desc": "Chào mừng bạn đến Tàn tích lâu đài Nakijin ở làng Nakijin. Đây là gusuku từng là nơi ở của vua Hokuzan vào thời Tam Sơn, khi Lưu Cầu chia thành ba thế lực, và là một phần của Di sản Thế giới. Bức tường đá dài uốn lượn như sóng thật hùng tráng, từ di tích thành có thể nhìn bao quát biển Hoa Đông. Từ tháng 1 đến tháng 2 hoa anh đào Kanhizakura nở, là mùa tường đá và hoa anh đào hòa quyện tuyệt đẹp.",
+  "quiz": "Vào thời Tam Sơn của Lưu Cầu, thế lực lấy thành Nakijin làm căn cứ cai trị miền bắc đảo chính được gọi là gì?"
+ },
+ {
+  "id": "47-10109",
+  "desc": "Chào mừng bạn đến Công viên Hội chợ Đại dương (Kaiyohaku Koen) ở thị trấn Motobu. Đây là công viên rộng lớn được xây dựng trên khu đất từng tổ chức Hội chợ Đại dương Quốc tế Okinawa, điểm nhấn chính là Thủy cung Okinawa Churaumi. Trong bể lớn tái hiện vùng biển dòng hải lưu Kuroshio, bạn có thể ngắm cá mập voi và cá đuối manta thong thả bơi lội. Còn có biểu diễn cá heo, triển lãm thực vật nhiệt đới, bãi biển Emerald và nhiều điểm vui chơi suốt cả ngày.",
+  "quiz": "Tên loài cá lớn nhất thế giới bơi trong bể lớn của thủy cung Churaumi là gì?"
+ },
+ {
+  "id": "47-10111",
+  "desc": "Chào mừng bạn đến Lễ hội hoa anh đào Yaedake Motobu ở thị trấn Motobu. Dọc con đường núi Yaedake trồng rất nhiều cây anh đào Kanhizakura, từ cuối tháng 1 đến tháng 2 những bông hoa hồng đậm đồng loạt nở rộ. Đây là một trong những lễ hội hoa anh đào sớm nhất Nhật Bản, hàng anh đào dẫn lên núi đúng là một đường hầm hoa anh đào. Hãy cảm nhận mùa xuân đến sớm ở Okinawa ấm áp ngay cả vào mùa đông.",
+  "quiz": "Loài anh đào nở vào mùa đông ở Okinawa, tô điểm cho hàng cây trên núi Yaedake Motobu, là loài gì?"
+ },
+ {
+  "id": "47-10112",
+  "desc": "Chào mừng bạn đến Mũi Maeda ở khu Maeda, làng Onna. Đây là mũi đất vách đá hướng ra biển Hoa Đông, hang động biển dưới mũi đất là “Hang Xanh” (Ao no Dokutsu), nơi huyền bí với mặt nước ánh lên sắc xanh nhờ ánh sáng chiếu vào. Đây là điểm lặn ống thở và lặn biển được yêu thích, nhiều cá nhiệt đới bơi lội trong làn nước trong vắt. Từ đài quan sát trên mũi có thể ngắm biển xanh ngọc lục bảo.",
+  "quiz": "Hang động dưới Mũi Maeda, nơi ánh sáng chiếu vào khiến mặt nước ánh lên sắc xanh, được gọi là gì?"
+ },
+ {
+  "id": "47-10121",
+  "desc": "Chào mừng bạn đến Đảo Ie. Đây là hòn đảo bằng phẳng ngoài khơi bán đảo Motobu, ở trung tâm là núi Gusukuyama được gọi là “Tacchu” vươn cao nổi bật. Từ đỉnh núi có thể ngắm toàn đảo và vùng biển xung quanh, ngày trời quang còn thấy cả dãy núi trên đảo chính. Mùa xuân, hoa loa kèn teppo-yuri nở kín công viên trên đảo, tấm thảm hoa trắng chào đón du khách.",
+  "quiz": "Núi Gusukuyama sừng sững giữa Đảo Ie được người địa phương gọi bằng biệt danh gì?"
+ },
+ {
+  "id": "47-10122",
+  "desc": "Chào mừng bạn đến Mũi Zanpa ở làng Yomitan. Đây là mũi đất với những vách đá cao khoảng 30 mét kéo dài chừng 2 km, khung cảnh hùng vĩ với những con sóng dữ dội vỗ vào bờ. Ở đầu mũi có ngọn hải đăng trắng Zanpa-misaki, leo lên hải đăng bạn có thể ngắm trọn biển Hoa Đông. Trong công viên trên mũi còn có tượng shisa lớn, và lúc chiều tà, cảnh mặt trời lặn xuống biển thật tuyệt đẹp.",
+  "quiz": "Bức tượng lớn trong công viên Mũi Zanpa là tượng của con vật nào, được xem là vật trừ tà ở Okinawa?"
+ },
+ {
+  "id": "47-10123",
+  "desc": "Chào mừng bạn đến Tàn tích lâu đài Zakimi ở khu Zakimi, làng Yomitan. Đây là gusuku được cho là do Gosamaru, bậc thầy xây thành, dựng vào khoảng đầu thế kỷ 15, và là một phần của Di sản Thế giới. Bức tường thành uốn lượn duyên dáng và cổng vòm có khảm đá chốt hình nêm được đánh giá là đặc biệt đẹp trong số các gusuku còn lại ở Okinawa. Từ di tích thành trên cao có thể nhìn bao quát làng Yomitan và biển.",
+  "quiz": "Vị aji được cho là đã xây thành Zakimi, nổi tiếng là bậc thầy xây thành, là ai?"
+ },
+ {
+  "id": "47-10136",
+  "desc": "Chào mừng bạn đến sự kiện “Himawari IN Kitanakagusuku” (Hoa hướng dương ở Kitanakagusuku) tại khu Kishaba, làng Kitanakagusuku. Đây là sự kiện cánh đồng hoa hướng dương nở vào mùa đông, nơi bạn có thể ngắm khung cảnh hoa vàng phủ kín giữa mùa đông, điều chỉ có ở Okinawa ấm áp. Đi giữa những bông hướng dương vươn về phía mặt trời dưới bầu trời xanh, bạn sẽ thấy lòng tươi vui đến quên cả mùa. Cánh đồng hoa cũng rất thích hợp để chụp ảnh.",
+  "quiz": "Ở “Himawari IN Kitanakagusuku”, điều đáng ngạc nhiên là hoa hướng dương nở vào mùa nào?"
+ },
+ {
+  "id": "47-10137",
+  "desc": "Chào mừng bạn đến Tàn tích lâu đài Nakagusuku ở khu Oshiro, làng Kitanakagusuku. Đây là gusuku nổi tiếng vì Gosamaru từng là thành chủ, và là một phần của Di sản Thế giới. Những bức tường đá xếp khéo léo từ đá đẽo tạo thành sáu khu thành, và tương truyền trình độ kỹ thuật ấy đã được đoàn của Perry, người đến đây vào thời Mạc mạt, hết lời khen ngợi. Từ trên cao có thể ngắm cả vịnh Nakagusuku lẫn biển Hoa Đông.",
+  "quiz": "Vị đô đốc Mỹ đã đến Tàn tích lâu đài Nakagusuku vào thời Mạc mạt và khen ngợi kỹ thuật xếp đá ở đây là ai?"
+ },
+ {
+  "id": "47-10140",
+  "desc": "Chào mừng bạn đến Đảo Tokashiki. Đây là hòn đảo thuộc quần đảo Kerama, có thể đi thuyền từ cảng Tomari ở Naha, bao quanh bởi làn nước trong vắt được gọi là “Kerama Blue”. Ở bãi biển Aharen hay bãi biển Tokashiku, bạn có thể lặn ống thở và gặp cá muôn màu cùng san hô. Từ mùa đông sang mùa xuân, cá voi lưng gù đến vùng biển gần đảo, bạn còn có thể đi ngắm cá voi.",
+  "quiz": "Màu nước biển trong vắt của quần đảo Kerama, bao gồm Đảo Tokashiki, được gọi là gì?"
+ },
+ {
+  "id": "47-10141",
+  "desc": "Chào mừng bạn đến Bờ biển quần đảo Kerama, trải dài qua làng Tokashiki và làng Zamami. Vùng biển với những hòn đảo lớn nhỏ nổi tiếng với làn nước “Kerama Blue” trong vắt đến kinh ngạc, và đã được công nhận là Công viên Quốc gia. Những bãi cát trắng và rạn san hô nối tiếp nhau, nơi đây cũng nổi tiếng là vùng đất mơ ước của những người lặn biển. Vào mùa đông, cá voi lưng gù đến đây để nuôi con.",
+  "quiz": "Loài cá voi lớn đến vùng biển quần đảo Kerama vào mùa đông để nuôi con là loài gì?"
+ },
+ {
+  "id": "47-10142",
+  "desc": "Chào mừng bạn đến Đảo Zamami. Đây là một trong những hòn đảo thuộc quần đảo Kerama, rải rác những bãi biển đẹp với làn nước trong vắt như bãi Furuzamami. Từ mùa đông sang mùa xuân, cá voi lưng gù xuất hiện ở vùng biển gần đảo, nơi đây được yêu thích như một điểm xuất phát để ngắm cá voi. Từ đài quan sát trên đảo có thể ngắm tuyệt cảnh các đảo xung quanh và biển cả, tận hưởng nhịp sống thong thả của đảo.",
+  "quiz": "Tour quan sát cá voi có thể tham gia ở Đảo Zamami từ mùa đông đến mùa xuân được gọi là gì?"
+ },
+ {
+  "id": "47-10143",
+  "desc": "Chào mừng bạn đến Đảo Minamidaito. Đây là hòn đảo trên Thái Bình Dương cách xa đảo chính Okinawa về phía đông, công cuộc khai hoang bắt đầu vào thời Minh Trị bởi những người đến từ đảo Hachijo. Vì bị bao quanh bởi vách đá, ở cảng đôi khi người ta phải lên xuống thuyền bằng cần cẩu. Những cánh đồng mía trải rộng, và bạn có thể thưởng thức đặc sản “Daito sushi” của đảo, một hòn đảo mang văn hóa độc đáo.",
+  "quiz": "Những người bắt đầu khai hoang Đảo Minamidaito đến từ hòn đảo nào?"
+ },
+ {
+  "id": "47-10144",
+  "desc": "Chào mừng bạn đến Đảo Iheya. Đây là hòn đảo có người ở cực bắc của Tỉnh Okinawa, với núi non xanh tươi, bãi cát đẹp và khung cảnh đồng quê thanh bình. Từ xưa nơi đây đã trồng lúa, nhịp sống yên ả của đảo đến nay vẫn còn sống động. Có nhiều điểm đáng xem như hang động gắn với truyền thuyết Amano-Iwato hay cây thông nổi tiếng xòe tán rộng, bạn có thể thong thả tận hưởng thiên nhiên cả biển lẫn núi.",
+  "quiz": "Trong các đảo có người ở của Tỉnh Okinawa, Đảo Iheya nằm ở tận cùng phía nào?"
+ },
+ {
+  "id": "47-10145",
+  "desc": "Chào mừng bạn đến Bờ biển Iheya và Izena. Trên hai hòn đảo nổi phía bắc đảo chính Okinawa rải rác những bờ biển tuyệt đẹp, nơi bãi cát trắng, ghềnh đá và làn nước trong vắt hòa quyện, như mũi Kome trên đảo Noho hay Futamigaura trên đảo Izena. Điểm hấp dẫn là ít du khách, bạn có thể ở trên bãi biển yên tĩnh chỉ nghe tiếng sóng.",
+  "quiz": "Trên bãi biển yên tĩnh vắng người của hòn đảo xa, điều bạn muốn làm nhất là gì?"
+ },
+ {
+  "id": "47-10146",
+  "desc": "Chào mừng bạn đến Đảo Izena. Đây là hòn đảo phía bắc đảo chính Okinawa, nổi tiếng là quê hương của vua Sho En, người khai lập vương triều Sho thứ hai của Vương quốc Lưu Cầu. Trên đảo còn những di tích gắn với vua Sho En, và khung cảnh xóm làng xưa với dãy nhà mái ngói đỏ, tường đá, hàng rào cây fukugi quanh nhà vẫn được gìn giữ trân trọng. Đây là hòn đảo nơi bạn có thể chạm đến cả biển đẹp lẫn lịch sử.",
+  "quiz": "Vị vua xuất thân từ Đảo Izena, người khai lập vương triều Sho thứ hai của Vương quốc Lưu Cầu, là ai?"
+ },
+ {
+  "id": "47-10147",
+  "desc": "Chào mừng bạn đến Bãi biển Hatenohama ở thị trấn Kumejima. Đây là doi cát chỉ toàn cát trắng trải dài vài km ngoài khơi phía đông đảo Kume. Bao quanh bởi biển xanh ngọc lục bảo, khung cảnh bãi biển trắng tinh nối tiếp không một tòa nhà hay bóng cây trông như một thế giới khác. Bạn có thể đi tàu tour sang đó để lặn ống thở hay dạo trên bãi cát. Đừng quên chống nắng gắt.",
+  "quiz": "Dạng địa hình bãi biển dài và hẹp chỉ gồm cát vươn ra biển như Bãi biển Hatenohama được gọi là gì?"
+ },
+ {
+  "id": "47-10148",
+  "desc": "Chào mừng bạn đến Đảo Kume. Đây là hòn đảo xanh tươi phía tây đảo chính Okinawa, dồi dào nước suối, từ xưa đã được gọi là “Kumi no Shima” (đảo đẹp). Vải lụa Kumejima tsumugi được truyền lại trên đảo là loại vải dệt truyền thống đặc trưng với gam màu trầm nhuộm bằng thuốc nhuộm thực vật. Đây là hòn đảo nhiều điểm tham quan như “Tatami-ishi” với những phiến đá như mai rùa xếp hàng hay “Hatenohama” ngoài khơi.",
+  "quiz": "Loại vải dệt truyền thống của Đảo Kume, dệt từ sợi nhuộm bằng thực vật, được gọi là gì?"
+ },
+ {
+  "id": "47-10149",
+  "desc": "Chào mừng bạn đến Lễ hội hoa anh đào Yaese ở khu Tomori, thị trấn Yaese. Lễ hội được tổ chức tại công viên Yaese, những cây anh đào Kanhizakura nở vào mùa đông nhuộm hồng đậm cả công viên. Trong thời gian lễ hội, đèn được thắp lên để ngắm hoa đêm, nhộn nhịp với các tiết mục nghệ thuật địa phương và quầy hàng. Từ công viên trên cao, cảnh nhìn cũng rất đẹp, đây là lễ hội hoa ở miền nam Okinawa cho bạn cảm nhận mùa xuân đến sớm.",
+  "quiz": "Khi ngắm hoa anh đào đêm ở Lễ hội hoa anh đào Yaese, bạn muốn ăn món Okinawa nào?"
+ },
+ {
+  "id": "47-10150",
+  "desc": "Chào mừng bạn đến Đảo Minna ở thị trấn Motobu. Đây là hòn đảo nhỏ bằng phẳng ngoài khơi bán đảo Motobu, vì hình dáng nhìn từ trên cao nên còn được gọi là “đảo Croissant”. Đi tàu cao tốc một chuyến ngắn là đến, bạn có thể lặn ống thở hay tắm biển với bãi cát trắng và làn nước trong vắt. Hãy tận hưởng trọn vẹn biển nhiệt đới trong bầu không khí thong thả của hòn đảo.",
+  "quiz": "Vì hình dáng nhìn từ trên cao, Đảo Minna được ví với loại bánh mì nào?"
+ },
+ {
+  "id": "47-10151",
+  "desc": "Chào mừng bạn đến Sông Urauchi trên đảo Iriomote. Đây là con sông dài nhất Tỉnh Okinawa, gần cửa sông là rừng ngập mặn trải rộng. Đi thuyền du ngoạn ngược dòng, cảnh rừng rậm cận nhiệt đới nối tiếp, và ở thượng nguồn bạn có thể đi bộ đến thác Mariyudu hay thác Kanpire. Chèo xuồng trên mặt sông, bạn sẽ cảm nhận gần gũi thiên nhiên phong phú của đảo Iriomote.",
+  "quiz": "Loại rừng mọc ở nơi nước mặn và nước ngọt hòa lẫn, trải rộng gần cửa Sông Urauchi, được gọi là gì?"
+ },
+ {
+  "id": "47-10152",
+  "desc": "Chào mừng bạn đến Bờ biển đảo Hateruma. Đảo Hateruma, nổi tiếng là hòn đảo có người ở cực nam Nhật Bản, được bao quanh bởi vùng biển rực rỡ mệnh danh “Hateruma Blue”. Dải màu chuyển sắc của biển nhìn từ bãi cát trắng Nishihama đẹp đến nghẹt thở. Ở cực nam đảo có bia đánh dấu điểm cực nam Nhật Bản, và khi điều kiện thuận lợi bạn còn có thể thấy chòm sao Nam Thập Tự trên bầu trời đêm.",
+  "quiz": "Chòm sao tiêu biểu của Nam bán cầu có thể thấy ở đảo Hateruma vào thời điểm thuận lợi là chòm sao nào?"
+ },
+ {
+  "id": "47-10153",
+  "desc": "Chào mừng bạn đến Bờ biển đảo Aragusuku ở thị trấn Taketomi. Đảo Aragusuku gồm hai đảo Kamiji và Shimoji, còn được gọi là “Panari”. Xung quanh là vùng biển trong vắt bao bọc bởi rạn san hô, thiên nhiên hoang sơ với bãi cát trắng tinh nối dài vẫn còn nguyên vẹn. Vì trên đảo có nhiều thánh địa được gìn giữ cẩn thận, khi đến thăm hãy tuân thủ quy định của đảo và lặng lẽ thưởng thức vẻ đẹp của biển.",
+  "quiz": "Đảo Aragusuku, gồm đảo Kamiji và đảo Shimoji, được người địa phương gọi bằng biệt danh gì?"
+ },
+ {
+  "id": "47-10154",
+  "desc": "Chào mừng bạn đến Quần thể thực vật lưu vực sông Nakama trên đảo Iriomote. Vùng hạ lưu sông Nakama có rừng ngập mặn thuộc loại lớn nhất cả nước, được công nhận là Di tích Thiên nhiên Quốc gia. Đi thuyền du ngoạn ngược dòng, rừng cây đước phủ kín hai bờ, và ở thượng nguồn có cây Sakishima-suonoki lớn với bộ rễ như những tấm ván. Hãy chiêm ngưỡng dáng vẻ kỳ lạ của rừng cận nhiệt đới.",
+  "quiz": "Tên của cây cổ thụ đứng ở thượng nguồn sông Nakama, đặc trưng bởi bộ rễ hình tấm ván, là gì?"
+ },
+ {
+  "id": "47-10155",
+  "desc": "Chào mừng bạn đến khu Nhà mái ngói đỏ trên đảo Taketomi. Đây là xóm làng với những ngôi nhà mái ngói đỏ bao quanh bởi tường đá san hô, nằm dọc những con đường cát trắng, và đã được chọn là Khu bảo tồn quần thể kiến trúc truyền thống quan trọng. Trên mái nhà đặt tượng shisa, hoa giấy và các loài hoa khác điểm thêm sắc màu. Hãy ngồi trên xe trâu chậm rãi lăn bánh để thưởng ngoạn khung cảnh đảo xưa.",
+  "quiz": "Ở xóm làng đảo Taketomi, chiếc xe do con vật chở khách đi chậm rãi kéo được gọi là gì?"
+ },
+ {
+  "id": "47-10156",
+  "desc": "Chào mừng bạn đến Đảo Taketomi. Đây là hòn đảo nhỏ chỉ cách đảo Ishigaki một chuyến thuyền ngắn, xóm làng với dãy nhà mái ngói đỏ và những con đường cát trắng được xem là phong cảnh nguyên bản của Okinawa. Bãi Kaiji nổi tiếng là nơi có thể tìm thấy cát hình ngôi sao, và vùng biển nông của bãi Kondoi cũng rất đẹp. Hãy thong thả dạo quanh đảo bằng xe đạp hay xe trâu, và ngắm hoàng hôn ở cầu tàu Nishi-sanbashi lúc chiều tà.",
+  "quiz": "Loại cát hình ngôi sao có thể tìm thấy ở bãi Kaiji trên Đảo Taketomi được gọi là gì?"
+ },
+ {
+  "id": "47-10157",
+  "desc": "Chào mừng bạn đến Đảo Iriomote. Đây là hòn đảo lớn thứ hai Tỉnh Okinawa, phần lớn được bao phủ bởi rừng nguyên sinh cận nhiệt đới, và đã được công nhận là Di sản Thiên nhiên Thế giới. Nơi đây là nhà của nhiều sinh vật quý hiếm, tiêu biểu là mèo rừng Iriomote chỉ sống trên đảo này. Chèo xuồng trên những con sông rừng ngập mặn hay băng rừng tìm đến những ngọn thác, đây là hòn đảo khơi dậy tinh thần phiêu lưu.",
+  "quiz": "Loài mèo hoang chỉ sống trên Đảo Iriomote, được công nhận là Di tích Thiên nhiên Đặc biệt của quốc gia, là gì?"
+ },
+ {
+  "id": "47-10158",
+  "desc": "Chào mừng bạn đến Đảo Kohama. Đây là hòn đảo nằm gần như ở trung tâm quần đảo Yaeyama, từ núi Ufudaki giữa đảo có thể ngắm trọn các đảo xung quanh và biển san hô. “Sugar Road” chạy thẳng tắp giữa những cánh đồng mía là con đường nổi tiếng từng làm bối cảnh cho phim truyền hình buổi sáng của đài NHK. Hãy thong thả dạo quanh đảo, cảm nhận nhịp sống yên ả nơi đây.",
+  "quiz": "Tên của bộ phim truyền hình buổi sáng của NHK lấy Đảo Kohama làm bối cảnh là gì?"
+ },
+ {
+  "id": "47-10159",
+  "desc": "Chào mừng bạn đến Đảo Kuroshima ở thị trấn Taketomi. Đây là hòn đảo bằng phẳng nổi tiếng vì có hình trái tim, với những trang trại trải rộng, được gọi là “đảo bò” vì người ta nói số bò còn nhiều hơn số dân. Khung cảnh những chú bò thong thả gặm cỏ, đồng cỏ trải dài bất tận và biển san hô hòa quyện thật yên bình. Vào mùa hè, nơi đây còn nổi tiếng là bãi đẻ của rùa biển.",
+  "quiz": "Đảo Kuroshima nổi tiếng vì có số lượng thứ gì còn nhiều hơn số dân trên đảo?"
+ },
+ {
+  "id": "47-10161",
+  "desc": "Chào mừng bạn đến Đảo Yonaguni. Đây là hòn đảo biên giới ở cực tây Nhật Bản, vào ngày trời quang đôi khi từ mũi Irizaki có thể thấy Đài Loan ở bên kia biển. Trên đảo có ngựa Yonaguni, giống ngựa bản địa, sống thong thả, cảnh quan hùng vĩ với vách đá và đồng cỏ là điểm hấp dẫn. Dưới đáy biển có những khối địa hình đá khổng lồ, là điểm lặn biển được nhiều người yêu thích.",
+  "quiz": "Từ mũi đất cực tây của Đảo Yonaguni, vào ngày điều kiện thuận lợi có thể nhìn thấy nơi nào?"
+ }
+]
