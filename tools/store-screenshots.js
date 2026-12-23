@@ -15,7 +15,7 @@ const [target, locale = 'ja-JP', lang = 'ja'] = process.argv.slice(2);
 
 async function shots() {
   const ios = target === 'ios';
-  const OUT = path.join(ROOT, ios ? 'docs/store/ios/6.3inch' : 'docs/store');
+  const OUT = process.env.OUT || path.join(ROOT, ios ? 'docs/store/ios/6.3inch' : 'docs/store');
   fs.mkdirSync(OUT, { recursive: true });
   const name = (play, app) => path.join(OUT, `${lang}-${ios ? app : play}.png`);
   const b = await chromium.launch();

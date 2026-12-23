@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- 端末の言語に合わせたアプリ名（Google Play の掲載名と同じ表記） -->
+    <string name="app_name">클릭트립</string>
+    <string name="title_activity_main">클릭트립</string>
+</resources>

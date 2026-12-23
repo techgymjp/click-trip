@@ -368,7 +368,7 @@
         c.shadowBlur = 0;
       }
       if (placed.length < labelMax) {
-        const nm = I18N.spot.name(bl.s), max = I18N.lang === 'en' ? 22 : 12;
+        const nm = I18N.spot.name(bl.s), max = I18N.lang === 'ja' ? 12 : 22;
         const text = nm.length > max ? nm.slice(0, max - 1) + '…' : nm;
         const tw = c.measureText(text).width;
         const lx = bl.cx + Math.max(cellPx, 4) / 2 + 3, ly = bl.cy;
@@ -707,7 +707,10 @@
     });
 
     $('start-gps').addEventListener('click', startGps);
-    document.querySelectorAll('[data-lang]').forEach((el) => el.addEventListener('click', () => { Sound.se('cursor'); I18N.setLang(el.dataset.lang); }));
+    document.querySelectorAll('select.lang-sel').forEach((el) => {
+      I18N.fillSelect(el);
+      el.addEventListener('change', () => { Sound.se('cursor'); I18N.setLang(el.value); });
+    });
     I18N.onChange(() => {
       refresh();
       if (pendingStart) showGateways(pendingStart.mode, pendingStart.gps);
