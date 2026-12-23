@@ -1,0 +1,2502 @@
+[
+ {
+  "id": "37-10006",
+  "name": "Benesse Art Site Naoshima",
+  "area": "Vila de Naoshima"
+ },
+ {
+  "id": "37-10007",
+  "name": "Santuário Kotohiragu (Konpira-san)",
+  "area": "Vila de Kotohira"
+ },
+ {
+  "id": "37-10008",
+  "name": "Kabuki no antigo Grande Teatro Konpira (Kanamaru-za)",
+  "area": "Vila de Kotohira"
+ },
+ {
+  "id": "38-10003",
+  "name": "Settai: hospitalidade aos peregrinos henro",
+  "area": "Matsuyama"
+ },
+ {
+  "id": "38-10004",
+  "name": "Monte Takanawa",
+  "area": "Matsuyama"
+ },
+ {
+  "id": "38-10005",
+  "name": "Ilha Kashima",
+  "area": "Matsuyama"
+ },
+ {
+  "id": "38-10030",
+  "name": "Pontes da Shimanami Kaido",
+  "area": "Imabari"
+ },
+ {
+  "id": "38-10035",
+  "name": "Castelo de Imabari",
+  "area": "Imabari"
+ },
+ {
+  "id": "38-10037",
+  "name": "Termas de Yunoura",
+  "area": "Imabari"
+ },
+ {
+  "id": "38-10040",
+  "name": "Termas de Nibukawa",
+  "area": "Imabari"
+ },
+ {
+  "id": "38-10066",
+  "name": "Castelo de Uwajima",
+  "area": "Uwajima"
+ },
+ {
+  "id": "38-10068",
+  "name": "Bairro de Teramachi",
+  "area": "Uwajima"
+ },
+ {
+  "id": "38-10072",
+  "name": "Parque Yoshida",
+  "area": "Uwajima"
+ },
+ {
+  "id": "38-10078",
+  "name": "Termas de Haraigawa",
+  "area": "Uwajima"
+ },
+ {
+  "id": "38-10092",
+  "name": "Desfiladeiro Namedoko",
+  "area": "Uwajima e vila de Matsuno"
+ },
+ {
+  "id": "38-10124",
+  "name": "Grande Festival de Outono do Santuário Mishima",
+  "area": "Yawatahama"
+ },
+ {
+  "id": "38-10160",
+  "name": "Desfiladeiro Kurase",
+  "area": "Saijo"
+ },
+ {
+  "id": "38-10162",
+  "name": "Templo Maegami-ji",
+  "area": "Saijo"
+ },
+ {
+  "id": "38-10163",
+  "name": "Templo Kichijo-ji",
+  "area": "Saijo"
+ },
+ {
+  "id": "38-10169",
+  "name": "Templo Yokomine-ji",
+  "area": "Saijo"
+ },
+ {
+  "id": "38-10171",
+  "name": "Templo Hoan-ji",
+  "area": "Saijo"
+ },
+ {
+  "id": "38-10189",
+  "name": "Termas de Dozenkei",
+  "area": "Saijo"
+ },
+ {
+  "id": "38-10192",
+  "name": "Termas de Toyo",
+  "area": "Saijo"
+ },
+ {
+  "id": "38-10207",
+  "name": "Hijikawa Arashi (neblina matinal do Rio Hiji)",
+  "area": "Ozu"
+ },
+ {
+  "id": "38-10208",
+  "name": "Monte Tomisu",
+  "area": "Ozu"
+ },
+ {
+  "id": "38-10210",
+  "name": "Parque Shirataki",
+  "area": "Ozu"
+ },
+ {
+  "id": "38-10213",
+  "name": "Parque Maruyama",
+  "area": "Ozu"
+ },
+ {
+  "id": "38-10215",
+  "name": "Santuário Ozu",
+  "area": "Ozu"
+ },
+ {
+  "id": "38-10223",
+  "name": "Kannon de Okiura",
+  "area": "Ozu"
+ },
+ {
+  "id": "38-10229",
+  "name": "Termas de Koyabu",
+  "area": "Ozu"
+ },
+ {
+  "id": "38-10235",
+  "name": "Festival Anual do Santuário Hachimangu",
+  "area": "Ozu"
+ },
+ {
+  "id": "38-10251",
+  "name": "Lagoa Otani",
+  "area": "Iyo"
+ },
+ {
+  "id": "38-10281",
+  "name": "Planalto de Suiha",
+  "area": "Shikokuchuo"
+ },
+ {
+  "id": "38-10282",
+  "name": "Planalto de Shiozuka",
+  "area": "Shikokuchuo"
+ },
+ {
+  "id": "38-10285",
+  "name": "Castelo de Kawanoe",
+  "area": "Shikokuchuo"
+ },
+ {
+  "id": "38-10286",
+  "name": "Templo Sankaku-ji",
+  "area": "Shikokuchuo"
+ },
+ {
+  "id": "38-10287",
+  "name": "Templo Enmei-ji",
+  "area": "Shikokuchuo"
+ },
+ {
+  "id": "38-10301",
+  "name": "Fonte Kannonsui",
+  "area": "Seiyo"
+ },
+ {
+  "id": "38-10302",
+  "name": "Desfiladeiro Katsuragawa",
+  "area": "Seiyo"
+ },
+ {
+  "id": "38-10305",
+  "name": "Parque Ryutaku-ji Ryokuchi",
+  "area": "Seiyo"
+ },
+ {
+  "id": "38-10308",
+  "name": "Templo Meiseki-ji",
+  "area": "Seiyo"
+ },
+ {
+  "id": "38-10322",
+  "name": "Termas de Yunosato",
+  "area": "Seiyo"
+ },
+ {
+  "id": "38-10323",
+  "name": "Termas de Karoto",
+  "area": "Seiyo"
+ },
+ {
+  "id": "38-10341",
+  "name": "Cachoeira Shiroi",
+  "area": "Toon"
+ },
+ {
+  "id": "38-10342",
+  "name": "Desfiladeiro Namegawa",
+  "area": "Toon"
+ },
+ {
+  "id": "38-10355",
+  "name": "Monte Sekizen",
+  "area": "Vila de Kamijima"
+ },
+ {
+  "id": "38-10363",
+  "name": "Rio Niyodo",
+  "area": "Vila de Kumakogen"
+ },
+ {
+  "id": "38-10364",
+  "name": "Monte Ishizuchi",
+  "area": "Vila de Kumakogen"
+ },
+ {
+  "id": "38-10370",
+  "name": "Templo Iwaya-ji",
+  "area": "Vila de Kumakogen"
+ },
+ {
+  "id": "38-10400",
+  "name": "Casario histórico de Uchiko",
+  "area": "Vila de Uchiko"
+ },
+ {
+  "id": "38-10405",
+  "name": "Parque Ryuo",
+  "area": "Vila de Uchiko"
+ },
+ {
+  "id": "38-10428",
+  "name": "Termas de Kamegaike",
+  "area": "Vila de Ikata"
+ },
+ {
+  "id": "38-10453",
+  "name": "Festival Seimei do Santuário Omoto",
+  "area": "Vila de Kihoku"
+ },
+ {
+  "id": "38-10454",
+  "name": "Festival das Cerejeiras do Desfiladeiro Narukawa",
+  "area": "Vila de Kihoku"
+ },
+ {
+  "id": "38-10457",
+  "name": "Monte Sasayama",
+  "area": "Vila de Ainan"
+ },
+ {
+  "id": "38-10458",
+  "name": "Parque Marinho de Ainan",
+  "area": "Vila de Ainan"
+ },
+ {
+  "id": "38-10459",
+  "name": "Cabo Komo",
+  "area": "Vila de Ainan"
+ },
+ {
+  "id": "39-10001",
+  "name": "Castelo de Kochi",
+  "area": "Kochi"
+ },
+ {
+  "id": "39-10002",
+  "name": "Settai: hospitalidade aos peregrinos henro",
+  "area": "Kochi"
+ },
+ {
+  "id": "39-10003",
+  "name": "Culinária sawachi de Kochi",
+  "area": "Kochi"
+ },
+ {
+  "id": "39-10015",
+  "name": "Parque Katsurahama",
+  "area": "Kochi"
+ },
+ {
+  "id": "39-10019",
+  "name": "Templo Chikurin-ji",
+  "area": "Kochi"
+ },
+ {
+  "id": "39-10026",
+  "name": "Festival das Ameixeiras de Tosayama",
+  "area": "Kochi"
+ },
+ {
+  "id": "39-10031",
+  "name": "Rio Niyodo",
+  "area": "Kochi, Tosa, vila de Ino e aldeia de Hidaka"
+ },
+ {
+  "id": "39-10033",
+  "name": "Cabo Muroto",
+  "area": "Muroto"
+ },
+ {
+  "id": "39-10035",
+  "name": "Festival Furusato Muroto",
+  "area": "Muroto"
+ },
+ {
+  "id": "39-10045",
+  "name": "Festival Popular de Verão de Aki",
+  "area": "Aki"
+ },
+ {
+  "id": "39-10051",
+  "name": "Templo Kokubun-ji",
+  "area": "Nankoku"
+ },
+ {
+  "id": "39-10052",
+  "name": "Templo Zenjibu-ji",
+  "area": "Nankoku"
+ },
+ {
+  "id": "39-10053",
+  "name": "Termas de Nagaoka",
+  "area": "Nankoku"
+ },
+ {
+  "id": "39-10056",
+  "name": "Festival Onabe de Usa",
+  "area": "Tosa"
+ },
+ {
+  "id": "39-10057",
+  "name": "Festival do Porto de Usa",
+  "area": "Tosa"
+ },
+ {
+  "id": "39-10058",
+  "name": "Festival Otsuna",
+  "area": "Tosa"
+ },
+ {
+  "id": "39-10061",
+  "name": "Cerejeiras Yukiwari de Sotayama",
+  "area": "Susaki"
+ },
+ {
+  "id": "39-10062",
+  "name": "Festival de Susaki",
+  "area": "Susaki"
+ },
+ {
+  "id": "39-10067",
+  "name": "Templo Enko-ji",
+  "area": "Sukumo"
+ },
+ {
+  "id": "39-10068",
+  "name": "Parque Kanyojima",
+  "area": "Sukumo"
+ },
+ {
+  "id": "39-10069",
+  "name": "Festival Popular de Sukumo",
+  "area": "Sukumo"
+ },
+ {
+  "id": "39-10070",
+  "name": "Cabo Ashizuri",
+  "area": "Tosashimizu"
+ },
+ {
+  "id": "39-10076",
+  "name": "Festival Popular de Ashizuri",
+  "area": "Tosashimizu"
+ },
+ {
+  "id": "39-10081",
+  "name": "Rio Shimanto",
+  "area": "Shimanto"
+ },
+ {
+  "id": "39-10091",
+  "name": "Festival Popular de Shimanto",
+  "area": "Shimanto"
+ },
+ {
+  "id": "39-10092",
+  "name": "Grande Festival do Santuário Fuwa Hachimangu",
+  "area": "Shimanto"
+ },
+ {
+  "id": "39-10098",
+  "name": "Parque Zoológico Provincial de Noichi, Kochi",
+  "area": "Konan"
+ },
+ {
+  "id": "39-10103",
+  "name": "Termas de Kuroshio",
+  "area": "Konan"
+ },
+ {
+  "id": "39-10108",
+  "name": "Festival do Porto Minakoi de Konan",
+  "area": "Konan"
+ },
+ {
+  "id": "39-10109",
+  "name": "Festival de Verão no Inverno",
+  "area": "Konan"
+ },
+ {
+  "id": "39-10110",
+  "name": "Festival das Flores de Acácia",
+  "area": "Konan"
+ },
+ {
+  "id": "39-10119",
+  "name": "Caverna Ryugado",
+  "area": "Kami"
+ },
+ {
+  "id": "39-10121",
+  "name": "Termas de Befukyo",
+  "area": "Kami"
+ },
+ {
+  "id": "39-10122",
+  "name": "Parque Florestal de Hokigamine",
+  "area": "Kami"
+ },
+ {
+  "id": "39-10125",
+  "name": "Festival Hamono (das lâminas)",
+  "area": "Kami"
+ },
+ {
+  "id": "39-10126",
+  "name": "Festival de Tosayamada",
+  "area": "Kami"
+ },
+ {
+  "id": "39-10127",
+  "name": "Festival do Lago Okumonobe",
+  "area": "Kami"
+ },
+ {
+  "id": "39-10133",
+  "name": "Praia de Ikumi",
+  "area": "Vila de Toyo"
+ },
+ {
+  "id": "39-10134",
+  "name": "Festival do Porto de Nahari",
+  "area": "Vila de Nahari"
+ },
+ {
+  "id": "39-10141",
+  "name": "Termas da aldeia de Kitagawa",
+  "area": "Aldeia de Kitagawa"
+ },
+ {
+  "id": "39-10142",
+  "name": "Termas de Umaji",
+  "area": "Aldeia de Umaji"
+ },
+ {
+  "id": "39-10149",
+  "name": "Parque Kizenzan",
+  "area": "Vila de Motoyama"
+ },
+ {
+  "id": "39-10159",
+  "name": "Grande Festival de Primavera do Daikoku-sama de Ino",
+  "area": "Vila de Ino"
+ },
+ {
+  "id": "39-10161",
+  "name": "Termas de Musasabi",
+  "area": "Vila de Ino"
+ },
+ {
+  "id": "39-10162",
+  "name": "Termas de Kinoka",
+  "area": "Vila de Ino"
+ },
+ {
+  "id": "39-10163",
+  "name": "Yunomori do Desfiladeiro Nakatsu",
+  "area": "Vila de Niyodogawa"
+ },
+ {
+  "id": "39-10164",
+  "name": "Festival Akiba",
+  "area": "Vila de Niyodogawa"
+ },
+ {
+  "id": "39-10165",
+  "name": "Cerejeira Hyotan",
+  "area": "Vila de Niyodogawa"
+ },
+ {
+  "id": "39-10168",
+  "name": "Grande Festival do Santuário Kure Hachimangu",
+  "area": "Vila de Nakatosa"
+ },
+ {
+  "id": "39-10173",
+  "name": "Festival das Cosmos",
+  "area": "Vila de Ochi"
+ },
+ {
+  "id": "39-10175",
+  "name": "Kumo no Ue no Onsen (termas acima das nuvens)",
+  "area": "Vila de Yusuhara"
+ },
+ {
+  "id": "39-10182",
+  "name": "Planalto de Tengu, Carste de Shikoku",
+  "area": "Vila de Tsuno"
+ },
+ {
+  "id": "39-10187",
+  "name": "Templo Iwamoto-ji",
+  "area": "Vila de Shimanto"
+ },
+ {
+  "id": "39-10203",
+  "name": "Grande Parque Seinan",
+  "area": "Vila de Kuroshio"
+ },
+ {
+  "id": "40-10004",
+  "name": "Hakata Gion Yamakasa",
+  "area": "Hakata-ku, Fukuoka"
+ },
+ {
+  "id": "40-10005",
+  "name": "Barracas de comida (yatai) de Nakasu-Kawabata",
+  "area": "Hakata-ku, Fukuoka"
+ },
+ {
+  "id": "40-10060",
+  "name": "Festival das Hortênsias do Templo Senko-ji",
+  "area": "Kurume"
+ },
+ {
+  "id": "40-10061",
+  "name": "Festival Shinko do Santuário Wakamiya Hachimangu",
+  "area": "Kurume"
+ },
+ {
+  "id": "40-10064",
+  "name": "Festival Hekokaki do Kora Taisha",
+  "area": "Kurume"
+ },
+ {
+  "id": "40-10066",
+  "name": "Festival Setsubun do Santuário Hiyoshi",
+  "area": "Kurume"
+ },
+ {
+  "id": "40-10083",
+  "name": "Okunchi do Santuário Kitano Tenmangu",
+  "area": "Kurume"
+ },
+ {
+  "id": "40-10097",
+  "name": "Noraku-en Yakiyama",
+  "area": "Iizuka"
+ },
+ {
+  "id": "40-10109",
+  "name": "Festival das Cerejeiras de Taishojin",
+  "area": "Iizuka"
+ },
+ {
+  "id": "40-10118",
+  "name": "Festival Kawatari Shinko do Santuário Furuji Hachimangu",
+  "area": "Tagawa"
+ },
+ {
+  "id": "40-10127",
+  "name": "Grande Festival de Outono do Santuário Mihashira",
+  "area": "Yanagawa"
+ },
+ {
+  "id": "40-10134",
+  "name": "Termas de Yanagawa",
+  "area": "Yanagawa"
+ },
+ {
+  "id": "40-10149",
+  "name": "Estância termal de Funagoya",
+  "area": "Chikugo"
+ },
+ {
+  "id": "40-10159",
+  "name": "Parque Tenjiyama",
+  "area": "Buzen"
+ },
+ {
+  "id": "40-10165",
+  "name": "Santuário Otomi",
+  "area": "Buzen"
+ },
+ {
+  "id": "40-10167",
+  "name": "Monte Kubote",
+  "area": "Buzen"
+ },
+ {
+  "id": "40-10168",
+  "name": "Monte Inugatake",
+  "area": "Buzen"
+ },
+ {
+  "id": "40-10171",
+  "name": "Festival Shinko do Santuário Otomi",
+  "area": "Buzen"
+ },
+ {
+  "id": "40-10182",
+  "name": "Parque Habu",
+  "area": "Nakama"
+ },
+ {
+  "id": "40-10186",
+  "name": "Termas de Futsukaichi",
+  "area": "Chikushino"
+ },
+ {
+  "id": "40-10205",
+  "name": "Monte Joyama",
+  "area": "Munakata"
+ },
+ {
+  "id": "40-10211",
+  "name": "Grande Festival de Outono do Munakata Taisha",
+  "area": "Munakata"
+ },
+ {
+  "id": "40-10213",
+  "name": "Festival Miare do Munakata Taisha",
+  "area": "Munakata"
+ },
+ {
+  "id": "40-10221",
+  "name": "Santuário Dazaifu Tenmangu",
+  "area": "Dazaifu"
+ },
+ {
+  "id": "40-10225",
+  "name": "Termas de Yakuoji",
+  "area": "Koga"
+ },
+ {
+  "id": "40-10227",
+  "name": "Santuário Miyajidake",
+  "area": "Fukutsu"
+ },
+ {
+  "id": "40-10239",
+  "name": "Termas de Yoshii",
+  "area": "Ukiha"
+ },
+ {
+  "id": "40-10244",
+  "name": "Termas de Chikugogawa",
+  "area": "Ukiha"
+ },
+ {
+  "id": "40-10268",
+  "name": "Parque Kiyomizu",
+  "area": "Miyama"
+ },
+ {
+  "id": "40-10269",
+  "name": "Parque Nosezan",
+  "area": "Miyama"
+ },
+ {
+  "id": "40-10281",
+  "name": "Cachoeira Shiraito",
+  "area": "Itoshima"
+ },
+ {
+  "id": "40-10307",
+  "name": "Praia de Nogita",
+  "area": "Itoshima"
+ },
+ {
+  "id": "40-10314",
+  "name": "Templo Sennyo-ji",
+  "area": "Itoshima"
+ },
+ {
+  "id": "40-10315",
+  "name": "Santuário Sakurai",
+  "area": "Itoshima"
+ },
+ {
+  "id": "40-10319",
+  "name": "Futamigaura",
+  "area": "Itoshima"
+ },
+ {
+  "id": "40-10321",
+  "name": "Ilha Himeshima",
+  "area": "Itoshima"
+ },
+ {
+  "id": "40-10326",
+  "name": "Monte Tateishi",
+  "area": "Itoshima"
+ },
+ {
+  "id": "40-10366",
+  "name": "Parque Nakanoshima",
+  "area": "Nakagawa"
+ },
+ {
+  "id": "40-10377",
+  "name": "Parque Umi",
+  "area": "Vila de Umi"
+ },
+ {
+  "id": "40-10385",
+  "name": "Parque Kannon",
+  "area": "Vila de Sasaguri"
+ },
+ {
+  "id": "40-10386",
+  "name": "Parque Shin-Yoshino",
+  "area": "Vila de Sasaguri"
+ },
+ {
+  "id": "40-10388",
+  "name": "Monte Wakasugi",
+  "area": "Vila de Sasaguri"
+ },
+ {
+  "id": "40-10392",
+  "name": "Planalto de Arata",
+  "area": "Vila de Sasaguri"
+ },
+ {
+  "id": "40-10401",
+  "name": "Parque Sarayama",
+  "area": "Vila de Sue"
+ },
+ {
+  "id": "40-10402",
+  "name": "Parque Kayoicho",
+  "area": "Vila de Kasuya"
+ },
+ {
+  "id": "40-10418",
+  "name": "Parque Yasunosato",
+  "area": "Vila de Chikuzen"
+ },
+ {
+  "id": "40-10440",
+  "name": "Santuário Sho Hachiman: Saitan-sai",
+  "area": "Vila de Kawasaki"
+ },
+ {
+  "id": "40-10444",
+  "name": "Templo Koren-ji",
+  "area": "Vila de Kawasaki"
+ },
+ {
+  "id": "40-10445",
+  "name": "Santuário Awashima",
+  "area": "Vila de Kawasaki"
+ },
+ {
+  "id": "40-10454",
+  "name": "Parque Kofun de Kentokuji",
+  "area": "Vila de Oto"
+ },
+ {
+  "id": "40-10464",
+  "name": "Monte Fukuchi",
+  "area": "Vila de Fukuchi"
+ },
+ {
+  "id": "40-10474",
+  "name": "Parque Tenchuji",
+  "area": "Vila de Yoshitomi"
+ },
+ {
+  "id": "40-10476",
+  "name": "Santuário Hachiman Kohyo: Kenui-sai",
+  "area": "Vila de Yoshitomi"
+ },
+ {
+  "id": "40-10486",
+  "name": "Santuário Tsunashiki Tenmangu",
+  "area": "Vila de Chikujo"
+ },
+ {
+  "id": "41-10001",
+  "name": "Fornos de cerâmica de Arita",
+  "area": "Vila de Arita"
+ },
+ {
+  "id": "41-10012",
+  "name": "Ponte levadiça do Rio Chikugo",
+  "area": "Saga"
+ },
+ {
+  "id": "41-10019",
+  "name": "Termas de Furuyu",
+  "area": "Saga"
+ },
+ {
+  "id": "41-10024",
+  "name": "Campanha do Planalto de Mitsuse",
+  "area": "Saga"
+ },
+ {
+  "id": "41-10025",
+  "name": "Festival Sakae no Kuni",
+  "area": "Saga"
+ },
+ {
+  "id": "41-10029",
+  "name": "Festival de Verão do Desfiladeiro Kawakami",
+  "area": "Saga"
+ },
+ {
+  "id": "41-10031",
+  "name": "Festival Shichimenso",
+  "area": "Saga"
+ },
+ {
+  "id": "41-10035",
+  "name": "Castelo de Karatsu",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10043",
+  "name": "Festival Yakimon (cerâmica) de Karatsu",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10053",
+  "name": "Festival Gion de Hamasaki",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10054",
+  "name": "Festival do Ayu do Rio Tamashima",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10060",
+  "name": "Templo Hoan-ji",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10062",
+  "name": "Ilha das Flores e da Aventura",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10070",
+  "name": "Ruínas do Castelo de Nagoya",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10073",
+  "name": "Parque Kaze no Mieru Oka",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10080",
+  "name": "Cachoeira Kannon",
+  "area": "Karatsu"
+ },
+ {
+  "id": "41-10084",
+  "name": "Parque Asahiyama",
+  "area": "Tosu"
+ },
+ {
+  "id": "41-10085",
+  "name": "Monte Kusenbu",
+  "area": "Tosu"
+ },
+ {
+  "id": "41-10087",
+  "name": "Cachoeira Mitarai",
+  "area": "Tosu"
+ },
+ {
+  "id": "41-10095",
+  "name": "Festival Cultural de Tosu",
+  "area": "Tosu"
+ },
+ {
+  "id": "41-10104",
+  "name": "Parque Seikei",
+  "area": "Taku"
+ },
+ {
+  "id": "41-10107",
+  "name": "Festival de Taku",
+  "area": "Taku"
+ },
+ {
+  "id": "41-10112",
+  "name": "Parque dos Fornos do Domínio Nabeshima",
+  "area": "Imari"
+ },
+ {
+  "id": "41-10115",
+  "name": "Parque Imari Yume Misaki",
+  "area": "Imari"
+ },
+ {
+  "id": "41-10117",
+  "name": "Verão de Imari: Festival Docchan",
+  "area": "Imari"
+ },
+ {
+  "id": "41-10120",
+  "name": "Festival de Outono de Imari",
+  "area": "Imari"
+ },
+ {
+  "id": "41-10125",
+  "name": "Jardim Mifuneyama Rakuen",
+  "area": "Takeo"
+ },
+ {
+  "id": "41-10126",
+  "name": "Parque da Canforeira Gigante de Kawago",
+  "area": "Takeo"
+ },
+ {
+  "id": "41-10128",
+  "name": "Festival das Flores de Ameixeira",
+  "area": "Takeo"
+ },
+ {
+  "id": "41-10129",
+  "name": "Parque Florestal dos Fornos de Takekoba",
+  "area": "Takeo"
+ },
+ {
+  "id": "41-10134",
+  "name": "Festival Hatsuuma do Santuário Yutoku Inari",
+  "area": "Kashima"
+ },
+ {
+  "id": "41-10143",
+  "name": "Hizen Hamashuku",
+  "area": "Kashima"
+ },
+ {
+  "id": "41-10144",
+  "name": "Termas de Hiraya",
+  "area": "Kashima"
+ },
+ {
+  "id": "41-10145",
+  "name": "Termas de Yutoku",
+  "area": "Kashima"
+ },
+ {
+  "id": "41-10147",
+  "name": "Michi-no-Eki Kashima",
+  "area": "Kashima"
+ },
+ {
+  "id": "41-10149",
+  "name": "Parque Ogi",
+  "area": "Ogi"
+ },
+ {
+  "id": "41-10152",
+  "name": "Monte Tenzan",
+  "area": "Ogi"
+ },
+ {
+  "id": "41-10154",
+  "name": "Costa de Ashikari (santuário e parque do mudskipper)",
+  "area": "Ogi"
+ },
+ {
+  "id": "41-10158",
+  "name": "Parque Miyuki",
+  "area": "Ureshino"
+ },
+ {
+  "id": "41-10163",
+  "name": "Parque da Cachoeira Todoroki",
+  "area": "Ureshino"
+ },
+ {
+  "id": "41-10175",
+  "name": "Parque Nitayama",
+  "area": "Kanzaki"
+ },
+ {
+  "id": "41-10178",
+  "name": "Parque Hinokuma",
+  "area": "Kanzaki"
+ },
+ {
+  "id": "41-10180",
+  "name": "Sítio arqueológico de Yoshinogari",
+  "area": "Kanzaki e vila de Yoshinogari"
+ },
+ {
+  "id": "41-10188",
+  "name": "Templo Daikozen-ji",
+  "area": "Vila de Kiyama"
+ },
+ {
+  "id": "41-10189",
+  "name": "Templo Taki Kotoku-ji",
+  "area": "Vila de Kiyama"
+ },
+ {
+  "id": "41-10190",
+  "name": "Festival Kinokuni",
+  "area": "Vila de Kiyama"
+ },
+ {
+  "id": "41-10200",
+  "name": "Santuário Sueyama",
+  "area": "Vila de Arita"
+ },
+ {
+  "id": "41-10206",
+  "name": "Feira de Cerâmica de Arita de Outono",
+  "area": "Vila de Arita"
+ },
+ {
+  "id": "41-10210",
+  "name": "Termas de Arita",
+  "area": "Vila de Arita"
+ },
+ {
+  "id": "41-10212",
+  "name": "Parque Panorama de Shiraki",
+  "area": "Vila de Kouhoku"
+ },
+ {
+  "id": "41-10218",
+  "name": "Festival de Verão de Shiroishi",
+  "area": "Vila de Shiroishi"
+ },
+ {
+  "id": "41-10219",
+  "name": "Festival Pettanko de Shiroishi",
+  "area": "Vila de Shiroishi"
+ },
+ {
+  "id": "41-10226",
+  "name": "Mirante das Ruínas do Castelo de Takezaki",
+  "area": "Vila de Tara"
+ },
+ {
+  "id": "41-10227",
+  "name": "Parque Natural Provincial de Taradake",
+  "area": "Vila de Tara"
+ },
+ {
+  "id": "42-10001",
+  "name": "Igreja de Oura",
+  "area": "Nagasaki"
+ },
+ {
+  "id": "42-10002",
+  "name": "Igrejas de Nagasaki",
+  "area": "Nagasaki"
+ },
+ {
+  "id": "42-10003",
+  "name": "Gunkanjima (Ilha do Navio de Guerra)",
+  "area": "Nagasaki"
+ },
+ {
+  "id": "42-10004",
+  "name": "Antiga Casa Glover",
+  "area": "Nagasaki"
+ },
+ {
+  "id": "42-10005",
+  "name": "Nagasaki Kunchi",
+  "area": "Nagasaki"
+ },
+ {
+  "id": "42-10006",
+  "name": "Parque da Paz de Nagasaki",
+  "area": "Nagasaki"
+ },
+ {
+  "id": "42-10063",
+  "name": "Festival Gokatsu da Península de Nagasaki",
+  "area": "Nagasaki"
+ },
+ {
+  "id": "42-10072",
+  "name": "Ilhas Kujukushima",
+  "area": "Sasebo"
+ },
+ {
+  "id": "42-10084",
+  "name": "Monte Hiyamizu",
+  "area": "Sasebo"
+ },
+ {
+  "id": "42-10085",
+  "name": "Ilha Uku",
+  "area": "Sasebo"
+ },
+ {
+  "id": "42-10088",
+  "name": "Festival da Ostra",
+  "area": "Sasebo"
+ },
+ {
+  "id": "42-10090",
+  "name": "Parque Nagushiyama",
+  "area": "Sasebo"
+ },
+ {
+  "id": "42-10095",
+  "name": "Caverna Mukyudo",
+  "area": "Sasebo"
+ },
+ {
+  "id": "42-10103",
+  "name": "Parque Kozakibana",
+  "area": "Sasebo"
+ },
+ {
+  "id": "42-10105",
+  "name": "Castelo de Shimabara",
+  "area": "Shimabara"
+ },
+ {
+  "id": "42-10110",
+  "name": "Parque das Flores Ariake no Mori",
+  "area": "Shimabara"
+ },
+ {
+  "id": "42-10111",
+  "name": "Parque Shibazakura",
+  "area": "Shimabara"
+ },
+ {
+  "id": "42-10116",
+  "name": "Lago Shirachi",
+  "area": "Shimabara"
+ },
+ {
+  "id": "42-10126",
+  "name": "Planalto de Shirakidake",
+  "area": "Isahaya"
+ },
+ {
+  "id": "42-10127",
+  "name": "Jardim de Lótus de Karakobi",
+  "area": "Isahaya"
+ },
+ {
+  "id": "42-10135",
+  "name": "Parque de Piquenique do Planalto de Sazanka",
+  "area": "Isahaya"
+ },
+ {
+  "id": "42-10154",
+  "name": "Parque Tsuki no Oka",
+  "area": "Isahaya"
+ },
+ {
+  "id": "42-10167",
+  "name": "Parque Omura",
+  "area": "Omura"
+ },
+ {
+  "id": "42-10168",
+  "name": "Parque do Lago Nodake",
+  "area": "Omura"
+ },
+ {
+  "id": "42-10176",
+  "name": "Festival Shukuba do Domínio de Omura",
+  "area": "Omura"
+ },
+ {
+  "id": "42-10180",
+  "name": "Castelo de Hirado",
+  "area": "Hirado"
+ },
+ {
+  "id": "42-10234",
+  "name": "Parque Litorâneo de Misakiura",
+  "area": "Hirado"
+ },
+ {
+  "id": "42-10235",
+  "name": "Parque Litorâneo de Hayasaki",
+  "area": "Hirado"
+ },
+ {
+  "id": "42-10237",
+  "name": "Parque Geral de Furozan",
+  "area": "Matsuura"
+ },
+ {
+  "id": "42-10239",
+  "name": "Parque Oyama",
+  "area": "Matsuura"
+ },
+ {
+  "id": "42-10240",
+  "name": "Parque Hatsusaki",
+  "area": "Matsuura"
+ },
+ {
+  "id": "42-10242",
+  "name": "Parque Histórico de Miyajidake",
+  "area": "Matsuura"
+ },
+ {
+  "id": "42-10243",
+  "name": "Michi-no-Eki Takarajima",
+  "area": "Matsuura"
+ },
+ {
+  "id": "42-10252",
+  "name": "Parque Histórico de Makinodake",
+  "area": "Matsuura"
+ },
+ {
+  "id": "42-10254",
+  "name": "Templo Enryo-ji",
+  "area": "Matsuura"
+ },
+ {
+  "id": "42-10257",
+  "name": "Baía de Aso",
+  "area": "Tsushima"
+ },
+ {
+  "id": "42-10262",
+  "name": "Santuário Watatsumi",
+  "area": "Tsushima"
+ },
+ {
+  "id": "42-10277",
+  "name": "Saruiwa (Rocha do Macaco)",
+  "area": "Iki"
+ },
+ {
+  "id": "42-10281",
+  "name": "Caverna Calcária de Nanatsugama",
+  "area": "Saikai"
+ },
+ {
+  "id": "42-10282",
+  "name": "Parque Isanoura",
+  "area": "Saikai"
+ },
+ {
+  "id": "42-10287",
+  "name": "Ponte Saikai",
+  "area": "Saikai"
+ },
+ {
+  "id": "42-10288",
+  "name": "Parque Shihondo",
+  "area": "Saikai"
+ },
+ {
+  "id": "42-10289",
+  "name": "Parque da Ponte de Oshima",
+  "area": "Saikai"
+ },
+ {
+  "id": "42-10297",
+  "name": "Parque Litorâneo de Yukiura",
+  "area": "Saikai"
+ },
+ {
+  "id": "42-10298",
+  "name": "Cachoeira Tsugane Otoshi",
+  "area": "Saikai"
+ },
+ {
+  "id": "42-10300",
+  "name": "Fluxo de lava do Monte Fugen",
+  "area": "Unzen"
+ },
+ {
+  "id": "42-10301",
+  "name": "Unzen Jigoku e banhos das Termas de Unzen",
+  "area": "Unzen"
+ },
+ {
+  "id": "42-10313",
+  "name": "Ruínas do Castelo de Hara",
+  "area": "Minamishimabara"
+ },
+ {
+  "id": "42-10330",
+  "name": "Parque do Castelo de Nakao",
+  "area": "Vila de Nagayo"
+ },
+ {
+  "id": "42-10332",
+  "name": "Parque Natural de Sakino",
+  "area": "Vila de Togitsu"
+ },
+ {
+  "id": "42-10345",
+  "name": "Parque Yakimono",
+  "area": "Vila de Hasami"
+ },
+ {
+  "id": "42-10349",
+  "name": "Termas de Hasami",
+  "area": "Vila de Hasami"
+ },
+ {
+  "id": "42-10350",
+  "name": "Parque Sarayama",
+  "area": "Vila de Saza"
+ },
+ {
+  "id": "42-10353",
+  "name": "Cerejeiras Kawazu de Saza",
+  "area": "Vila de Saza"
+ },
+ {
+  "id": "43-10001",
+  "name": "Castelo de Kumamoto",
+  "area": "Chuo-ku, Kumamoto"
+ },
+ {
+  "id": "43-10002",
+  "name": "Jardim Suizenji Jojuen",
+  "area": "Chuo-ku, Kumamoto"
+ },
+ {
+  "id": "43-10011",
+  "name": "Parque Natural de Tatsuta",
+  "area": "Chuo-ku, Kumamoto"
+ },
+ {
+  "id": "43-10016",
+  "name": "Grande Festival Anual de Outono do Santuário Fujisaki Hachimangu",
+  "area": "Chuo-ku, Kumamoto"
+ },
+ {
+  "id": "43-10035",
+  "name": "Parque Kofun de Tsukahara",
+  "area": "Minami-ku, Kumamoto"
+ },
+ {
+  "id": "43-10038",
+  "name": "Grande Festival Anual de Outono do Santuário Kawashiri Jingu",
+  "area": "Minami-ku, Kumamoto"
+ },
+ {
+  "id": "43-10041",
+  "name": "Parque Tabaruzaka",
+  "area": "Kita-ku, Kumamoto"
+ },
+ {
+  "id": "43-10065",
+  "name": "Festival Himuro",
+  "area": "Yatsushiro"
+ },
+ {
+  "id": "43-10067",
+  "name": "Festival das Folhas de Outono de Gokanosho",
+  "area": "Yatsushiro"
+ },
+ {
+  "id": "43-10081",
+  "name": "Templo Eikoku-ji",
+  "area": "Hitoyoshi"
+ },
+ {
+  "id": "43-10084",
+  "name": "Templo Sekisui-ji",
+  "area": "Hitoyoshi"
+ },
+ {
+  "id": "43-10096",
+  "name": "Santuário Nobara Hachimangu",
+  "area": "Arao"
+ },
+ {
+  "id": "43-10101",
+  "name": "Festival Araen",
+  "area": "Arao"
+ },
+ {
+  "id": "43-10102",
+  "name": "Grande Festival de Primavera do Santuário Yotsuyama",
+  "area": "Arao"
+ },
+ {
+  "id": "43-10110",
+  "name": "Termas de Yunoko",
+  "area": "Minamata"
+ },
+ {
+  "id": "43-10111",
+  "name": "Termas de Yunotsuru",
+  "area": "Minamata"
+ },
+ {
+  "id": "43-10118",
+  "name": "Festival Koiryu",
+  "area": "Minamata"
+ },
+ {
+  "id": "43-10124",
+  "name": "Santuário Hanegi Hachimangu",
+  "area": "Tamana"
+ },
+ {
+  "id": "43-10132",
+  "name": "Termas de Tamana",
+  "area": "Tamana"
+ },
+ {
+  "id": "43-10138",
+  "name": "Termas de Yamaga",
+  "area": "Yamaga"
+ },
+ {
+  "id": "43-10139",
+  "name": "Termas de Hirayama",
+  "area": "Yamaga"
+ },
+ {
+  "id": "43-10140",
+  "name": "Termas de Kikuka",
+  "area": "Yamaga"
+ },
+ {
+  "id": "43-10141",
+  "name": "Termas de Kamoto",
+  "area": "Yamaga"
+ },
+ {
+  "id": "43-10152",
+  "name": "Templo Sagara-ji",
+  "area": "Yamaga"
+ },
+ {
+  "id": "43-10162",
+  "name": "Festival das Azaleias do Parque Nichirinji",
+  "area": "Yamaga"
+ },
+ {
+  "id": "43-10169",
+  "name": "Festival Memorial Shokonsai",
+  "area": "Yamaga"
+ },
+ {
+  "id": "43-10171",
+  "name": "Desfiladeiro Kikuchi",
+  "area": "Kikuchi"
+ },
+ {
+  "id": "43-10177",
+  "name": "Termas de Kikuchi",
+  "area": "Kikuchi"
+ },
+ {
+  "id": "43-10198",
+  "name": "Santuário Awashima",
+  "area": "Uto"
+ },
+ {
+  "id": "43-10201",
+  "name": "Santuário Nishioka",
+  "area": "Uto"
+ },
+ {
+  "id": "43-10216",
+  "name": "Termas de Matsushima",
+  "area": "Kamiamakusa"
+ },
+ {
+  "id": "43-10217",
+  "name": "Termas de Oyano",
+  "area": "Kamiamakusa"
+ },
+ {
+  "id": "43-10223",
+  "name": "Parque Nishiko (Porto Oeste de Misumi)",
+  "area": "Uki"
+ },
+ {
+  "id": "43-10235",
+  "name": "Monte Aso",
+  "area": "Aso"
+ },
+ {
+  "id": "43-10236",
+  "name": "Pradaria de Kusasenri",
+  "area": "Aso"
+ },
+ {
+  "id": "43-10239",
+  "name": "Santuário Aso",
+  "area": "Aso"
+ },
+ {
+  "id": "43-10289",
+  "name": "Termas de Samata",
+  "area": "Vila de Misato"
+ },
+ {
+  "id": "43-10305",
+  "name": "Termas de Mikawa",
+  "area": "Vila de Nagomi"
+ },
+ {
+  "id": "43-10307",
+  "name": "Festival Kofun de Nagomi",
+  "area": "Vila de Nagomi"
+ },
+ {
+  "id": "43-10325",
+  "name": "Parque Kyorakuen",
+  "area": "Vila de Minamioguni"
+ },
+ {
+  "id": "43-10326",
+  "name": "Termas de Kurokawa",
+  "area": "Vila de Minamioguni"
+ },
+ {
+  "id": "43-10327",
+  "name": "Termas de Oda",
+  "area": "Vila de Minamioguni"
+ },
+ {
+  "id": "43-10329",
+  "name": "Termas de Shirakawa",
+  "area": "Vila de Minamioguni"
+ },
+ {
+  "id": "43-10332",
+  "name": "Desfiladeiro Yusuikyo",
+  "area": "Vila de Oguni"
+ },
+ {
+  "id": "43-10355",
+  "name": "Festival Fuchinsai",
+  "area": "Vila de Takamori"
+ },
+ {
+  "id": "43-10362",
+  "name": "Cachoeira Shiraito",
+  "area": "Aldeia de Nishihara"
+ },
+ {
+  "id": "43-10373",
+  "name": "Santuário Tozeni",
+  "area": "Aldeia de Minamiaso"
+ },
+ {
+  "id": "43-10389",
+  "name": "Parque Isshingyo",
+  "area": "Aldeia de Minamiaso"
+ },
+ {
+  "id": "43-10438",
+  "name": "Parque do Desfiladeiro Tategami",
+  "area": "Vila de Hikawa"
+ },
+ {
+  "id": "43-10440",
+  "name": "Parque Ryuhoku",
+  "area": "Vila de Hikawa"
+ },
+ {
+  "id": "43-10445",
+  "name": "Parque Otachimisaki",
+  "area": "Vila de Ashikita"
+ },
+ {
+  "id": "43-10453",
+  "name": "Grande Festival de Outono do Santuário Ebisu",
+  "area": "Vila de Taragi"
+ },
+ {
+  "id": "43-10471",
+  "name": "Parque Maruoka",
+  "area": "Aldeia de Yamae"
+ },
+ {
+  "id": "43-10473",
+  "name": "Caverna Kyusendo",
+  "area": "Aldeia de Kuma"
+ },
+ {
+  "id": "44-10010",
+  "name": "Santuário Kasuga",
+  "area": "Oita"
+ },
+ {
+  "id": "44-10011",
+  "name": "Santuário Hayasuhime",
+  "area": "Oita"
+ },
+ {
+  "id": "44-10017",
+  "name": "Parque Botânico de Sano",
+  "area": "Oita"
+ },
+ {
+  "id": "44-10018",
+  "name": "Museu Kofun de Ama e Parque Kofun de Kamezuka",
+  "area": "Oita"
+ },
+ {
+  "id": "44-10024",
+  "name": "Termas de Beppu (Beppu Hatto)",
+  "area": "Beppu"
+ },
+ {
+  "id": "44-10030",
+  "name": "Lago Kagurame",
+  "area": "Beppu"
+ },
+ {
+  "id": "44-10033",
+  "name": "Desfiladeiro Yabakei",
+  "area": "Nakatsu"
+ },
+ {
+  "id": "44-10049",
+  "name": "Santuário Komo",
+  "area": "Nakatsu"
+ },
+ {
+  "id": "44-10066",
+  "name": "Termas de Amagase",
+  "area": "Hita"
+ },
+ {
+  "id": "44-10067",
+  "name": "Termas de Tsuetate",
+  "area": "Hita"
+ },
+ {
+  "id": "44-10072",
+  "name": "Cachoeira Jion",
+  "area": "Hita"
+ },
+ {
+  "id": "44-10077",
+  "name": "Museu Subterrâneo da Mina de Ouro de Taio",
+  "area": "Hita"
+ },
+ {
+  "id": "44-10085",
+  "name": "Festival Gion de Hita",
+  "area": "Hita"
+ },
+ {
+  "id": "44-10089",
+  "name": "Festival Tenryo",
+  "area": "Hita"
+ },
+ {
+  "id": "44-10097",
+  "name": "Caverna Calcária de Ogaki",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10105",
+  "name": "Shiroyama (Ruínas do Castelo de Saiki)",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10109",
+  "name": "Parque Bansho",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10110",
+  "name": "Santuário Shakuma",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10115",
+  "name": "Desfiladeiro Fujikawachi",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10117",
+  "name": "Sora no Koen (Parque do Céu)",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10118",
+  "name": "Praia de Magoshi",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10119",
+  "name": "Praia de Motozaru",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10120",
+  "name": "Praia de Hatozu",
+  "area": "Saiki"
+ },
+ {
+  "id": "44-10135",
+  "name": "Budas de pedra de Usuki",
+  "area": "Usuki"
+ },
+ {
+  "id": "44-10136",
+  "name": "Ilha Kuroshima",
+  "area": "Usuki"
+ },
+ {
+  "id": "44-10142",
+  "name": "Festival Akaneko",
+  "area": "Usuki"
+ },
+ {
+  "id": "44-10153",
+  "name": "Azaleias miyama-kirishima do Monte Taisen",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10155",
+  "name": "Monte Kuju",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10156",
+  "name": "Cachoeira Shiramizu",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10158",
+  "name": "Termas de Oginosato",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10169",
+  "name": "Festival do Planalto de Kuju",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10171",
+  "name": "Festival de Ano-Novo do Santuário Ogimori Inari",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10175",
+  "name": "Monte Sobo",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10176",
+  "name": "Grupo de Kofun de Nanatsumori",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10177",
+  "name": "Termas de Miyagi",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10181",
+  "name": "Kuju Kogen Road Park",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10184",
+  "name": "Chalés do Planalto de Kuju",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10187",
+  "name": "Termas de Ramune",
+  "area": "Taketa"
+ },
+ {
+  "id": "44-10193",
+  "name": "Planalto de Kuju e Planalto de Handa",
+  "area": "Taketa e vila de Kokonoe"
+ },
+ {
+  "id": "44-10194",
+  "name": "Templo Choan-ji",
+  "area": "Bungotakada"
+ },
+ {
+  "id": "44-10198",
+  "name": "Termas de Hanairo",
+  "area": "Bungotakada"
+ },
+ {
+  "id": "44-10201",
+  "name": "Termas de Ebisudani",
+  "area": "Bungotakada"
+ },
+ {
+  "id": "44-10202",
+  "name": "Templo Fuki-ji",
+  "area": "Bungotakada"
+ },
+ {
+  "id": "44-10212",
+  "name": "Castelo de Kitsuki",
+  "area": "Kitsuki"
+ },
+ {
+  "id": "44-10225",
+  "name": "Parque Natural de Yokodake",
+  "area": "Kitsuki"
+ },
+ {
+  "id": "44-10234",
+  "name": "Santuário Usa Jingu",
+  "area": "Usa"
+ },
+ {
+  "id": "44-10236",
+  "name": "Parque da Ponte Pênsil de Takasu",
+  "area": "Usa"
+ },
+ {
+  "id": "44-10238",
+  "name": "Cachoeira Higashi-Shiiya",
+  "area": "Usa"
+ },
+ {
+  "id": "44-10245",
+  "name": "Lago Kinrin e Shitan-yu, Termas de Yufuin",
+  "area": "Yufu"
+ },
+ {
+  "id": "44-10260",
+  "name": "Santuário Tomiku",
+  "area": "Kunisaki"
+ },
+ {
+  "id": "44-10264",
+  "name": "Festival Kawafune",
+  "area": "Kunisaki"
+ },
+ {
+  "id": "44-10269",
+  "name": "Templo Rurikoji",
+  "area": "Kunisaki"
+ },
+ {
+  "id": "44-10274",
+  "name": "Templo Futago-ji",
+  "area": "Kunisaki"
+ },
+ {
+  "id": "44-10279",
+  "name": "Santuário Atago",
+  "area": "Vila de Hiji"
+ },
+ {
+  "id": "45-10001",
+  "name": "Parque Heiwadai",
+  "area": "Miyazaki"
+ },
+ {
+  "id": "45-10003",
+  "name": "Santuário Miyazaki Jingu",
+  "area": "Miyazaki"
+ },
+ {
+  "id": "45-10004",
+  "name": "Santuário Aoshima",
+  "area": "Miyazaki"
+ },
+ {
+  "id": "45-10039",
+  "name": "Parque Mochio",
+  "area": "Miyakonojo"
+ },
+ {
+  "id": "45-10040",
+  "name": "Parque Sekinoo (Cachoeira Sekinoo)",
+  "area": "Miyakonojo"
+ },
+ {
+  "id": "45-10044",
+  "name": "Michi-no-Eki Miyakonojo",
+  "area": "Miyakonojo"
+ },
+ {
+  "id": "45-10049",
+  "name": "Parque da Lagoa Kannon",
+  "area": "Miyakonojo"
+ },
+ {
+  "id": "45-10057",
+  "name": "Santuário Tsumakirishima",
+  "area": "Miyakonojo"
+ },
+ {
+  "id": "45-10063",
+  "name": "Parque Imayama",
+  "area": "Nobeoka"
+ },
+ {
+  "id": "45-10067",
+  "name": "Jardim Botânico de Nobeoka",
+  "area": "Nobeoka"
+ },
+ {
+  "id": "45-10070",
+  "name": "Monte Atago",
+  "area": "Nobeoka"
+ },
+ {
+  "id": "45-10077",
+  "name": "Santuário Udo Jingu",
+  "area": "Nichinan"
+ },
+ {
+  "id": "45-10084",
+  "name": "Parque Hachinosu",
+  "area": "Nichinan"
+ },
+ {
+  "id": "45-10085",
+  "name": "Parque Hanatate",
+  "area": "Nichinan"
+ },
+ {
+  "id": "45-10087",
+  "name": "Santuário Yoibara",
+  "area": "Nichinan"
+ },
+ {
+  "id": "45-10094",
+  "name": "Azaleias miyama-kirishima de Kirishima",
+  "area": "Kobayashi"
+ },
+ {
+  "id": "45-10095",
+  "name": "Planalto de Ikoma (Hana no Eki)",
+  "area": "Kobayashi"
+ },
+ {
+  "id": "45-10108",
+  "name": "Distrito histórico preservado de Mimitsu",
+  "area": "Hyuga"
+ },
+ {
+  "id": "45-10110",
+  "name": "Santuário Ogami",
+  "area": "Hyuga"
+ },
+ {
+  "id": "45-10115",
+  "name": "Parque Bokusui",
+  "area": "Hyuga"
+ },
+ {
+  "id": "45-10119",
+  "name": "Cabo Toi",
+  "area": "Kushima"
+ },
+ {
+  "id": "45-10124",
+  "name": "Túmulos de Saitobaru",
+  "area": "Saito"
+ },
+ {
+  "id": "45-10128",
+  "name": "Santuário Tsuma",
+  "area": "Saito"
+ },
+ {
+  "id": "45-10129",
+  "name": "Santuário Hayakawa",
+  "area": "Saito"
+ },
+ {
+  "id": "45-10133",
+  "name": "Planalto de Ebino",
+  "area": "Ebino"
+ },
+ {
+  "id": "45-10134",
+  "name": "Termas de Kyomachi",
+  "area": "Ebino"
+ },
+ {
+  "id": "45-10135",
+  "name": "Termas de Shiratori",
+  "area": "Ebino"
+ },
+ {
+  "id": "45-10137",
+  "name": "Parque Shiibae",
+  "area": "Vila de Mimata"
+ },
+ {
+  "id": "45-10138",
+  "name": "Desfiladeiro Osada",
+  "area": "Vila de Mimata"
+ },
+ {
+  "id": "45-10139",
+  "name": "Parque Kanme",
+  "area": "Vila de Mimata"
+ },
+ {
+  "id": "45-10142",
+  "name": "Santuário Sano",
+  "area": "Vila de Takaharu"
+ },
+ {
+  "id": "45-10143",
+  "name": "Santuário Kirishima Higashi",
+  "area": "Vila de Takaharu"
+ },
+ {
+  "id": "45-10144",
+  "name": "Santuário Kasumi",
+  "area": "Vila de Takaharu"
+ },
+ {
+  "id": "45-10145",
+  "name": "Termas de Gokuraku",
+  "area": "Vila de Takaharu"
+ },
+ {
+  "id": "45-10152",
+  "name": "Parque Hokkedake",
+  "area": "Vila de Kunitomi"
+ },
+ {
+  "id": "45-10155",
+  "name": "Castelo Internacional do Artesanato",
+  "area": "Vila de Aya"
+ },
+ {
+  "id": "45-10156",
+  "name": "Parque Natural de Chihiro",
+  "area": "Vila de Aya"
+ },
+ {
+  "id": "45-10158",
+  "name": "Pousada Aya Teruha no Mori no Yado",
+  "area": "Vila de Aya"
+ },
+ {
+  "id": "45-10160",
+  "name": "Parque Maizuru (Ruínas do Castelo de Takanabe)",
+  "area": "Vila de Takanabe"
+ },
+ {
+  "id": "45-10161",
+  "name": "Takanabe Daishi e Túmulos de Mochida",
+  "area": "Vila de Takanabe"
+ },
+ {
+  "id": "45-10173",
+  "name": "Parque das Ruínas do Castelo de Ogawa",
+  "area": "Aldeia de Nishimera"
+ },
+ {
+  "id": "45-10179",
+  "name": "Santuário Hiki",
+  "area": "Vila de Kijo"
+ },
+ {
+  "id": "45-10180",
+  "name": "Parque Natural de Kawara",
+  "area": "Vila de Kijo"
+ },
+ {
+  "id": "45-10182",
+  "name": "Parque Verde de Nakahae",
+  "area": "Vila de Kijo"
+ },
+ {
+  "id": "45-10183",
+  "name": "Parque Natural de Ikurahama",
+  "area": "Vila de Kawaminami"
+ },
+ {
+  "id": "45-10184",
+  "name": "Parque Furusato Sogo Bunka",
+  "area": "Vila de Kawaminami"
+ },
+ {
+  "id": "45-10189",
+  "name": "Santuário Nakayama",
+  "area": "Vila de Kadogawa"
+ },
+ {
+  "id": "45-10192",
+  "name": "Parque Florestal de Tomiyama",
+  "area": "Vila de Kadogawa"
+ },
+ {
+  "id": "45-10203",
+  "name": "Desfiladeiro Takachiho",
+  "area": "Vila de Takachiho"
+ },
+ {
+  "id": "45-10204",
+  "name": "Takachiho Yokagura (kagura noturno)",
+  "area": "Vila de Takachiho"
+ },
+ {
+  "id": "45-10207",
+  "name": "Termas de Takachiho",
+  "area": "Vila de Takachiho"
+ },
+ {
+  "id": "45-10208",
+  "name": "Termas de Amano-Iwato",
+  "area": "Vila de Takachiho"
+ },
+ {
+  "id": "45-10210",
+  "name": "Michi-no-Eki Seiun-kyo",
+  "area": "Vila de Hinokage"
+ },
+ {
+  "id": "45-10215",
+  "name": "Templo Josen-ji",
+  "area": "Vila de Gokase"
+ },
+ {
+  "id": "46-10001",
+  "name": "Sengan-en (Jardim Iso)",
+  "area": "Kagoshima"
+ },
+ {
+  "id": "46-10002",
+  "name": "Sakurajima",
+  "area": "Kagoshima"
+ },
+ {
+  "id": "46-10003",
+  "name": "Grous de Izumi",
+  "area": "Izumi"
+ },
+ {
+  "id": "46-10004",
+  "name": "Banhos de areia quente de Ibusuki",
+  "area": "Ibusuki"
+ },
+ {
+  "id": "46-10005",
+  "name": "Área termal de Kirishima",
+  "area": "Kirishima"
+ },
+ {
+  "id": "46-10006",
+  "name": "Azaleias miyama-kirishima de Kirishima",
+  "area": "Kirishima"
+ },
+ {
+  "id": "46-10007",
+  "name": "Residências samurais de Chiran",
+  "area": "Minamikyushu"
+ },
+ {
+  "id": "46-10008",
+  "name": "Florestas de Yakushima",
+  "area": "Vila de Yakushima"
+ },
+ {
+  "id": "46-10009",
+  "name": "Tartarugas marinhas da Praia Inakahama de Nagata",
+  "area": "Vila de Yakushima"
+ },
+ {
+  "id": "46-10010",
+  "name": "Monte Miyanoura",
+  "area": "Vila de Yakushima"
+ },
+ {
+  "id": "46-10011",
+  "name": "Praia de Okinkyu e Yurigahama",
+  "area": "Vila de Yoron"
+ },
+ {
+  "id": "47-10001",
+  "name": "Castelo de Shuri",
+  "area": "Naha"
+ },
+ {
+  "id": "47-10002",
+  "name": "Jardim Shikina-en",
+  "area": "Naha"
+ },
+ {
+  "id": "47-10003",
+  "name": "Mercado Público de Makishi",
+  "area": "Naha"
+ },
+ {
+  "id": "47-10004",
+  "name": "Eisa de Okinawa",
+  "area": "Naha"
+ },
+ {
+  "id": "47-10005",
+  "name": "Festival do Grande Cabo de Guerra de Naha",
+  "area": "Naha"
+ },
+ {
+  "id": "47-10006",
+  "name": "Okinawa soba",
+  "area": "Naha"
+ },
+ {
+  "id": "47-10022",
+  "name": "Baía de Kabira",
+  "area": "Ishigaki"
+ },
+ {
+  "id": "47-10025",
+  "name": "Festival de Fogos de Artifício Ryukyu Kaiensai",
+  "area": "Ginowan"
+ },
+ {
+  "id": "47-10029",
+  "name": "Festival da Colheita de Yaeyama",
+  "area": "Ilhas Yaeyama"
+ },
+ {
+  "id": "47-10030",
+  "name": "Ilha Ishigaki",
+  "area": "Ishigaki"
+ },
+ {
+  "id": "47-10036",
+  "name": "Praias da costa oeste do centro e norte de Okinawa",
+  "area": "Itoman"
+ },
+ {
+  "id": "47-10047",
+  "name": "Parque Marinho de Busena",
+  "area": "Nago"
+ },
+ {
+  "id": "47-10049",
+  "name": "Parque Central de Nago",
+  "area": "Nago"
+ },
+ {
+  "id": "47-10056",
+  "name": "Parque Memorial da Paz de Okinawa",
+  "area": "Itoman"
+ },
+ {
+  "id": "47-10081",
+  "name": "Ruínas do Castelo de Katsuren",
+  "area": "Uruma"
+ },
+ {
+  "id": "47-10083",
+  "name": "Praia de Yonaha Maehama",
+  "area": "Miyakojima"
+ },
+ {
+  "id": "47-10084",
+  "name": "Cabo Higashi-Hennazaki",
+  "area": "Miyakojima"
+ },
+ {
+  "id": "47-10085",
+  "name": "Recifes de coral de Yabiji",
+  "area": "Miyakojima"
+ },
+ {
+  "id": "47-10086",
+  "name": "Ilha Miyako",
+  "area": "Miyakojima"
+ },
+ {
+  "id": "47-10088",
+  "name": "Caverna Gyokusendo",
+  "area": "Nanjo"
+ },
+ {
+  "id": "47-10089",
+  "name": "Ilha Kudaka",
+  "area": "Nanjo"
+ },
+ {
+  "id": "47-10094",
+  "name": "Flora de Yanbaru",
+  "area": "Aldeia de Kunigami"
+ },
+ {
+  "id": "47-10095",
+  "name": "Cachoeira Hiji",
+  "area": "Aldeia de Kunigami"
+ },
+ {
+  "id": "47-10097",
+  "name": "Daisekirinzan",
+  "area": "Aldeia de Kunigami"
+ },
+ {
+  "id": "47-10106",
+  "name": "Ruínas do Castelo de Nakijin",
+  "area": "Aldeia de Nakijin"
+ },
+ {
+  "id": "47-10109",
+  "name": "Parque da Expo Oceânica",
+  "area": "Vila de Motobu"
+ },
+ {
+  "id": "47-10111",
+  "name": "Festival das Cerejeiras do Monte Yaedake, Motobu",
+  "area": "Vila de Motobu"
+ },
+ {
+  "id": "47-10112",
+  "name": "Cabo Maeda",
+  "area": "Aldeia de Onna"
+ },
+ {
+  "id": "47-10121",
+  "name": "Ilha Ie",
+  "area": "Aldeia de Ie"
+ },
+ {
+  "id": "47-10122",
+  "name": "Cabo Zanpa",
+  "area": "Aldeia de Yomitan"
+ },
+ {
+  "id": "47-10123",
+  "name": "Ruínas do Castelo de Zakimi",
+  "area": "Aldeia de Yomitan"
+ },
+ {
+  "id": "47-10136",
+  "name": "Himawari in Kitanakagusuku (girassóis)",
+  "area": "Aldeia de Kitanakagusuku"
+ },
+ {
+  "id": "47-10137",
+  "name": "Ruínas do Castelo de Nakagusuku",
+  "area": "Aldeia de Kitanakagusuku"
+ },
+ {
+  "id": "47-10140",
+  "name": "Ilha Tokashiki",
+  "area": "Aldeia de Tokashiki"
+ },
+ {
+  "id": "47-10141",
+  "name": "Costas das Ilhas Kerama",
+  "area": "Aldeia de Tokashiki e aldeia de Zamami"
+ },
+ {
+  "id": "47-10142",
+  "name": "Ilha Zamami",
+  "area": "Aldeia de Zamami"
+ },
+ {
+  "id": "47-10143",
+  "name": "Ilha Minamidaito",
+  "area": "Aldeia de Minamidaito"
+ },
+ {
+  "id": "47-10144",
+  "name": "Ilha Iheya",
+  "area": "Aldeia de Iheya"
+ },
+ {
+  "id": "47-10145",
+  "name": "Costas de Iheya e Izena (Cabo Nohokome, Futamigaura)",
+  "area": "Aldeia de Iheya e aldeia de Izena"
+ },
+ {
+  "id": "47-10146",
+  "name": "Ilha Izena",
+  "area": "Aldeia de Izena"
+ },
+ {
+  "id": "47-10147",
+  "name": "Praia de Hatenohama",
+  "area": "Vila de Kumejima"
+ },
+ {
+  "id": "47-10148",
+  "name": "Ilha Kume",
+  "area": "Vila de Kumejima"
+ },
+ {
+  "id": "47-10149",
+  "name": "Festival das Cerejeiras de Yaese",
+  "area": "Vila de Yaese"
+ },
+ {
+  "id": "47-10150",
+  "name": "Ilha Minna",
+  "area": "Vila de Motobu"
+ },
+ {
+  "id": "47-10151",
+  "name": "Rio Urauchi",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10152",
+  "name": "Costas da Ilha Hateruma",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10153",
+  "name": "Costas da Ilha Aragusuku",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10154",
+  "name": "Flora da bacia do Rio Nakama",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10155",
+  "name": "Casas de telhas vermelhas da Ilha Taketomi",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10156",
+  "name": "Ilha Taketomi",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10157",
+  "name": "Ilha Iriomote",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10158",
+  "name": "Ilha Kohama",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10159",
+  "name": "Ilha Kuroshima",
+  "area": "Vila de Taketomi"
+ },
+ {
+  "id": "47-10161",
+  "name": "Ilha Yonaguni",
+  "area": "Vila de Yonaguni"
+ }
+]

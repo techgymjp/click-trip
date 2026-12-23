@@ -1,0 +1,2502 @@
+[
+ {
+  "id": "15-10262",
+  "name": "Suối nước nóng Teradomari Kaigan",
+  "area": "Thành phố Nagaoka"
+ },
+ {
+  "id": "15-10263",
+  "name": "Suối nước nóng Teradomari",
+  "area": "Thành phố Nagaoka"
+ },
+ {
+  "id": "15-10289",
+  "name": "Tàn tích lâu đài Tochio",
+  "area": "Thành phố Nagaoka"
+ },
+ {
+  "id": "15-10352",
+  "name": "Suối nước nóng Teradomari Nozumi Kaigan",
+  "area": "Thành phố Nagaoka"
+ },
+ {
+  "id": "15-10402",
+  "name": "Lễ hội Kannon (Sanjo)",
+  "area": "Thành phố Sanjo"
+ },
+ {
+  "id": "15-10599",
+  "name": "Công viên tưởng niệm Shiunji của tỉnh",
+  "area": "Thành phố Shibata"
+ },
+ {
+  "id": "15-10612",
+  "name": "Đền Suwa và công viên Higashi",
+  "area": "Thành phố Shibata"
+ },
+ {
+  "id": "15-10613",
+  "name": "Công viên di tích lâu đài Shibata",
+  "area": "Thành phố Shibata"
+ },
+ {
+  "id": "15-10661",
+  "name": "Tàn tích lâu đài Oida",
+  "area": "Thành phố Tokamachi"
+ },
+ {
+  "id": "15-10662",
+  "name": "Chùa Jingu-ji (Tokamachi)",
+  "area": "Thành phố Tokamachi"
+ },
+ {
+  "id": "15-10720",
+  "name": "Lễ hội mở núi di tích lâu đài Fushiguro",
+  "area": "Thành phố Tokamachi"
+ },
+ {
+  "id": "15-10738",
+  "name": "Suối nước nóng Kiyotsukyo Koide",
+  "area": "Thành phố Tokamachi"
+ },
+ {
+  "id": "15-10739",
+  "name": "Suối nước nóng Kiyotsukyo",
+  "area": "Thành phố Tokamachi"
+ },
+ {
+  "id": "15-10753",
+  "name": "Công viên di tích lâu đài Matsudai",
+  "area": "Thành phố Tokamachi"
+ },
+ {
+  "id": "15-10765",
+  "name": "Lễ hội Matsudai Kannon",
+  "area": "Thành phố Tokamachi"
+ },
+ {
+  "id": "15-10773",
+  "name": "Cao nguyên Daigenji",
+  "area": "Thành phố Tokamachi"
+ },
+ {
+  "id": "15-10805",
+  "name": "Tàn tích lâu đài Murakami",
+  "area": "Thành phố Murakami"
+ },
+ {
+  "id": "15-10826",
+  "name": "Công viên Ikoi no Mori và Shojo-ji",
+  "area": "Thành phố Murakami"
+ },
+ {
+  "id": "15-10835",
+  "name": "Tàn tích lâu đài Hirabayashi",
+  "area": "Thành phố Murakami"
+ },
+ {
+  "id": "15-10857",
+  "name": "Thác Suzugataki",
+  "area": "Thành phố Murakami"
+ },
+ {
+  "id": "15-10873",
+  "name": "Lễ hội hoa anh đào (Fuya)",
+  "area": "Thành phố Murakami"
+ },
+ {
+  "id": "15-10877",
+  "name": "Đại lễ Hachimangu (Gatsugi)",
+  "area": "Thành phố Murakami"
+ },
+ {
+  "id": "15-10903",
+  "name": "Lễ hội Tenmangu (Yoshida)",
+  "area": "Thành phố Tsubame"
+ },
+ {
+  "id": "15-10926",
+  "name": "Thác Fudo (Itoigawa)",
+  "area": "Thành phố Itoigawa"
+ },
+ {
+  "id": "15-10996",
+  "name": "Leo núi Gongen",
+  "area": "Thành phố Itoigawa"
+ },
+ {
+  "id": "15-11019",
+  "name": "Núi Myoko",
+  "area": "Thành phố Myoko"
+ },
+ {
+  "id": "15-11020",
+  "name": "Làng suối nước nóng Myoko Kogen",
+  "area": "Thành phố Myoko"
+ },
+ {
+  "id": "15-11021",
+  "name": "Suối nước nóng Tsubame (Myoko Kogen)",
+  "area": "Thành phố Myoko"
+ },
+ {
+  "id": "15-11022",
+  "name": "Suối nước nóng Seki (Myoko Kogen)",
+  "area": "Thành phố Myoko"
+ },
+ {
+  "id": "15-11032",
+  "name": "Thác Naena",
+  "area": "Thành phố Myoko"
+ },
+ {
+  "id": "15-11034",
+  "name": "Thác Sotaki",
+  "area": "Thành phố Myoko"
+ },
+ {
+  "id": "15-11068",
+  "name": "Núi Bodaiji và núi Takadate",
+  "area": "Thành phố Gosen"
+ },
+ {
+  "id": "15-11102",
+  "name": "Tàn tích lâu đài Kasugayama",
+  "area": "Thành phố Joetsu"
+ },
+ {
+  "id": "15-11154",
+  "name": "Tàn tích lâu đài Naomine",
+  "area": "Thành phố Joetsu"
+ },
+ {
+  "id": "15-11305",
+  "name": "Cò quăm mào Nhật Bản ở Sado",
+  "area": "Thành phố Sado"
+ },
+ {
+  "id": "15-11308",
+  "name": "Suối nước nóng Ogi Kaigan",
+  "area": "Thành phố Sado"
+ },
+ {
+  "id": "15-11411",
+  "name": "Leo núi Gongendo",
+  "area": "Thành phố Uonuma"
+ },
+ {
+  "id": "15-11478",
+  "name": "Suối nước nóng Uenohara Kogen",
+  "area": "Thành phố Minamiuonuma"
+ },
+ {
+  "id": "15-11498",
+  "name": "Tàn tích lâu đài Sakado",
+  "area": "Thành phố Minamiuonuma"
+ },
+ {
+  "id": "15-11612",
+  "name": "Vườn bia cao nguyên Tainai",
+  "area": "Thành phố Tainai"
+ },
+ {
+  "id": "15-11683",
+  "name": "Núi Iide",
+  "area": "Thị trấn Aga"
+ },
+ {
+  "id": "15-11684",
+  "name": "Suối nước nóng Mikagura",
+  "area": "Thị trấn Aga"
+ },
+ {
+  "id": "15-11700",
+  "name": "Tàn tích lâu đài Kirinzan",
+  "area": "Thị trấn Aga"
+ },
+ {
+  "id": "15-11735",
+  "name": "Công viên rừng hẻm núi Nakanosawa",
+  "area": "Thị trấn Aga"
+ },
+ {
+  "id": "15-11740",
+  "name": "Núi Mikagura",
+  "area": "Thị trấn Aga"
+ },
+ {
+  "id": "15-11752",
+  "name": "Tàn tích lâu đài Ogi",
+  "area": "Thị trấn Izumozaki"
+ },
+ {
+  "id": "15-11779",
+  "name": "Núi Tanigawa",
+  "area": "Thị trấn Yuzawa"
+ },
+ {
+  "id": "15-11780",
+  "name": "Vùng đất ngập nước trên đỉnh núi Naeba",
+  "area": "Thị trấn Yuzawa"
+ },
+ {
+  "id": "16-10001",
+  "name": "Lễ hội Owara Kaze no Bon",
+  "area": "Thành phố Toyama"
+ },
+ {
+  "id": "16-10002",
+  "name": "Ảo ảnh vịnh Toyama",
+  "area": "Thành phố Toyama"
+ },
+ {
+  "id": "16-10003",
+  "name": "Cao nguyên Kumonotaira",
+  "area": "Thành phố Toyama"
+ },
+ {
+  "id": "16-10004",
+  "name": "Núi Yakushi",
+  "area": "Thành phố Toyama"
+ },
+ {
+  "id": "16-10005",
+  "name": "Hakuba Sanzan (Ba đỉnh Hakuba)",
+  "area": "Thành phố Kurobe"
+ },
+ {
+  "id": "16-10006",
+  "name": "Hẻm núi Kurobe",
+  "area": "Thành phố Kurobe và thị trấn Tateyama"
+ },
+ {
+  "id": "16-10007",
+  "name": "Lễ hội Johana Hikiyama",
+  "area": "Thành phố Nanto"
+ },
+ {
+  "id": "16-10008",
+  "name": "Làng nhà Gassho-zukuri Gokayama",
+  "area": "Thành phố Nanto"
+ },
+ {
+  "id": "16-10009",
+  "name": "Núi Tsurugi",
+  "area": "Thị trấn Kamiichi"
+ },
+ {
+  "id": "16-10010",
+  "name": "Đập Kurobe",
+  "area": "Thị trấn Tateyama"
+ },
+ {
+  "id": "16-10011",
+  "name": "Gà gô trắng núi Tateyama",
+  "area": "Thị trấn Tateyama"
+ },
+ {
+  "id": "16-10012",
+  "name": "Thác Shomyo",
+  "area": "Thị trấn Tateyama"
+ },
+ {
+  "id": "16-10013",
+  "name": "Núi Tateyama",
+  "area": "Thị trấn Tateyama"
+ },
+ {
+  "id": "17-10003",
+  "name": "Phố trà Higashi Chaya, Kanazawa",
+  "area": "Thành phố Kanazawa"
+ },
+ {
+  "id": "17-10006",
+  "name": "Chùa Myoryu-ji (Chùa Ninja)",
+  "area": "Thành phố Kanazawa"
+ },
+ {
+  "id": "17-10009",
+  "name": "Chùa Fushimi-ji",
+  "area": "Thành phố Kanazawa"
+ },
+ {
+  "id": "17-10053",
+  "name": "Suối nước nóng Yuwaku",
+  "area": "Thành phố Kanazawa"
+ },
+ {
+  "id": "17-10054",
+  "name": "Suối nước nóng Fukatani",
+  "area": "Thành phố Kanazawa"
+ },
+ {
+  "id": "17-10055",
+  "name": "Suối nước nóng Kyokusui",
+  "area": "Thành phố Kanazawa"
+ },
+ {
+  "id": "17-10091",
+  "name": "Núi Akakura",
+  "area": "Thành phố Nanao"
+ },
+ {
+  "id": "17-10092",
+  "name": "Núi Bessho",
+  "area": "Thành phố Nanao"
+ },
+ {
+  "id": "17-10095",
+  "name": "Tàn tích lâu đài Nanao",
+  "area": "Thành phố Nanao"
+ },
+ {
+  "id": "17-10110",
+  "name": "Suối nước nóng Wakura",
+  "area": "Thành phố Nanao"
+ },
+ {
+  "id": "17-10111",
+  "name": "Suối nước nóng Yukawa",
+  "area": "Thành phố Nanao"
+ },
+ {
+  "id": "17-10112",
+  "name": "Suối nước nóng Akasaki",
+  "area": "Thành phố Nanao"
+ },
+ {
+  "id": "17-10158",
+  "name": "Chùa Natadera",
+  "area": "Thành phố Komatsu"
+ },
+ {
+  "id": "17-10159",
+  "name": "Cao nguyên Okuradake Kogen",
+  "area": "Thành phố Komatsu"
+ },
+ {
+  "id": "17-10160",
+  "name": "Hẻm núi Aramata",
+  "area": "Thành phố Komatsu"
+ },
+ {
+  "id": "17-10164",
+  "name": "Đền Komatsu Tenmangu",
+  "area": "Thành phố Komatsu"
+ },
+ {
+  "id": "17-10179",
+  "name": "Suối nước nóng Awazu",
+  "area": "Thành phố Komatsu"
+ },
+ {
+  "id": "17-10180",
+  "name": "Suối nước nóng Kiba",
+  "area": "Thành phố Komatsu"
+ },
+ {
+  "id": "17-10182",
+  "name": "Suối nước nóng Akoudani",
+  "area": "Thành phố Komatsu"
+ },
+ {
+  "id": "17-10208",
+  "name": "Ruộng bậc thang Shiroyone Senmaida",
+  "area": "Thành phố Wajima"
+ },
+ {
+  "id": "17-10209",
+  "name": "Đảo Hegurajima",
+  "area": "Thành phố Wajima"
+ },
+ {
+  "id": "17-10222",
+  "name": "Làng suối nước nóng Wajima",
+  "area": "Thành phố Wajima"
+ },
+ {
+  "id": "17-10223",
+  "name": "Suối nước nóng Nebuta",
+  "area": "Thành phố Wajima"
+ },
+ {
+  "id": "17-10241",
+  "name": "Mũi Saruyama",
+  "area": "Thành phố Wajima"
+ },
+ {
+  "id": "17-10247",
+  "name": "Đại lễ đền Tsurugiji Hachiman",
+  "area": "Thành phố Wajima"
+ },
+ {
+  "id": "17-10268",
+  "name": "Suối nước nóng Suzu",
+  "area": "Thành phố Suzu"
+ },
+ {
+  "id": "17-10269",
+  "name": "Suối nước nóng Yoshigaura",
+  "area": "Thành phố Suzu"
+ },
+ {
+  "id": "17-10270",
+  "name": "Suối nước nóng Hachigasaki",
+  "area": "Thành phố Suzu"
+ },
+ {
+  "id": "17-10293",
+  "name": "Lễ hội Jike Kiriko",
+  "area": "Thành phố Suzu"
+ },
+ {
+  "id": "17-10298",
+  "name": "Suối nước nóng Yamashiro",
+  "area": "Thành phố Kaga"
+ },
+ {
+  "id": "17-10299",
+  "name": "Suối nước nóng Yamanaka",
+  "area": "Thành phố Kaga"
+ },
+ {
+  "id": "17-10303",
+  "name": "Chùa Zensho-ji",
+  "area": "Thành phố Kaga"
+ },
+ {
+  "id": "17-10316",
+  "name": "Suối nước nóng Katayamazu",
+  "area": "Thành phố Kaga"
+ },
+ {
+  "id": "17-10317",
+  "name": "Suối nước nóng Shibayama",
+  "area": "Thành phố Kaga"
+ },
+ {
+  "id": "17-10346",
+  "name": "Đầm phá Ochigata",
+  "area": "Thành phố Hakui"
+ },
+ {
+  "id": "17-10348",
+  "name": "Đền Keta Taisha",
+  "area": "Thành phố Hakui"
+ },
+ {
+  "id": "17-10350",
+  "name": "Chùa Yoko-ji",
+  "area": "Thành phố Hakui"
+ },
+ {
+  "id": "17-10366",
+  "name": "Lễ hội tháp năm tầng chùa Myojo-ji",
+  "area": "Thành phố Hakui"
+ },
+ {
+  "id": "17-10385",
+  "name": "Núi Hakusan",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10392",
+  "name": "Ao Kobo",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10394",
+  "name": "Hẻm núi Tedori",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10396",
+  "name": "Di tích lâu đài Torigoe và lâu đài Futamage",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10397",
+  "name": "Chùa Shoko-ji",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10400",
+  "name": "Chùa Ikkan-ji",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10423",
+  "name": "Suối nước nóng Mikawa",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10424",
+  "name": "Suối nước nóng Chugu",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10426",
+  "name": "Suối nước nóng Senjo",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10435",
+  "name": "Suối nước nóng Senyo",
+  "area": "Thành phố Hakusan"
+ },
+ {
+  "id": "17-10552",
+  "name": "Suối nước nóng Tatsunokuchi",
+  "area": "Thành phố Nomi"
+ },
+ {
+  "id": "17-10576",
+  "name": "Suối nước nóng Kawakita",
+  "area": "Thị trấn Kawakita"
+ },
+ {
+  "id": "17-10578",
+  "name": "Thác Kikubo Otaki",
+  "area": "Thị trấn Tsubata"
+ },
+ {
+  "id": "17-10605",
+  "name": "Suối nước nóng Bokkai",
+  "area": "Thị trấn Shika"
+ },
+ {
+  "id": "17-10660",
+  "name": "Lễ hội Myosen-ji Kiriko",
+  "area": "Thị trấn Anamizu"
+ },
+ {
+  "id": "17-10667",
+  "name": "Những ngôi làng mái ngói đen Oku-Noto",
+  "area": "Thị trấn Noto"
+ },
+ {
+  "id": "17-10708",
+  "name": "Công viên di chỉ Mawaki",
+  "area": "Thị trấn Noto"
+ },
+ {
+  "id": "18-10001",
+  "name": "Di tích dòng họ Asakura ở Ichijodani",
+  "area": "Thành phố Fukui"
+ },
+ {
+  "id": "18-10002",
+  "name": "Lâu đài Maruoka",
+  "area": "Thành phố Sakai"
+ },
+ {
+  "id": "18-10003",
+  "name": "Chùa Eihei-ji",
+  "area": "Thị trấn Eiheiji"
+ },
+ {
+  "id": "18-10004",
+  "name": "Năm hồ Mikata",
+  "area": "Thị trấn Mihama và thị trấn Wakasa"
+ },
+ {
+  "id": "19-10001",
+  "name": "Hẻm núi Shosenkyo",
+  "area": "Thành phố Kofu"
+ },
+ {
+  "id": "19-10002",
+  "name": "Đền Kanazakura",
+  "area": "Thành phố Kofu"
+ },
+ {
+  "id": "19-10006",
+  "name": "Đền Takeda",
+  "area": "Thành phố Kofu"
+ },
+ {
+  "id": "19-10011",
+  "name": "Lễ hội Yanagicho Daijingu Setsubun",
+  "area": "Thành phố Kofu"
+ },
+ {
+  "id": "19-10014",
+  "name": "Lễ hội Kofu Daisuki",
+  "area": "Thành phố Kofu"
+ },
+ {
+  "id": "19-10025",
+  "name": "Lễ hội lửa Yoshida và lễ hội Susuki",
+  "area": "Thành phố Fujiyoshida"
+ },
+ {
+  "id": "19-10028",
+  "name": "Lễ hội mùa xuân Refre Fujiyoshida",
+  "area": "Thành phố Fujiyoshida"
+ },
+ {
+  "id": "19-10035",
+  "name": "Hẻm núi Nishizawa",
+  "area": "Thành phố Yamanashi"
+ },
+ {
+  "id": "19-10041",
+  "name": "Suối nước nóng Tsuzumigawa",
+  "area": "Thành phố Yamanashi"
+ },
+ {
+  "id": "19-10046",
+  "name": "Cầu Saruhashi",
+  "area": "Thành phố Otsuki"
+ },
+ {
+  "id": "19-10049",
+  "name": "Lễ hội thị dân Kagaribi",
+  "area": "Thành phố Otsuki"
+ },
+ {
+  "id": "19-10052",
+  "name": "Lễ hội quê hương Takeda no Sato Nirasaki",
+  "area": "Thành phố Nirasaki"
+ },
+ {
+  "id": "19-10055",
+  "name": "Suối nước nóng Hakusan Takeda no Sato",
+  "area": "Thành phố Nirasaki"
+ },
+ {
+  "id": "19-10056",
+  "name": "Shiramine Sanzan (Ba đỉnh Shiramine)",
+  "area": "Thành phố Minami-Alps"
+ },
+ {
+  "id": "19-10057",
+  "name": "Núi Senjo",
+  "area": "Thành phố Minami-Alps"
+ },
+ {
+  "id": "19-10060",
+  "name": "Vườn cây Yukari no Sato",
+  "area": "Thành phố Minami-Alps"
+ },
+ {
+  "id": "19-10068",
+  "name": "Núi Kaikoma",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10069",
+  "name": "Dãy núi Yatsugatake",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10075",
+  "name": "Vườn thực vật dược liệu Yatsugatake CMIC",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10077",
+  "name": "Công viên Makiba tỉnh Yamanashi",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10089",
+  "name": "Lễ hội Kai Genji",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10093",
+  "name": "Công viên thiên nhiên núi Mizugaki",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10098",
+  "name": "Chùa Jisso-ji (cây anh đào Jindai)",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10105",
+  "name": "Lễ hội nước suối Kaikoma no Sato, Hokuto",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10106",
+  "name": "Lễ hội quê hương Hokuto",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10110",
+  "name": "Lễ hội củ cải Asao",
+  "area": "Thành phố Hokuto"
+ },
+ {
+  "id": "19-10116",
+  "name": "Vườn đào lòng chảo Kofu",
+  "area": "Thành phố Fuefuki"
+ },
+ {
+  "id": "19-10122",
+  "name": "Suối nước nóng Momo no Sato",
+  "area": "Thành phố Fuefuki"
+ },
+ {
+  "id": "19-10130",
+  "name": "Lễ hội ngắm hoa anh đào đêm suối nước nóng Isawa",
+  "area": "Thành phố Fuefuki"
+ },
+ {
+  "id": "19-10136",
+  "name": "Đại lễ thường niên đền Ushikura",
+  "area": "Thành phố Uenohara"
+ },
+ {
+  "id": "19-10139",
+  "name": "Suối nước nóng Shin-Tojiba Akiyama",
+  "area": "Thành phố Uenohara"
+ },
+ {
+  "id": "19-10140",
+  "name": "Kanzo Yashiki (nhà cũ dòng họ Takano)",
+  "area": "Thành phố Koshu"
+ },
+ {
+  "id": "19-10142",
+  "name": "Chùa Jiun-ji",
+  "area": "Thành phố Koshu"
+ },
+ {
+  "id": "19-10145",
+  "name": "Vườn cây ăn quả Matsusato",
+  "area": "Thành phố Koshu"
+ },
+ {
+  "id": "19-10152",
+  "name": "Suối nước nóng Yamato Tenmokuzan",
+  "area": "Thành phố Koshu"
+ },
+ {
+  "id": "19-10154",
+  "name": "Lễ hội Furusato Takeda Katsuyori",
+  "area": "Thành phố Koshu"
+ },
+ {
+  "id": "19-10158",
+  "name": "Lễ hội hoa Renge thành phố Chuo",
+  "area": "Thành phố Chuo"
+ },
+ {
+  "id": "19-10161",
+  "name": "Lễ hội Yoichi-ko thành phố Chuo",
+  "area": "Thành phố Chuo"
+ },
+ {
+  "id": "19-10166",
+  "name": "Lễ hội rau rừng Hayakawa, Minami Alps",
+  "area": "Thị trấn Hayakawa"
+ },
+ {
+  "id": "19-10167",
+  "name": "Chùa Kuon-ji",
+  "area": "Thị trấn Minobu"
+ },
+ {
+  "id": "19-10177",
+  "name": "Lễ hội Wanpaku",
+  "area": "Thị trấn Minobu"
+ },
+ {
+  "id": "19-10178",
+  "name": "Lễ hội suối nước nóng Shimobe",
+  "area": "Thị trấn Minobu"
+ },
+ {
+  "id": "19-10179",
+  "name": "Năm hồ Phú Sĩ",
+  "area": "Thị trấn Minobu, làng Yamanakako và thị trấn Fujikawaguchiko"
+ },
+ {
+  "id": "19-10182",
+  "name": "Lễ hội lửa Nanbu",
+  "area": "Thị trấn Nanbu"
+ },
+ {
+  "id": "19-10183",
+  "name": "Lễ hội măng tre Takenoko",
+  "area": "Thị trấn Nanbu"
+ },
+ {
+  "id": "19-10184",
+  "name": "Núi Kushigata",
+  "area": "Thị trấn Fujikawa"
+ },
+ {
+  "id": "19-10192",
+  "name": "Lễ hội hoa anh đào Daihoshi, thị trấn Fujikawa",
+  "area": "Thị trấn Fujikawa"
+ },
+ {
+  "id": "19-10197",
+  "name": "Lễ hội rau rừng thung lũng Doshi",
+  "area": "Làng Doshi"
+ },
+ {
+  "id": "19-10202",
+  "name": "Lễ hội Oshino Hakkai",
+  "area": "Làng Oshino"
+ },
+ {
+  "id": "19-10207",
+  "name": "Núi Phú Sĩ",
+  "area": "Làng Narusawa"
+ },
+ {
+  "id": "19-10211",
+  "name": "Rừng Aokigahara",
+  "area": "Thị trấn Fujikawaguchiko"
+ },
+ {
+  "id": "19-10223",
+  "name": "Lễ hội hoa anh đào Phú Sĩ và đỗ quyên Mitsuba hồ Kawaguchi",
+  "area": "Thị trấn Fujikawaguchiko"
+ },
+ {
+  "id": "19-10224",
+  "name": "Pháo hoa mùa đông suối nước nóng Fujikawaguchiko",
+  "area": "Thị trấn Fujikawaguchiko"
+ },
+ {
+  "id": "19-10233",
+  "name": "Lễ hội Tama Genryu",
+  "area": "Làng Kosuge"
+ },
+ {
+  "id": "20-10001",
+  "name": "Chùa Zenko-ji",
+  "area": "Thành phố Nagano"
+ },
+ {
+  "id": "20-10002",
+  "name": "Phố đá lát và tuần du nhà tắm công cộng suối nước nóng Shibu",
+  "area": "Thị trấn Yamanouchi"
+ },
+ {
+  "id": "20-10003",
+  "name": "Mì soba Togakushi (soba Shinshu)",
+  "area": "Thành phố Nagano"
+ },
+ {
+  "id": "20-10055",
+  "name": "Lâu đài Matsumoto",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10057",
+  "name": "Núi Hotaka",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10058",
+  "name": "Núi Jonen",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10059",
+  "name": "Núi Yari (Yarigatake)",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10061",
+  "name": "Suối nước nóng Asama",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10062",
+  "name": "Suối nước nóng Tobira",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10064",
+  "name": "Suối nước nóng Nagawa",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10065",
+  "name": "Cao nguyên Nagawa",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10067",
+  "name": "Cao nguyên Norikura",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10068",
+  "name": "Suối nước nóng Shirahone",
+  "area": "Thành phố Matsumoto"
+ },
+ {
+  "id": "20-10096",
+  "name": "Tàn tích lâu đài Ueda",
+  "area": "Thành phố Ueda"
+ },
+ {
+  "id": "20-10098",
+  "name": "Suối nước nóng Bessho",
+  "area": "Thành phố Ueda"
+ },
+ {
+  "id": "20-10101",
+  "name": "Suối nước nóng Kakuma",
+  "area": "Thành phố Ueda"
+ },
+ {
+  "id": "20-10102",
+  "name": "Cao nguyên Sugadaira",
+  "area": "Thành phố Ueda"
+ },
+ {
+  "id": "20-10114",
+  "name": "Lễ hội Onbashira đền Suwa Taisha Shimosha",
+  "area": "Thị trấn Shimosuwa"
+ },
+ {
+  "id": "20-10115",
+  "name": "Lễ hội Onbashira đền Suwa Taisha Kamisha",
+  "area": "Thành phố Suwa và thành phố Chino"
+ },
+ {
+  "id": "20-10133",
+  "name": "Lễ hội hoa mùa xuân Tenryukyo",
+  "area": "Thành phố Iida"
+ },
+ {
+  "id": "20-10134",
+  "name": "Hoa hiên vàng Kirigamine",
+  "area": "Thành phố Suwa"
+ },
+ {
+  "id": "20-10135",
+  "name": "Lâu đài Suwa Takashima",
+  "area": "Thành phố Suwa"
+ },
+ {
+  "id": "20-10141",
+  "name": "Vùng đất ngập nước Yashima",
+  "area": "Thành phố Suwa và thị trấn Shimosuwa"
+ },
+ {
+  "id": "20-10143",
+  "name": "Suối nước nóng Senni",
+  "area": "Thành phố Suzaka"
+ },
+ {
+  "id": "20-10147",
+  "name": "Suối nước nóng Suzaka",
+  "area": "Thành phố Suzaka"
+ },
+ {
+  "id": "20-10150",
+  "name": "Cao nguyên Takamine",
+  "area": "Thành phố Komoro"
+ },
+ {
+  "id": "20-10160",
+  "name": "Núi Senjo",
+  "area": "Thành phố Ina"
+ },
+ {
+  "id": "20-10161",
+  "name": "Hoa anh đào Takato",
+  "area": "Thành phố Ina"
+ },
+ {
+  "id": "20-10162",
+  "name": "Núi Kaikoma",
+  "area": "Thành phố Ina"
+ },
+ {
+  "id": "20-10165",
+  "name": "Lễ hội hoa anh đào công viên di tích lâu đài Takato",
+  "area": "Thành phố Ina"
+ },
+ {
+  "id": "20-10191",
+  "name": "Lễ hội mùa thu đền Omike",
+  "area": "Thành phố Komagane"
+ },
+ {
+  "id": "20-10192",
+  "name": "Lễ hội mùa thu đền Omiya Isuzu",
+  "area": "Thành phố Komagane"
+ },
+ {
+  "id": "20-10205",
+  "name": "Cao nguyên Madarao",
+  "area": "Thành phố Iiyama"
+ },
+ {
+  "id": "20-10206",
+  "name": "Suối nước nóng Togari",
+  "area": "Thành phố Iiyama"
+ },
+ {
+  "id": "20-10219",
+  "name": "Suối nước nóng Yutaki",
+  "area": "Thành phố Iiyama"
+ },
+ {
+  "id": "20-10223",
+  "name": "Cao nguyên Kurumayama",
+  "area": "Thành phố Chino"
+ },
+ {
+  "id": "20-10231",
+  "name": "Lễ hội đồ sơn mài Kiso và lễ hội phố trạm Narai-juku",
+  "area": "Thành phố Shiojiri"
+ },
+ {
+  "id": "20-10242",
+  "name": "Suối nước nóng Kasuga",
+  "area": "Thành phố Saku"
+ },
+ {
+  "id": "20-10243",
+  "name": "Suối nước nóng Fuse",
+  "area": "Thành phố Saku"
+ },
+ {
+  "id": "20-10265",
+  "name": "Công viên lịch sử Joyama",
+  "area": "Thành phố Chikuma"
+ },
+ {
+  "id": "20-10268",
+  "name": "Cao nguyên Chikuma",
+  "area": "Thành phố Chikuma"
+ },
+ {
+  "id": "20-10278",
+  "name": "Núi Muro",
+  "area": "Thành phố Azumino"
+ },
+ {
+  "id": "20-10292",
+  "name": "Vườn thiên nhiên cao nguyên Yachiho",
+  "area": "Thị trấn Sakuho"
+ },
+ {
+  "id": "20-10320",
+  "name": "Suối nước nóng Tazawa",
+  "area": "Làng Aoki"
+ },
+ {
+  "id": "20-10321",
+  "name": "Suối nước nóng Kutsukake",
+  "area": "Làng Aoki"
+ },
+ {
+  "id": "20-10328",
+  "name": "Dãy núi Yatsugatake",
+  "area": "Làng Hara"
+ },
+ {
+  "id": "20-10342",
+  "name": "Cao nguyên Oshiba",
+  "area": "Làng Minamiminowa"
+ },
+ {
+  "id": "20-10344",
+  "name": "Hẻm núi Koshibu",
+  "area": "Làng Nakagawa"
+ },
+ {
+  "id": "20-10356",
+  "name": "Suối nước nóng Anan",
+  "area": "Thị trấn Anan"
+ },
+ {
+  "id": "20-10387",
+  "name": "Núi Akaishi",
+  "area": "Làng Oshika"
+ },
+ {
+  "id": "20-10394",
+  "name": "Suối nước nóng Fukihata Kogen",
+  "area": "Thị trấn Nagiso"
+ },
+ {
+  "id": "20-10403",
+  "name": "Núi Ontake",
+  "area": "Thị trấn Kiso"
+ },
+ {
+  "id": "20-10442",
+  "name": "Khỉ tuyết ở công viên khỉ Jigokudani",
+  "area": "Thị trấn Yamanouchi"
+ },
+ {
+  "id": "20-10443",
+  "name": "Suối nước nóng Nozawa: nhà tắm công cộng Ogama và Oyu",
+  "area": "Làng Nozawaonsen"
+ },
+ {
+  "id": "20-10473",
+  "name": "Vùng đất ngập nước trên đỉnh núi Naeba",
+  "area": "Làng Sakae"
+ },
+ {
+  "id": "21-10005",
+  "name": "Lâu đài Gifu",
+  "area": "Thành phố Gifu"
+ },
+ {
+  "id": "21-10006",
+  "name": "Chùa Dairyu-ji",
+  "area": "Thành phố Gifu"
+ },
+ {
+  "id": "21-10027",
+  "name": "Lâu đài Ogaki",
+  "area": "Thành phố Ogaki"
+ },
+ {
+  "id": "21-10034",
+  "name": "Câu cá ayu sông Makita và lá đỏ hẻm núi Tara",
+  "area": "Thành phố Ogaki"
+ },
+ {
+  "id": "21-10071",
+  "name": "Núi Hotaka",
+  "area": "Thành phố Takayama"
+ },
+ {
+  "id": "21-10072",
+  "name": "Núi Yari (Yarigatake)",
+  "area": "Thành phố Takayama"
+ },
+ {
+  "id": "21-10073",
+  "name": "Chợ sáng Takayama",
+  "area": "Thành phố Takayama"
+ },
+ {
+  "id": "21-10074",
+  "name": "Bồn tắm lộ thiên suối nước nóng Okuhida",
+  "area": "Thành phố Takayama"
+ },
+ {
+  "id": "21-10097",
+  "name": "Đèo Nomugi",
+  "area": "Thành phố Takayama"
+ },
+ {
+  "id": "21-10111",
+  "name": "Suối nước nóng Okuhida",
+  "area": "Thành phố Takayama"
+ },
+ {
+  "id": "21-10135",
+  "name": "Đền Koka",
+  "area": "Thành phố Seki"
+ },
+ {
+  "id": "21-10139",
+  "name": "Công viên Teraogahara Senbonzakura",
+  "area": "Thành phố Seki"
+ },
+ {
+  "id": "21-10142",
+  "name": "Suối nước nóng Itadorigawa",
+  "area": "Thành phố Seki"
+ },
+ {
+  "id": "21-10145",
+  "name": "Công viên Nakaike",
+  "area": "Thành phố Seki"
+ },
+ {
+  "id": "21-10147",
+  "name": "Công viên Hyakunen tỉnh Gifu",
+  "area": "Thành phố Seki"
+ },
+ {
+  "id": "21-10172",
+  "name": "Cao nguyên Nenoue",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10174",
+  "name": "Thung lũng Fudo",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10176",
+  "name": "Phố trạm Magome-juku",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10182",
+  "name": "Suối nước nóng Tsukechikyo Kuraya",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10183",
+  "name": "Suối nước nóng Ganju",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10184",
+  "name": "Suối nước nóng Higashiyama",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10185",
+  "name": "Suối nước nóng Beniiwa",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10195",
+  "name": "Công viên Yumori",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10214",
+  "name": "Đại lễ đền Sakakiyama",
+  "area": "Thành phố Nakatsugawa"
+ },
+ {
+  "id": "21-10229",
+  "name": "Công viên Ogura",
+  "area": "Thành phố Mino"
+ },
+ {
+  "id": "21-10280",
+  "name": "Hẻm núi Ena",
+  "area": "Thành phố Ena"
+ },
+ {
+  "id": "21-10282",
+  "name": "Núi Kasagi",
+  "area": "Thành phố Ena"
+ },
+ {
+  "id": "21-10286",
+  "name": "Tàn tích lâu đài Iwamura",
+  "area": "Thành phố Ena"
+ },
+ {
+  "id": "21-10305",
+  "name": "Vườn rau rừng Enakyo",
+  "area": "Thành phố Ena"
+ },
+ {
+  "id": "21-10371",
+  "name": "Lễ hội đom đóm sông Daianji",
+  "area": "Thành phố Kakamigahara"
+ },
+ {
+  "id": "21-10385",
+  "name": "Núi Hatofuki",
+  "area": "Thành phố Kani"
+ },
+ {
+  "id": "21-10427",
+  "name": "Thác Kamagataki",
+  "area": "Thành phố Gujo"
+ },
+ {
+  "id": "21-10433",
+  "name": "Thác Amidagataki",
+  "area": "Thành phố Gujo"
+ },
+ {
+  "id": "21-10445",
+  "name": "Suối nước nóng Yunohira",
+  "area": "Thành phố Gujo"
+ },
+ {
+  "id": "21-10451",
+  "name": "Suối nước nóng Gujo",
+  "area": "Thành phố Gujo"
+ },
+ {
+  "id": "21-10455",
+  "name": "Hang đá vôi Gujo Hachiman",
+  "area": "Thành phố Gujo"
+ },
+ {
+  "id": "21-10474",
+  "name": "Vườn mẫu đơn chùa Keisho-ji",
+  "area": "Thành phố Gujo"
+ },
+ {
+  "id": "21-10478",
+  "name": "Lễ hội âm nhạc cao nguyên Meiho",
+  "area": "Thành phố Gujo"
+ },
+ {
+  "id": "21-10488",
+  "name": "Núi Ontake",
+  "area": "Thành phố Gero"
+ },
+ {
+  "id": "21-10489",
+  "name": "Hẻm núi Tosenkyo và hồ Kanayama",
+  "area": "Thành phố Gero"
+ },
+ {
+  "id": "21-10490",
+  "name": "Bốn thác hẻm núi Yokotani",
+  "area": "Thành phố Gero"
+ },
+ {
+  "id": "21-10498",
+  "name": "Suối nước nóng Gero",
+  "area": "Thành phố Gero"
+ },
+ {
+  "id": "21-10515",
+  "name": "Hẻm núi Gandatekyo và công viên Gandate",
+  "area": "Thành phố Gero"
+ },
+ {
+  "id": "21-10516",
+  "name": "Chùa Zensho-ji",
+  "area": "Thành phố Gero"
+ },
+ {
+  "id": "21-10523",
+  "name": "Làng đê vòng Wajyu sông Kiso",
+  "area": "Thành phố Kaizu"
+ },
+ {
+  "id": "21-10525",
+  "name": "Suối nước nóng Kaizu",
+  "area": "Thành phố Kaizu"
+ },
+ {
+  "id": "21-10548",
+  "name": "Đền Nangu Taisha",
+  "area": "Thị trấn Tarui"
+ },
+ {
+  "id": "21-10581",
+  "name": "Lâu đài Fujihashi",
+  "area": "Thị trấn Ibigawa"
+ },
+ {
+  "id": "21-10584",
+  "name": "Lễ hội lá phong chùa Yokokura-ji",
+  "area": "Thị trấn Ibigawa"
+ },
+ {
+  "id": "21-10606",
+  "name": "Suối nước nóng Ono",
+  "area": "Thị trấn Ono"
+ },
+ {
+  "id": "21-10619",
+  "name": "Chùa Enkyo-ji",
+  "area": "Thị trấn Kitagata"
+ },
+ {
+  "id": "21-10635",
+  "name": "Lễ hội sông Sosuikyo",
+  "area": "Thị trấn Yaotsu"
+ },
+ {
+  "id": "21-10655",
+  "name": "Lễ hội phố trạm Yotterya Mitake Yumeiro Kaido",
+  "area": "Thị trấn Mitake"
+ },
+ {
+  "id": "21-10657",
+  "name": "Núi Hakusan",
+  "area": "Làng Shirakawa"
+ },
+ {
+  "id": "21-10659",
+  "name": "Suối nước nóng Hirase",
+  "area": "Làng Shirakawa"
+ },
+ {
+  "id": "22-10001",
+  "name": "Núi Akaishi",
+  "area": "Quận Aoi, thành phố Shizuoka"
+ },
+ {
+  "id": "22-10002",
+  "name": "Tàu hơi nước đường sắt Oigawa",
+  "area": "Quận Aoi, thành phố Shizuoka"
+ },
+ {
+  "id": "22-10006",
+  "name": "Vườn Momijiyama",
+  "area": "Quận Aoi, thành phố Shizuoka"
+ },
+ {
+  "id": "22-10092",
+  "name": "Công viên ven biển Hirono",
+  "area": "Quận Suruga, thành phố Shizuoka"
+ },
+ {
+  "id": "22-10177",
+  "name": "Chùa Tesshu-ji",
+  "area": "Quận Shimizu, thành phố Shizuoka"
+ },
+ {
+  "id": "22-10204",
+  "name": "Món lươn Hamamatsu",
+  "area": "Quận Naka, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10283",
+  "name": "Đại lễ Hoda Yakuyoke Kannon",
+  "area": "Quận Kita, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10289",
+  "name": "Chùa Ryotan-ji",
+  "area": "Quận Kita, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10293",
+  "name": "Cao nguyên Okuyama",
+  "area": "Quận Kita, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10300",
+  "name": "Đền Kaname Jingu",
+  "area": "Quận Kita, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10315",
+  "name": "Đại lễ đền Kogetsu",
+  "area": "Quận Kita, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10330",
+  "name": "Chùa Daifuku-ji",
+  "area": "Quận Kita, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10362",
+  "name": "Hẻm núi Shirakura",
+  "area": "Quận Tenryu, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10367",
+  "name": "Lá đỏ hẻm núi Myojin",
+  "area": "Quận Tenryu, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10368",
+  "name": "Chùa Shuyo-ji",
+  "area": "Quận Tenryu, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10381",
+  "name": "Đèo Aokuzure",
+  "area": "Quận Tenryu, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10387",
+  "name": "Đại lễ mùa thu đền Yamazumi",
+  "area": "Quận Tenryu, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10397",
+  "name": "Lễ hội lá đỏ hẻm núi Shirakura",
+  "area": "Quận Tenryu, thành phố Hamamatsu"
+ },
+ {
+  "id": "22-10455",
+  "name": "Lâu đài Atami",
+  "area": "Thành phố Atami"
+ },
+ {
+  "id": "22-10510",
+  "name": "Đại lễ thường niên đền Izusan",
+  "area": "Thành phố Atami"
+ },
+ {
+  "id": "22-10532",
+  "name": "Đại lễ thường niên đền Ajiko",
+  "area": "Thành phố Atami"
+ },
+ {
+  "id": "22-10568",
+  "name": "Công viên di tích lâu đài Yamanaka",
+  "area": "Thành phố Mishima"
+ },
+ {
+  "id": "22-10575",
+  "name": "Lễ hội phố trạm đại lộ Mishima",
+  "area": "Thành phố Mishima"
+ },
+ {
+  "id": "22-10599",
+  "name": "Núi Phú Sĩ",
+  "area": "Thành phố Fujinomiya"
+ },
+ {
+  "id": "22-10623",
+  "name": "Thác Shiraito",
+  "area": "Thành phố Fujinomiya"
+ },
+ {
+  "id": "22-10670",
+  "name": "Lễ hội hoa anh đào cao nguyên Izu",
+  "area": "Thành phố Ito"
+ },
+ {
+  "id": "22-10671",
+  "name": "Lễ hội hoa anh đào cao nguyên Izu (khu Sakura no Sato)",
+  "area": "Thành phố Ito"
+ },
+ {
+  "id": "22-10726",
+  "name": "Cầu Horai",
+  "area": "Thành phố Shimada"
+ },
+ {
+  "id": "22-10782",
+  "name": "Lễ hội Đại Quan Âm chùa Shinpoin",
+  "area": "Thành phố Fuji"
+ },
+ {
+  "id": "22-10800",
+  "name": "Đền Fu Hachimangu",
+  "area": "Thành phố Iwata"
+ },
+ {
+  "id": "22-10877",
+  "name": "Chùa Io-ji",
+  "area": "Thành phố Iwata"
+ },
+ {
+  "id": "22-10878",
+  "name": "Chùa Fukuo-ji",
+  "area": "Thành phố Iwata"
+ },
+ {
+  "id": "22-10881",
+  "name": "Chùa Houn-ji",
+  "area": "Thành phố Iwata"
+ },
+ {
+  "id": "22-10926",
+  "name": "Lâu đài Kakegawa",
+  "area": "Thành phố Kakegawa"
+ },
+ {
+  "id": "22-10930",
+  "name": "Núi Awagatake",
+  "area": "Thành phố Kakegawa"
+ },
+ {
+  "id": "22-10943",
+  "name": "Tàn tích lâu đài Takatenjin",
+  "area": "Thành phố Kakegawa"
+ },
+ {
+  "id": "22-10947",
+  "name": "Vườn hoa đền Ryubi",
+  "area": "Thành phố Kakegawa"
+ },
+ {
+  "id": "22-10954",
+  "name": "Tàn tích lâu đài Yokosuka",
+  "area": "Thành phố Kakegawa"
+ },
+ {
+  "id": "22-10980",
+  "name": "Di tích Shimoyashiki lâu đài Tanaka",
+  "area": "Thành phố Fujieda"
+ },
+ {
+  "id": "22-10988",
+  "name": "Lễ hội thường niên đền Akunami",
+  "area": "Thành phố Fujieda"
+ },
+ {
+  "id": "22-11017",
+  "name": "Lễ hội thường niên chùa Kigan-ji",
+  "area": "Thành phố Fujieda"
+ },
+ {
+  "id": "22-11026",
+  "name": "Suối nước nóng Shida",
+  "area": "Thành phố Fujieda"
+ },
+ {
+  "id": "22-11131",
+  "name": "Đại lễ Sakazuka Kannon",
+  "area": "Thành phố Fukuroi"
+ },
+ {
+  "id": "22-11234",
+  "name": "Chùa Honko-ji",
+  "area": "Thành phố Kosai"
+ },
+ {
+  "id": "22-11240",
+  "name": "Suối nước nóng Shuzenji, Tokko-no-Yu và chùa Shuzen-ji",
+  "area": "Thành phố Izu"
+ },
+ {
+  "id": "22-11252",
+  "name": "Mũi Koibito (Mũi tình nhân)",
+  "area": "Thành phố Izu"
+ },
+ {
+  "id": "22-11270",
+  "name": "Thác Banjo",
+  "area": "Thành phố Izu"
+ },
+ {
+  "id": "22-11290",
+  "name": "Suối nước nóng Motoyu",
+  "area": "Thành phố Izu"
+ },
+ {
+  "id": "22-11324",
+  "name": "Ao Sakuragaike",
+  "area": "Thành phố Omaezaki"
+ },
+ {
+  "id": "22-11342",
+  "name": "Đồi trà Makinohara",
+  "area": "Thành phố Kikugawa"
+ },
+ {
+  "id": "22-11362",
+  "name": "Lễ hội Gion đền Yasaka chùa Chokai-ji",
+  "area": "Thành phố Kikugawa"
+ },
+ {
+  "id": "22-11370",
+  "name": "Đại lễ thường niên đền Daitoryu",
+  "area": "Thành phố Kikugawa"
+ },
+ {
+  "id": "22-11373",
+  "name": "Lễ hội hoa mơ Daikan Yashiki (dinh quan đại diện)",
+  "area": "Thành phố Kikugawa"
+ },
+ {
+  "id": "22-11495",
+  "name": "Suối nước nóng Mitaka Iriya Kogen",
+  "area": "Thị trấn Kawazu"
+ },
+ {
+  "id": "22-11673",
+  "name": "Lễ hội Tenno đền Yamana",
+  "area": "Thị trấn Mori"
+ },
+ {
+  "id": "23-10001",
+  "name": "Lâu đài Nagoya",
+  "area": "Quận Naka, thành phố Nagoya"
+ },
+ {
+  "id": "23-10002",
+  "name": "Đền Atsuta Jingu",
+  "area": "Quận Atsuta, thành phố Nagoya"
+ },
+ {
+  "id": "23-10003",
+  "name": "Lễ hội Owari Tsushima Tenno (lễ hội Tsushima)",
+  "area": "Thành phố Tsushima"
+ },
+ {
+  "id": "23-10004",
+  "name": "Bảo tàng Meiji-mura",
+  "area": "Thành phố Inuyama"
+ },
+ {
+  "id": "24-10007",
+  "name": "Suối nước nóng Ano",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10024",
+  "name": "Lễ hội hoa anh đào công viên đập Kiminono",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10026",
+  "name": "Bãi biển Karasu",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10029",
+  "name": "Suối nước nóng Sakakibara",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10032",
+  "name": "Lễ hội hoa anh đào Mitake",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10036",
+  "name": "Ishiyama Kannon",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10039",
+  "name": "Suối nước nóng Inokura",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10043",
+  "name": "Chùa Tsu Kannon-ji",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10050",
+  "name": "Đền Kitabatake",
+  "area": "Thành phố Tsu"
+ },
+ {
+  "id": "24-10067",
+  "name": "Đền Ise (Toyouke Daijingu, Ngoại cung)",
+  "area": "Thành phố Ise"
+ },
+ {
+  "id": "24-10068",
+  "name": "Shikinen Sengu (lễ xây lại đền định kỳ)",
+  "area": "Thành phố Ise"
+ },
+ {
+  "id": "24-10088",
+  "name": "Lẩu sukiyaki bò Matsusaka",
+  "area": "Thành phố Matsusaka"
+ },
+ {
+  "id": "24-10092",
+  "name": "Lâu đài Thiếu nhi Mie",
+  "area": "Thành phố Matsusaka"
+ },
+ {
+  "id": "24-10100",
+  "name": "Núi Miune",
+  "area": "Thành phố Matsusaka"
+ },
+ {
+  "id": "24-10114",
+  "name": "Công viên rừng Matsusaka",
+  "area": "Thành phố Matsusaka"
+ },
+ {
+  "id": "24-10130",
+  "name": "Công viên Kyuka",
+  "area": "Thành phố Kuwana"
+ },
+ {
+  "id": "24-10139",
+  "name": "Đền Tado Taisha",
+  "area": "Thành phố Kuwana"
+ },
+ {
+  "id": "24-10145",
+  "name": "Đền Kasado",
+  "area": "Thành phố Suzuka"
+ },
+ {
+  "id": "24-10154",
+  "name": "Đền Tsubaki Okami",
+  "area": "Thành phố Suzuka"
+ },
+ {
+  "id": "24-10165",
+  "name": "Phố trạm Yanase-juku",
+  "area": "Thành phố Nabari"
+ },
+ {
+  "id": "24-10169",
+  "name": "Hồ Shorenji",
+  "area": "Thành phố Nabari"
+ },
+ {
+  "id": "24-10170",
+  "name": "Nông trại du lịch hồ Shorenji",
+  "area": "Thành phố Nabari"
+ },
+ {
+  "id": "24-10171",
+  "name": "48 thác Akame",
+  "area": "Thành phố Nabari"
+ },
+ {
+  "id": "24-10178",
+  "name": "Lễ hội hoa anh đào Nabari",
+  "area": "Thành phố Nabari"
+ },
+ {
+  "id": "24-10187",
+  "name": "Bãi biển Mikisato",
+  "area": "Thành phố Owase"
+ },
+ {
+  "id": "24-10196",
+  "name": "Công viên Kannonyama",
+  "area": "Thành phố Kameyama"
+ },
+ {
+  "id": "24-10202",
+  "name": "Lễ hội hoa anh đào Kameyama",
+  "area": "Thành phố Kameyama"
+ },
+ {
+  "id": "24-10236",
+  "name": "Onigajo (Lâu đài Quỷ)",
+  "area": "Thành phố Kumano"
+ },
+ {
+  "id": "24-10240",
+  "name": "Suối nước nóng Yumoto Yunokuchi",
+  "area": "Thành phố Kumano"
+ },
+ {
+  "id": "24-10242",
+  "name": "Hẻm núi Dorokyo",
+  "area": "Thành phố Kumano"
+ },
+ {
+  "id": "24-10245",
+  "name": "Công viên Inabe",
+  "area": "Thành phố Inabe"
+ },
+ {
+  "id": "24-10252",
+  "name": "Chùa Shoho-ji",
+  "area": "Thành phố Inabe"
+ },
+ {
+  "id": "24-10255",
+  "name": "Núi Fujiwara",
+  "area": "Thành phố Inabe"
+ },
+ {
+  "id": "24-10257",
+  "name": "Núi Ryugatake",
+  "area": "Thành phố Inabe"
+ },
+ {
+  "id": "24-10260",
+  "name": "Vịnh Ago",
+  "area": "Thành phố Shima"
+ },
+ {
+  "id": "24-10281",
+  "name": "Đảo Watakano",
+  "area": "Thành phố Shima"
+ },
+ {
+  "id": "24-10303",
+  "name": "Lâu đài Iga Ueno",
+  "area": "Thành phố Iga"
+ },
+ {
+  "id": "24-10306",
+  "name": "Chùa Shin-Daibutsu-ji",
+  "area": "Thành phố Iga"
+ },
+ {
+  "id": "24-10309",
+  "name": "Cao nguyên Aoyama",
+  "area": "Thành phố Iga"
+ },
+ {
+  "id": "24-10318",
+  "name": "Công viên Yono",
+  "area": "Thành phố Iga"
+ },
+ {
+  "id": "24-10319",
+  "name": "Núi Ryozen",
+  "area": "Thành phố Iga"
+ },
+ {
+  "id": "24-10320",
+  "name": "Suối nước nóng Kisosaki",
+  "area": "Thị trấn Kisosaki"
+ },
+ {
+  "id": "24-10324",
+  "name": "Lễ hội Taisha đền Inabe",
+  "area": "Thị trấn Toin"
+ },
+ {
+  "id": "24-10331",
+  "name": "Hẻm núi Asake",
+  "area": "Thị trấn Komono"
+ },
+ {
+  "id": "24-10332",
+  "name": "Hẻm núi Toriido",
+  "area": "Thị trấn Komono"
+ },
+ {
+  "id": "24-10334",
+  "name": "Suối nước nóng Yunoyama",
+  "area": "Thị trấn Komono"
+ },
+ {
+  "id": "24-10336",
+  "name": "Cao nguyên Odaka",
+  "area": "Thị trấn Komono"
+ },
+ {
+  "id": "24-10337",
+  "name": "Núi Fukuo",
+  "area": "Thị trấn Komono"
+ },
+ {
+  "id": "24-10350",
+  "name": "Thung lũng Osugi",
+  "area": "Thị trấn Odai"
+ },
+ {
+  "id": "24-10351",
+  "name": "Núi Odaigahara",
+  "area": "Thị trấn Odai"
+ },
+ {
+  "id": "24-10363",
+  "name": "Bờ biển Nishikiura",
+  "area": "Thị trấn Taiki"
+ },
+ {
+  "id": "24-10378",
+  "name": "Suối nước nóng Furusato",
+  "area": "Thị trấn Kihoku"
+ },
+ {
+  "id": "24-10388",
+  "name": "Bãi biển Shichiri Mihama",
+  "area": "Thị trấn Mihama"
+ },
+ {
+  "id": "24-10392",
+  "name": "Công viên Tashiro",
+  "area": "Thị trấn Kiho"
+ },
+ {
+  "id": "25-10001",
+  "name": "Đền Hiyoshi Taisha",
+  "area": "Thành phố Otsu"
+ },
+ {
+  "id": "25-10002",
+  "name": "Chùa Enryaku-ji",
+  "area": "Thành phố Otsu"
+ },
+ {
+  "id": "25-10003",
+  "name": "Chùa Onjo-ji (Mii-dera)",
+  "area": "Thành phố Otsu"
+ },
+ {
+  "id": "25-10050",
+  "name": "Hồ Biwa",
+  "area": "Thành phố Otsu, thành phố Hikone, thành phố Nagahama và các thành phố ven hồ khác"
+ },
+ {
+  "id": "25-10051",
+  "name": "Lâu đài Hikone",
+  "area": "Thành phố Hikone"
+ },
+ {
+  "id": "25-10109",
+  "name": "Chùa Soji-ji",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10110",
+  "name": "Chùa Jinsho-ji",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10112",
+  "name": "Đền Nagahama Hachimangu",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10118",
+  "name": "Núi Kanakuso",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10127",
+  "name": "Đảo Chikubushima",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10131",
+  "name": "Chùa Anraku-ji",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10135",
+  "name": "Núi Yamamoto",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10136",
+  "name": "Công viên chim nước Mizudori",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10138",
+  "name": "Tàn tích lâu đài Odani",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10142",
+  "name": "Điện Quan Âm Takatsuki",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10145",
+  "name": "Chùa Shakugo-ji",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10150",
+  "name": "Núi Yokoyama",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10152",
+  "name": "Chùa Shakudo-ji",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10153",
+  "name": "Chùa Io-ji (Kinomoto)",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10155",
+  "name": "Chùa Kuroda Kannon-ji",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10159",
+  "name": "Hẻm núi sông Nyu",
+  "area": "Thành phố Nagahama"
+ },
+ {
+  "id": "25-10176",
+  "name": "Đảo Okishima",
+  "area": "Thành phố Omihachiman"
+ },
+ {
+  "id": "25-10179",
+  "name": "Tàn tích lâu đài Azuchi",
+  "area": "Thành phố Omihachiman"
+ },
+ {
+  "id": "25-10181",
+  "name": "Chùa Kuwanomi-ji",
+  "area": "Thành phố Omihachiman"
+ },
+ {
+  "id": "25-10201",
+  "name": "Công viên Rokuha",
+  "area": "Thành phố Kusatsu"
+ },
+ {
+  "id": "25-10204",
+  "name": "Đền Sandai",
+  "area": "Thành phố Kusatsu"
+ },
+ {
+  "id": "25-10208",
+  "name": "Lễ hội phố trạm Kusatsu",
+  "area": "Thành phố Kusatsu"
+ },
+ {
+  "id": "25-10217",
+  "name": "Đền Katsube",
+  "area": "Thành phố Moriyama"
+ },
+ {
+  "id": "25-10219",
+  "name": "Đền Otsu (Moriyama)",
+  "area": "Thành phố Moriyama"
+ },
+ {
+  "id": "25-10256",
+  "name": "Chùa Daichi-ji",
+  "area": "Thành phố Koka"
+ },
+ {
+  "id": "25-10278",
+  "name": "Chùa Rakuya-ji",
+  "area": "Thành phố Koka"
+ },
+ {
+  "id": "25-10296",
+  "name": "Suối nước nóng Miyano",
+  "area": "Thành phố Koka"
+ },
+ {
+  "id": "25-10297",
+  "name": "Suối nước nóng Shiono",
+  "area": "Thành phố Koka"
+ },
+ {
+  "id": "25-10298",
+  "name": "Di tích cung Shigaraki (di tích Miyamachi, di tích chùa Koka-dera)",
+  "area": "Thành phố Koka"
+ },
+ {
+  "id": "25-10320",
+  "name": "Tashiro Kogen no Sato",
+  "area": "Thành phố Koka"
+ },
+ {
+  "id": "25-10332",
+  "name": "Đền Mikami",
+  "area": "Thành phố Yasu"
+ },
+ {
+  "id": "25-10333",
+  "name": "Núi Mikami",
+  "area": "Thành phố Yasu"
+ },
+ {
+  "id": "25-10336",
+  "name": "Đền Hyozu Taisha",
+  "area": "Thành phố Yasu"
+ },
+ {
+  "id": "25-10337",
+  "name": "Chùa Kinshoku-ji",
+  "area": "Thành phố Yasu"
+ },
+ {
+  "id": "25-10348",
+  "name": "Chùa Zensui-ji",
+  "area": "Thành phố Konan"
+ },
+ {
+  "id": "25-10351",
+  "name": "Chùa Choju-ji",
+  "area": "Thành phố Konan"
+ },
+ {
+  "id": "25-10352",
+  "name": "Chùa Joraku-ji",
+  "area": "Thành phố Konan"
+ },
+ {
+  "id": "25-10359",
+  "name": "Suối nước nóng Shiratani",
+  "area": "Thành phố Takashima"
+ },
+ {
+  "id": "25-10365",
+  "name": "Đầm Nukigawa Naiko",
+  "area": "Thành phố Takashima"
+ },
+ {
+  "id": "25-10391",
+  "name": "Thác Yatsubuchi",
+  "area": "Thành phố Takashima"
+ },
+ {
+  "id": "25-10392",
+  "name": "Ao Otomegaike",
+  "area": "Thành phố Takashima"
+ },
+ {
+  "id": "25-10395",
+  "name": "Đền Hiyoshi (Takashima)",
+  "area": "Thành phố Takashima"
+ },
+ {
+  "id": "25-10409",
+  "name": "Núi Ibuki",
+  "area": "Thành phố Maibara"
+ },
+ {
+  "id": "25-10422",
+  "name": "Núi Watamuki",
+  "area": "Thị trấn Hino"
+ },
+ {
+  "id": "25-10451",
+  "name": "Đền Namura",
+  "area": "Thị trấn Ryuo"
+ },
+ {
+  "id": "25-10459",
+  "name": "Chùa Ryuo-ji",
+  "area": "Thị trấn Ryuo"
+ },
+ {
+  "id": "25-10460",
+  "name": "Lễ hội lửa đền Misaki",
+  "area": "Thị trấn Aisho"
+ },
+ {
+  "id": "25-10469",
+  "name": "Công viên cổ mộ làng dòng họ Hata ở Echi",
+  "area": "Thị trấn Aisho"
+ },
+ {
+  "id": "25-10478",
+  "name": "Đền Taga Taisha",
+  "area": "Thị trấn Taga"
+ },
+ {
+  "id": "26-10001",
+  "name": "Lễ hội Gion",
+  "area": "Thành phố Kyoto"
+ },
+ {
+  "id": "26-10002",
+  "name": "Lễ hội Aoi",
+  "area": "Thành phố Kyoto"
+ },
+ {
+  "id": "26-10003",
+  "name": "Lễ hội Jidai Matsuri (Lễ hội Thời đại)",
+  "area": "Thành phố Kyoto"
+ },
+ {
+  "id": "26-10005",
+  "name": "Chùa Vàng (Kinkaku-ji, Rokuon-ji)",
+  "area": "Quận Kita, thành phố Kyoto"
+ },
+ {
+  "id": "26-10006",
+  "name": "Chùa Daitoku-ji",
+  "area": "Quận Kita, thành phố Kyoto"
+ },
+ {
+  "id": "26-10007",
+  "name": "Hoa anh đào Omuro",
+  "area": "Quận Ukyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10008",
+  "name": "Hoàng cung Kyoto",
+  "area": "Quận Kamigyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10009",
+  "name": "Cung Sento",
+  "area": "Quận Kamigyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10010",
+  "name": "Ẩm thực Kaiseki Kyoto",
+  "area": "Quận Kamigyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10011",
+  "name": "Ẩm thực Kyoto trên sàn ăn ven sông",
+  "area": "Quận Kamigyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10012",
+  "name": "Chùa Nanzen-ji",
+  "area": "Quận Sakyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10013",
+  "name": "Chùa Kurama-dera",
+  "area": "Quận Sakyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10014",
+  "name": "Chùa Bạc (Ginkaku-ji, Jisho-ji)",
+  "area": "Quận Sakyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10015",
+  "name": "Đền Heian Jingu",
+  "area": "Quận Sakyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10016",
+  "name": "Chùa Entsu-ji",
+  "area": "Quận Sakyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10017",
+  "name": "Vườn biệt cung Shugakuin",
+  "area": "Quận Sakyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10018",
+  "name": "Lâu đài Nijo",
+  "area": "Quận Nakagyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10019",
+  "name": "Chùa Kiyomizu-dera",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10020",
+  "name": "Rengeo-in (Sanjusangendo)",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10021",
+  "name": "Chùa Tofuku-ji",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10022",
+  "name": "Đền Yasaka",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10023",
+  "name": "Khu Gion",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10024",
+  "name": "Phố cổ dốc Sanneizaka",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10025",
+  "name": "Bảo tàng Quốc gia Kyoto",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10026",
+  "name": "Kabuki tại nhà hát Minamiza",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10027",
+  "name": "Miyako Odori (nhà hát Gion Kobu Kaburenjo)",
+  "area": "Quận Higashiyama, thành phố Kyoto"
+ },
+ {
+  "id": "26-10028",
+  "name": "Shinshu Honbyo (chùa Higashi Hongan-ji)",
+  "area": "Quận Shimogyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10029",
+  "name": "Hongan-ji (chùa Nishi Hongan-ji)",
+  "area": "Quận Shimogyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10030",
+  "name": "Kyoogokoku-ji (chùa To-ji)",
+  "area": "Quận Minami, thành phố Kyoto"
+ },
+ {
+  "id": "26-10031",
+  "name": "Chùa Ryoan-ji",
+  "area": "Quận Ukyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10032",
+  "name": "Chùa Tenryu-ji",
+  "area": "Quận Ukyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10033",
+  "name": "Chùa Myoshin-ji",
+  "area": "Quận Ukyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10034",
+  "name": "Công viên trường quay Toei Kyoto",
+  "area": "Quận Ukyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10035",
+  "name": "Chùa Daigo-ji",
+  "area": "Quận Fushimi, thành phố Kyoto"
+ },
+ {
+  "id": "26-10036",
+  "name": "Chùa Saiho-ji (Koke-dera, chùa Rêu)",
+  "area": "Quận Nishikyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10037",
+  "name": "Biệt cung Katsura",
+  "area": "Quận Nishikyo, thành phố Kyoto"
+ },
+ {
+  "id": "26-10046",
+  "name": "Chùa Kannon-ji (Fukuchiyama)",
+  "area": "Thành phố Fukuchiyama"
+ },
+ {
+  "id": "26-10064",
+  "name": "Lễ hội mùa thu đền Nukata Ichinomiya",
+  "area": "Thành phố Fukuchiyama"
+ },
+ {
+  "id": "26-10112",
+  "name": "Công viên cổ mộ Kisaichi Maruyama",
+  "area": "Thành phố Ayabe"
+ },
+ {
+  "id": "26-10177",
+  "name": "Dải cát Amanohashidate",
+  "area": "Thành phố Miyazu"
+ },
+ {
+  "id": "26-10196",
+  "name": "Đền Shinomura Hachimangu",
+  "area": "Thành phố Kameoka"
+ },
+ {
+  "id": "26-10197",
+  "name": "Đền Izumo Daijingu",
+  "area": "Thành phố Kameoka"
+ },
+ {
+  "id": "26-10242",
+  "name": "Thác Kamodani",
+  "area": "Thành phố Joyo"
+ },
+ {
+  "id": "26-10252",
+  "name": "Đại lễ thường niên đền Muko",
+  "area": "Thành phố Muko"
+ },
+ {
+  "id": "26-10266",
+  "name": "Đền Nagaoka Tenmangu",
+  "area": "Thành phố Nagaokakyo"
+ },
+ {
+  "id": "26-10271",
+  "name": "Công viên lâu đài Shoryuji",
+  "area": "Thành phố Nagaokakyo"
+ },
+ {
+  "id": "26-10283",
+  "name": "Đền Iwashimizu Hachimangu",
+  "area": "Thành phố Yawata"
+ },
+ {
+  "id": "26-10333",
+  "name": "Cao nguyên Ikari",
+  "area": "Thành phố Kyotango"
+ },
+ {
+  "id": "26-10369",
+  "name": "Làng mái tranh Kitamura, Miyama",
+  "area": "Thị trấn Miyama, thành phố Nantan"
+ }
+]

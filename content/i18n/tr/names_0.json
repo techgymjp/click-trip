@@ -1,0 +1,2502 @@
+[
+ {
+  "id": "01-10001",
+  "name": "Sapporo Kar Festivali",
+  "area": "Chuo bölgesi, Sapporo şehri"
+ },
+ {
+  "id": "01-10002",
+  "name": "Odori Parkı",
+  "area": "Chuo bölgesi, Sapporo şehri"
+ },
+ {
+  "id": "01-10003",
+  "name": "Sapporo Ramen",
+  "area": "Chuo bölgesi, Sapporo şehri"
+ },
+ {
+  "id": "01-10004",
+  "name": "Ishikari Nehri",
+  "area": "Kita bölgesi ve Higashi bölgesi, Sapporo şehri; Ishikari şehri; Tobetsu kasabası"
+ },
+ {
+  "id": "01-10005",
+  "name": "Bira Bahçesinde Bira ve Cengiz Han Kuzu Barbekü",
+  "area": "Higashi bölgesi, Sapporo şehri"
+ },
+ {
+  "id": "01-10006",
+  "name": "Moerenuma Parkı",
+  "area": "Higashi bölgesi, Sapporo şehri"
+ },
+ {
+  "id": "01-10007",
+  "name": "Hakodate Dağı'ndan Hakodate'nin Gece Manzarası",
+  "area": "Hakodate şehri"
+ },
+ {
+  "id": "01-10008",
+  "name": "Hakodate Motomachi ve Suehirocho Tarihî Sokakları",
+  "area": "Hakodate şehri"
+ },
+ {
+  "id": "01-10009",
+  "name": "Goryokaku Kalesi",
+  "area": "Hakodate şehri"
+ },
+ {
+  "id": "01-10010",
+  "name": "Asahiyama Hayvanat Bahçesi",
+  "area": "Asahikawa şehri"
+ },
+ {
+  "id": "01-10011",
+  "name": "Kushiro Bataklığı'nın Mançurya Turnaları",
+  "area": "Kushiro şehri"
+ },
+ {
+  "id": "01-10012",
+  "name": "Akan Gölü ve Çevresindeki Göller",
+  "area": "Kushiro şehri"
+ },
+ {
+  "id": "01-10013",
+  "name": "Kushiro Bataklığı",
+  "area": "Kushiro şehri ve çevredeki kasaba ve köyler"
+ },
+ {
+  "id": "01-10014",
+  "name": "Ohotsk Kıyısının Sürüklenen Buzları",
+  "area": "Monbetsu şehri"
+ },
+ {
+  "id": "01-10015",
+  "name": "Shikotsu Gölü",
+  "area": "Chitose şehri"
+ },
+ {
+  "id": "01-10016",
+  "name": "Noboribetsu Kaplıcaları ve Jigokudani (Cehennem Vadisi)",
+  "area": "Noboribetsu şehri"
+ },
+ {
+  "id": "01-10017",
+  "name": "Onuma Gölü",
+  "area": "Nanae kasabası"
+ },
+ {
+  "id": "01-10018",
+  "name": "Komagatake Dağı (Hokkaido Komagatake)",
+  "area": "Shikabe kasabası"
+ },
+ {
+  "id": "01-10019",
+  "name": "Yotei Dağı",
+  "area": "Kyogoku kasabası"
+ },
+ {
+  "id": "01-10020",
+  "name": "Uryunuma Sulak Alanı",
+  "area": "Uryu kasabası"
+ },
+ {
+  "id": "01-10021",
+  "name": "Sounkyo Boğazı",
+  "area": "Kamikawa kasabası"
+ },
+ {
+  "id": "01-10022",
+  "name": "Daisetsuzan Dağları",
+  "area": "Higashikawa kasabası"
+ },
+ {
+  "id": "01-10023",
+  "name": "Biei Tepelerinin Kırsal Manzarası",
+  "area": "Biei kasabası"
+ },
+ {
+  "id": "01-10024",
+  "name": "Tokachidake Sıradağları",
+  "area": "Kamifurano kasabası"
+ },
+ {
+  "id": "01-10025",
+  "name": "Teshio Nehri",
+  "area": "Otoineppu köyü, Nakagawa kasabası, Teshio kasabası ve Horonobe kasabası"
+ },
+ {
+  "id": "01-10026",
+  "name": "Sarobetsu Ovası",
+  "area": "Toyotomi kasabası ve Horonobe kasabası"
+ },
+ {
+  "id": "01-10027",
+  "name": "Rebun Adası'nın Alpin Bitki Toplulukları",
+  "area": "Rebun kasabası"
+ },
+ {
+  "id": "01-10028",
+  "name": "Rishiri Dağı",
+  "area": "Rishiri kasabası"
+ },
+ {
+  "id": "01-10029",
+  "name": "Shari Dağı",
+  "area": "Shari kasabası"
+ },
+ {
+  "id": "01-10030",
+  "name": "Shiretoko Beş Gölü",
+  "area": "Shari kasabası"
+ },
+ {
+  "id": "01-10031",
+  "name": "Shiretoko Yarımadası Kıyıları",
+  "area": "Shari kasabası, Shibetsu kasabası ve Rausu kasabası"
+ },
+ {
+  "id": "01-10032",
+  "name": "Toya Gölü",
+  "area": "Sobetsu kasabası ve Toyako kasabası"
+ },
+ {
+  "id": "01-10033",
+  "name": "Kiritappu Sulak Alanı",
+  "area": "Hamanaka kasabası"
+ },
+ {
+  "id": "01-10034",
+  "name": "Mashu Gölü",
+  "area": "Teshikaga kasabası"
+ },
+ {
+  "id": "01-10035",
+  "name": "Kussharo Gölü",
+  "area": "Teshikaga kasabası"
+ },
+ {
+  "id": "02-10002",
+  "name": "Sannai-Maruyama Arkeolojik Alanı",
+  "area": "Aomori şehri"
+ },
+ {
+  "id": "02-10003",
+  "name": "Sukayu Kaplıcaları Hiba Ahşabından Sennin-buro Hamamı",
+  "area": "Aomori şehri"
+ },
+ {
+  "id": "02-10004",
+  "name": "Hakkoda Dağları",
+  "area": "Aomori şehri"
+ },
+ {
+  "id": "02-10005",
+  "name": "Hakkoda Dağları'nın Kar Canavarları (Kırağı Kaplı Ağaçlar)",
+  "area": "Aomori şehri"
+ },
+ {
+  "id": "02-10014",
+  "name": "Moya Yaylası Kozmos Festivali",
+  "area": "Aomori şehri"
+ },
+ {
+  "id": "02-10050",
+  "name": "Iwaki Dağı",
+  "area": "Hirosaki şehri"
+ },
+ {
+  "id": "02-10051",
+  "name": "Hirosaki Kalesi'nin Kiraz Çiçekleri",
+  "area": "Hirosaki şehri"
+ },
+ {
+  "id": "02-10059",
+  "name": "Iwaki Yaylası",
+  "area": "Hirosaki şehri"
+ },
+ {
+  "id": "02-10060",
+  "name": "Iwakiyama Tapınağı",
+  "area": "Hirosaki şehri"
+ },
+ {
+  "id": "02-10092",
+  "name": "Kabushima Adası'nın Kara Kuyruklu Martıları",
+  "area": "Hachinohe şehri"
+ },
+ {
+  "id": "02-10101",
+  "name": "Ne Kalesi Tarihî Alanı Festivali",
+  "area": "Hachinohe şehri"
+ },
+ {
+  "id": "02-10123",
+  "name": "Narawazu Dağı",
+  "area": "Nango bölgesi, Hachinohe şehri"
+ },
+ {
+  "id": "02-10139",
+  "name": "Josen-ji Tapınağı",
+  "area": "Kuroishi şehri"
+ },
+ {
+  "id": "02-10155",
+  "name": "Kanagi Kiraz Çiçeği Festivali",
+  "area": "Goshogawara şehri"
+ },
+ {
+  "id": "02-10159",
+  "name": "Jusan Gölü",
+  "area": "Goshogawara şehri"
+ },
+ {
+  "id": "02-10170",
+  "name": "Towada Gölü",
+  "area": "Towada şehri"
+ },
+ {
+  "id": "02-10171",
+  "name": "Tsuta Kaplıcaları Kaynak Başı Hamamı",
+  "area": "Towada şehri"
+ },
+ {
+  "id": "02-10212",
+  "name": "Osorezan Dağı Kutsal Alanı ve Hamamları",
+  "area": "Mutsu şehri"
+ },
+ {
+  "id": "02-10217",
+  "name": "Mutsu Kiraz Çiçeği Festivali",
+  "area": "Mutsu şehri"
+ },
+ {
+  "id": "02-10218",
+  "name": "Mutsu Yatate Kaplıcaları",
+  "area": "Mutsu şehri"
+ },
+ {
+  "id": "02-10227",
+  "name": "Ishigami Kaplıcaları",
+  "area": "Mutsu şehri"
+ },
+ {
+  "id": "02-10232",
+  "name": "Tonami Kaplıcaları",
+  "area": "Mutsu şehri"
+ },
+ {
+  "id": "02-10233",
+  "name": "Yunokawa Kaplıca Köyü",
+  "area": "Mutsu şehri"
+ },
+ {
+  "id": "02-10244",
+  "name": "Bense Sulak Alanı",
+  "area": "Tsugaru şehri"
+ },
+ {
+  "id": "02-10253",
+  "name": "Hirataki-numa Parkı",
+  "area": "Tsugaru şehri"
+ },
+ {
+  "id": "02-10260",
+  "name": "Saruka Tapınağı Hasat Ayı Festivali",
+  "area": "Hirakawa şehri"
+ },
+ {
+  "id": "02-10262",
+  "name": "Kotobe Kaplıcaları",
+  "area": "Hirakawa şehri"
+ },
+ {
+  "id": "02-10267",
+  "name": "Ikarigaseki Kaplıcaları",
+  "area": "Hirakawa şehri"
+ },
+ {
+  "id": "02-10271",
+  "name": "Yogoshiyama Kaplıcaları",
+  "area": "Hiranai kasabası"
+ },
+ {
+  "id": "02-10282",
+  "name": "Yomogi Kaplıcaları",
+  "area": "Yomogita köyü"
+ },
+ {
+  "id": "02-10288",
+  "name": "Kanranzan Parkı",
+  "area": "Sotogahama kasabası"
+ },
+ {
+  "id": "02-10298",
+  "name": "Ajigasawa Kogen Kaplıcaları",
+  "area": "Ajigasawa kasabası"
+ },
+ {
+  "id": "02-10302",
+  "name": "Shirahachimangu Tapınağı Büyük Festivali",
+  "area": "Ajigasawa kasabası"
+ },
+ {
+  "id": "02-10303",
+  "name": "Ajigasawa Kaplıcaları",
+  "area": "Ajigasawa kasabası"
+ },
+ {
+  "id": "02-10309",
+  "name": "Enkaku-ji Tapınağı",
+  "area": "Fukaura kasabası"
+ },
+ {
+  "id": "02-10311",
+  "name": "Yukiaizaki Sahili",
+  "area": "Fukaura kasabası"
+ },
+ {
+  "id": "02-10314",
+  "name": "Juniko (On İki Göl) Parkı",
+  "area": "Fukaura kasabası"
+ },
+ {
+  "id": "02-10316",
+  "name": "Senjojiki Sahili",
+  "area": "Fukaura kasabası"
+ },
+ {
+  "id": "02-10317",
+  "name": "Omagoshi Sahili",
+  "area": "Fukaura kasabası"
+ },
+ {
+  "id": "02-10321",
+  "name": "Kasose Sahili",
+  "area": "Fukaura kasabası"
+ },
+ {
+  "id": "02-10323",
+  "name": "Shirakami Dağları'nın Kayın Ormanları",
+  "area": "Nishimeya köyü ve diğer bölgeler"
+ },
+ {
+  "id": "02-10329",
+  "name": "Anmon Şelalesi",
+  "area": "Nishimeya köyü"
+ },
+ {
+  "id": "02-10342",
+  "name": "Itayanagi Elma Bahçeleri",
+  "area": "Itayanagi kasabası"
+ },
+ {
+  "id": "02-10397",
+  "name": "Tohoku Kasabası Kiraz Çiçeği Festivali",
+  "area": "Tohoku kasabası"
+ },
+ {
+  "id": "02-10413",
+  "name": "Shimoda Parkı",
+  "area": "Oirase kasabası"
+ },
+ {
+  "id": "02-10431",
+  "name": "Hotokegaura Sahili",
+  "area": "Sai köyü"
+ },
+ {
+  "id": "02-10434",
+  "name": "Gankake Parkı",
+  "area": "Sai köyü"
+ },
+ {
+  "id": "02-10443",
+  "name": "Makiba Kaplıcaları",
+  "area": "Gonohe kasabası"
+ },
+ {
+  "id": "02-10447",
+  "name": "Kuraishi Kaplıcaları",
+  "area": "Gonohe kasabası"
+ },
+ {
+  "id": "02-10449",
+  "name": "Miroku Şelalesi",
+  "area": "Takko kasabası"
+ },
+ {
+  "id": "02-10470",
+  "name": "Hashikami Sahili",
+  "area": "Hashikami kasabası"
+ },
+ {
+  "id": "02-10471",
+  "name": "Hashikami Dağı",
+  "area": "Hashikami kasabası"
+ },
+ {
+  "id": "02-10473",
+  "name": "Terashita Kannon Yıllık Festivali",
+  "area": "Hashikami kasabası"
+ },
+ {
+  "id": "02-10479",
+  "name": "Nozawa Kaplıcaları (Shingo Köyü)",
+  "area": "Shingo köyü"
+ },
+ {
+  "id": "03-10001",
+  "name": "Morioka'nın Wanko Sobası",
+  "area": "Morioka şehri"
+ },
+ {
+  "id": "03-10002",
+  "name": "Gando Gölü",
+  "area": "Tamayama bölgesi, Morioka şehri"
+ },
+ {
+  "id": "03-10030",
+  "name": "Morioka Gosho Gölü Festivali",
+  "area": "Morioka şehri"
+ },
+ {
+  "id": "03-10038",
+  "name": "Kitakami Nehri",
+  "area": "Morioka, Hanamaki, Kitakami, Ichinoseki, Oshu ve Takizawa şehirleri ile çevredeki kasabalar"
+ },
+ {
+  "id": "03-10039",
+  "name": "Jodogahama Plajı",
+  "area": "Miyako şehri"
+ },
+ {
+  "id": "03-10041",
+  "name": "Hayachine Dağı",
+  "area": "Miyako şehri"
+ },
+ {
+  "id": "03-10042",
+  "name": "Kuzakai Yaylası",
+  "area": "Miyako şehri"
+ },
+ {
+  "id": "03-10072",
+  "name": "Goishi Kaplıcaları",
+  "area": "Ofunato şehri"
+ },
+ {
+  "id": "03-10074",
+  "name": "Hanamaki Kaplıca Köyü",
+  "area": "Hanamaki şehri"
+ },
+ {
+  "id": "03-10113",
+  "name": "Kitakami Tenshochi Parkı'nın Kiraz Çiçekleri",
+  "area": "Kitakami şehri"
+ },
+ {
+  "id": "03-10115",
+  "name": "Geto Kogen Festivali (Taze Yeşillik ve Sonbahar Yaprakları)",
+  "area": "Kitakami şehri"
+ },
+ {
+  "id": "03-10120",
+  "name": "Geto Kogen Kaplıca Köyü",
+  "area": "Kitakami şehri"
+ },
+ {
+  "id": "03-10128",
+  "name": "Kuji Sahili",
+  "area": "Kuji şehri"
+ },
+ {
+  "id": "03-10136",
+  "name": "Hiraniwa Yaylası Açelya Festivali",
+  "area": "Kuji şehri"
+ },
+ {
+  "id": "03-10148",
+  "name": "Fukusen-ji Tapınağı",
+  "area": "Tono şehri"
+ },
+ {
+  "id": "03-10164",
+  "name": "Yugendo Mağarası",
+  "area": "Ichinoseki şehri"
+ },
+ {
+  "id": "03-10166",
+  "name": "Sukawa Kogen Kaplıcaları",
+  "area": "Ichinoseki şehri"
+ },
+ {
+  "id": "03-10173",
+  "name": "Sukawa Dağı (Kurikoma Dağı)",
+  "area": "Ichinoseki şehri"
+ },
+ {
+  "id": "03-10178",
+  "name": "Murone Dağı",
+  "area": "Ichinoseki şehri"
+ },
+ {
+  "id": "03-10192",
+  "name": "Hirota Yarımadası Bereketli Av Festivali",
+  "area": "Rikuzentakata şehri"
+ },
+ {
+  "id": "03-10198",
+  "name": "Hikami ve Amaterumioya Tapınakları Ortak Büyük Festivali",
+  "area": "Rikuzentakata şehri"
+ },
+ {
+  "id": "03-10217",
+  "name": "Basenkyo Boğazı",
+  "area": "Ninohe şehri"
+ },
+ {
+  "id": "03-10220",
+  "name": "Kindaichi Kaplıca Köyü",
+  "area": "Ninohe şehri"
+ },
+ {
+  "id": "03-10226",
+  "name": "Tendai-ji Tapınağı'nda Joboji Festivali",
+  "area": "Ninohe şehri"
+ },
+ {
+  "id": "03-10228",
+  "name": "Orizume Dağı",
+  "area": "Ninohe şehri"
+ },
+ {
+  "id": "03-10229",
+  "name": "Iwate Dağı",
+  "area": "Hachimantai şehri"
+ },
+ {
+  "id": "03-10230",
+  "name": "Hachimantai Platosu",
+  "area": "Hachimantai şehri"
+ },
+ {
+  "id": "03-10235",
+  "name": "Matsukawa Kaplıca Köyü",
+  "area": "Hachimantai şehri"
+ },
+ {
+  "id": "03-10236",
+  "name": "Hachimantai Kaplıca Köyü",
+  "area": "Hachimantai şehri"
+ },
+ {
+  "id": "03-10237",
+  "name": "Shin-Appi Kaplıcaları",
+  "area": "Hachimantai şehri"
+ },
+ {
+  "id": "03-10259",
+  "name": "Isawa Kalesi Kalıntıları",
+  "area": "Mizusawa bölgesi, Oshu şehri"
+ },
+ {
+  "id": "03-10262",
+  "name": "Shobo-ji Tapınağı",
+  "area": "Mizusawa bölgesi, Oshu şehri"
+ },
+ {
+  "id": "03-10298",
+  "name": "Kurakake Dağı",
+  "area": "Takizawa şehri"
+ },
+ {
+  "id": "03-10310",
+  "name": "Kotobuki Parkı",
+  "area": "Shizukuishi kasabası"
+ },
+ {
+  "id": "03-10319",
+  "name": "Gosho Gölü Bölge Parkı Oyun Alanı",
+  "area": "Shizukuishi kasabası"
+ },
+ {
+  "id": "03-10338",
+  "name": "Kuzumaki Kogen Çiftliği Festivali",
+  "area": "Kuzumaki kasabası"
+ },
+ {
+  "id": "03-10341",
+  "name": "Kuroishi Kaplıcaları (Iwate Kasabası)",
+  "area": "Iwate kasabası"
+ },
+ {
+  "id": "03-10360",
+  "name": "Yahaba Kaplıca Köyü",
+  "area": "Yahaba kasabası"
+ },
+ {
+  "id": "03-10374",
+  "name": "Yumoto Kaplıcaları (Nishiwaga)",
+  "area": "Nishiwaga kasabası"
+ },
+ {
+  "id": "03-10375",
+  "name": "Yukawa Kaplıcaları",
+  "area": "Nishiwaga kasabası"
+ },
+ {
+  "id": "03-10376",
+  "name": "Sugo Kaplıcaları",
+  "area": "Nishiwaga kasabası"
+ },
+ {
+  "id": "03-10377",
+  "name": "Shigarai Kaplıcaları",
+  "area": "Nishiwaga kasabası"
+ },
+ {
+  "id": "03-10378",
+  "name": "Sawauchi Kogen Kaplıcaları",
+  "area": "Nishiwaga kasabası"
+ },
+ {
+  "id": "03-10390",
+  "name": "Mahiru Kaplıcaları",
+  "area": "Nishiwaga kasabası"
+ },
+ {
+  "id": "03-10409",
+  "name": "Chuson-ji Tapınağı Kasımpatı Festivali",
+  "area": "Hiraizumi kasabası"
+ },
+ {
+  "id": "03-10412",
+  "name": "Motsu-ji Tapınağı Süsen Festivali",
+  "area": "Hiraizumi kasabası"
+ },
+ {
+  "id": "03-10414",
+  "name": "Rokando Mağarası",
+  "area": "Sumita kasabası"
+ },
+ {
+  "id": "03-10424",
+  "name": "Namiita Fudo Şelalesi",
+  "area": "Otsuchi kasabası"
+ },
+ {
+  "id": "03-10425",
+  "name": "Horai Adası",
+  "area": "Otsuchi kasabası"
+ },
+ {
+  "id": "03-10426",
+  "name": "Shinyama Yaylası",
+  "area": "Otsuchi kasabası"
+ },
+ {
+  "id": "03-10431",
+  "name": "Yamada Hachimangu Tapınağı Festivali",
+  "area": "Yamada kasabası"
+ },
+ {
+  "id": "03-10440",
+  "name": "Ryusendo Mağarası",
+  "area": "Iwaizumi kasabası"
+ },
+ {
+  "id": "03-10441",
+  "name": "Hayasaka Yaylası",
+  "area": "Iwaizumi kasabası"
+ },
+ {
+  "id": "03-10476",
+  "name": "Goshono Jomon Parkı",
+  "area": "Ichinohe kasabası"
+ },
+ {
+  "id": "03-10480",
+  "name": "Okunakayama Kogen Kaplıcaları",
+  "area": "Ichinohe kasabası"
+ },
+ {
+  "id": "04-10001",
+  "name": "Sendai Tanabata Festivali",
+  "area": "Sendai şehri"
+ },
+ {
+  "id": "04-10002",
+  "name": "Naruko Boğazı",
+  "area": "Osaki şehri"
+ },
+ {
+  "id": "04-10003",
+  "name": "Naruko Kaplıcaları: Katanuma Gölü, Onsen Tapınağı ve Takinoyu",
+  "area": "Osaki şehri"
+ },
+ {
+  "id": "04-10004",
+  "name": "Zao'nun Kar Canavarları (Kırağı Kaplı Ağaçlar)",
+  "area": "Zao kasabası"
+ },
+ {
+  "id": "04-10005",
+  "name": "Zuigan-ji Tapınağı",
+  "area": "Matsushima kasabası"
+ },
+ {
+  "id": "04-10006",
+  "name": "Matsushima",
+  "area": "Matsushima kasabası"
+ },
+ {
+  "id": "05-10023",
+  "name": "Akita Kalesi Kalıntıları, Dış Surun Doğu Kapısı",
+  "area": "Akita şehri"
+ },
+ {
+  "id": "05-10048",
+  "name": "Hoshitsuji Tapınağı Daruma Festivali",
+  "area": "Akita şehri"
+ },
+ {
+  "id": "05-10056",
+  "name": "Taishoji Okesa Festivali",
+  "area": "Akita şehri"
+ },
+ {
+  "id": "05-10058",
+  "name": "Iwami Kaplıcaları",
+  "area": "Akita şehri"
+ },
+ {
+  "id": "05-10062",
+  "name": "Kainosawa Kaplıcaları",
+  "area": "Akita şehri"
+ },
+ {
+  "id": "05-10071",
+  "name": "Kuzey Akita'nın Kiritanpo Güveci",
+  "area": "Noshiro şehri"
+ },
+ {
+  "id": "05-10072",
+  "name": "Shirakami Dağları'nın Kayın Ormanları (Akita Tarafı)",
+  "area": "Noshiro şehri"
+ },
+ {
+  "id": "05-10111",
+  "name": "Ichozan Tapınağı ve Nanakura Tenmangu Tapınağı",
+  "area": "Noshiro şehri"
+ },
+ {
+  "id": "05-10113",
+  "name": "Sakura-zutsumi Nehir Kıyısı Parkı",
+  "area": "Noshiro şehri"
+ },
+ {
+  "id": "05-10122",
+  "name": "Okihake Tapınağı Teashi Kannon Festivali",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10127",
+  "name": "Kido Gorobe Tapınağı Hatsuuma Festivali",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10138",
+  "name": "Yokote Parkı Kiraz Çiçeği Festivali",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10144",
+  "name": "Kanazawa Parkı",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10163",
+  "name": "Sansho Tapınağı Bonten Festivali",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10165",
+  "name": "Manto Parkı Kiraz Çiçeği Festivali",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10183",
+  "name": "Yoshida Kalesi Kalıntıları",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10188",
+  "name": "Biwa-numa Göleti",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10195",
+  "name": "Kubizuka Tapınağı",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10212",
+  "name": "Hojiwake Tapınağı Kagura Salonu",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10237",
+  "name": "Nashinoki Parkı",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10247",
+  "name": "Mitsumata Kaplıcaları",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10253",
+  "name": "Sakura-tsuzumi Parkı",
+  "area": "Yokote şehri"
+ },
+ {
+  "id": "05-10270",
+  "name": "Otaki Kaplıcaları",
+  "area": "Odate şehri"
+ },
+ {
+  "id": "05-10292",
+  "name": "Oyasukyo Kaplıcaları",
+  "area": "Yuzawa şehri"
+ },
+ {
+  "id": "05-10294",
+  "name": "Doroyu Kaplıcaları",
+  "area": "Yuzawa şehri"
+ },
+ {
+  "id": "05-10295",
+  "name": "Kijiyama Kogen Kaplıcaları",
+  "area": "Yuzawa şehri"
+ },
+ {
+  "id": "05-10298",
+  "name": "Goshogake Kaplıcaları: Çamur Volkanları ve Geleneksel Şifa Banyoları",
+  "area": "Kazuno şehri"
+ },
+ {
+  "id": "05-10300",
+  "name": "Yuze Kaplıca Köyü",
+  "area": "Kazuno şehri"
+ },
+ {
+  "id": "05-10301",
+  "name": "Oyu Kaplıca Köyü",
+  "area": "Kazuno şehri"
+ },
+ {
+  "id": "05-10304",
+  "name": "Osarizawa Madeni Tarihî Alanı",
+  "area": "Kazuno şehri"
+ },
+ {
+  "id": "05-10317",
+  "name": "Chokai Dağı",
+  "area": "Yurihonjo şehri"
+ },
+ {
+  "id": "05-10318",
+  "name": "Ishizawa Boğazı",
+  "area": "Yurihonjo şehri"
+ },
+ {
+  "id": "05-10325",
+  "name": "Tsurumai Kaplıcaları",
+  "area": "Yurihonjo şehri"
+ },
+ {
+  "id": "05-10350",
+  "name": "Tensagi Şarap Şatosu",
+  "area": "Yurihonjo şehri"
+ },
+ {
+  "id": "05-10361",
+  "name": "Chokai Kogen Yurihara Festivali",
+  "area": "Yurihonjo şehri"
+ },
+ {
+  "id": "05-10368",
+  "name": "Kashiwa Kaplıcaları",
+  "area": "Yurihonjo şehri"
+ },
+ {
+  "id": "05-10370",
+  "name": "Taki Kaplıcaları",
+  "area": "Yurihonjo şehri"
+ },
+ {
+  "id": "05-10397",
+  "name": "Kowakubi Kaplıcaları",
+  "area": "Daisen şehri"
+ },
+ {
+  "id": "05-10426",
+  "name": "Nakazato Kaplıcaları",
+  "area": "Daisen şehri"
+ },
+ {
+  "id": "05-10435",
+  "name": "Hachimangu Tsuzureko Tapınağı Yıllık Festivali",
+  "area": "Kitaakita şehri"
+ },
+ {
+  "id": "05-10437",
+  "name": "Yunotai Kaplıcaları",
+  "area": "Kitaakita şehri"
+ },
+ {
+  "id": "05-10452",
+  "name": "Utto Kaplıcaları",
+  "area": "Kitaakita şehri"
+ },
+ {
+  "id": "05-10473",
+  "name": "Mototaki Şelalesi",
+  "area": "Nikaho şehri"
+ },
+ {
+  "id": "05-10474",
+  "name": "Naso no Shirataki Şelalesi",
+  "area": "Nikaho şehri"
+ },
+ {
+  "id": "05-10492",
+  "name": "Tamagawa Kaplıcaları",
+  "area": "Semboku şehri"
+ },
+ {
+  "id": "05-10493",
+  "name": "Nyuto Kaplıca Köyü",
+  "area": "Semboku şehri"
+ },
+ {
+  "id": "05-10507",
+  "name": "Kogen ve Mizusawa Kaplıca Bölgesi",
+  "area": "Semboku şehri"
+ },
+ {
+  "id": "05-10512",
+  "name": "Dakigaeri Boğazı Sonbahar Yaprakları Festivali",
+  "area": "Semboku şehri"
+ },
+ {
+  "id": "05-10516",
+  "name": "Tazawa Gölü",
+  "area": "Semboku şehri"
+ },
+ {
+  "id": "05-10522",
+  "name": "Towada Gölü (Akita Tarafı)",
+  "area": "Kosaka kasabası"
+ },
+ {
+  "id": "05-10539",
+  "name": "Fujisato Boğazı",
+  "area": "Fujisato kasabası"
+ },
+ {
+  "id": "05-10546",
+  "name": "Moritake Kaplıcaları",
+  "area": "Mitane kasabası"
+ },
+ {
+  "id": "05-10561",
+  "name": "Amako Kayası ve Shirataki Tapınağı",
+  "area": "Happo kasabası"
+ },
+ {
+  "id": "05-10565",
+  "name": "Tomeyama Kayın Ormanı",
+  "area": "Happo kasabası"
+ },
+ {
+  "id": "05-10575",
+  "name": "Shirataki Tapınağı Yıllık Festivali",
+  "area": "Happo kasabası"
+ },
+ {
+  "id": "06-10001",
+  "name": "Zao Kaplıcaları Asidik Kaynakları ve Halk Hamamları",
+  "area": "Yamagata şehri"
+ },
+ {
+  "id": "06-10002",
+  "name": "Yamagata Hanagasa Festivali",
+  "area": "Yamagata şehri"
+ },
+ {
+  "id": "06-10003",
+  "name": "Risshaku-ji Tapınağı (Yamadera)",
+  "area": "Yamagata şehri"
+ },
+ {
+  "id": "06-10004",
+  "name": "Dewa Sanzan Tapınağı",
+  "area": "Tsuruoka şehri"
+ },
+ {
+  "id": "06-10005",
+  "name": "Gassan Dağı",
+  "area": "Tsuruoka şehri"
+ },
+ {
+  "id": "06-10006",
+  "name": "Mogami Nehri",
+  "area": "Sakata şehri, Shonai kasabası ve Tozawa köyü"
+ },
+ {
+  "id": "06-10007",
+  "name": "Zao'nun Kar Canavarları (Kırağı Kaplı Ağaçlar)",
+  "area": "Kaminoyama şehri"
+ },
+ {
+  "id": "06-10008",
+  "name": "Ginzan Kaplıcaları Han Sokağı ve Halk Hamamları",
+  "area": "Obanazawa şehri"
+ },
+ {
+  "id": "06-10009",
+  "name": "Iide Dağı",
+  "area": "Oguni kasabası"
+ },
+ {
+  "id": "06-10010",
+  "name": "Chokai Dağı",
+  "area": "Yuza kasabası"
+ },
+ {
+  "id": "07-10001",
+  "name": "Wakamatsu Kalesi (Tsuruga-jo)",
+  "area": "Aizuwakamatsu şehri"
+ },
+ {
+  "id": "07-10002",
+  "name": "Iide Dağı",
+  "area": "Kitakata şehri"
+ },
+ {
+  "id": "07-10003",
+  "name": "Soma Nomaoi",
+  "area": "Minamisoma şehri"
+ },
+ {
+  "id": "07-10004",
+  "name": "Ouchi-juku",
+  "area": "Shimogo kasabası"
+ },
+ {
+  "id": "07-10005",
+  "name": "Sanjo Şelalesi",
+  "area": "Hinoemata köyü"
+ },
+ {
+  "id": "07-10006",
+  "name": "Ozegahara Bataklığı",
+  "area": "Hinoemata köyü"
+ },
+ {
+  "id": "07-10007",
+  "name": "Urabandai Gölleri",
+  "area": "Kitashiobara köyü ve Inawashiro kasabası"
+ },
+ {
+  "id": "07-10008",
+  "name": "Oguni-numa Bataklığı",
+  "area": "Kitashiobara köyü"
+ },
+ {
+  "id": "07-10009",
+  "name": "Miharu Takizakura (Şelale Kiraz Ağacı)",
+  "area": "Miharu kasabası"
+ },
+ {
+  "id": "08-10001",
+  "name": "Kairaku-en Bahçesi",
+  "area": "Mito şehri"
+ },
+ {
+  "id": "08-10008",
+  "name": "Mito Şehir Orman Parkı",
+  "area": "Mito şehri"
+ },
+ {
+  "id": "08-10010",
+  "name": "Mito Şehir Botanik Parkı",
+  "area": "Mito şehri"
+ },
+ {
+  "id": "08-10014",
+  "name": "Mito Komon Festivali",
+  "area": "Mito şehri"
+ },
+ {
+  "id": "08-10021",
+  "name": "Kamine Parkı",
+  "area": "Hitachi şehri"
+ },
+ {
+  "id": "08-10033",
+  "name": "Yokappe Festivali",
+  "area": "Hitachi şehri"
+ },
+ {
+  "id": "08-10034",
+  "name": "Hitachi Sonbahar Festivali",
+  "area": "Hitachi şehri"
+ },
+ {
+  "id": "08-10038",
+  "name": "Hitachi Limanı Festivali",
+  "area": "Hitachi şehri"
+ },
+ {
+  "id": "08-10040",
+  "name": "Kasumigaura Genel Parkı",
+  "area": "Tsuchiura şehri"
+ },
+ {
+  "id": "08-10041",
+  "name": "Kijo Parkı (Tsuchiura Kalesi Kalıntıları)",
+  "area": "Tsuchiura şehri"
+ },
+ {
+  "id": "08-10042",
+  "name": "Tsuchiura Kiraz Çiçeği Festivali",
+  "area": "Tsuchiura şehri"
+ },
+ {
+  "id": "08-10044",
+  "name": "Yabusame Festivali (Atlı Okçuluk)",
+  "area": "Tsuchiura şehri"
+ },
+ {
+  "id": "08-10048",
+  "name": "Koga Genel Parkı",
+  "area": "Koga şehri"
+ },
+ {
+  "id": "08-10060",
+  "name": "Ishioka Meyve Bahçeleri",
+  "area": "Ishioka şehri"
+ },
+ {
+  "id": "08-10071",
+  "name": "Ryugasaki Gion Festivali",
+  "area": "Ryugasaki şehri"
+ },
+ {
+  "id": "08-10079",
+  "name": "Shimotsuma Sanuma Kiraz Çiçeği Festivali",
+  "area": "Shimotsuma şehri"
+ },
+ {
+  "id": "08-10087",
+  "name": "Daiho Hachimangu Tapınağı Yeni Yıl Ziyareti",
+  "area": "Shimotsuma şehri"
+ },
+ {
+  "id": "08-10089",
+  "name": "Yoshino Parkı",
+  "area": "Joso şehri"
+ },
+ {
+  "id": "08-10095",
+  "name": "Ryujin Boğazı Sonbahar Yaprakları Festivali",
+  "area": "Hitachiota şehri"
+ },
+ {
+  "id": "08-10099",
+  "name": "Ota Festivali",
+  "area": "Hitachiota şehri"
+ },
+ {
+  "id": "08-10101",
+  "name": "Hananuki Boğazı",
+  "area": "Takahagi şehri"
+ },
+ {
+  "id": "08-10103",
+  "name": "Takahagi Kiraz Çiçeği Festivali",
+  "area": "Takahagi şehri"
+ },
+ {
+  "id": "08-10104",
+  "name": "Takahagi Festivali",
+  "area": "Takahagi şehri"
+ },
+ {
+  "id": "08-10107",
+  "name": "Hanazono Boğazı",
+  "area": "Kitaibaraki şehri"
+ },
+ {
+  "id": "08-10110",
+  "name": "Izura Sahili",
+  "area": "Kitaibaraki şehri"
+ },
+ {
+  "id": "08-10116",
+  "name": "Kasama Inari Tapınağı",
+  "area": "Kasama şehri"
+ },
+ {
+  "id": "08-10125",
+  "name": "Kasama Sanat Ormanı Parkı",
+  "area": "Kasama şehri"
+ },
+ {
+  "id": "08-10128",
+  "name": "Kitayama Parkı Kiraz Çiçeği Festivali",
+  "area": "Kasama şehri"
+ },
+ {
+  "id": "08-10133",
+  "name": "Yasaka Tapınağı Yıllık Festivali (Toride)",
+  "area": "Toride şehri"
+ },
+ {
+  "id": "08-10134",
+  "name": "Tsukuba Dağı",
+  "area": "Tsukuba şehri"
+ },
+ {
+  "id": "08-10138",
+  "name": "Tsukuba Botanik Bahçesi",
+  "area": "Tsukuba şehri"
+ },
+ {
+  "id": "08-10142",
+  "name": "Tsukuba Şakayık Bahçesi",
+  "area": "Tsukuba şehri"
+ },
+ {
+  "id": "08-10146",
+  "name": "Tsukubasan Tapınağı Yeni Yıl Ziyareti",
+  "area": "Tsukuba şehri"
+ },
+ {
+  "id": "08-10147",
+  "name": "Hitachi Sahil Parkı",
+  "area": "Hitachinaka şehri"
+ },
+ {
+  "id": "08-10156",
+  "name": "Hitachinaka Festivali",
+  "area": "Hitachinaka şehri"
+ },
+ {
+  "id": "08-10160",
+  "name": "Kashima Jingu Tapınağı",
+  "area": "Kashima şehri"
+ },
+ {
+  "id": "08-10161",
+  "name": "Shiosai Hamanasu Parkı",
+  "area": "Kashima şehri"
+ },
+ {
+  "id": "08-10173",
+  "name": "Kashima Festivali",
+  "area": "Kashima şehri"
+ },
+ {
+  "id": "08-10180",
+  "name": "Ryujin Boğazı",
+  "area": "Hitachiota şehri, Daigo kasabası ve Hitachiomiya şehri"
+ },
+ {
+  "id": "08-10187",
+  "name": "Yasuragi no Sato Parkı",
+  "area": "Hitachiomiya şehri"
+ },
+ {
+  "id": "08-10192",
+  "name": "Ibaraki İl Botanik Bahçesi",
+  "area": "Naka şehri"
+ },
+ {
+  "id": "08-10225",
+  "name": "Amabiki Kannon Tapınağı (Rakuho-ji)",
+  "area": "Sakuragawa şehri"
+ },
+ {
+  "id": "08-10228",
+  "name": "Sakuragawa Kiraz Çiçeği Festivali",
+  "area": "Sakuragawa şehri"
+ },
+ {
+  "id": "08-10229",
+  "name": "Makabe Gion Festivali",
+  "area": "Sakuragawa şehri"
+ },
+ {
+  "id": "08-10232",
+  "name": "Minato Parkı (Kashima Limanı)",
+  "area": "Kamisu şehri"
+ },
+ {
+  "id": "08-10236",
+  "name": "Kamisu Tanabata Festivali",
+  "area": "Kamisu şehri"
+ },
+ {
+  "id": "08-10238",
+  "name": "Kirasse Festivali",
+  "area": "Kamisu şehri"
+ },
+ {
+  "id": "08-10241",
+  "name": "Kamisu Kiraz Çiçeği Festivali",
+  "area": "Kamisu şehri"
+ },
+ {
+  "id": "08-10245",
+  "name": "Otake Sahili Hokota Plajı",
+  "area": "Hokota şehri"
+ },
+ {
+  "id": "08-10255",
+  "name": "Oarai Sahili",
+  "area": "Oarai kasabası"
+ },
+ {
+  "id": "08-10272",
+  "name": "Tokai Festivali",
+  "area": "Tokai köyü"
+ },
+ {
+  "id": "08-10275",
+  "name": "Fukuroda Şelalesi",
+  "area": "Daigo kasabası"
+ },
+ {
+  "id": "08-10277",
+  "name": "Shinrin no Onsen (Orman Kaplıcası)",
+  "area": "Daigo kasabası"
+ },
+ {
+  "id": "08-10280",
+  "name": "Cha no Sato Parkı (Çay Köyü Parkı)",
+  "area": "Daigo kasabası"
+ },
+ {
+  "id": "09-10001",
+  "name": "Rinno-ji Tapınağı Taiyuin Türbesi",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10002",
+  "name": "Nikko Toshogu Tapınağı",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10003",
+  "name": "Unryu Boğazı Donmuş Şelaleleri",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10004",
+  "name": "Nikko Sedir Yolu",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10005",
+  "name": "Kegon Şelalesi",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10006",
+  "name": "Chuzenji Gölü",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10007",
+  "name": "Kinunuma Bataklığı",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10008",
+  "name": "Senjogahara Bataklığı",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10009",
+  "name": "Nantai Dağı",
+  "area": "Nikko şehri"
+ },
+ {
+  "id": "09-10010",
+  "name": "Nasu Yumoto Kaplıcaları'nda Shika-no-Yu Hamamı",
+  "area": "Nasu kasabası"
+ },
+ {
+  "id": "10-10009",
+  "name": "Akagi Kaplıcaları",
+  "area": "Maebashi şehri"
+ },
+ {
+  "id": "10-10036",
+  "name": "Takasaki Kannonyama",
+  "area": "Takasaki şehri"
+ },
+ {
+  "id": "10-10037",
+  "name": "Shorinzan Daruma-ji Tapınağı",
+  "area": "Takasaki şehri"
+ },
+ {
+  "id": "10-10045",
+  "name": "Aimagawa Kaplıcaları",
+  "area": "Takasaki şehri"
+ },
+ {
+  "id": "10-10046",
+  "name": "Kamezawa Kaplıcaları",
+  "area": "Takasaki şehri"
+ },
+ {
+  "id": "10-10052",
+  "name": "Minowa Kalesi Kalıntıları",
+  "area": "Takasaki şehri"
+ },
+ {
+  "id": "10-10053",
+  "name": "Narusawa Gölü",
+  "area": "Takasaki şehri"
+ },
+ {
+  "id": "10-10055",
+  "name": "Misato Shibazakura Parkı",
+  "area": "Takasaki şehri"
+ },
+ {
+  "id": "10-10071",
+  "name": "Haruna Gölü",
+  "area": "Takasaki şehri"
+ },
+ {
+  "id": "10-10106",
+  "name": "Minami Parkı (Kiryu)",
+  "area": "Kiryu şehri"
+ },
+ {
+  "id": "10-10124",
+  "name": "Yamakami Kalesi Kalıntıları Parkı",
+  "area": "Kiryu şehri"
+ },
+ {
+  "id": "10-10130",
+  "name": "Nashiki Kaplıcaları",
+  "area": "Kiryu şehri"
+ },
+ {
+  "id": "10-10152",
+  "name": "Yoju-ji Tapınağı",
+  "area": "Isesaki şehri"
+ },
+ {
+  "id": "10-10167",
+  "name": "Kanayama Kalesi Kalıntıları Ziyaretçi Merkezi",
+  "area": "Ota şehri"
+ },
+ {
+  "id": "10-10179",
+  "name": "Daikei-ji Tapınağı",
+  "area": "Ota şehri"
+ },
+ {
+  "id": "10-10180",
+  "name": "Yabuzuka Kaplıcaları",
+  "area": "Ota şehri"
+ },
+ {
+  "id": "10-10206",
+  "name": "Oigami Kaplıcaları",
+  "area": "Numata şehri"
+ },
+ {
+  "id": "10-10207",
+  "name": "Fukiware Şelalesi",
+  "area": "Numata şehri"
+ },
+ {
+  "id": "10-10210",
+  "name": "Sukai Dağı",
+  "area": "Numata şehri"
+ },
+ {
+  "id": "10-10226",
+  "name": "Morin-ji Tapınağı",
+  "area": "Tatebayashi şehri"
+ },
+ {
+  "id": "10-10242",
+  "name": "Ikaho Kaplıcaları",
+  "area": "Shibukawa şehri"
+ },
+ {
+  "id": "10-10258",
+  "name": "Onogami Kaplıcaları",
+  "area": "Shibukawa şehri"
+ },
+ {
+  "id": "10-10262",
+  "name": "Shiroi-juku",
+  "area": "Shibukawa şehri"
+ },
+ {
+  "id": "10-10265",
+  "name": "Shikishima Kaplıcaları",
+  "area": "Shibukawa şehri"
+ },
+ {
+  "id": "10-10280",
+  "name": "Takenuma Göleti",
+  "area": "Fujioka şehri"
+ },
+ {
+  "id": "10-10288",
+  "name": "Sakurayama Parkı",
+  "area": "Fujioka şehri"
+ },
+ {
+  "id": "10-10289",
+  "name": "Kanna Gölü",
+  "area": "Fujioka şehri"
+ },
+ {
+  "id": "10-10290",
+  "name": "Yashio Kaplıcaları",
+  "area": "Fujioka şehri"
+ },
+ {
+  "id": "10-10303",
+  "name": "Nyu Gölü",
+  "area": "Tomioka şehri"
+ },
+ {
+  "id": "10-10308",
+  "name": "Myogi Dağı",
+  "area": "Tomioka şehri"
+ },
+ {
+  "id": "10-10314",
+  "name": "Isobe Kaplıcaları",
+  "area": "Annaka şehri"
+ },
+ {
+  "id": "10-10318",
+  "name": "Kirizumi Kaplıcaları",
+  "area": "Annaka şehri"
+ },
+ {
+  "id": "10-10342",
+  "name": "Konaka Otaki Şelalesi",
+  "area": "Midori şehri"
+ },
+ {
+  "id": "10-10360",
+  "name": "Funao Şelalesi",
+  "area": "Yoshioka kasabası"
+ },
+ {
+  "id": "10-10403",
+  "name": "Shima Kaplıcaları",
+  "area": "Nakanojo kasabası"
+ },
+ {
+  "id": "10-10404",
+  "name": "Shiriyaki Kaplıcaları Doğal Nehir Banyosu",
+  "area": "Nakanojo kasabası"
+ },
+ {
+  "id": "10-10405",
+  "name": "Sawatari Kaplıcaları",
+  "area": "Nakanojo kasabası"
+ },
+ {
+  "id": "10-10421",
+  "name": "Kitakaruizawa Yayla Festivali",
+  "area": "Naganohara kasabası"
+ },
+ {
+  "id": "10-10422",
+  "name": "Manza Kaplıcaları",
+  "area": "Tsumagoi köyü"
+ },
+ {
+  "id": "10-10423",
+  "name": "Asama Dağı",
+  "area": "Tsumagoi köyü"
+ },
+ {
+  "id": "10-10424",
+  "name": "Onioshidashi Lav Sahası",
+  "area": "Tsumagoi köyü"
+ },
+ {
+  "id": "10-10426",
+  "name": "Kazawa Kaplıcaları",
+  "area": "Tsumagoi köyü"
+ },
+ {
+  "id": "10-10427",
+  "name": "Asama Yaylası",
+  "area": "Tsumagoi köyü"
+ },
+ {
+  "id": "10-10429",
+  "name": "Kusatsu Kaplıcaları",
+  "area": "Kusatsu kasabası"
+ },
+ {
+  "id": "10-10440",
+  "name": "Agatsuma Boğazı Kaplıca Bölgesi",
+  "area": "Higashiagatsuma kasabası"
+ },
+ {
+  "id": "10-10448",
+  "name": "Ozegahara Bataklığı",
+  "area": "Katashina köyü"
+ },
+ {
+  "id": "10-10450",
+  "name": "Marunuma Yaylası",
+  "area": "Katashina köyü"
+ },
+ {
+  "id": "10-10453",
+  "name": "Tsuchiide Kaplıcaları",
+  "area": "Katashina köyü"
+ },
+ {
+  "id": "10-10455",
+  "name": "Kamata Kaplıcaları",
+  "area": "Katashina köyü"
+ },
+ {
+  "id": "10-10456",
+  "name": "Hanasaku Kaplıcaları",
+  "area": "Katashina köyü"
+ },
+ {
+  "id": "10-10488",
+  "name": "Minakami Kaplıcaları",
+  "area": "Minakami kasabası"
+ },
+ {
+  "id": "10-10489",
+  "name": "Kamimoku Kaplıcaları",
+  "area": "Minakami kasabası"
+ },
+ {
+  "id": "10-10508",
+  "name": "Tamamura Hachimangu Tapınağı",
+  "area": "Tamamura kasabası"
+ },
+ {
+  "id": "10-10524",
+  "name": "Takatori Tenmangu Tapınağı",
+  "area": "Itakura kasabası"
+ },
+ {
+  "id": "10-10534",
+  "name": "Koon-ji Tapınağı Yeni Yıl ve Fudo Festivalleri",
+  "area": "Chiyoda kasabası"
+ },
+ {
+  "id": "11-10004",
+  "name": "Minuma Tarım Festivali",
+  "area": "Kita bölgesi, Saitama şehri"
+ },
+ {
+  "id": "11-10007",
+  "name": "Demiryolu Müzesi",
+  "area": "Omiya bölgesi, Saitama şehri"
+ },
+ {
+  "id": "11-10022",
+  "name": "Akigase Parkı",
+  "area": "Sakura bölgesi, Saitama şehri"
+ },
+ {
+  "id": "11-10037",
+  "name": "Kawagoe Eski Şehir Dokusu",
+  "area": "Kawagoe şehri"
+ },
+ {
+  "id": "11-10038",
+  "name": "Kawagoe Su Parkı",
+  "area": "Kawagoe şehri"
+ },
+ {
+  "id": "11-10049",
+  "name": "Menuma Radon Kaplıcaları",
+  "area": "Kumagaya şehri"
+ },
+ {
+  "id": "11-10050",
+  "name": "Seikeien Bahçesi",
+  "area": "Kumagaya şehri"
+ },
+ {
+  "id": "11-10054",
+  "name": "Hoan-ji Tapınağı",
+  "area": "Kumagaya şehri"
+ },
+ {
+  "id": "11-10065",
+  "name": "Ogai Tapınağı Ateş Festivali",
+  "area": "Kumagaya şehri"
+ },
+ {
+  "id": "11-10109",
+  "name": "Gyoda Lotus Festivali",
+  "area": "Gyoda şehri"
+ },
+ {
+  "id": "11-10121",
+  "name": "Kiraz Çiçeği Bonbori Fener Festivali",
+  "area": "Gyoda şehri"
+ },
+ {
+  "id": "11-10151",
+  "name": "Chichibu Şibazakura Festivali (Hitsujiyama Parkı)",
+  "area": "Chichibu şehri"
+ },
+ {
+  "id": "11-10153",
+  "name": "Ryusei Festivali",
+  "area": "Chichibu şehri"
+ },
+ {
+  "id": "11-10156",
+  "name": "Nakatsu Boğazı",
+  "area": "Chichibu şehri"
+ },
+ {
+  "id": "11-10157",
+  "name": "Arakawa Salkım Kiraz Festivali",
+  "area": "Chichibu şehri"
+ },
+ {
+  "id": "11-10166",
+  "name": "Sayama Gölü",
+  "area": "Tokorozawa şehri"
+ },
+ {
+  "id": "11-10194",
+  "name": "Kaminaguri Yasaka Tapınağı Büyük Festivali",
+  "area": "Hanno şehri"
+ },
+ {
+  "id": "11-10204",
+  "name": "Sogan-ji Tapınağı (Fudooka Fudoson)",
+  "area": "Kazo şehri"
+ },
+ {
+  "id": "11-10205",
+  "name": "Chikata Tapınağı",
+  "area": "Kazo şehri"
+ },
+ {
+  "id": "11-10231",
+  "name": "Tamashiki Tapınağı Daruma Pazarı ve Setsubun Festivali",
+  "area": "Kazo şehri"
+ },
+ {
+  "id": "11-10237",
+  "name": "Wakaizumi Parkı Kiraz Çiçeği Festivali",
+  "area": "Honjo şehri"
+ },
+ {
+  "id": "11-10238",
+  "name": "Ryugan-ji Şakayık Bahçesi",
+  "area": "Honjo şehri"
+ },
+ {
+  "id": "11-10241",
+  "name": "Santai Tapınağı Bahar Büyük Festivali",
+  "area": "Honjo şehri"
+ },
+ {
+  "id": "11-10250",
+  "name": "Koyama Nehri Bin Kiraz Ağacı Festivali",
+  "area": "Honjo şehri"
+ },
+ {
+  "id": "11-10329",
+  "name": "Fukaya Kiraz Çiçeği Festivali",
+  "area": "Fukaya şehri"
+ },
+ {
+  "id": "11-10349",
+  "name": "Soka Shukuba Festivali",
+  "area": "Soka şehri"
+ },
+ {
+  "id": "11-10369",
+  "name": "Koshigaya Bairin Parkı Erik Çiçeği Festivali",
+  "area": "Koshigaya şehri"
+ },
+ {
+  "id": "11-10379",
+  "name": "Warabi-juku Konak Kasabası Festivali",
+  "area": "Warabi şehri"
+ },
+ {
+  "id": "11-10391",
+  "name": "Asaka Saikasai Yaz Festivali",
+  "area": "Asaka şehri"
+ },
+ {
+  "id": "11-10402",
+  "name": "Heirin-ji Hansobo Büyük Festivali",
+  "area": "Niiza şehri"
+ },
+ {
+  "id": "11-10418",
+  "name": "Shiroyama Parkı",
+  "area": "Okegawa şehri"
+ },
+ {
+  "id": "11-10439",
+  "name": "Washinomiya Tapınağı",
+  "area": "Kuki şehri"
+ },
+ {
+  "id": "11-10447",
+  "name": "Shobu Tapınağı Mor Salkım Festivali",
+  "area": "Kuki şehri"
+ },
+ {
+  "id": "11-10459",
+  "name": "Tenjinsha Tapınağı (Kitamoto)",
+  "area": "Kitamoto şehri"
+ },
+ {
+  "id": "11-10462",
+  "name": "Hikawa Tapınağı (Kitamoto)",
+  "area": "Kitamoto şehri"
+ },
+ {
+  "id": "11-10486",
+  "name": "Misato Parkı",
+  "area": "Misato şehri"
+ },
+ {
+  "id": "11-10493",
+  "name": "Gongendo Kiraz Çiçeği Seddi (Gongendo Parkı)",
+  "area": "Satte şehri"
+ },
+ {
+  "id": "11-10496",
+  "name": "Tsurugashima Kiraz Çiçeği Festivali",
+  "area": "Tsurugashima şehri"
+ },
+ {
+  "id": "11-10527",
+  "name": "Kamakita Gölü",
+  "area": "Moroyama kasabası"
+ },
+ {
+  "id": "11-10560",
+  "name": "Kuroyama Santaki (Üç Şelale)",
+  "area": "Ogose kasabası"
+ },
+ {
+  "id": "11-10566",
+  "name": "Kijin Tapınağı Setsubun Festivali",
+  "area": "Ranzan kasabası"
+ },
+ {
+  "id": "11-10569",
+  "name": "Ranzan Kiraz Çiçeği Festivali",
+  "area": "Ranzan kasabası"
+ },
+ {
+  "id": "11-10583",
+  "name": "Monomi Dağı",
+  "area": "Hatoyama kasabası"
+ },
+ {
+  "id": "11-10584",
+  "name": "Usui Geçidi (Hatoyama)",
+  "area": "Hatoyama kasabası"
+ },
+ {
+  "id": "11-10623",
+  "name": "Hodosan Tapınağı",
+  "area": "Nagatoro kasabası"
+ },
+ {
+  "id": "11-10627",
+  "name": "Ryokami Dağı",
+  "area": "Ogano kasabası"
+ },
+ {
+  "id": "11-10628",
+  "name": "Azumaya Dağı",
+  "area": "Ogano kasabası"
+ },
+ {
+  "id": "11-10629",
+  "name": "Futago Dağı",
+  "area": "Ogano kasabası"
+ },
+ {
+  "id": "11-10630",
+  "name": "Onouchi Boğazı",
+  "area": "Ogano kasabası"
+ },
+ {
+  "id": "11-10631",
+  "name": "Marugami Şelalesi",
+  "area": "Ogano kasabası"
+ },
+ {
+  "id": "11-10651",
+  "name": "Jomine Parkı",
+  "area": "Kamikawa kasabası"
+ },
+ {
+  "id": "11-10659",
+  "name": "Tsuburata Gölü",
+  "area": "Yorii kasabası"
+ },
+ {
+  "id": "11-10678",
+  "name": "Kanetsukido Dağı",
+  "area": "Yorii kasabası"
+ },
+ {
+  "id": "11-10679",
+  "name": "Kamabuse Dağı",
+  "area": "Yorii kasabası ve çevresi"
+ },
+ {
+  "id": "12-10001",
+  "name": "Chiba Tapınağı",
+  "area": "Chuo bölgesi, Chiba şehri"
+ },
+ {
+  "id": "12-10017",
+  "name": "Inage Sengen Tapınağı",
+  "area": "Inage bölgesi, Chiba şehri"
+ },
+ {
+  "id": "12-10020",
+  "name": "Chiba Hayvanat Parkı",
+  "area": "Wakaba bölgesi, Chiba şehri"
+ },
+ {
+  "id": "12-10021",
+  "name": "Izumi Doğa Parkı",
+  "area": "Wakaba bölgesi, Chiba şehri"
+ },
+ {
+  "id": "12-10033",
+  "name": "Inage Plajı",
+  "area": "Mihama bölgesi, Chiba şehri"
+ },
+ {
+  "id": "12-10039",
+  "name": "Mihama-en Bahçesi",
+  "area": "Mihama bölgesi, Chiba şehri"
+ },
+ {
+  "id": "12-10045",
+  "name": "Mangan-ji Tapınağı",
+  "area": "Choshi şehri"
+ },
+ {
+  "id": "12-10052",
+  "name": "Iinuma Kannon",
+  "area": "Choshi şehri"
+ },
+ {
+  "id": "12-10056",
+  "name": "Saruta Tapınağı",
+  "area": "Choshi şehri"
+ },
+ {
+  "id": "12-10071",
+  "name": "Satomi Parkı",
+  "area": "Ichikawa şehri"
+ },
+ {
+  "id": "12-10074",
+  "name": "Katsushika Hachimangu Tapınağı",
+  "area": "Ichikawa şehri"
+ },
+ {
+  "id": "12-10076",
+  "name": "Ichikawa Süs Bitkileri Bahçesi",
+  "area": "Ichikawa şehri"
+ },
+ {
+  "id": "12-10088",
+  "name": "Heisaura Plajı",
+  "area": "Tateyama şehri"
+ },
+ {
+  "id": "12-10091",
+  "name": "Tsurugaya Hachimangu Tapınağı",
+  "area": "Tateyama şehri"
+ },
+ {
+  "id": "12-10092",
+  "name": "Nago-ji Tapınağı",
+  "area": "Tateyama şehri"
+ },
+ {
+  "id": "12-10096",
+  "name": "Akayama Yeraltı Sığınağı Kalıntıları",
+  "area": "Tateyama şehri"
+ },
+ {
+  "id": "12-10108",
+  "name": "Kozo-ji Tapınağı",
+  "area": "Kisarazu şehri"
+ },
+ {
+  "id": "12-10113",
+  "name": "Shojo-ji Tapınağı",
+  "area": "Kisarazu şehri"
+ },
+ {
+  "id": "12-10116",
+  "name": "Hondo-ji Tapınağı",
+  "area": "Matsudo şehri"
+ },
+ {
+  "id": "12-10121",
+  "name": "Gensen Nanakodai Kaplıcaları",
+  "area": "Noda şehri"
+ },
+ {
+  "id": "12-10133",
+  "name": "Naritasan Shinsho-ji Tapınağı",
+  "area": "Narita şehri"
+ },
+ {
+  "id": "12-10152",
+  "name": "Komikado Tapınağı",
+  "area": "Narita şehri"
+ },
+ {
+  "id": "12-10160",
+  "name": "Sakura Samuray Konakları",
+  "area": "Sakura şehri"
+ },
+ {
+  "id": "12-10179",
+  "name": "Kamakazu Ise Daijingu Tapınağı",
+  "area": "Asahi şehri"
+ },
+ {
+  "id": "12-10183",
+  "name": "Yatsu Gül Bahçesi",
+  "area": "Narashino şehri"
+ },
+ {
+  "id": "12-10210",
+  "name": "Tanjo-ji Tapınağı",
+  "area": "Kamogawa şehri"
+ },
+ {
+  "id": "12-10218",
+  "name": "Seicho-ji Tapınağı",
+  "area": "Kamogawa şehri"
+ },
+ {
+  "id": "12-10225",
+  "name": "Niemonjima Adası",
+  "area": "Kamogawa şehri"
+ },
+ {
+  "id": "12-10226",
+  "name": "Kyonin-ji Tapınağı",
+  "area": "Kamogawa şehri"
+ },
+ {
+  "id": "12-10228",
+  "name": "Kamogawa Matsushima",
+  "area": "Kamogawa şehri"
+ },
+ {
+  "id": "12-10248",
+  "name": "Mitsuishi Kannon-ji Tapınağı",
+  "area": "Kimitsu şehri"
+ },
+ {
+  "id": "12-10258",
+  "name": "Futtsu Parkı",
+  "area": "Futtsu şehri"
+ },
+ {
+  "id": "12-10261",
+  "name": "Tokyo Körfezi Kannon",
+  "area": "Futtsu şehri"
+ },
+ {
+  "id": "12-10281",
+  "name": "Sodegaura Parkı",
+  "area": "Sodegaura şehri"
+ },
+ {
+  "id": "12-10283",
+  "name": "Domeki Parkı",
+  "area": "Sodegaura şehri"
+ },
+ {
+  "id": "12-10288",
+  "name": "Ishibashi Çiftliği",
+  "area": "Sodegaura şehri"
+ },
+ {
+  "id": "12-10306",
+  "name": "Taibusa Burnu",
+  "area": "Minamiboso şehri"
+ },
+ {
+  "id": "12-10313",
+  "name": "Itsukushima Tapınağı (Shirahama)",
+  "area": "Minamiboso şehri"
+ },
+ {
+  "id": "12-10319",
+  "name": "Takabe Tapınağı",
+  "area": "Minamiboso şehri"
+ },
+ {
+  "id": "12-10320",
+  "name": "Shinno-ji Tapınağı",
+  "area": "Minamiboso şehri"
+ },
+ {
+  "id": "12-10321",
+  "name": "Ishido-ji Tapınağı",
+  "area": "Minamiboso şehri"
+ },
+ {
+  "id": "12-10323",
+  "name": "Komatsu-ji Tapınağı",
+  "area": "Minamiboso şehri"
+ },
+ {
+  "id": "12-10333",
+  "name": "Nichiun-ji Tapınağı",
+  "area": "Minamiboso şehri"
+ },
+ {
+  "id": "12-10334",
+  "name": "Dorakuen Bahçesi",
+  "area": "Minamiboso şehri"
+ },
+ {
+  "id": "12-10337",
+  "name": "Iitaka-ji Tapınağı",
+  "area": "Sosa şehri"
+ },
+ {
+  "id": "12-10341",
+  "name": "Katori Jingu Tapınağı",
+  "area": "Katori şehri"
+ },
+ {
+  "id": "12-10364",
+  "name": "Hasunuma Sahil Parkı",
+  "area": "Sammu şehri"
+ },
+ {
+  "id": "12-10365",
+  "name": "Sammu Orman Parkı",
+  "area": "Sammu şehri"
+ },
+ {
+  "id": "12-10380",
+  "name": "Kiyomizu-dera Tapınağı (Isumi)",
+  "area": "Isumi şehri"
+ },
+ {
+  "id": "12-10383",
+  "name": "Taitozaki Deniz Feneri",
+  "area": "Isumi şehri"
+ },
+ {
+  "id": "12-10389",
+  "name": "Gyogan-ji Tapınağı",
+  "area": "Isumi şehri"
+ },
+ {
+  "id": "12-10390",
+  "name": "Iizuna-ji Tapınağı",
+  "area": "Isumi şehri"
+ },
+ {
+  "id": "12-10423",
+  "name": "Kujukuri Doğa Parkı Sahili",
+  "area": "Yokoshibahikari kasabası"
+ },
+ {
+  "id": "12-10473",
+  "name": "Nihon-ji Tapınağı",
+  "area": "Kyonan kasabası"
+ },
+ {
+  "id": "13-10001",
+  "name": "Chidorigafuchi ve Ushigafuchi'nin Kiraz Çiçekleri",
+  "area": "Chiyoda şehri"
+ },
+ {
+  "id": "13-10002",
+  "name": "Edo Kalesi Kalıntıları",
+  "area": "Chiyoda şehri"
+ },
+ {
+  "id": "13-10003",
+  "name": "Ulusal Meclis Binası",
+  "area": "Chiyoda şehri"
+ },
+ {
+  "id": "13-10004",
+  "name": "Tokyo İstasyonu",
+  "area": "Chiyoda şehri"
+ },
+ {
+  "id": "13-10005",
+  "name": "Tokyo Ulusal Modern Sanat Müzesi",
+  "area": "Chiyoda şehri"
+ },
+ {
+  "id": "13-10006",
+  "name": "Ulusal Tiyatro'da Kabuki ve Bunraku",
+  "area": "Chiyoda şehri"
+ },
+ {
+  "id": "13-10007",
+  "name": "Hakone Ekiden (Otemachi Başlangıcı)",
+  "area": "Chiyoda şehri"
+ },
+ {
+  "id": "13-10009",
+  "name": "Tsukiji Pazarı",
+  "area": "Chuo şehri"
+ },
+ {
+  "id": "13-10010",
+  "name": "Hamarikyu Bahçeleri",
+  "area": "Chuo şehri"
+ },
+ {
+  "id": "13-10011",
+  "name": "Tsukiji Deniz Ürünleri Mutfağı",
+  "area": "Chuo şehri"
+ },
+ {
+  "id": "13-10012",
+  "name": "Kabukiza Tiyatrosu'nda Kabuki",
+  "area": "Chuo şehri"
+ },
+ {
+  "id": "13-10014",
+  "name": "Tokyo Kulesi",
+  "area": "Minato şehri"
+ },
+ {
+  "id": "13-10015",
+  "name": "Nezu Müzesi",
+  "area": "Minato şehri"
+ },
+ {
+  "id": "13-10016",
+  "name": "Shinjuku Gyoen Ulusal Bahçesi",
+  "area": "Shinjuku şehri"
+ },
+ {
+  "id": "13-10017",
+  "name": "Edomae Suşi",
+  "area": "Shinjuku şehri"
+ },
+ {
+  "id": "13-10018",
+  "name": "Suehirotei'de Sahne Gösterileri",
+  "area": "Shinjuku şehri"
+ },
+ {
+  "id": "13-10019",
+  "name": "Senso-ji Tapınağı",
+  "area": "Taito şehri"
+ },
+ {
+  "id": "13-10020",
+  "name": "Sanja Matsuri",
+  "area": "Taito şehri"
+ },
+ {
+  "id": "13-10021",
+  "name": "Ueno Hayvanat Bahçesi",
+  "area": "Taito şehri"
+ },
+ {
+  "id": "13-10022",
+  "name": "Tokyo Ulusal Müzesi",
+  "area": "Taito şehri"
+ },
+ {
+  "id": "13-10023",
+  "name": "Ulusal Batı Sanatı Müzesi",
+  "area": "Taito şehri"
+ },
+ {
+  "id": "13-10024",
+  "name": "Ulusal Doğa ve Bilim Müzesi",
+  "area": "Taito şehri"
+ },
+ {
+  "id": "13-10025",
+  "name": "Suzumoto Engeijo'da Sahne Gösterileri",
+  "area": "Taito şehri"
+ },
+ {
+  "id": "13-10026",
+  "name": "Tokyo Skytree",
+  "area": "Sumida şehri"
+ },
+ {
+  "id": "13-10027",
+  "name": "Ryogoku Kokugikan'da Büyük Sumo",
+  "area": "Sumida şehri"
+ },
+ {
+  "id": "13-10028",
+  "name": "Meiji Jingu Tapınağı",
+  "area": "Shibuya şehri"
+ },
+ {
+  "id": "13-10029",
+  "name": "Harajuku",
+  "area": "Shibuya şehri"
+ },
+ {
+  "id": "13-10030",
+  "name": "Ulusal Noh Tiyatrosu'nda Noh ve Kyogen",
+  "area": "Shibuya şehri"
+ },
+ {
+  "id": "13-10031",
+  "name": "Mitaka Ghibli Müzesi",
+  "area": "Mitaka şehri"
+ },
+ {
+  "id": "13-10032",
+  "name": "Mihara Dağı Lav Sahaları",
+  "area": "Oshima kasabası"
+ },
+ {
+  "id": "13-10033",
+  "name": "Mikurajima Yunusları",
+  "area": "Mikurajima köyü"
+ },
+ {
+  "id": "13-10034",
+  "name": "Minamijima Adası",
+  "area": "Ogasawara köyü"
+ },
+ {
+  "id": "13-10035",
+  "name": "Ogasawara Balinaları",
+  "area": "Ogasawara köyü"
+ },
+ {
+  "id": "13-10036",
+  "name": "Ogasawara Uğurlama Töreni",
+  "area": "Ogasawara köyü"
+ },
+ {
+  "id": "14-10001",
+  "name": "Yokohama Çin Mahallesi'nde Çin Mutfağı",
+  "area": "Naka bölgesi, Yokohama şehri"
+ },
+ {
+  "id": "14-10002",
+  "name": "Kencho-ji Tapınağı",
+  "area": "Kamakura şehri"
+ },
+ {
+  "id": "14-10003",
+  "name": "Engaku-ji Tapınağı",
+  "area": "Kamakura şehri"
+ },
+ {
+  "id": "14-10004",
+  "name": "Kotoku-in Tapınağı (Kamakura Büyük Budası)",
+  "area": "Kamakura şehri"
+ },
+ {
+  "id": "14-10005",
+  "name": "Tsurugaoka Hachimangu Tapınağı",
+  "area": "Kamakura şehri"
+ },
+ {
+  "id": "14-10006",
+  "name": "Ashi Gölü",
+  "area": "Hakone kasabası"
+ },
+ {
+  "id": "14-10007",
+  "name": "Owakudani Volkanik Vadisi ve Ubako no Yu Kaya Havuzu",
+  "area": "Hakone kasabası"
+ },
+ {
+  "id": "14-10008",
+  "name": "Hakone Ekiden (Hakone Parkuru)",
+  "area": "Hakone kasabası"
+ },
+ {
+  "id": "15-10080",
+  "name": "Agano Nehri",
+  "area": "Niigata şehri, Agano şehri, Gosen şehri ve Aga kasabası"
+ },
+ {
+  "id": "15-10180",
+  "name": "Katsura Kaplıcaları",
+  "area": "Nagaoka şehri"
+ },
+ {
+  "id": "15-10183",
+  "name": "Jiho Kaplıcaları",
+  "area": "Nagaoka şehri"
+ },
+ {
+  "id": "15-10185",
+  "name": "Asoda Kannondo Kaplıcaları",
+  "area": "Nagaoka şehri"
+ },
+ {
+  "id": "15-10225",
+  "name": "Hotokusan Inari Taisha Tapınağı",
+  "area": "Nagaoka şehri"
+ },
+ {
+  "id": "15-10259",
+  "name": "Muraoka Kalesi Kalıntıları ve Myoho-ji Tapınağı",
+  "area": "Nagaoka şehri"
+ },
+ {
+  "id": "15-10261",
+  "name": "Teradomari Misaki Kaplıcaları",
+  "area": "Nagaoka şehri"
+ }
+]

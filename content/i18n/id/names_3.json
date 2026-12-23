@@ -1,0 +1,2502 @@
+[
+ {
+  "id": "37-10006",
+  "name": "Benesse Art Site, Pulau Naoshima",
+  "area": "Kota Kecil Naoshima"
+ },
+ {
+  "id": "37-10007",
+  "name": "Kuil Kotohiragu (Konpira-san)",
+  "area": "Kota Kecil Kotohira"
+ },
+ {
+  "id": "37-10008",
+  "name": "Kabuki di Teater Besar Lama Konpira (Kanamaru-za)",
+  "area": "Kota Kecil Kotohira"
+ },
+ {
+  "id": "38-10003",
+  "name": "Settai: Keramahan bagi Peziarah Henro",
+  "area": "Kota Matsuyama"
+ },
+ {
+  "id": "38-10004",
+  "name": "Gunung Takanawa",
+  "area": "Kota Matsuyama"
+ },
+ {
+  "id": "38-10005",
+  "name": "Pulau Kashima",
+  "area": "Kota Matsuyama"
+ },
+ {
+  "id": "38-10030",
+  "name": "Jembatan-Jembatan Shimanami Kaido",
+  "area": "Kota Imabari"
+ },
+ {
+  "id": "38-10035",
+  "name": "Kastil Imabari",
+  "area": "Kota Imabari"
+ },
+ {
+  "id": "38-10037",
+  "name": "Onsen Yunoura",
+  "area": "Kota Imabari"
+ },
+ {
+  "id": "38-10040",
+  "name": "Onsen Nibukawa",
+  "area": "Kota Imabari"
+ },
+ {
+  "id": "38-10066",
+  "name": "Kastil Uwajima",
+  "area": "Kota Uwajima"
+ },
+ {
+  "id": "38-10068",
+  "name": "Kawasan Teramachi",
+  "area": "Kota Uwajima"
+ },
+ {
+  "id": "38-10072",
+  "name": "Taman Yoshida",
+  "area": "Kota Uwajima"
+ },
+ {
+  "id": "38-10078",
+  "name": "Onsen Haraigawa",
+  "area": "Kota Uwajima"
+ },
+ {
+  "id": "38-10092",
+  "name": "Ngarai Namedoko",
+  "area": "Kota Uwajima dan Kota Kecil Matsuno"
+ },
+ {
+  "id": "38-10124",
+  "name": "Festival Besar Musim Gugur Kuil Mishima",
+  "area": "Kota Yawatahama"
+ },
+ {
+  "id": "38-10160",
+  "name": "Ngarai Kurase",
+  "area": "Kota Saijo"
+ },
+ {
+  "id": "38-10162",
+  "name": "Kuil Maegami-ji",
+  "area": "Kota Saijo"
+ },
+ {
+  "id": "38-10163",
+  "name": "Kuil Kichijo-ji",
+  "area": "Kota Saijo"
+ },
+ {
+  "id": "38-10169",
+  "name": "Kuil Yokomine-ji",
+  "area": "Kota Saijo"
+ },
+ {
+  "id": "38-10171",
+  "name": "Kuil Hoan-ji",
+  "area": "Kota Saijo"
+ },
+ {
+  "id": "38-10189",
+  "name": "Onsen Dozenkei",
+  "area": "Kota Saijo"
+ },
+ {
+  "id": "38-10192",
+  "name": "Onsen Toyo",
+  "area": "Kota Saijo"
+ },
+ {
+  "id": "38-10207",
+  "name": "Hijikawa Arashi (Kabut Pagi Sungai Hiji)",
+  "area": "Kota Ozu"
+ },
+ {
+  "id": "38-10208",
+  "name": "Gunung Tomisu",
+  "area": "Kota Ozu"
+ },
+ {
+  "id": "38-10210",
+  "name": "Taman Shirataki",
+  "area": "Kota Ozu"
+ },
+ {
+  "id": "38-10213",
+  "name": "Taman Maruyama",
+  "area": "Kota Ozu"
+ },
+ {
+  "id": "38-10215",
+  "name": "Kuil Ozu",
+  "area": "Kota Ozu"
+ },
+ {
+  "id": "38-10223",
+  "name": "Okiura Kannon",
+  "area": "Kota Ozu"
+ },
+ {
+  "id": "38-10229",
+  "name": "Onsen Koyabu",
+  "area": "Kota Ozu"
+ },
+ {
+  "id": "38-10235",
+  "name": "Festival Tahunan Hachimangu",
+  "area": "Kota Ozu"
+ },
+ {
+  "id": "38-10251",
+  "name": "Kolam Otani",
+  "area": "Kota Iyo"
+ },
+ {
+  "id": "38-10281",
+  "name": "Dataran Tinggi Suiha",
+  "area": "Kota Shikokuchuo"
+ },
+ {
+  "id": "38-10282",
+  "name": "Dataran Tinggi Shiozuka",
+  "area": "Kota Shikokuchuo"
+ },
+ {
+  "id": "38-10285",
+  "name": "Kastil Kawanoe",
+  "area": "Kota Shikokuchuo"
+ },
+ {
+  "id": "38-10286",
+  "name": "Kuil Sankaku-ji",
+  "area": "Kota Shikokuchuo"
+ },
+ {
+  "id": "38-10287",
+  "name": "Kuil Enmei-ji",
+  "area": "Kota Shikokuchuo"
+ },
+ {
+  "id": "38-10301",
+  "name": "Mata Air Kannonsui",
+  "area": "Kota Seiyo"
+ },
+ {
+  "id": "38-10302",
+  "name": "Ngarai Katsuragawa",
+  "area": "Kota Seiyo"
+ },
+ {
+  "id": "38-10305",
+  "name": "Taman Hijau Ryutaku-ji",
+  "area": "Kota Seiyo"
+ },
+ {
+  "id": "38-10308",
+  "name": "Kuil Meiseki-ji",
+  "area": "Kota Seiyo"
+ },
+ {
+  "id": "38-10322",
+  "name": "Onsen Yunosato",
+  "area": "Kota Seiyo"
+ },
+ {
+  "id": "38-10323",
+  "name": "Onsen Karoto",
+  "area": "Kota Seiyo"
+ },
+ {
+  "id": "38-10341",
+  "name": "Air Terjun Shiroi",
+  "area": "Kota Toon"
+ },
+ {
+  "id": "38-10342",
+  "name": "Ngarai Namegawa",
+  "area": "Kota Toon"
+ },
+ {
+  "id": "38-10355",
+  "name": "Gunung Sekizen",
+  "area": "Kota Kecil Kamijima"
+ },
+ {
+  "id": "38-10363",
+  "name": "Sungai Niyodo",
+  "area": "Kota Kecil Kumakogen"
+ },
+ {
+  "id": "38-10364",
+  "name": "Gunung Ishizuchi",
+  "area": "Kota Kecil Kumakogen"
+ },
+ {
+  "id": "38-10370",
+  "name": "Kuil Iwaya-ji",
+  "area": "Kota Kecil Kumakogen"
+ },
+ {
+  "id": "38-10400",
+  "name": "Lanskap Kota Bersejarah Uchiko",
+  "area": "Kota Kecil Uchiko"
+ },
+ {
+  "id": "38-10405",
+  "name": "Taman Ryuo",
+  "area": "Kota Kecil Uchiko"
+ },
+ {
+  "id": "38-10428",
+  "name": "Onsen Kamegaike",
+  "area": "Kota Kecil Ikata"
+ },
+ {
+  "id": "38-10453",
+  "name": "Festival Seimei Kuil Omoto",
+  "area": "Kota Kecil Kihoku"
+ },
+ {
+  "id": "38-10454",
+  "name": "Festival Bunga Sakura Ngarai Narukawa",
+  "area": "Kota Kecil Kihoku"
+ },
+ {
+  "id": "38-10457",
+  "name": "Gunung Sasayama",
+  "area": "Kota Kecil Ainan"
+ },
+ {
+  "id": "38-10458",
+  "name": "Taman Laut Ainan",
+  "area": "Kota Kecil Ainan"
+ },
+ {
+  "id": "38-10459",
+  "name": "Tanjung Komo",
+  "area": "Kota Kecil Ainan"
+ },
+ {
+  "id": "39-10001",
+  "name": "Kastil Kochi",
+  "area": "Kota Kochi"
+ },
+ {
+  "id": "39-10002",
+  "name": "Settai: Keramahan bagi Peziarah Henro",
+  "area": "Kota Kochi"
+ },
+ {
+  "id": "39-10003",
+  "name": "Masakan Sawachi Kochi",
+  "area": "Kota Kochi"
+ },
+ {
+  "id": "39-10015",
+  "name": "Taman Katsurahama",
+  "area": "Kota Kochi"
+ },
+ {
+  "id": "39-10019",
+  "name": "Kuil Chikurin-ji",
+  "area": "Kota Kochi"
+ },
+ {
+  "id": "39-10026",
+  "name": "Festival Bunga Plum Tosayama",
+  "area": "Kota Kochi"
+ },
+ {
+  "id": "39-10031",
+  "name": "Sungai Niyodo",
+  "area": "Kota Kochi, Kota Tosa, Kota Kecil Ino, dan Desa Hidaka"
+ },
+ {
+  "id": "39-10033",
+  "name": "Tanjung Muroto",
+  "area": "Kota Muroto"
+ },
+ {
+  "id": "39-10035",
+  "name": "Festival Furusato Muroto",
+  "area": "Kota Muroto"
+ },
+ {
+  "id": "39-10045",
+  "name": "Festival Malam Musim Panas Aki",
+  "area": "Kota Aki"
+ },
+ {
+  "id": "39-10051",
+  "name": "Kuil Kokubun-ji",
+  "area": "Kota Nankoku"
+ },
+ {
+  "id": "39-10052",
+  "name": "Kuil Zenjibu-ji",
+  "area": "Kota Nankoku"
+ },
+ {
+  "id": "39-10053",
+  "name": "Onsen Nagaoka",
+  "area": "Kota Nankoku"
+ },
+ {
+  "id": "39-10056",
+  "name": "Festival Onabe Usa",
+  "area": "Kota Tosa"
+ },
+ {
+  "id": "39-10057",
+  "name": "Festival Pelabuhan Usa",
+  "area": "Kota Tosa"
+ },
+ {
+  "id": "39-10058",
+  "name": "Festival Otsuna",
+  "area": "Kota Tosa"
+ },
+ {
+  "id": "39-10061",
+  "name": "Bunga Sakura Yukiwari Sotayama",
+  "area": "Kota Susaki"
+ },
+ {
+  "id": "39-10062",
+  "name": "Festival Susaki",
+  "area": "Kota Susaki"
+ },
+ {
+  "id": "39-10067",
+  "name": "Kuil Enko-ji",
+  "area": "Kota Sukumo"
+ },
+ {
+  "id": "39-10068",
+  "name": "Taman Kanyojima",
+  "area": "Kota Sukumo"
+ },
+ {
+  "id": "39-10069",
+  "name": "Festival Warga Sukumo",
+  "area": "Kota Sukumo"
+ },
+ {
+  "id": "39-10070",
+  "name": "Tanjung Ashizuri",
+  "area": "Kota Tosashimizu"
+ },
+ {
+  "id": "39-10076",
+  "name": "Festival Warga Ashizuri",
+  "area": "Kota Tosashimizu"
+ },
+ {
+  "id": "39-10081",
+  "name": "Sungai Shimanto",
+  "area": "Kota Shimanto"
+ },
+ {
+  "id": "39-10091",
+  "name": "Festival Warga Shimanto",
+  "area": "Kota Shimanto"
+ },
+ {
+  "id": "39-10092",
+  "name": "Festival Besar Fuwa Hachimangu",
+  "area": "Kota Shimanto"
+ },
+ {
+  "id": "39-10098",
+  "name": "Taman Zoologi Noichi Prefektur Kochi",
+  "area": "Kota Konan"
+ },
+ {
+  "id": "39-10103",
+  "name": "Onsen Kuroshio",
+  "area": "Kota Konan"
+ },
+ {
+  "id": "39-10108",
+  "name": "Festival Pelabuhan Minakoi Konan",
+  "area": "Kota Konan"
+ },
+ {
+  "id": "39-10109",
+  "name": "Festival Musim Panas di Musim Dingin",
+  "area": "Kota Konan"
+ },
+ {
+  "id": "39-10110",
+  "name": "Festival Bunga Akasia",
+  "area": "Kota Konan"
+ },
+ {
+  "id": "39-10119",
+  "name": "Gua Ryugado",
+  "area": "Kota Kami"
+ },
+ {
+  "id": "39-10121",
+  "name": "Onsen Befukyo",
+  "area": "Kota Kami"
+ },
+ {
+  "id": "39-10122",
+  "name": "Taman Hutan Hokigamine",
+  "area": "Kota Kami"
+ },
+ {
+  "id": "39-10125",
+  "name": "Festival Hamono (Pisau)",
+  "area": "Kota Kami"
+ },
+ {
+  "id": "39-10126",
+  "name": "Festival Tosayamada",
+  "area": "Kota Kami"
+ },
+ {
+  "id": "39-10127",
+  "name": "Festival Danau Okumonobe",
+  "area": "Kota Kami"
+ },
+ {
+  "id": "39-10133",
+  "name": "Pantai Ikumi",
+  "area": "Kota Kecil Toyo"
+ },
+ {
+  "id": "39-10134",
+  "name": "Festival Pelabuhan Nahari",
+  "area": "Kota Kecil Nahari"
+ },
+ {
+  "id": "39-10141",
+  "name": "Onsen Desa Kitagawa",
+  "area": "Desa Kitagawa"
+ },
+ {
+  "id": "39-10142",
+  "name": "Onsen Umaji",
+  "area": "Desa Umaji"
+ },
+ {
+  "id": "39-10149",
+  "name": "Taman Kizenzan",
+  "area": "Kota Kecil Motoyama"
+ },
+ {
+  "id": "39-10159",
+  "name": "Festival Besar Musim Semi Ino Daikoku-sama",
+  "area": "Kota Kecil Ino"
+ },
+ {
+  "id": "39-10161",
+  "name": "Onsen Musasabi",
+  "area": "Kota Kecil Ino"
+ },
+ {
+  "id": "39-10162",
+  "name": "Onsen Kinoka",
+  "area": "Kota Kecil Ino"
+ },
+ {
+  "id": "39-10163",
+  "name": "Yunomori Ngarai Nakatsu",
+  "area": "Kota Kecil Niyodogawa"
+ },
+ {
+  "id": "39-10164",
+  "name": "Festival Akiba",
+  "area": "Kota Kecil Niyodogawa"
+ },
+ {
+  "id": "39-10165",
+  "name": "Pohon Sakura Hyotan",
+  "area": "Kota Kecil Niyodogawa"
+ },
+ {
+  "id": "39-10168",
+  "name": "Festival Besar Kure Hachimangu",
+  "area": "Kota Kecil Nakatosa"
+ },
+ {
+  "id": "39-10173",
+  "name": "Festival Kosmos",
+  "area": "Kota Kecil Ochi"
+ },
+ {
+  "id": "39-10175",
+  "name": "Kumo no Ue no Onsen",
+  "area": "Kota Kecil Yusuhara"
+ },
+ {
+  "id": "39-10182",
+  "name": "Dataran Tinggi Tengu Karst Shikoku",
+  "area": "Kota Kecil Tsuno"
+ },
+ {
+  "id": "39-10187",
+  "name": "Kuil Iwamoto-ji",
+  "area": "Kota Kecil Shimanto"
+ },
+ {
+  "id": "39-10203",
+  "name": "Taman Skala Besar Seinan",
+  "area": "Kota Kecil Kuroshio"
+ },
+ {
+  "id": "40-10004",
+  "name": "Hakata Gion Yamakasa",
+  "area": "Distrik Hakata, Kota Fukuoka"
+ },
+ {
+  "id": "40-10005",
+  "name": "Kios Makanan Yatai Nakasu-Kawabata",
+  "area": "Distrik Hakata, Kota Fukuoka"
+ },
+ {
+  "id": "40-10060",
+  "name": "Festival Hortensia Kuil Senko-ji",
+  "area": "Kota Kurume"
+ },
+ {
+  "id": "40-10061",
+  "name": "Festival Shinko Wakamiya Hachimangu",
+  "area": "Kota Kurume"
+ },
+ {
+  "id": "40-10064",
+  "name": "Festival Hekokaki Kora Taisha",
+  "area": "Kota Kurume"
+ },
+ {
+  "id": "40-10066",
+  "name": "Festival Setsubun Kuil Hiyoshi",
+  "area": "Kota Kurume"
+ },
+ {
+  "id": "40-10083",
+  "name": "Okunchi Kitano Tenmangu",
+  "area": "Kota Kurume"
+ },
+ {
+  "id": "40-10097",
+  "name": "Noraku-en Yakiyama",
+  "area": "Kota Iizuka"
+ },
+ {
+  "id": "40-10109",
+  "name": "Festival Bunga Sakura Taishojin",
+  "area": "Kota Iizuka"
+ },
+ {
+  "id": "40-10118",
+  "name": "Festival Kawatari Shinko Furuji Hachimangu",
+  "area": "Kota Tagawa"
+ },
+ {
+  "id": "40-10127",
+  "name": "Festival Besar Musim Gugur Kuil Mihashira",
+  "area": "Kota Yanagawa"
+ },
+ {
+  "id": "40-10134",
+  "name": "Onsen Yanagawa",
+  "area": "Kota Yanagawa"
+ },
+ {
+  "id": "40-10149",
+  "name": "Kawasan Onsen Funagoya",
+  "area": "Kota Chikugo"
+ },
+ {
+  "id": "40-10159",
+  "name": "Taman Tenjiyama",
+  "area": "Kota Buzen"
+ },
+ {
+  "id": "40-10165",
+  "name": "Kuil Otomi",
+  "area": "Kota Buzen"
+ },
+ {
+  "id": "40-10167",
+  "name": "Gunung Kubote",
+  "area": "Kota Buzen"
+ },
+ {
+  "id": "40-10168",
+  "name": "Gunung Inugatake",
+  "area": "Kota Buzen"
+ },
+ {
+  "id": "40-10171",
+  "name": "Festival Shinko Kuil Otomi",
+  "area": "Kota Buzen"
+ },
+ {
+  "id": "40-10182",
+  "name": "Taman Habu",
+  "area": "Kota Nakama"
+ },
+ {
+  "id": "40-10186",
+  "name": "Onsen Futsukaichi",
+  "area": "Kota Chikushino"
+ },
+ {
+  "id": "40-10205",
+  "name": "Gunung Joyama",
+  "area": "Kota Munakata"
+ },
+ {
+  "id": "40-10211",
+  "name": "Festival Besar Musim Gugur Munakata Taisha",
+  "area": "Kota Munakata"
+ },
+ {
+  "id": "40-10213",
+  "name": "Festival Miare Munakata Taisha",
+  "area": "Kota Munakata"
+ },
+ {
+  "id": "40-10221",
+  "name": "Kuil Dazaifu Tenmangu",
+  "area": "Kota Dazaifu"
+ },
+ {
+  "id": "40-10225",
+  "name": "Onsen Yakuoji",
+  "area": "Kota Koga"
+ },
+ {
+  "id": "40-10227",
+  "name": "Kuil Miyajidake",
+  "area": "Kota Fukutsu"
+ },
+ {
+  "id": "40-10239",
+  "name": "Onsen Yoshii",
+  "area": "Kota Ukiha"
+ },
+ {
+  "id": "40-10244",
+  "name": "Onsen Chikugogawa",
+  "area": "Kota Ukiha"
+ },
+ {
+  "id": "40-10268",
+  "name": "Taman Kiyomizu",
+  "area": "Kota Miyama"
+ },
+ {
+  "id": "40-10269",
+  "name": "Taman Nosezan",
+  "area": "Kota Miyama"
+ },
+ {
+  "id": "40-10281",
+  "name": "Air Terjun Shiraito",
+  "area": "Kota Itoshima"
+ },
+ {
+  "id": "40-10307",
+  "name": "Pantai Nogita",
+  "area": "Kota Itoshima"
+ },
+ {
+  "id": "40-10314",
+  "name": "Kuil Sennyo-ji",
+  "area": "Kota Itoshima"
+ },
+ {
+  "id": "40-10315",
+  "name": "Kuil Sakurai",
+  "area": "Kota Itoshima"
+ },
+ {
+  "id": "40-10319",
+  "name": "Futamigaura",
+  "area": "Kota Itoshima"
+ },
+ {
+  "id": "40-10321",
+  "name": "Pulau Himeshima",
+  "area": "Kota Itoshima"
+ },
+ {
+  "id": "40-10326",
+  "name": "Gunung Tateishi",
+  "area": "Kota Itoshima"
+ },
+ {
+  "id": "40-10366",
+  "name": "Taman Nakanoshima",
+  "area": "Kota Nakagawa"
+ },
+ {
+  "id": "40-10377",
+  "name": "Taman Umi",
+  "area": "Kota Kecil Umi"
+ },
+ {
+  "id": "40-10385",
+  "name": "Taman Kannon",
+  "area": "Kota Kecil Sasaguri"
+ },
+ {
+  "id": "40-10386",
+  "name": "Taman Shin-Yoshino",
+  "area": "Kota Kecil Sasaguri"
+ },
+ {
+  "id": "40-10388",
+  "name": "Gunung Wakasugi",
+  "area": "Kota Kecil Sasaguri"
+ },
+ {
+  "id": "40-10392",
+  "name": "Dataran Tinggi Arata",
+  "area": "Kota Kecil Sasaguri"
+ },
+ {
+  "id": "40-10401",
+  "name": "Taman Sarayama",
+  "area": "Kota Kecil Sue"
+ },
+ {
+  "id": "40-10402",
+  "name": "Taman Kayoicho",
+  "area": "Kota Kecil Kasuya"
+ },
+ {
+  "id": "40-10418",
+  "name": "Taman Yasunosato",
+  "area": "Kota Kecil Chikuzen"
+ },
+ {
+  "id": "40-10440",
+  "name": "Saitan-sai Kuil Sho Hachiman",
+  "area": "Kota Kecil Kawasaki"
+ },
+ {
+  "id": "40-10444",
+  "name": "Kuil Koren-ji",
+  "area": "Kota Kecil Kawasaki"
+ },
+ {
+  "id": "40-10445",
+  "name": "Kuil Awashima",
+  "area": "Kota Kecil Kawasaki"
+ },
+ {
+  "id": "40-10454",
+  "name": "Taman Kofun Kentokuji",
+  "area": "Kota Kecil Oto"
+ },
+ {
+  "id": "40-10464",
+  "name": "Gunung Fukuchi",
+  "area": "Kota Kecil Fukuchi"
+ },
+ {
+  "id": "40-10474",
+  "name": "Taman Tenchuji",
+  "area": "Kota Kecil Yoshitomi"
+ },
+ {
+  "id": "40-10476",
+  "name": "Kenui-sai Kuil Hachiman Kohyo",
+  "area": "Kota Kecil Yoshitomi"
+ },
+ {
+  "id": "40-10486",
+  "name": "Kuil Tsunashiki Tenmangu",
+  "area": "Kota Kecil Chikujo"
+ },
+ {
+  "id": "41-10001",
+  "name": "Tempat-Tempat Pembakaran Keramik Arita",
+  "area": "Kota Kecil Arita"
+ },
+ {
+  "id": "41-10012",
+  "name": "Jembatan Angkat Sungai Chikugo",
+  "area": "Kota Saga"
+ },
+ {
+  "id": "41-10019",
+  "name": "Onsen Furuyu",
+  "area": "Kota Saga"
+ },
+ {
+  "id": "41-10024",
+  "name": "Kampanye Dataran Tinggi Mitsuse",
+  "area": "Kota Saga"
+ },
+ {
+  "id": "41-10025",
+  "name": "Festival Sakae no Kuni",
+  "area": "Kota Saga"
+ },
+ {
+  "id": "41-10029",
+  "name": "Festival Musim Panas Ngarai Kawakami",
+  "area": "Kota Saga"
+ },
+ {
+  "id": "41-10031",
+  "name": "Festival Shichimenso",
+  "area": "Kota Saga"
+ },
+ {
+  "id": "41-10035",
+  "name": "Kastil Karatsu",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10043",
+  "name": "Festival Yakimon Karatsu",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10053",
+  "name": "Festival Gion Hamasaki",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10054",
+  "name": "Festival Ayu Sungai Tamashima",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10060",
+  "name": "Kuil Hoan-ji",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10062",
+  "name": "Pulau Bunga dan Petualangan",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10070",
+  "name": "Reruntuhan Kastil Nagoya",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10073",
+  "name": "Taman Kaze no Mieru Oka",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10080",
+  "name": "Air Terjun Kannon",
+  "area": "Kota Karatsu"
+ },
+ {
+  "id": "41-10084",
+  "name": "Taman Asahiyama",
+  "area": "Kota Tosu"
+ },
+ {
+  "id": "41-10085",
+  "name": "Gunung Kusenbu",
+  "area": "Kota Tosu"
+ },
+ {
+  "id": "41-10087",
+  "name": "Air Terjun Mitarai",
+  "area": "Kota Tosu"
+ },
+ {
+  "id": "41-10095",
+  "name": "Festival Budaya Tosu",
+  "area": "Kota Tosu"
+ },
+ {
+  "id": "41-10104",
+  "name": "Taman Seikei",
+  "area": "Kota Taku"
+ },
+ {
+  "id": "41-10107",
+  "name": "Festival Taku",
+  "area": "Kota Taku"
+ },
+ {
+  "id": "41-10112",
+  "name": "Taman Tempat Pembakaran Keramik Domain Nabeshima",
+  "area": "Kota Imari"
+ },
+ {
+  "id": "41-10115",
+  "name": "Taman Imari Yume Misaki",
+  "area": "Kota Imari"
+ },
+ {
+  "id": "41-10117",
+  "name": "Festival Musim Panas Docchan Imari",
+  "area": "Kota Imari"
+ },
+ {
+  "id": "41-10120",
+  "name": "Festival Musim Gugur Imari",
+  "area": "Kota Imari"
+ },
+ {
+  "id": "41-10125",
+  "name": "Mifuneyama Rakuen",
+  "area": "Kota Takeo"
+ },
+ {
+  "id": "41-10126",
+  "name": "Taman Pohon Kamper Raksasa Kawago",
+  "area": "Kota Takeo"
+ },
+ {
+  "id": "41-10128",
+  "name": "Festival Bunga Plum",
+  "area": "Kota Takeo"
+ },
+ {
+  "id": "41-10129",
+  "name": "Taman Hutan Kiln Takekoba",
+  "area": "Kota Takeo"
+ },
+ {
+  "id": "41-10134",
+  "name": "Festival Hatsuuma Kuil Yutoku Inari",
+  "area": "Kota Kashima"
+ },
+ {
+  "id": "41-10143",
+  "name": "Hizen Hamashuku",
+  "area": "Kota Kashima"
+ },
+ {
+  "id": "41-10144",
+  "name": "Onsen Hiraya",
+  "area": "Kota Kashima"
+ },
+ {
+  "id": "41-10145",
+  "name": "Onsen Yutoku",
+  "area": "Kota Kashima"
+ },
+ {
+  "id": "41-10147",
+  "name": "Michi-no-Eki Kashima",
+  "area": "Kota Kashima"
+ },
+ {
+  "id": "41-10149",
+  "name": "Taman Ogi",
+  "area": "Kota Ogi"
+ },
+ {
+  "id": "41-10152",
+  "name": "Gunung Tenzan",
+  "area": "Kota Ogi"
+ },
+ {
+  "id": "41-10154",
+  "name": "Pantai Ashikari (Suaka dan Taman Ikan Gelodok)",
+  "area": "Kota Ogi"
+ },
+ {
+  "id": "41-10158",
+  "name": "Taman Miyuki",
+  "area": "Kota Ureshino"
+ },
+ {
+  "id": "41-10163",
+  "name": "Taman Air Terjun Todoroki",
+  "area": "Kota Ureshino"
+ },
+ {
+  "id": "41-10175",
+  "name": "Taman Nitayama",
+  "area": "Kota Kanzaki"
+ },
+ {
+  "id": "41-10178",
+  "name": "Taman Hinokuma",
+  "area": "Kota Kanzaki"
+ },
+ {
+  "id": "41-10180",
+  "name": "Situs Yoshinogari",
+  "area": "Kota Kanzaki dan Kota Kecil Yoshinogari"
+ },
+ {
+  "id": "41-10188",
+  "name": "Kuil Daikozen-ji",
+  "area": "Kota Kecil Kiyama"
+ },
+ {
+  "id": "41-10189",
+  "name": "Kuil Taki Kotoku-ji",
+  "area": "Kota Kecil Kiyama"
+ },
+ {
+  "id": "41-10190",
+  "name": "Festival Kinokuni",
+  "area": "Kota Kecil Kiyama"
+ },
+ {
+  "id": "41-10200",
+  "name": "Kuil Sueyama",
+  "area": "Kota Kecil Arita"
+ },
+ {
+  "id": "41-10206",
+  "name": "Pekan Keramik Arita Musim Gugur",
+  "area": "Kota Kecil Arita"
+ },
+ {
+  "id": "41-10210",
+  "name": "Onsen Arita",
+  "area": "Kota Kecil Arita"
+ },
+ {
+  "id": "41-10212",
+  "name": "Taman Panorama Shiraki",
+  "area": "Kota Kecil Kouhoku"
+ },
+ {
+  "id": "41-10218",
+  "name": "Festival Musim Panas Shiroishi",
+  "area": "Kota Kecil Shiroishi"
+ },
+ {
+  "id": "41-10219",
+  "name": "Festival Pettanko Shiroishi",
+  "area": "Kota Kecil Shiroishi"
+ },
+ {
+  "id": "41-10226",
+  "name": "Observatorium Reruntuhan Kastil Takezaki",
+  "area": "Kota Kecil Tara"
+ },
+ {
+  "id": "41-10227",
+  "name": "Taman Alam Prefektur Taradake",
+  "area": "Kota Kecil Tara"
+ },
+ {
+  "id": "42-10001",
+  "name": "Gereja Oura",
+  "area": "Kota Nagasaki"
+ },
+ {
+  "id": "42-10002",
+  "name": "Gereja-Gereja Nagasaki",
+  "area": "Kota Nagasaki"
+ },
+ {
+  "id": "42-10003",
+  "name": "Gunkanjima (Pulau Kapal Perang)",
+  "area": "Kota Nagasaki"
+ },
+ {
+  "id": "42-10004",
+  "name": "Bekas Rumah Glover",
+  "area": "Kota Nagasaki"
+ },
+ {
+  "id": "42-10005",
+  "name": "Nagasaki Kunchi",
+  "area": "Kota Nagasaki"
+ },
+ {
+  "id": "42-10006",
+  "name": "Taman Perdamaian Nagasaki",
+  "area": "Kota Nagasaki"
+ },
+ {
+  "id": "42-10063",
+  "name": "Festival Gokatsu Semenanjung Nagasaki",
+  "area": "Kota Nagasaki"
+ },
+ {
+  "id": "42-10072",
+  "name": "Kepulauan Kujukushima",
+  "area": "Kota Sasebo"
+ },
+ {
+  "id": "42-10084",
+  "name": "Gunung Hiyamizu",
+  "area": "Kota Sasebo"
+ },
+ {
+  "id": "42-10085",
+  "name": "Pulau Uku",
+  "area": "Kota Sasebo"
+ },
+ {
+  "id": "42-10088",
+  "name": "Festival Tiram",
+  "area": "Kota Sasebo"
+ },
+ {
+  "id": "42-10090",
+  "name": "Taman Nagushiyama",
+  "area": "Kota Sasebo"
+ },
+ {
+  "id": "42-10095",
+  "name": "Gua Mukyudo",
+  "area": "Kota Sasebo"
+ },
+ {
+  "id": "42-10103",
+  "name": "Taman Kozakibana",
+  "area": "Kota Sasebo"
+ },
+ {
+  "id": "42-10105",
+  "name": "Kastil Shimabara",
+  "area": "Kota Shimabara"
+ },
+ {
+  "id": "42-10110",
+  "name": "Taman Bunga Ariake no Mori",
+  "area": "Kota Shimabara"
+ },
+ {
+  "id": "42-10111",
+  "name": "Taman Shibazakura",
+  "area": "Kota Shimabara"
+ },
+ {
+  "id": "42-10116",
+  "name": "Danau Shirachi",
+  "area": "Kota Shimabara"
+ },
+ {
+  "id": "42-10126",
+  "name": "Dataran Tinggi Shirakidake",
+  "area": "Kota Isahaya"
+ },
+ {
+  "id": "42-10127",
+  "name": "Taman Teratai Karakobi",
+  "area": "Kota Isahaya"
+ },
+ {
+  "id": "42-10135",
+  "name": "Taman Piknik Dataran Tinggi Sazanka",
+  "area": "Kota Isahaya"
+ },
+ {
+  "id": "42-10154",
+  "name": "Taman Tsuki no Oka",
+  "area": "Kota Isahaya"
+ },
+ {
+  "id": "42-10167",
+  "name": "Taman Omura",
+  "area": "Kota Omura"
+ },
+ {
+  "id": "42-10168",
+  "name": "Taman Danau Nodake",
+  "area": "Kota Omura"
+ },
+ {
+  "id": "42-10176",
+  "name": "Festival Shukuba Domain Omura",
+  "area": "Kota Omura"
+ },
+ {
+  "id": "42-10180",
+  "name": "Kastil Hirado",
+  "area": "Kota Hirado"
+ },
+ {
+  "id": "42-10234",
+  "name": "Taman Tepi Laut Misakiura",
+  "area": "Kota Hirado"
+ },
+ {
+  "id": "42-10235",
+  "name": "Taman Tepi Laut Hayasaki",
+  "area": "Kota Hirado"
+ },
+ {
+  "id": "42-10237",
+  "name": "Taman Umum Furozan",
+  "area": "Kota Matsuura"
+ },
+ {
+  "id": "42-10239",
+  "name": "Taman Oyama",
+  "area": "Kota Matsuura"
+ },
+ {
+  "id": "42-10240",
+  "name": "Taman Hatsusaki",
+  "area": "Kota Matsuura"
+ },
+ {
+  "id": "42-10242",
+  "name": "Taman Bersejarah Miyajidake",
+  "area": "Kota Matsuura"
+ },
+ {
+  "id": "42-10243",
+  "name": "Michi-no-Eki Takarajima",
+  "area": "Kota Matsuura"
+ },
+ {
+  "id": "42-10252",
+  "name": "Taman Bersejarah Makinodake",
+  "area": "Kota Matsuura"
+ },
+ {
+  "id": "42-10254",
+  "name": "Kuil Enryo-ji",
+  "area": "Kota Matsuura"
+ },
+ {
+  "id": "42-10257",
+  "name": "Teluk Aso",
+  "area": "Kota Tsushima"
+ },
+ {
+  "id": "42-10262",
+  "name": "Kuil Watatsumi",
+  "area": "Kota Tsushima"
+ },
+ {
+  "id": "42-10277",
+  "name": "Saruiwa (Batu Monyet)",
+  "area": "Kota Iki"
+ },
+ {
+  "id": "42-10281",
+  "name": "Gua Kapur Nanatsugama",
+  "area": "Kota Saikai"
+ },
+ {
+  "id": "42-10282",
+  "name": "Taman Isanoura",
+  "area": "Kota Saikai"
+ },
+ {
+  "id": "42-10287",
+  "name": "Jembatan Saikai",
+  "area": "Kota Saikai"
+ },
+ {
+  "id": "42-10288",
+  "name": "Taman Shihondo",
+  "area": "Kota Saikai"
+ },
+ {
+  "id": "42-10289",
+  "name": "Taman Jembatan Oshima",
+  "area": "Kota Saikai"
+ },
+ {
+  "id": "42-10297",
+  "name": "Taman Tepi Laut Yukiura",
+  "area": "Kota Saikai"
+ },
+ {
+  "id": "42-10298",
+  "name": "Air Terjun Tsugane Otoshi",
+  "area": "Kota Saikai"
+ },
+ {
+  "id": "42-10300",
+  "name": "Aliran Lava Gunung Fugen",
+  "area": "Kota Unzen"
+ },
+ {
+  "id": "42-10301",
+  "name": "Unzen Jigoku dan Pemandian Onsen Unzen",
+  "area": "Kota Unzen"
+ },
+ {
+  "id": "42-10313",
+  "name": "Reruntuhan Kastil Hara",
+  "area": "Kota Minamishimabara"
+ },
+ {
+  "id": "42-10330",
+  "name": "Taman Kastil Nakao",
+  "area": "Kota Kecil Nagayo"
+ },
+ {
+  "id": "42-10332",
+  "name": "Taman Alam Sakino",
+  "area": "Kota Kecil Togitsu"
+ },
+ {
+  "id": "42-10345",
+  "name": "Taman Yakimono",
+  "area": "Kota Kecil Hasami"
+ },
+ {
+  "id": "42-10349",
+  "name": "Onsen Hasami",
+  "area": "Kota Kecil Hasami"
+ },
+ {
+  "id": "42-10350",
+  "name": "Taman Sarayama",
+  "area": "Kota Kecil Saza"
+ },
+ {
+  "id": "42-10353",
+  "name": "Bunga Sakura Kawazu di Saza",
+  "area": "Kota Kecil Saza"
+ },
+ {
+  "id": "43-10001",
+  "name": "Kastil Kumamoto",
+  "area": "Distrik Chuo, Kota Kumamoto"
+ },
+ {
+  "id": "43-10002",
+  "name": "Taman Suizenji Jojuen",
+  "area": "Distrik Chuo, Kota Kumamoto"
+ },
+ {
+  "id": "43-10011",
+  "name": "Taman Alam Tatsuta",
+  "area": "Distrik Chuo, Kota Kumamoto"
+ },
+ {
+  "id": "43-10016",
+  "name": "Festival Besar Musim Gugur Fujisaki Hachimangu",
+  "area": "Distrik Chuo, Kota Kumamoto"
+ },
+ {
+  "id": "43-10035",
+  "name": "Taman Kofun Tsukahara",
+  "area": "Distrik Minami, Kota Kumamoto"
+ },
+ {
+  "id": "43-10038",
+  "name": "Festival Besar Musim Gugur Kawashiri Jingu",
+  "area": "Distrik Minami, Kota Kumamoto"
+ },
+ {
+  "id": "43-10041",
+  "name": "Taman Tabaruzaka",
+  "area": "Distrik Kita, Kota Kumamoto"
+ },
+ {
+  "id": "43-10065",
+  "name": "Festival Himuro",
+  "area": "Kota Yatsushiro"
+ },
+ {
+  "id": "43-10067",
+  "name": "Festival Daun Musim Gugur Gokanosho",
+  "area": "Kota Yatsushiro"
+ },
+ {
+  "id": "43-10081",
+  "name": "Kuil Eikoku-ji",
+  "area": "Kota Hitoyoshi"
+ },
+ {
+  "id": "43-10084",
+  "name": "Kuil Sekisui-ji",
+  "area": "Kota Hitoyoshi"
+ },
+ {
+  "id": "43-10096",
+  "name": "Kuil Nobara Hachimangu",
+  "area": "Kota Arao"
+ },
+ {
+  "id": "43-10101",
+  "name": "Festival Araen",
+  "area": "Kota Arao"
+ },
+ {
+  "id": "43-10102",
+  "name": "Festival Besar Musim Semi Kuil Yotsuyama",
+  "area": "Kota Arao"
+ },
+ {
+  "id": "43-10110",
+  "name": "Onsen Yunoko",
+  "area": "Kota Minamata"
+ },
+ {
+  "id": "43-10111",
+  "name": "Onsen Yunotsuru",
+  "area": "Kota Minamata"
+ },
+ {
+  "id": "43-10118",
+  "name": "Festival Koiryu",
+  "area": "Kota Minamata"
+ },
+ {
+  "id": "43-10124",
+  "name": "Kuil Hanegi Hachimangu",
+  "area": "Kota Tamana"
+ },
+ {
+  "id": "43-10132",
+  "name": "Onsen Tamana",
+  "area": "Kota Tamana"
+ },
+ {
+  "id": "43-10138",
+  "name": "Onsen Yamaga",
+  "area": "Kota Yamaga"
+ },
+ {
+  "id": "43-10139",
+  "name": "Onsen Hirayama",
+  "area": "Kota Yamaga"
+ },
+ {
+  "id": "43-10140",
+  "name": "Onsen Kikuka",
+  "area": "Kota Yamaga"
+ },
+ {
+  "id": "43-10141",
+  "name": "Onsen Kamoto",
+  "area": "Kota Yamaga"
+ },
+ {
+  "id": "43-10152",
+  "name": "Kuil Sagara-ji",
+  "area": "Kota Yamaga"
+ },
+ {
+  "id": "43-10162",
+  "name": "Festival Azalea Taman Nichirinji",
+  "area": "Kota Yamaga"
+ },
+ {
+  "id": "43-10169",
+  "name": "Festival Peringatan Shokonsai",
+  "area": "Kota Yamaga"
+ },
+ {
+  "id": "43-10171",
+  "name": "Ngarai Kikuchi",
+  "area": "Kota Kikuchi"
+ },
+ {
+  "id": "43-10177",
+  "name": "Onsen Kikuchi",
+  "area": "Kota Kikuchi"
+ },
+ {
+  "id": "43-10198",
+  "name": "Kuil Awashima",
+  "area": "Kota Uto"
+ },
+ {
+  "id": "43-10201",
+  "name": "Kuil Nishioka",
+  "area": "Kota Uto"
+ },
+ {
+  "id": "43-10216",
+  "name": "Onsen Matsushima",
+  "area": "Kota Kamiamakusa"
+ },
+ {
+  "id": "43-10217",
+  "name": "Onsen Oyano",
+  "area": "Kota Kamiamakusa"
+ },
+ {
+  "id": "43-10223",
+  "name": "Taman Nishiko (Pelabuhan Barat Misumi)",
+  "area": "Kota Uki"
+ },
+ {
+  "id": "43-10235",
+  "name": "Gunung Aso",
+  "area": "Kota Aso"
+ },
+ {
+  "id": "43-10236",
+  "name": "Kusasenri",
+  "area": "Kota Aso"
+ },
+ {
+  "id": "43-10239",
+  "name": "Kuil Aso",
+  "area": "Kota Aso"
+ },
+ {
+  "id": "43-10289",
+  "name": "Onsen Samata",
+  "area": "Kota Kecil Misato"
+ },
+ {
+  "id": "43-10305",
+  "name": "Onsen Mikawa",
+  "area": "Kota Kecil Nagomi"
+ },
+ {
+  "id": "43-10307",
+  "name": "Festival Kofun Nagomi",
+  "area": "Kota Kecil Nagomi"
+ },
+ {
+  "id": "43-10325",
+  "name": "Taman Kyorakuen",
+  "area": "Kota Kecil Minamioguni"
+ },
+ {
+  "id": "43-10326",
+  "name": "Onsen Kurokawa",
+  "area": "Kota Kecil Minamioguni"
+ },
+ {
+  "id": "43-10327",
+  "name": "Onsen Oda",
+  "area": "Kota Kecil Minamioguni"
+ },
+ {
+  "id": "43-10329",
+  "name": "Onsen Shirakawa",
+  "area": "Kota Kecil Minamioguni"
+ },
+ {
+  "id": "43-10332",
+  "name": "Ngarai Yusuikyo",
+  "area": "Kota Kecil Oguni"
+ },
+ {
+  "id": "43-10355",
+  "name": "Festival Fuchinsai",
+  "area": "Kota Kecil Takamori"
+ },
+ {
+  "id": "43-10362",
+  "name": "Air Terjun Shiraito",
+  "area": "Desa Nishihara"
+ },
+ {
+  "id": "43-10373",
+  "name": "Kuil Tozeni",
+  "area": "Desa Minamiaso"
+ },
+ {
+  "id": "43-10389",
+  "name": "Taman Isshingyo",
+  "area": "Desa Minamiaso"
+ },
+ {
+  "id": "43-10438",
+  "name": "Taman Ngarai Tategami",
+  "area": "Kota Kecil Hikawa"
+ },
+ {
+  "id": "43-10440",
+  "name": "Taman Ryuhoku",
+  "area": "Kota Kecil Hikawa"
+ },
+ {
+  "id": "43-10445",
+  "name": "Taman Otachimisaki",
+  "area": "Kota Kecil Ashikita"
+ },
+ {
+  "id": "43-10453",
+  "name": "Festival Besar Musim Gugur Kuil Ebisu",
+  "area": "Kota Kecil Taragi"
+ },
+ {
+  "id": "43-10471",
+  "name": "Taman Maruoka",
+  "area": "Desa Yamae"
+ },
+ {
+  "id": "43-10473",
+  "name": "Gua Kyusendo",
+  "area": "Desa Kuma"
+ },
+ {
+  "id": "44-10010",
+  "name": "Kuil Kasuga",
+  "area": "Kota Oita"
+ },
+ {
+  "id": "44-10011",
+  "name": "Kuil Hayasuhime",
+  "area": "Kota Oita"
+ },
+ {
+  "id": "44-10017",
+  "name": "Taman Botani Sano",
+  "area": "Kota Oita"
+ },
+ {
+  "id": "44-10018",
+  "name": "Museum Kofun Ama dan Taman Kofun Kamezuka",
+  "area": "Kota Oita"
+ },
+ {
+  "id": "44-10024",
+  "name": "Onsen Beppu (Delapan Sumber Air Panas Beppu Hatto)",
+  "area": "Kota Beppu"
+ },
+ {
+  "id": "44-10030",
+  "name": "Danau Kagurame",
+  "area": "Kota Beppu"
+ },
+ {
+  "id": "44-10033",
+  "name": "Ngarai Yabakei",
+  "area": "Kota Nakatsu"
+ },
+ {
+  "id": "44-10049",
+  "name": "Kuil Komo",
+  "area": "Kota Nakatsu"
+ },
+ {
+  "id": "44-10066",
+  "name": "Onsen Amagase",
+  "area": "Kota Hita"
+ },
+ {
+  "id": "44-10067",
+  "name": "Onsen Tsuetate",
+  "area": "Kota Hita"
+ },
+ {
+  "id": "44-10072",
+  "name": "Air Terjun Jion",
+  "area": "Kota Hita"
+ },
+ {
+  "id": "44-10077",
+  "name": "Museum Bawah Tanah Tambang Emas Taio",
+  "area": "Kota Hita"
+ },
+ {
+  "id": "44-10085",
+  "name": "Festival Gion Hita",
+  "area": "Kota Hita"
+ },
+ {
+  "id": "44-10089",
+  "name": "Festival Tenryo",
+  "area": "Kota Hita"
+ },
+ {
+  "id": "44-10097",
+  "name": "Gua Kapur Ogaki",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10105",
+  "name": "Shiroyama (Reruntuhan Kastil Saiki)",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10109",
+  "name": "Taman Bansho",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10110",
+  "name": "Kuil Shakuma",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10115",
+  "name": "Ngarai Fujikawachi",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10117",
+  "name": "Sora no Koen (Taman Langit)",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10118",
+  "name": "Pantai Magoshi",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10119",
+  "name": "Pantai Motozaru",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10120",
+  "name": "Pantai Hatozu",
+  "area": "Kota Saiki"
+ },
+ {
+  "id": "44-10135",
+  "name": "Arca Buddha Batu Usuki",
+  "area": "Kota Usuki"
+ },
+ {
+  "id": "44-10136",
+  "name": "Pulau Kuroshima",
+  "area": "Kota Usuki"
+ },
+ {
+  "id": "44-10142",
+  "name": "Festival Akaneko",
+  "area": "Kota Usuki"
+ },
+ {
+  "id": "44-10153",
+  "name": "Azalea Miyama Kirishima di Gunung Taisen",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10155",
+  "name": "Gunung Kuju",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10156",
+  "name": "Air Terjun Shiramizu",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10158",
+  "name": "Onsen Oginosato",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10169",
+  "name": "Festival Dataran Tinggi Kuju",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10171",
+  "name": "Festival Tahun Baru Kuil Ogimori Inari",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10175",
+  "name": "Gunung Sobo",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10176",
+  "name": "Kelompok Kofun Nanatsumori",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10177",
+  "name": "Onsen Miyagi",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10181",
+  "name": "Kuju Highland Road Park",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10184",
+  "name": "Pondok Dataran Tinggi Kuju",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10187",
+  "name": "Onsen Ramune",
+  "area": "Kota Taketa"
+ },
+ {
+  "id": "44-10193",
+  "name": "Dataran Tinggi Kuju dan Dataran Tinggi Handa",
+  "area": "Kota Taketa dan Kota Kecil Kokonoe"
+ },
+ {
+  "id": "44-10194",
+  "name": "Kuil Choan-ji",
+  "area": "Kota Bungotakada"
+ },
+ {
+  "id": "44-10198",
+  "name": "Onsen Hanairo",
+  "area": "Kota Bungotakada"
+ },
+ {
+  "id": "44-10201",
+  "name": "Onsen Ebisudani",
+  "area": "Kota Bungotakada"
+ },
+ {
+  "id": "44-10202",
+  "name": "Kuil Fuki-ji",
+  "area": "Kota Bungotakada"
+ },
+ {
+  "id": "44-10212",
+  "name": "Kastil Kitsuki",
+  "area": "Kota Kitsuki"
+ },
+ {
+  "id": "44-10225",
+  "name": "Taman Alam Yokodake",
+  "area": "Kota Kitsuki"
+ },
+ {
+  "id": "44-10234",
+  "name": "Kuil Usa Jingu",
+  "area": "Kota Usa"
+ },
+ {
+  "id": "44-10236",
+  "name": "Taman Jembatan Gantung Takasu",
+  "area": "Kota Usa"
+ },
+ {
+  "id": "44-10238",
+  "name": "Air Terjun Higashi-Shiiya",
+  "area": "Kota Usa"
+ },
+ {
+  "id": "44-10245",
+  "name": "Danau Kinrin dan Shitan-yu, Onsen Yufuin",
+  "area": "Kota Yufu"
+ },
+ {
+  "id": "44-10260",
+  "name": "Kuil Tomiku",
+  "area": "Kota Kunisaki"
+ },
+ {
+  "id": "44-10264",
+  "name": "Festival Kawafune",
+  "area": "Kota Kunisaki"
+ },
+ {
+  "id": "44-10269",
+  "name": "Kuil Rurikoji",
+  "area": "Kota Kunisaki"
+ },
+ {
+  "id": "44-10274",
+  "name": "Kuil Futago-ji",
+  "area": "Kota Kunisaki"
+ },
+ {
+  "id": "44-10279",
+  "name": "Kuil Atago",
+  "area": "Kota Kecil Hiji"
+ },
+ {
+  "id": "45-10001",
+  "name": "Taman Heiwadai",
+  "area": "Kota Miyazaki"
+ },
+ {
+  "id": "45-10003",
+  "name": "Kuil Miyazaki Jingu",
+  "area": "Kota Miyazaki"
+ },
+ {
+  "id": "45-10004",
+  "name": "Kuil Aoshima",
+  "area": "Kota Miyazaki"
+ },
+ {
+  "id": "45-10039",
+  "name": "Taman Mochio",
+  "area": "Kota Miyakonojo"
+ },
+ {
+  "id": "45-10040",
+  "name": "Taman Sekinoo (Air Terjun Sekinoo)",
+  "area": "Kota Miyakonojo"
+ },
+ {
+  "id": "45-10044",
+  "name": "Michi-no-Eki Miyakonojo",
+  "area": "Kota Miyakonojo"
+ },
+ {
+  "id": "45-10049",
+  "name": "Taman Kolam Kannon",
+  "area": "Kota Miyakonojo"
+ },
+ {
+  "id": "45-10057",
+  "name": "Kuil Tsumakirishima",
+  "area": "Kota Miyakonojo"
+ },
+ {
+  "id": "45-10063",
+  "name": "Taman Imayama",
+  "area": "Kota Nobeoka"
+ },
+ {
+  "id": "45-10067",
+  "name": "Kebun Raya Nobeoka",
+  "area": "Kota Nobeoka"
+ },
+ {
+  "id": "45-10070",
+  "name": "Gunung Atago",
+  "area": "Kota Nobeoka"
+ },
+ {
+  "id": "45-10077",
+  "name": "Kuil Udo Jingu",
+  "area": "Kota Nichinan"
+ },
+ {
+  "id": "45-10084",
+  "name": "Taman Hachinosu",
+  "area": "Kota Nichinan"
+ },
+ {
+  "id": "45-10085",
+  "name": "Taman Hanatate",
+  "area": "Kota Nichinan"
+ },
+ {
+  "id": "45-10087",
+  "name": "Kuil Yoibara",
+  "area": "Kota Nichinan"
+ },
+ {
+  "id": "45-10094",
+  "name": "Azalea Miyama Kirishima di Kirishima",
+  "area": "Kota Kobayashi"
+ },
+ {
+  "id": "45-10095",
+  "name": "Hana no Eki Dataran Tinggi Ikoma",
+  "area": "Kota Kobayashi"
+ },
+ {
+  "id": "45-10108",
+  "name": "Kawasan Pelestarian Bersejarah Mimitsu",
+  "area": "Kota Hyuga"
+ },
+ {
+  "id": "45-10110",
+  "name": "Kuil Ogami",
+  "area": "Kota Hyuga"
+ },
+ {
+  "id": "45-10115",
+  "name": "Taman Bokusui",
+  "area": "Kota Hyuga"
+ },
+ {
+  "id": "45-10119",
+  "name": "Tanjung Toi",
+  "area": "Kota Kushima"
+ },
+ {
+  "id": "45-10124",
+  "name": "Kompleks Makam Kuno Saitobaru",
+  "area": "Kota Saito"
+ },
+ {
+  "id": "45-10128",
+  "name": "Kuil Tsuma",
+  "area": "Kota Saito"
+ },
+ {
+  "id": "45-10129",
+  "name": "Kuil Hayakawa",
+  "area": "Kota Saito"
+ },
+ {
+  "id": "45-10133",
+  "name": "Dataran Tinggi Ebino",
+  "area": "Kota Ebino"
+ },
+ {
+  "id": "45-10134",
+  "name": "Onsen Kyomachi",
+  "area": "Kota Ebino"
+ },
+ {
+  "id": "45-10135",
+  "name": "Onsen Shiratori",
+  "area": "Kota Ebino"
+ },
+ {
+  "id": "45-10137",
+  "name": "Taman Shiibae",
+  "area": "Kota Kecil Mimata"
+ },
+ {
+  "id": "45-10138",
+  "name": "Ngarai Osada",
+  "area": "Kota Kecil Mimata"
+ },
+ {
+  "id": "45-10139",
+  "name": "Taman Kanme",
+  "area": "Kota Kecil Mimata"
+ },
+ {
+  "id": "45-10142",
+  "name": "Kuil Sano",
+  "area": "Kota Kecil Takaharu"
+ },
+ {
+  "id": "45-10143",
+  "name": "Kuil Kirishima Higashi",
+  "area": "Kota Kecil Takaharu"
+ },
+ {
+  "id": "45-10144",
+  "name": "Kuil Kasumi",
+  "area": "Kota Kecil Takaharu"
+ },
+ {
+  "id": "45-10145",
+  "name": "Onsen Gokuraku",
+  "area": "Kota Kecil Takaharu"
+ },
+ {
+  "id": "45-10152",
+  "name": "Taman Hokkedake",
+  "area": "Kota Kecil Kunitomi"
+ },
+ {
+  "id": "45-10155",
+  "name": "Kastil Kerajinan Internasional",
+  "area": "Kota Kecil Aya"
+ },
+ {
+  "id": "45-10156",
+  "name": "Taman Alam Chihiro",
+  "area": "Kota Kecil Aya"
+ },
+ {
+  "id": "45-10158",
+  "name": "Penginapan Aya Teruha no Mori no Yado",
+  "area": "Kota Kecil Aya"
+ },
+ {
+  "id": "45-10160",
+  "name": "Taman Maizuru (Reruntuhan Kastil Takanabe)",
+  "area": "Kota Kecil Takanabe"
+ },
+ {
+  "id": "45-10161",
+  "name": "Takanabe Daishi dan Kompleks Makam Kuno Mochida",
+  "area": "Kota Kecil Takanabe"
+ },
+ {
+  "id": "45-10173",
+  "name": "Taman Reruntuhan Kastil Ogawa",
+  "area": "Desa Nishimera"
+ },
+ {
+  "id": "45-10179",
+  "name": "Kuil Hiki",
+  "area": "Kota Kecil Kijo"
+ },
+ {
+  "id": "45-10180",
+  "name": "Taman Alam Kawara",
+  "area": "Kota Kecil Kijo"
+ },
+ {
+  "id": "45-10182",
+  "name": "Taman Hijau Nakahae",
+  "area": "Kota Kecil Kijo"
+ },
+ {
+  "id": "45-10183",
+  "name": "Taman Alam Ikurahama",
+  "area": "Kota Kecil Kawaminami"
+ },
+ {
+  "id": "45-10184",
+  "name": "Taman Budaya Furusato Sogo",
+  "area": "Kota Kecil Kawaminami"
+ },
+ {
+  "id": "45-10189",
+  "name": "Kuil Nakayama",
+  "area": "Kota Kecil Kadogawa"
+ },
+ {
+  "id": "45-10192",
+  "name": "Taman Hutan Tomiyama",
+  "area": "Kota Kecil Kadogawa"
+ },
+ {
+  "id": "45-10203",
+  "name": "Ngarai Takachiho",
+  "area": "Kota Kecil Takachiho"
+ },
+ {
+  "id": "45-10204",
+  "name": "Yokagura Takachiho",
+  "area": "Kota Kecil Takachiho"
+ },
+ {
+  "id": "45-10207",
+  "name": "Onsen Takachiho",
+  "area": "Kota Kecil Takachiho"
+ },
+ {
+  "id": "45-10208",
+  "name": "Onsen Amano-Iwato",
+  "area": "Kota Kecil Takachiho"
+ },
+ {
+  "id": "45-10210",
+  "name": "Michi-no-Eki Seiun-kyo",
+  "area": "Kota Kecil Hinokage"
+ },
+ {
+  "id": "45-10215",
+  "name": "Kuil Josen-ji",
+  "area": "Kota Kecil Gokase"
+ },
+ {
+  "id": "46-10001",
+  "name": "Sengan-en (Taman Iso)",
+  "area": "Kota Kagoshima"
+ },
+ {
+  "id": "46-10002",
+  "name": "Sakurajima",
+  "area": "Kota Kagoshima"
+ },
+ {
+  "id": "46-10003",
+  "name": "Bangau Izumi",
+  "area": "Kota Izumi"
+ },
+ {
+  "id": "46-10004",
+  "name": "Pemandian Uap Pasir Ibusuki",
+  "area": "Kota Ibusuki"
+ },
+ {
+  "id": "46-10005",
+  "name": "Kawasan Onsen Kirishima",
+  "area": "Kota Kirishima"
+ },
+ {
+  "id": "46-10006",
+  "name": "Azalea Miyama Kirishima di Kirishima",
+  "area": "Kota Kirishima"
+ },
+ {
+  "id": "46-10007",
+  "name": "Rumah-Rumah Samurai Chiran",
+  "area": "Kota Minamikyushu"
+ },
+ {
+  "id": "46-10008",
+  "name": "Hutan Yakushima",
+  "area": "Kota Kecil Yakushima"
+ },
+ {
+  "id": "46-10009",
+  "name": "Penyu Laut Pantai Nagata Inakahama",
+  "area": "Kota Kecil Yakushima"
+ },
+ {
+  "id": "46-10010",
+  "name": "Gunung Miyanoura",
+  "area": "Kota Kecil Yakushima"
+ },
+ {
+  "id": "46-10011",
+  "name": "Pantai Okinkyu dan Yurigahama",
+  "area": "Kota Kecil Yoron"
+ },
+ {
+  "id": "47-10001",
+  "name": "Kastil Shuri",
+  "area": "Kota Naha"
+ },
+ {
+  "id": "47-10002",
+  "name": "Taman Shikina-en",
+  "area": "Kota Naha"
+ },
+ {
+  "id": "47-10003",
+  "name": "Pasar Umum Makishi",
+  "area": "Kota Naha"
+ },
+ {
+  "id": "47-10004",
+  "name": "Tari Eisa Okinawa",
+  "area": "Kota Naha"
+ },
+ {
+  "id": "47-10005",
+  "name": "Festival Tarik Tambang Raksasa Naha",
+  "area": "Kota Naha"
+ },
+ {
+  "id": "47-10006",
+  "name": "Mi Soba Okinawa",
+  "area": "Kota Naha"
+ },
+ {
+  "id": "47-10022",
+  "name": "Teluk Kabira",
+  "area": "Kota Ishigaki"
+ },
+ {
+  "id": "47-10025",
+  "name": "Festival Kembang Api Ryukyu Kaiensai",
+  "area": "Kota Ginowan"
+ },
+ {
+  "id": "47-10029",
+  "name": "Festival Panen Yaeyama",
+  "area": "Kepulauan Yaeyama"
+ },
+ {
+  "id": "47-10030",
+  "name": "Pulau Ishigaki",
+  "area": "Kota Ishigaki"
+ },
+ {
+  "id": "47-10036",
+  "name": "Pantai-Pantai Pesisir Barat Okinawa Tengah dan Utara",
+  "area": "Kota Itoman"
+ },
+ {
+  "id": "47-10047",
+  "name": "Taman Laut Busena",
+  "area": "Kota Nago"
+ },
+ {
+  "id": "47-10049",
+  "name": "Taman Pusat Nago",
+  "area": "Kota Nago"
+ },
+ {
+  "id": "47-10056",
+  "name": "Taman Peringatan Perdamaian Okinawa",
+  "area": "Kota Itoman"
+ },
+ {
+  "id": "47-10081",
+  "name": "Reruntuhan Kastil Katsuren",
+  "area": "Kota Uruma"
+ },
+ {
+  "id": "47-10083",
+  "name": "Pantai Yonaha Maehama",
+  "area": "Kota Miyakojima"
+ },
+ {
+  "id": "47-10084",
+  "name": "Tanjung Higashi-Hennazaki",
+  "area": "Kota Miyakojima"
+ },
+ {
+  "id": "47-10085",
+  "name": "Terumbu Karang Yabiji",
+  "area": "Kota Miyakojima"
+ },
+ {
+  "id": "47-10086",
+  "name": "Pulau Miyako",
+  "area": "Kota Miyakojima"
+ },
+ {
+  "id": "47-10088",
+  "name": "Gua Gyokusendo",
+  "area": "Kota Nanjo"
+ },
+ {
+  "id": "47-10089",
+  "name": "Pulau Kudaka",
+  "area": "Kota Nanjo"
+ },
+ {
+  "id": "47-10094",
+  "name": "Komunitas Tumbuhan Yanbaru",
+  "area": "Desa Kunigami"
+ },
+ {
+  "id": "47-10095",
+  "name": "Air Terjun Hiji",
+  "area": "Desa Kunigami"
+ },
+ {
+  "id": "47-10097",
+  "name": "Daisekirinzan",
+  "area": "Desa Kunigami"
+ },
+ {
+  "id": "47-10106",
+  "name": "Reruntuhan Kastil Nakijin",
+  "area": "Desa Nakijin"
+ },
+ {
+  "id": "47-10109",
+  "name": "Taman Ocean Expo",
+  "area": "Kota Kecil Motobu"
+ },
+ {
+  "id": "47-10111",
+  "name": "Festival Bunga Sakura Yaedake Motobu",
+  "area": "Kota Kecil Motobu"
+ },
+ {
+  "id": "47-10112",
+  "name": "Tanjung Maeda",
+  "area": "Desa Onna"
+ },
+ {
+  "id": "47-10121",
+  "name": "Pulau Ie",
+  "area": "Desa Ie"
+ },
+ {
+  "id": "47-10122",
+  "name": "Tanjung Zanpa",
+  "area": "Desa Yomitan"
+ },
+ {
+  "id": "47-10123",
+  "name": "Reruntuhan Kastil Zakimi",
+  "area": "Desa Yomitan"
+ },
+ {
+  "id": "47-10136",
+  "name": "Himawari di Kitanakagusuku",
+  "area": "Desa Kitanakagusuku"
+ },
+ {
+  "id": "47-10137",
+  "name": "Reruntuhan Kastil Nakagusuku",
+  "area": "Desa Kitanakagusuku"
+ },
+ {
+  "id": "47-10140",
+  "name": "Pulau Tokashiki",
+  "area": "Desa Tokashiki"
+ },
+ {
+  "id": "47-10141",
+  "name": "Pantai-Pantai Kepulauan Kerama",
+  "area": "Desa Tokashiki dan Desa Zamami"
+ },
+ {
+  "id": "47-10142",
+  "name": "Pulau Zamami",
+  "area": "Desa Zamami"
+ },
+ {
+  "id": "47-10143",
+  "name": "Pulau Minamidaito",
+  "area": "Desa Minamidaito"
+ },
+ {
+  "id": "47-10144",
+  "name": "Pulau Iheya",
+  "area": "Desa Iheya"
+ },
+ {
+  "id": "47-10145",
+  "name": "Pantai-Pantai Iheya dan Izena (Tanjung Nohokome, Futamigaura)",
+  "area": "Desa Iheya dan Desa Izena"
+ },
+ {
+  "id": "47-10146",
+  "name": "Pulau Izena",
+  "area": "Desa Izena"
+ },
+ {
+  "id": "47-10147",
+  "name": "Pantai Hatenohama",
+  "area": "Kota Kecil Kumejima"
+ },
+ {
+  "id": "47-10148",
+  "name": "Pulau Kume",
+  "area": "Kota Kecil Kumejima"
+ },
+ {
+  "id": "47-10149",
+  "name": "Festival Bunga Sakura Yaese",
+  "area": "Kota Kecil Yaese"
+ },
+ {
+  "id": "47-10150",
+  "name": "Pulau Minna",
+  "area": "Kota Kecil Motobu"
+ },
+ {
+  "id": "47-10151",
+  "name": "Sungai Urauchi",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10152",
+  "name": "Pantai-Pantai Pulau Hateruma",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10153",
+  "name": "Pantai-Pantai Pulau Aragusuku",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10154",
+  "name": "Komunitas Tumbuhan Sungai Nakama",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10155",
+  "name": "Rumah-Rumah Beratap Genteng Merah Pulau Taketomi",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10156",
+  "name": "Pulau Taketomi",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10157",
+  "name": "Pulau Iriomote",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10158",
+  "name": "Pulau Kohama",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10159",
+  "name": "Pulau Kuroshima",
+  "area": "Kota Kecil Taketomi"
+ },
+ {
+  "id": "47-10161",
+  "name": "Pulau Yonaguni",
+  "area": "Kota Kecil Yonaguni"
+ }
+]
