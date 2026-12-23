@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "31-10069",
+  "desc": "Sebuah rumah kue berbentuk kastil di Yodoe-cho, Kota Yonago. Tempat ini dikelola oleh produsen “Inaba no Shirousagi”, kue khas yang menjadi oleh-oleh klasik dari Tottori. Pengunjung dapat melihat proses pembuatannya dan memilih kue yang baru saja jadi. Tampilan luarnya yang menyerupai menara utama kastil sangat mencolok dari jalan nasional, sehingga cocok untuk singgah di tengah perjalanan.",
+  "quiz": "Kue oleh-oleh khas Tottori apa yang ingin Anda beli di Okashi no Kotobuki-jo (Rumah Kue Kastil Kotobuki)?"
+ },
+ {
+  "id": "31-10071",
+  "desc": "Festival bunga sakura yang menandai datangnya musim semi di Yonago, kota dagang di kawasan San'in. Di Yonago, yang dahulu berkembang sebagai kota kastil di tepi Danau Nakaumi, taman dan tepian sungai di tengah kota berubah warna menjadi merah muda pucat dan ramai oleh orang yang menikmati hanami. Pada hari cerah, sisa salju di Gunung Daisen kadang tampak di kejauhan; menikmati sakura dan gunung bersalju sekaligus adalah keistimewaan musim semi di San'in.",
+  "quiz": "Saat musim sakura di Yonago, cita rasa khas San'in apa yang ingin Anda bawa untuk menemani hanami?"
+ },
+ {
+  "id": "31-10072",
+  "desc": "Kuil Shinto ini berdiri di tengah kota, di Bakuro-machi, Kota Yonago. Nama Bakuro-machi mengingatkan pada sejarah kawasan ini sebagai tempat berkumpulnya para pedagang sapi dan kuda. Begitu melangkah dari jalan yang dipenuhi toko dan rumah ke halaman kuil, suasana tenang yang dikelilingi pepohonan langsung terasa. Kuil ini akrab bagi warga setempat sebagai kuil pelindung lingkungan yang dikunjungi sehari-hari.",
+  "quiz": "Setelah berkunjung ke Kuil Katsuta, kuliner khas apa yang ingin Anda cicipi di tengah kota Yonago?"
+ },
+ {
+  "id": "31-10083",
+  "desc": "Sumber air panas yang memancar di pegunungan bagian selatan Kota Kurayoshi. Sekigane dahulu makmur sebagai kota persinggahan di jalan yang menghubungkan Provinsi Hoki dan Mimasaka, dan jejak masa itu masih terlihat pada deretan rumahnya yang tenang. Airnya yang jernih juga dijuluki “Shirogane no Yu”, dan daya tariknya adalah berendam santai di desa pegunungan yang sunyi. Sakura di musim semi dan dedaunan merah di musim gugur menghiasi kegiatan berkeliling pemandian.",
+  "quiz": "Karena kejernihannya yang indah, air Onsen Sekigane dijuluki “air” apa?"
+ },
+ {
+  "id": "31-10091",
+  "desc": "Festival musim panas yang mengambil nama Gunung Utsubuki, gunung yang seakan menjaga kota Kurayoshi. Kurayoshi adalah kota kastil yang terkenal dengan deretan gudang berdinding putih dan atap genteng merahnya. Pada hari festival, jalan-jalan ramai oleh barisan penari dan penonton. Berjalan di kota yang diterangi lentera pada malam musim panas membuat suasana Kurayoshi dengan rumah-rumah pedagang kunonya terasa semakin kental.",
+  "quiz": "Apa warna khas genteng yang dipakai pada atap gudang-gudang berdinding putih di Kurayoshi?"
+ },
+ {
+  "id": "31-10103",
+  "desc": "Festival hasil laut yang diadakan di Sakaiminato, kota pelabuhan perikanan dengan hasil tangkapan termasuk yang terbesar di Jepang. Diapit Laut Jepang dan Danau Nakaumi, Sakaiminato terkenal dengan kepiting, tuna, dan cumi-cumi; di lokasi festival berjajar makanan laut segar dan produk olahannya. Inilah hari untuk merasakan langsung semangat kota pelabuhan, dan banyak pengunjung menggabungkannya dengan berjalan-jalan di Jalan Mizuki Shigeru.",
+  "quiz": "Jenis kepiting apa yang didaratkan di Sakaiminato dan menjadi cita rasa khas musim dingin di San'in?"
+ },
+ {
+  "id": "31-10104",
+  "desc": "Pertunjukan udara yang digelar di Pangkalan Udara Miho milik Pasukan Bela Diri Udara Jepang di Kota Sakaiminato. Pangkalan ini berbagi landasan pacu dengan Bandara Yonago, dan pada hari itu area pangkalan yang biasanya tertutup dibuka untuk umum, lengkap dengan pameran dan demonstrasi terbang pesawat angkut dan lainnya. Menyaksikan pesawat melayang di angkasa dengan latar laut biru Yumigahama dan Gunung Daisen sungguh mendebarkan.",
+  "quiz": "Di Festival Udara Pangkalan Udara Miho JASDF, pesawat atau pameran apa yang paling ingin Anda lihat?"
+ },
+ {
+  "id": "31-10105",
+  "desc": "Pemandian umum di Onsen Iwai, Kota Kecil Iwami. Onsen Iwai memiliki cara mandi unik bernama “yukamuri”: handuk diletakkan di atas kepala, lalu air panas disiramkan ke kepala dengan gayung mengikuti irama lagu. Nama fasilitas ini diambil dari tradisi tersebut. Iwai adalah kota pemandian yang sudah dikenal sejak lama di San'in, dan daya tariknya adalah bisa berendam santai berdampingan dengan warga setempat.",
+  "quiz": "Apa nama cara mandi tradisional di Onsen Iwai, yaitu menyiramkan air panas ke kepala dengan gayung sambil mengikuti irama lagu?"
+ },
+ {
+  "id": "31-10106",
+  "desc": "Sumber air panas bersejarah di Kota Kecil Iwami, Tottori bagian timur, dengan penginapan berjajar di tepi Sungai Gamo. Kota pemandian ini dikenal sebagai salah satu yang tertua di San'in, dan tradisi “yukamuri”, yaitu menyiramkan air panas ke kepala yang ditutup handuk sambil bernyanyi, masih bertahan hingga kini. Letaknya dekat Pantai Uradome sehingga pemandangan laut dan uap air panas bisa dinikmati sekaligus. Di musim dingin, perjalanan untuk menyantap kepiting matsuba juga populer.",
+  "quiz": "Jika menginap di Onsen Iwai, hasil laut Tottori apa yang paling ingin Anda santap di musim dingin?"
+ },
+ {
+  "id": "31-10110",
+  "desc": "Jalur jalan kaki yang menyusuri tebing dan teluk kecil Pantai Uradome, yang juga dijuluki “Matsushima-nya San'in”. Sebagai bagian dari Geopark Pantai San'in, kawasan ini dihiasi karang granit dan pulau-pulau kecil yang kontras indah dengan laut biru yang jernih. Dengan berjalan di jalur yang berlanjut dari Pelabuhan Tajiri, Anda dapat melihat dari dekat gua laut, bukit batu yang ditumbuhi pinus, dan bentuk-bentuk lain hasil pahatan ombak dan angin.",
+  "quiz": "Karena keindahan pulau-pulaunya, Pantai Uradome dijuluki “…-nya San'in”. Apa julukan itu?"
+ },
+ {
+  "id": "31-10115",
+  "desc": "Festival syukur atas tangkapan melimpah yang diadakan di Tajiri, pelabuhan perikanan di salah satu sudut Pantai Uradome. Sesuai dengan kota nelayan yang berhadapan dengan ombak ganas Laut Jepang, festival ini mensyukuri karunia laut, dan pelabuhan yang dipenuhi makanan laut segar terasa begitu hidup. Pemandangan pelabuhan sederhana dengan kapal-kapal nelayan berjajar di teluk serta cita rasa ikan yang baru ditangkap menjadi daya tarik khas festival desa nelayan ini.",
+  "quiz": "Jika datang ke Festival Syukur Tangkapan Besar Pelabuhan Tajiri, hasil laut Laut Jepang apa yang ingin Anda cicipi pertama kali?"
+ },
+ {
+  "id": "31-10121",
+  "desc": "Sumber air panas di Kota Kecil Wakasa yang terletak jauh di pegunungan dekat perbatasan Prefektur Hyogo. Wakasa dikelilingi Pegunungan Chugoku, dan kekayaan alam di kaki Gunung Hyonosen menjadi daya tariknya. Di musim dingin Anda bisa menghangatkan diri di tengah pemandangan salju, dan di musim panas membilas keringat setelah bermain di sungai atau mendaki; pemandian desa pegunungan ini bisa dinikmati sepanjang tahun. Berkunjung dengan Kereta Wakasa yang bernuansa retro juga sangat disarankan.",
+  "quiz": "Setelah menghangatkan diri di Onsen Wakasa Yuhara, hidangan khas daerah apa yang ingin Anda santap di pegunungan Wakasa?"
+ },
+ {
+  "id": "31-10125",
+  "desc": "Festival musim semi di Kota Kecil Wakasa, yang namanya mengandung kata “sakura”. Ketika sakura bermekaran di kota pegunungan ini, deretan rumah tua yang masih memiliki gudang serta tepian sungai tampak semarak. Jalur Kereta Wakasa, yang masih mempertahankan bangunan stasiun dan gerbong kuno, juga punya banyak daya tarik di musim semi. Inilah saat untuk menikmati musim semi di desa pegunungan yang damai dengan santai.",
+  "quiz": "Di festival sakura Wakasa, pemandangan kota apa yang ingin Anda abadikan dalam foto bersama sakura yang mekar penuh?"
+ },
+ {
+  "id": "31-10130",
+  "desc": "Taman hutan bambu di Kota Kecil Yazu. Batang-batang bambu yang menjulang lurus menaungi langit, dan sekadar berjalan di jalan setapak yang diselimuti gemerisik daun dan cahaya matahari yang lembut sudah menenangkan hati. Anda dapat berjalan-jalan sambil menghirup udara segar khas hutan bambu, dan pada musim tertentu bisa menjumpai pemandangan khas desa penghasil rebung.",
+  "quiz": "Suara yang terdengar saat berjalan di hutan bambu Taman Hutan Bambu Funaoka, akan Anda ibaratkan dengan apa?"
+ },
+ {
+  "id": "31-10132",
+  "desc": "Taman di daerah Himeji, Kota Kecil Yazu. Seperti tersirat dari nama “Antoku no Sato”, tempat ini menyimpan legenda tentang Kaisar Antoku, kaisar cilik yang tenggelam di laut barat bersama klan Heike. Taman yang ditata di desa pegunungan yang tenang ini cocok untuk berjalan-jalan di alam dan beristirahat sejenak. Anda dapat menikmati udara pedesaan pegunungan Yazu sambil membayangkan romantika sejarah.",
+  "quiz": "Saat mengunjungi Taman Himeji Antoku no Sato, adegan apa dari sejarah perang Genji dan Heike yang terlintas di benak Anda?"
+ },
+ {
+  "id": "31-10134",
+  "desc": "Festival kota yang diadakan di Kota Kecil Yazu, Prefektur Tottori bagian timur. Yazu adalah kota dengan hamparan sawah dan barisan gunung di sepanjang anak-anak Sungai Sendai, dan juga dikenal sebagai penghasil buah seperti kesemek dan pir. Acara meriah tempat warga berkumpul ini dipenuhi suasana kota yang sederhana dan hangat, sehingga wisatawan pun mudah ikut berbaur.",
+  "quiz": "Jika datang ke Festival Kirameki Kota Kecil Yazu, produk khas Yazu apa yang ingin Anda cicipi?"
+ },
+ {
+  "id": "31-10135",
+  "desc": "Kuil Buddha kuno aliran Shugendo di Gunung Mitoku, Kota Kecil Misasa. Aula dalamnya, “Nageire-do”, yang berdiri di cekungan tebing batu, merupakan Harta Nasional; namanya konon berasal dari legenda bahwa pertapa En no Gyoja melemparkannya ke tempat itu dengan kekuatan gaibnya. Untuk mencapainya, pengunjung harus menempuh jalur pertapa yang terjal sambil memanjat akar pohon dan bebatuan, sehingga dijuluki “Harta Nasional paling berbahaya di Jepang”. Pemandangannya saat diselimuti dedaunan musim gugur juga sangat istimewa.",
+  "quiz": "Apa nama aula Harta Nasional di bagian dalam Kuil Mitokusan Sanbutsu-ji yang berdiri di cekungan tebing batu?"
+ },
+ {
+  "id": "31-10136",
+  "desc": "Sumber air panas dengan penginapan berjajar di tepi Sungai Mitoku, yang kandungan radonnya termasuk tertinggi di dunia. Namanya konon berasal dari ungkapan bahwa siapa pun akan kembali bugar setelah menyambut pagi tiga kali, dan menghirup uap air panasnya pun dikatakan baik bagi kesehatan. Di kaki Jembatan Misasa terdapat pemandian terbuka di tepi sungai, dan pada malam hari lampu-lampu kota pemandian menciptakan suasana yang memikat.",
+  "quiz": "Menurut ungkapan yang konon menjadi asal nama Onsen Misasa, Anda akan kembali bugar setelah menyambut “apa” sebanyak tiga kali?"
+ },
+ {
+  "id": "31-10137",
+  "desc": "Festival pemandian air panas yang diadakan di Onsen Misasa pada musim semi. Puncak acaranya adalah tarik tambang besar bernama “Jinsho”, di mana peserta terbagi menjadi tim timur dan barat untuk menarik tambang raksasa yang tebal; tradisi ini ditetapkan sebagai Warisan Budaya Rakyat Takbenda Penting oleh negara. Kota pemandian dipenuhi semangat dan teriakan yang gagah. Inilah acara tradisional khas Misasa untuk mensyukuri berkah air panas.",
+  "quiz": "Apa nama tarik tambang besar yang diadakan di Festival Hanayu, Onsen Misasa?"
+ },
+ {
+  "id": "31-10140",
+  "desc": "Kebun pir wisata di Kota Kecil Yurihama, daerah penghasil pir terkenal. Prefektur Tottori termasyhur sebagai penghasil pir Nijisseiki, dan nama kota ini pun mengandung aksara “pir”. Pada musim panen, Anda dapat menikmati pir segar yang baru dipetik dari pohonnya, dan membandingkan rasa manis serta tekstur tiap varietas menjadi keasyikan tersendiri. Perjalanan yang dipadukan dengan pemandian air panas di sekitar Danau Togo juga sangat disarankan.",
+  "quiz": "Apa nama varietas pir hijau yang menjadi ikon Tottori dan bunganya dijadikan bunga lambang prefektur?"
+ },
+ {
+  "id": "31-10141",
+  "desc": "Kawasan pemandian air panas dengan penginapan berjajar di tepi Danau Togo. Tempat ini dikenal karena air panasnya memancar dari dasar danau, dan pemandangan tepi air yang tenang dapat dinikmati dari kamar dan pemandian terbuka yang menghadap danau. Saat senja, danau berwarna merah jingga, dan waktu terasa mengalir dengan nyaman di kota pemandian ini. Karena kemiripan namanya, tempat ini juga menjalin pertukaran dengan Hawaii.",
+  "quiz": "Apa nama danau di depan Onsen Hawai, tempat air panas memancar dari dasar danau?"
+ },
+ {
+  "id": "31-10142",
+  "desc": "Sumber air panas di tepi Danau Togo yang bersama Onsen Hawai di seberangnya membentuk kawasan kota pemandian di tepi danau. Sambil berendam di penginapan yang menghadap danau, Anda dapat memandang permukaan air yang tenang dengan burung-burung air serta barisan gunung di sekitarnya. Di dekatnya ada taman bergaya Tiongkok Enchoen, sehingga menikmati pemandian air panas sekaligus berjalan-jalan menjadi keistimewaan Onsen Togo.",
+  "quiz": "Di penginapan tepi danau Onsen Togo, pemandangan musim apa yang paling ingin Anda nikmati dengan santai?"
+ },
+ {
+  "id": "31-10149",
+  "desc": "Festival musim panas di daerah Tomari, Kota Kecil Yurihama, yang menghadap Laut Jepang. Tomari adalah desa nelayan sejak dahulu, dan di musim panas kota tepi laut ini diselimuti keramaian festival. Berkeliling dari kios ke kios sambil diterpa angin laut lalu memandangi matahari terbenam di laut adalah momen yang istimewa. Inilah tradisi musim panas di pesisir yang memancarkan kehangatan buatan tangan warga setempat.",
+  "quiz": "Di pantai saat Festival Musim Panas Tomari, apa yang paling Anda nantikan ketika senja tiba?"
+ },
+ {
+  "id": "31-10151",
+  "desc": "Taman Tiongkok autentik di tepi Danau Togo yang juga berfungsi sebagai michi-no-eki (tempat istirahat pinggir jalan). Lahir dari hubungan persahabatan antara Prefektur Tottori dan Provinsi Hebei di Tiongkok, taman ini menampilkan paviliun dan koridor berwarna cerah, jembatan melengkung, serta taman yang dihiasi batu-batu unik. Inilah tempat langka untuk menikmati gaya taman tradisional Tiongkok di Jepang, dan Anda bisa mengambil foto yang penuh nuansa negeri asing.",
+  "quiz": "Saat berjalan di taman Michi-no-Eki Enchoen (Taman Tiongkok), di bagian mana Anda merasa seolah-olah sedang berada di Tiongkok?"
+ },
+ {
+  "id": "31-10152",
+  "desc": "Air terjun di hulu Sungai Kasejya, Kota Kecil Kotoura, di kaki utara Gunung Daisen, yang terpilih sebagai salah satu dari “100 Air Terjun Terbaik Jepang”. Air terjun ini muncul setelah menyusuri lembah yang dikelilingi hutan lebat, dan putihnya air yang jatuh di dinding batu serta gemuruhnya sungguh memukau. Pemandangan dari jembatan gantung juga indah, dan pada musim daun hijau segar maupun daun musim gugur, warna pepohonan berpadu cantik dengan percikan airnya.",
+  "quiz": "Air Terjun Daisen termasuk dalam daftar “… Jepang” yang menghimpun air terjun ternama dari seluruh negeri. Apa nama daftar itu?"
+ },
+ {
+  "id": "31-10160",
+  "desc": "Michi-no-eki (tempat istirahat pinggir jalan) di Kota Kecil Hokuei yang menghadap Bukit Pasir Hojo. Di sepanjang pantai berjajar kincir angin pembangkit listrik berukuran besar, dan baling-balingnya yang berputar pelan dengan latar Laut Jepang menciptakan pemandangan yang berkesan. Hokuei dikenal sebagai penghasil semangka dan ubi panjang (nagaimo), dan di pojok penjualan langsung tersedia hasil bumi setempat. Kota ini juga dikenal sebagai kampung halaman pencipta Detektif Conan.",
+  "quiz": "Apa judul karya populer bertokoh utama seorang detektif jenius yang diciptakan oleh komikus asal Kota Kecil Hokuei?"
+ },
+ {
+  "id": "31-10165",
+  "desc": "Dengan ketinggian 1729 meter, gunung ini adalah puncak tertinggi di wilayah Chugoku. Karena bentuknya bila dilihat dari barat mirip Gunung Fuji, gunung ini dijuluki “Hoki Fuji”, dan sejak dahulu dimuliakan sebagai gunung suci tempat berdirinya Kuil Daisen-ji dan Kuil Ogamiyama. Gunung ini dapat dinikmati sepanjang tahun: mendaki di musim panas, dedaunan hutan beech di musim gugur, dan bermain ski di musim dingin. Di kakinya terbentang peternakan dan dataran tinggi.",
+  "quiz": "Karena bentuknya dari arah barat mirip Gunung Fuji, Gunung Daisen dijuluki apa?"
+ },
+ {
+  "id": "31-10166",
+  "desc": "Taman situs bersejarah yang menata Situs Mukibanda, yang terbentang di perbukitan antara Kota Kecil Daisen dan Kota Yonago. Situs ini merupakan salah satu situs permukiman terbesar di Jepang dari akhir zaman Yayoi, dan rumah-rumah lubang serta lumbung berlantai tinggi telah direkonstruksi. Dari puncak bukit, Anda dapat memandang Teluk Miho dan Yumigahama sambil membayangkan pemandangan tempat orang-orang Yayoi dahulu hidup.",
+  "quiz": "Apa sebutan untuk tempat tinggal orang zaman Yayoi yang direkonstruksi di Taman Arkeologi Yayoi Mukibanda?"
+ },
+ {
+  "id": "31-10168",
+  "desc": "Rute klasik pendakian ke Gunung Daisen, puncak tertinggi di wilayah Chugoku, adalah jalur pendakian musim panas yang berangkat dari sekitar Kuil Daisen-ji menuju puncak. Setelah menaiki jalan dengan anak tangga kayu yang tak putus-putus dan melewati batas vegetasi pohon, terbentang panorama luas Laut Jepang dan Yumigahama. Di dekat puncak tumbuh koloni daisen-kyaraboku yang ditetapkan sebagai monumen alam, dan Anda dapat merasakan suasana pegunungan tinggi sambil berjalan di jalan papan kayu.",
+  "quiz": "Apa nama koloni semak rendah yang ditetapkan sebagai monumen alam dan tumbuh di dekat puncak Gunung Daisen?"
+ },
+ {
+  "id": "31-10174",
+  "desc": "Festival yang menandai dibukanya musim pendakian musim panas di Gunung Daisen. Pada malam sebelumnya, orang-orang yang membawa obor berjalan beriringan menuruni jalan dari Kuil Daisen-ji, dan barisan cahaya api di tengah kegelapan menciptakan pemandangan yang memukau. Inilah acara tradisional yang khas bagi tanah pemujaan gunung, tempat orang berdoa untuk keselamatan di gunung dan berbagi kegembiraan mendaki Daisen yang hijau segar.",
+  "quiz": "Pada malam sebelum Festival Pembukaan Gunung Musim Panas Daisen, apa yang dibawa peserta di tangan mereka saat menuruni gunung?"
+ },
+ {
+  "id": "31-10175",
+  "desc": "Festival daun musim gugur yang diadakan di Gunung Daisen. Di lereng tengahnya terbentang salah satu hutan beech terbaik di Jepang bagian barat, dan pepohonan yang berubah kuning dan merah mewarnai lereng gunung. Saat menyusuri jalan menuju Kuil Daisen-ji dan kuil dalam Kuil Ogamiyama, paduan batu jalan tua dan dedaunan merah tampak begitu indah. Pada hari cerah, kontras antara bebatuan kasar di sekitar puncak dan warna-warni daun juga bisa dinikmati.",
+  "quiz": "Pohon apa yang menjadi bintang hutan di lereng tengah Gunung Daisen dan berubah warna keemasan di musim gugur?"
+ },
+ {
+  "id": "31-10176",
+  "desc": "Festival bunga wisteria yang diadakan di Kuil Juun-ji, daerah Furumido, Kota Kecil Daisen. Di halaman kuil, untaian bunga yang panjang menjuntai dari para-para wisteria, dan bunga ungu pucatnya menebarkan aroma lembut. Kuil ini berada di desa pertanian yang damai di kaki Gunung Daisen. Memandangi wisteria yang mekar diam-diam di penghujung musim semi akan membuat hati larut dalam waktu pedesaan yang berjalan pelan.",
+  "quiz": "Di Festival Wisteria (Kuil Juun-ji), bagaimana Anda ingin menghabiskan waktu di bawah para-para wisteria yang sedang mekar penuh?"
+ },
+ {
+  "id": "31-10186",
+  "desc": "Festival Penanaman Pohon Nasional adalah acara penghijauan yang setiap tahun diadakan bergiliran di tiap prefektur untuk menyampaikan pentingnya hutan dan kehijauan, dan dikenal karena Kaisar dan Permaisuri menanam pohon dengan tangan mereka sendiri. Kota Kecil Nanbu, tuan rumah saat festival ini diadakan di Prefektur Tottori, adalah kota satoyama (pedesaan berhutan) yang hijau di barat daya Gunung Daisen. Bersama kenangan upacara itu, pemandangan hutan dan bunga yang asri terus diwariskan.",
+  "quiz": "Di Festival Penanaman Pohon Nasional, apa sebutan khusus untuk penanaman pohon oleh Kaisar dan Permaisuri dengan tangan mereka sendiri?"
+ },
+ {
+  "id": "31-10189",
+  "desc": "Area ski di Dataran Tinggi Masumizu, Kota Kecil Hoki, di kaki barat Gunung Daisen. Dari lereng ski, Anda dapat menengadah memandang sosok Daisen yang megah dari dekat, dan pada hari cerah terlihat hingga pemandangan kota Yonago dan Laut Jepang. Di musim dingin tempat ini ramai oleh pemain ski dan kereta luncur, sementara di musim tanpa salju Anda bisa berjalan-jalan di dataran tinggi dan menikmati pemandangan dari kursi gantung. Inilah salah satu basis wisata Daisen.",
+  "quiz": "Apa nama gunung megah yang menjulang tepat di depan mata dari lereng Area Ski Masumizu Kogen?"
+ },
+ {
+  "id": "31-10199",
+  "desc": "Kuil Shinto di daerah Kamochi, Kota Kecil Hino. Karena nama tempat “Kamochi” dianggap membawa keberuntungan, peziarah yang berharap mendapat rezeki datang dari seluruh Jepang. Banyak pula yang berkunjung dengan harapan memenangkan lotre, sehingga kuil ini akrab sebagai kuil pembawa nasib baik. Kuilnya tenang di tengah pegunungan; setelah melewati torii (gerbang kuil) dan menaiki tangga batu, Anda dapat berdoa di tengah udara yang bersih dan segar.",
+  "quiz": "Nama tempat “Kamochi” di Kota Kecil Hino, lokasi Kuil Kamochi, dianggap membawa keberuntungan. Aksara Jepang nama itu bermakna apa?"
+ },
+ {
+  "id": "31-10200",
+  "desc": "Taman di Kota Kecil Hino, yang dipeluk Pegunungan Chugoku di bagian barat daya Prefektur Tottori. Hino adalah kota pegunungan yang dialiri Sungai Hino yang jernih, dengan sejarah kehidupan pegunungan seperti peleburan besi tradisional tatara. Di dalam taman, Anda bisa bersantai dikelilingi kehijauan sambil memandangi deretan rumah kota dan gunung-gunung di sekitarnya, menikmati udara desa pegunungan yang tenang.",
+  "quiz": "Setelah beristirahat di Taman Takiyama, tempat mana di pedesaan pegunungan Kota Kecil Hino yang ingin Anda kunjungi berikutnya?"
+ },
+ {
+  "id": "32-10001",
+  "desc": "Berdiri di dekat tepi Danau Shinji, Kastil Matsue adalah salah satu dari 12 menara kastil asli yang bertahan sejak zaman Edo atau sebelumnya, dan menara utamanya ditetapkan sebagai Harta Nasional. Tampilan luarnya yang berlapis papan hitam terkesan kokoh, dan karena bentuk atapnya menyerupai burung cerek yang membentangkan sayap, kastil ini juga dijuluki “Chidori-jo”. Parit yang mengelilingi kastil masih ada hingga kini, dan dari perahu wisata Horikawa Anda dapat memandang tembok batu serta rumah-rumah samurai.",
+  "quiz": "Karena bentuk atapnya tampak seperti burung yang membentangkan sayap, Kastil Matsue dijuluki “Kastil” apa?"
+ },
+ {
+  "id": "32-10002",
+  "desc": "Kuil Shinto kuno yang berdiri di tengah hutan di daerah Oba, Kota Matsue. Bangunan utamanya dianggap sebagai contoh tertua gaya arsitektur Taisha-zukuri yang masih ada, dan ditetapkan sebagai Harta Nasional. Sosoknya anggun dengan atap besar yang melengkung, dan lukisan dinding di dalamnya pun terkenal. Untuk mencapai halaman kuil, Anda menaiki tangga batu di antara pepohonan, diselimuti udara yang lembap berlumut. Inilah kuil yang tenang tempat napas Izumo kuno masih terasa.",
+  "quiz": "Bangunan utama Kuil Kamosu yang berstatus Harta Nasional dianggap sebagai contoh tertua dari gaya arsitektur apa?"
+ },
+ {
+  "id": "32-10003",
+  "desc": "Danau Shinji, danau payau tempat air tawar dan air laut bercampur, dikenal sebagai penghasil kerang yamato-shijimi. Pada pagi buta, nelayan di perahu kecil mengeruk dasar danau dengan alat bergagang panjang, sebuah pemandangan yang melambangkan pagi di Matsue. Shijimi termasuk salah satu dari “Tujuh Hidangan Langka Danau Shinji”, dan di penginapan maupun rumah makan Anda bisa menikmati sarapan dengan sup miso shijimi.",
+  "quiz": "Apa sebutan warga setempat untuk tujuh jenis ikan dan kerang khas yang ditangkap di Danau Shinji?"
+ },
+ {
+  "id": "32-10019",
+  "desc": "Kuil Shinto kuno di daerah Kashima, Kota Matsue, yang dikenal dengan wujudnya yang tidak biasa: tiga bangunan utama bergaya Taisha-zukuri berjajar berdampingan. Kagura (tarian sakral) yang diwariskan di sini, “Sada Shinno”, adalah Warisan Budaya Rakyat Takbenda Penting negara dan juga terdaftar sebagai Warisan Budaya Takbenda UNESCO. Pada bulan kesepuluh kalender lama diadakan Festival Kamiari, dan kisah para dewa Izumo masih hidup di kuil ini.",
+  "quiz": "Apa nama kagura yang diwariskan di Kuil Sada dan terdaftar sebagai Warisan Budaya Takbenda UNESCO?"
+ },
+ {
+  "id": "32-10021",
+  "desc": "Pantai yang terbentang di daerah Etomo, Kashima, Kota Matsue, di sisi Laut Jepang Semenanjung Shimane. Ini adalah kota pelabuhan nelayan sejak dahulu, dengan pemandangan kapal-kapal nelayan berjajar di teluk dan garis pantai berbatu yang khas semenanjung. Di musim panas orang datang untuk bersantai di tepi laut dan memancing, dan menjelang sore Anda bisa menyaksikan matahari terbenam di Laut Jepang mewarnai permukaan air.",
+  "quiz": "Sambil memandang matahari terbenam di Laut Jepang dari Pantai Etomo, hasil laut Shimane apa yang ingin Anda santap?"
+ },
+ {
+  "id": "32-10024",
+  "desc": "Kuil Shinto di kota pelabuhan Mihonoseki, di ujung timur Semenanjung Shimane, yang memuja Kotoshironushi, dewa yang dikenal sebagai Ebisu, dan dianggap sebagai kuil induk dari seluruh kuil Ebisu di Jepang. Kuil ini dihormati sebagai dewa perikanan dan kelancaran usaha, dan bangunan utamanya berbentuk unik dengan dua bangunan bergaya Taisha-zukuri berdampingan. Di depan gerbang terbentang jalan berbatu Aoishidatami-dori yang masih kental dengan suasana kota pelabuhan.",
+  "quiz": "Siapa dewa keberuntungan yang memegang joran dan ikan kakap, yang kuil induk nasionalnya adalah Kuil Miho?"
+ },
+ {
+  "id": "32-10025",
+  "desc": "Mercusuar yang berdiri di Tanjung Jizo, ujung timur Semenanjung Shimane, dan dikenal sebagai mercusuar tertua di kawasan San'in. Menaranya yang terbuat dari batu putih juga terpilih sebagai salah satu dari “100 Mercusuar Dunia”. Dari atas tebing, Laut Jepang terhampar luas, dan pada hari cerah tampak bayangan Kepulauan Oki serta Gunung Daisen. Inilah tempat indah tempat tanjung yang ganas bertemu dengan mercusuar putih.",
+  "quiz": "Mercusuar Mihonoseki terpilih dalam daftar apa yang menghimpun mercusuar bersejarah dari seluruh dunia?"
+ },
+ {
+  "id": "32-10026",
+  "desc": "Ichinomiya (kuil utama) Provinsi Izumo yang berdiri di tepi Sungai Iu, daerah Yakumo, Kota Matsue. Kuil ini dikenal sebagai “kuil asal mula api”, dan di aula Sankaden di halamannya tersimpan alat pembuat api kuno. Pada Festival Sanka di musim gugur, kepala pendeta Izumo Taisha datang ke kuil ini untuk melaksanakan upacara. Inilah kuil yang khidmat, diselimuti hutan dan aliran sungai pegunungan yang jernih.",
+  "quiz": "Kuil Kumano Taisha, ichinomiya Provinsi Izumo, dikenal sebagai kuil asal mula apa?"
+ },
+ {
+  "id": "32-10027",
+  "desc": "Kawasan pemandian air panas terkemuka di San'in yang terletak di selatan Danau Shinji. Tercatat dalam kitab kuno “Izumo no Kuni Fudoki”, tempat ini dikenal sebagai “air pemercantik kulit” yang konon membuat siapa pun tampak lebih cantik setelah sekali berendam. Di sepanjang Sungai Tamayu berjajar penginapan dan pemandian kaki, dan pada malam hari lampu-lampu menyala sehingga berjalan-jalan terasa menyenangkan. Sejak dahulu daerah ini juga penghasil batu akik, bahan pembuat magatama.",
+  "quiz": "Nama tempat “Tamatsukuri” di Onsen Tamatsukuri berasal dari benda yang dibuat di sini pada zaman kuno. Benda apa itu?"
+ },
+ {
+  "id": "32-10028",
+  "desc": "Taman hutan yang terbentang di daerah Shinji, Kota Matsue, di sebelah barat Danau Shinji. Jalur jalan kaki tertata di tengah hutan yang rimbun, dan Anda dapat menikmati kicau burung liar serta bunga-bunga musiman sambil berjalan di bawah sinar matahari yang menerobos dedaunan. Ada pula lapangan tempat keluarga bisa bermain, sehingga taman ini menjadi tempat untuk bergerak bebas dan menyegarkan diri di alam, tak jauh dari kota di tepi danau.",
+  "quiz": "Sambil berjalan di hutan Taman Hutan Furusato, makhluk hidup atau tumbuhan apa yang ingin Anda temukan?"
+ },
+ {
+  "id": "32-10031",
+  "desc": "Taman Jepang di Pulau Daikonshima yang terapung di Danau Nakaumi, terkenal dengan bunga peoni yang menjadi produk khas pulau ini. Taman bergaya kolam keliling ini dilengkapi air terjun dan kolam, dan di musim semi peoni beraneka warna mekar dengan semarak. Pertunjukan bunga peoni yang mengapung memenuhi seluruh kolam serta penerangan malam juga populer, dan taman ini menampilkan wajah berbeda di setiap musim.",
+  "quiz": "Bunga apa yang juga dijuluki “raja dari seratus bunga” dan menjadi produk khas Pulau Daikonshima, lokasi Taman Yuushien?"
+ },
+ {
+  "id": "32-10041",
+  "desc": "Kuil Tenmangu di Tenjin-machi, Kota Matsue, yang memuja Sugawara no Michizane, dewa ilmu pengetahuan. Kuil ini terletak di selatan Sungai Ohashi yang mengalir keluar dari Danau Shinji, di kawasan pedagang lama bernama Shirakata, dan sejak lama akrab disebut “Tenjin-san”. Pada musim ujian, banyak peziarah datang berdoa agar lulus, dan kuil ini masih dihargai sebagai kuil yang dekat dengan kehidupan sehari-hari warga.",
+  "quiz": "Siapa tokoh yang dikenal sebagai dewa ilmu pengetahuan dan dipuja di Kuil Shirakata Tenmangu?"
+ },
+ {
+  "id": "32-10042",
+  "desc": "Kuil Shinto di Hachiman-cho, Kota Matsue, yang memakai nama Takeuchi no Sukune, tokoh yang termasyhur karena umurnya yang sangat panjang. Kuil ini akrab bagi warga setempat yang mendoakan kesehatan dan umur panjang. Meski berada di tengah permukiman yang tenang, begitu masuk ke halamannya Anda akan diselimuti udara hening hutan pelindung kuil. Kuil ini layak dikunjungi dengan sedikit menjauh dari pusat kota Matsue.",
+  "quiz": "Siapa tokoh legendaris yang konon mengabdi kepada beberapa kaisar dan namanya menjadi nama Kuil Takeuchi?"
+ },
+ {
+  "id": "32-10043",
+  "desc": "Kuil Shinto di ujung kawasan pemandian Onsen Tamatsukuri yang memuja dewa leluhur pembuat magatama dan dewa air panas. “Batu Harapan” di halamannya konon akan mengabulkan keinginan bila disentuh sambil memanjatkan harapan, sehingga banyak peziarah datang. Sudah menjadi kebiasaan untuk menyentuh Batu Harapan sambil memegang batu kecil yang diterima di kantor kuil. Di sini Anda dapat merasakan sejarah desa pembuat permata yang berlangsung sejak zaman kuno.",
+  "quiz": "Di Kuil Tamatsukuriyu, apa sebutan batu yang sebaiknya disentuh sambil memanjatkan harapan?"
+ },
+ {
+  "id": "32-10053",
+  "desc": "Iwami Tatamigaura di Pantai Kokufu, Kota Hamada, adalah tempat berpemandangan indah berupa hamparan dasar batu yang luas hasil kikisan ombak, seolah-olah tikar tatami digelar berjajar; tempat ini ditetapkan sebagai Monumen Alam Nasional. Di dasar batu itu terlihat batuan bulat menggumpal serta fosil kerang dan lainnya, sehingga jejak laut purba dapat diamati dari dekat. Pantai Pemandian Kokufu di sebelahnya ramai oleh pengunjung yang berenang di musim panas.",
+  "quiz": "Apa sebutan untuk gumpalan batu bulat yang mengeras dan banyak terlihat di dasar batu Iwami Tatamigaura?"
+ },
+ {
+  "id": "32-10060",
+  "desc": "Sumber air panas di daerah Kanagi, Kota Hamada, dengan penginapan yang tersebar di sepanjang sungai yang mengalir di pegunungan. Kebanggaannya adalah airnya yang halus dan lembut di kulit, dan tidak sedikit pengunjung yang datang demi rasa kulit yang lembap setelah berendam. Sekelilingnya adalah pedesaan satoyama yang hijau, dan bersama gemericik sungai Anda dapat merasakan pergantian musim, dari sakura di musim semi hingga daun merah di musim gugur.",
+  "quiz": "Setelah bersantai berendam di Onsen Mimata, hidangan khas Hamada apa yang ingin Anda santap?"
+ },
+ {
+  "id": "32-10063",
+  "desc": "Sumber air panas yang memancar di pegunungan daerah Asahi, Kota Hamada. Asahi adalah kawasan tenang di pelukan Pegunungan Chugoku, dengan hamparan sawah terasering dan lanskap pedesaan. Berendam santai di kota pemandian yang bersahaja ini akan melepas lelah perjalanan. Daya tariknya, cukup bergeser sedikit ke pedalaman dari pesisir Hamada, Anda akan menjumpai wajah desa pegunungan yang sama sekali berbeda.",
+  "quiz": "Di kota pegunungan tempat Onsen Asahi berada, pemandangan pedesaan apa yang ingin Anda nikmati setelah berendam?"
+ },
+ {
+  "id": "32-10065",
+  "desc": "Taman di daerah Misumi, Kota Hamada, yang terbentang di dataran tinggi yang menghadap kota. Misumi dikenal sebagai penghasil “Sekishu Banshi”, kertas yang terdaftar sebagai Warisan Budaya Takbenda UNESCO, dan keterampilan tradisional membuat washi (kertas Jepang) dengan tangan masih diwariskan hingga kini. Pada musim bunga, taman ini penuh warna, dan Anda dapat berjalan-jalan sambil memandang kota Misumi dan Laut Jepang di kejauhan.",
+  "quiz": "Apa nama kertas washi yang dibuat di Misumi dan terdaftar sebagai Warisan Budaya Takbenda UNESCO?"
+ },
+ {
+  "id": "32-10069",
+  "desc": "Festival warga yang diadakan pada musim semi di kota pelabuhan Hamada. Hamada memiliki salah satu pelabuhan perikanan terkemuka di San'in dan terkenal dengan hasil laut seperti nodoguro (ikan kakap tenggorokan hitam) dan ikan sebelah. Kawasan Iwami juga merupakan tanah tempat seni pertunjukan rakyat Iwami Kagura berkembang pesat, dan kostumnya yang megah serta tariannya yang gagah sangat digemari. Di tengah cuaca musim semi yang hangat, Anda dapat menikmati suasana penuh semangat khas kota pelabuhan.",
+  "quiz": "Seni pertunjukan rakyat apa yang populer di kawasan Iwami dan terkenal dengan lakon yang menampilkan ular raksasa?"
+ },
+ {
+  "id": "32-10070",
+  "desc": "Festival musim panas yang diadakan di sekitar Pelabuhan Perikanan Hamada. Sesuai dengan kota pelabuhan yang hasil tangkapannya termasuk terbesar di San'in, orang-orang berkumpul di tepi laut, dan kembang api yang mewarnai langit malam serta kios-kios makanan memeriahkan malam musim panas. Menghabiskan waktu bersama warga setempat di pelabuhan yang beraroma laut, Anda akan merasakan semangat dan kehangatan kota Hamada.",
+  "quiz": "Setelah menikmati malam di pelabuhan saat Festival Musim Panas Hamakko, ikan apa yang paling ingin Anda santap di Hamada?"
+ },
+ {
+  "id": "32-10072",
+  "desc": "Kuil kuno yang memuja Okuninushi no Okami, dewa yang dikenal sebagai pengikat jodoh dan hubungan baik. Tali shimenawa raksasa yang tergantung di aula Kaguraden adalah simbol Izumo Taisha, dan ukurannya membuat siapa pun tercengang. Tata cara berdoa di sini adalah “dua kali membungkuk, empat kali bertepuk tangan, sekali membungkuk”. Pada bulan kesepuluh kalender lama, para dewa dari seluruh Jepang dipercaya berkumpul di sini, sehingga di Izumo bulan itu disebut “Kamiarizuki”.",
+  "quiz": "Tata cara berdoa di Kuil Agung Izumo Taisha adalah dua kali membungkuk, berapa kali bertepuk tangan, lalu sekali membungkuk?"
+ },
+ {
+  "id": "32-10073",
+  "desc": "Ngarai di daerah Tatsu, Kota Izumo, dengan puncak-puncak batu terjal yang menjulang di kedua tepi Sungai Kando. Karena pemandangan batu-batu unik berbentuk tiang yang berderet, ngarai ini juga dijuluki “Yabakei-nya San'in” dan ditetapkan sebagai taman alam prefektur. Dinding batu yang terlihat dari jalur tepi sungai dan jembatan gantung sungguh memukau, terutama pada musim gugur ketika permukaan batu dan pepohonan yang berwarna-warni saling menonjolkan keindahan.",
+  "quiz": "Ngarai Tachikue diibaratkan dengan sebuah tempat indah di Prefektur Oita dan dijuluki “…-nya San'in”. Apa julukan itu?"
+ },
+ {
+  "id": "32-10078",
+  "desc": "Kuil Shinto di daerah Nishizono, Kota Izumo, yang memuja Yatsukamizuomitsuno no Mikoto, tokoh dalam mitos penarikan tanah di “Izumo no Kuni Fudoki”. Berkaitan dengan mitos agung bahwa ia mengaitkan tali ke tanah di seberang laut lalu menariknya hingga terbentuklah Semenanjung Shimane, sebagian peziarah datang memohon keberuntungan dalam pertandingan, berharap mendapat kekuatan tarikannya. Di kuil ini, latar mitologi terasa begitu dekat.",
+  "quiz": "Apa nama mitos yang menampilkan dewa Kuil Nagahama, tentang tanah yang ditarik mendekat dengan tali?"
+ },
+ {
+  "id": "32-10085",
+  "desc": "Kuil Shinto di pegunungan daerah Sada, Kota Izumo, yang memuja Susanoo no Mikoto. “Izumo no Kuni Fudoki” mencatat bahwa Susanoo menenangkan rohnya sendiri di tanah ini. Di belakang bangunan utama menjulang pohon cedar raksasa yang sangat tua, dan halaman kuil diselimuti suasana mistis. Di sini juga terdapat banyak legenda misterius, dan inilah kuil tempat Anda dapat menenangkan hati dengan tenang.",
+  "quiz": "Siapa dewa utama Kuil Susa yang mengalahkan ular berkepala delapan, Yamata no Orochi?"
+ },
+ {
+  "id": "32-10086",
+  "desc": "Pantai pemandian di daerah Taki, Kota Izumo, yang menghadap Laut Jepang, bersebelahan dengan michi-no-eki Kirara Taki. Pantai berpasir yang landai dan laut yang jernih terbentang luas, dan di musim panas tempat ini ramai oleh keluarga. Pantai ini juga terkenal dengan keindahan matahari terbenamnya; pemandangan matahari tenggelam di cakrawala dan mewarnai laut keemasan sungguh istimewa. Singgah di tengah perjalanan bermobil untuk menikmati suasana senja juga sangat disarankan.",
+  "quiz": "Sambil memandang matahari terbenam di Pantai Kirara (Pantai Pemandian Pesisir Kiku), apa yang ingin Anda lakukan?"
+ },
+ {
+  "id": "32-10100",
+  "desc": "Gakuen-ji, kuil Buddha kuno aliran Tendai yang bangunannya berdiri di pegunungan Semenanjung Shimane, adalah salah satu tempat terbaik untuk menikmati daun musim gugur di Izumo. Selama festival daun musim gugur, tangga batu jalan masuk dan sekitar aula utama diselimuti pohon maple merah menyala. Jauh di dalam kompleks kuil terdapat Air Terjun Furo yang jatuh di dinding batu, dan bersama keheningan pegunungan yang dalam Anda dapat merasakan jejak tempat latihan para petapa sejak dahulu.",
+  "quiz": "Setelah menaiki tangga batu yang diselimuti daun musim gugur di Kuil Gakuen-ji, apa yang ingin Anda lihat pertama kali?"
+ },
+ {
+  "id": "32-10105",
+  "desc": "Ngarai yang terukir jauh di Pegunungan Chugoku bagian barat, di daerah Hikimi, Kota Masuda. Di lembah yang dikelilingi hutan purba, aliran air jernih terus mengalir, dan air terjun serta lubuk besar-kecil muncul silih berganti. Tempat ini terasa seperti kawasan tersembunyi yang jarang dijamah manusia, dan tampil sangat indah pada musim daun hijau segar dan daun musim gugur. Anda dapat menikmati alam pegunungan yang dalam sambil mendengar gemericik sungai yang jernih.",
+  "quiz": "Saat berjalan menyusuri sungai jernih Ngarai Urahikimi, pemandangan apa yang paling membekas di hati Anda?"
+ },
+ {
+  "id": "32-10109",
+  "desc": "Di tempat ini ditemukan pohon-pohon cedar raksasa yang terkubur material letusan Gunung Sanbe sekitar 4000 tahun lalu, masih dalam keadaan berdiri tegak. Di gedung pameran bawah tanah, Anda dapat menengadah dari dekat memandang pohon raksasa yang akarnya masih mencengkeram tanah, seolah ditarik ke masa hutan purba. Inilah fasilitas berharga yang tidak ada di tempat lain, untuk merasakan alam kaki Gunung Sanbe dan sejarah gunung apinya.",
+  "quiz": "Jenis pohon raksasa apa yang ditemukan masih berdiri tegak di dalam tanah di Taman Hutan Terkubur Sanbe Azukihara?"
+ },
+ {
+  "id": "32-10110",
+  "desc": "Sumber air panas di kaki Gunung Sanbe, bagian dari taman nasional, di Kota Oda. Airnya yang terasa membawa berkah gunung sejak lama digemari sebagai tempat berendam untuk pemulihan, dan suasana kawasan pemandian yang bersahaja masih terasa. Di sekitarnya terbentang padang rumput dan kolam, sehingga cocok untuk membilas keringat setelah mendaki atau hiking. Pada hari cerah, Anda dapat bersantai sambil memandang bentuk Gunung Sanbe yang landai.",
+  "quiz": "Sebelum berendam di Onsen Sanbe, kegiatan apa yang ingin Anda nikmati di sekitar Gunung Sanbe?"
+ },
+ {
+  "id": "32-10112",
+  "desc": "Terowongan tambang di Situs Warisan Dunia Tambang Perak Iwami Ginzan, yang dikenal sebagai satu-satunya mabu (lorong tambang) yang dibuka untuk umum sepanjang tahun. Anda dapat melihat dari dekat dinding terowongan yang masih menyimpan bekas pahatan serta lorong samping sempit yang digali mengikuti urat bijih, sehingga gambaran penambangan zaman Edo terasa nyata. Berjalan menuju terowongan melalui jalan hutan di sepanjang Sungai Ginzan juga menjadi kesenangan tersendiri.",
+  "quiz": "Di Iwami Ginzan, apa sebutan untuk lorong yang digali ke dalam gunung untuk menambang perak?"
+ },
+ {
+  "id": "32-10114",
+  "desc": "Sumber air panas yang dahulu makmur sebagai kota pelabuhan pengirim perak dari Iwami Ginzan, dan seluruh kawasan pemandiannya menjadi bagian dari Situs Warisan Dunia. Penginapan kayu dan pemandian umum berjajar di jalan-jalan sempit, dan pemandian “Motoyu” serta “Yakushiyu” yang airnya mengalir langsung dari sumber masih mempertahankan suasana tempat berendam untuk pemulihan. Iwami Kagura terkadang dipentaskan pada malam akhir pekan, sehingga Anda dapat menikmati deretan bangunan retro dan seni pertunjukan tradisional.",
+  "quiz": "Onsen Yunotsu makmur sebagai kota pelabuhan pengirim perak dari tambang mana yang kini menjadi Situs Warisan Dunia?"
+ },
+ {
+  "id": "32-10124",
+  "desc": "Kuil Buddha kuno aliran Tendai di Gunung Kiyomizu, Kota Yasugi. Di halamannya berdiri pagoda kayu bertingkat tiga yang jarang ditemukan di San'in, tampak agung di antara pepohonan cedar. Kuil ini juga terkenal dengan daun musim gugurnya, dan pada musim gugur jalan masuknya berwarna merah dan kuning. Di depan gerbang Anda dapat mencicipi shojin ryori (masakan vegetarian Buddha) dan dango yang terkenal, lalu menghabiskan waktu dengan santai dalam suasana tenang kuil tua.",
+  "quiz": "Pagoda kayu yang jarang ditemukan di San'in dan berdiri di halaman Kuil Kiyomizu-dera (Yasugi) memiliki berapa tingkat?"
+ },
+ {
+  "id": "32-10125",
+  "desc": "Sumber air panas di daerah pertanian yang damai di Furukawa, Kota Yasugi. Tak jauh dari sini terdapat Museum Seni Adachi yang termasyhur di dalam dan luar negeri berkat keindahan taman Jepangnya, sehingga Anda bisa menikmati taman dan pemandian air panas sekaligus. Namanya konon berasal dari burung bangau putih yang menyembuhkan lukanya di sini. Di desa pemandian yang tenang ini mengalir suasana santai khas kampung halaman lagu rakyat Yasugi-bushi.",
+  "quiz": "Apa nama museum seni yang terkenal dengan taman Jepangnya dan terletak tak jauh dari Onsen Saginoyu?"
+ },
+ {
+  "id": "32-10134",
+  "desc": "Sumber air panas di pegunungan Kota Gotsu, dengan jalan menanjak bertangga batu yang menyusuri lembah dan penginapan yang berdiri rapat di kedua sisinya. Berkeliling pemandian umum menjadi kesenangan tersendiri, dengan pemandian bersama seperti “Gozenyu” yang bernuansa Barat tersebar di sana-sini. Sambil menaiki tangga batu dan menjelajahi kota pemandian, Anda dapat merasakan pesona tempat pemandian tempo dulu.",
+  "quiz": "Jika berkeliling pemandian umum di kota bertangga batu Onsen Arifuku, ke mana Anda akan pergi pertama kali?"
+ },
+ {
+  "id": "32-10135",
+  "desc": "Festival musim panas di Gotsu, tempat Sungai Gonokawa, sungai terbesar di wilayah Chugoku, bermuara ke Laut Jepang. Mengalir dari Prefektur Hiroshima ke Prefektur Shimane, Gonokawa adalah sungai besar yang juga dijuluki “Chugoku Taro”, dan kota di muaranya tumbuh bersama sungai ini. Pada malam musim panas, cahaya yang terpantul di permukaan sungai dan keramaian orang mewarnai musim panas Gotsu dengan kesan mendalam.",
+  "quiz": "Karena merupakan sungai terbesar di wilayah Chugoku, Sungai Gonokawa juga dijuluki “Chugoku …”. Apa julukan lengkapnya?"
+ },
+ {
+  "id": "32-10137",
+  "desc": "Sumber air panas di desa pegunungan di sepanjang Sungai Akagawa, daerah Daito, Kota Unnan. Unnan adalah kawasan yang menyimpan banyak latar mitologi, dan di sekitarnya tersebar tempat-tempat yang berkaitan dengan legenda Yamata no Orochi. Di desa pemandian yang dikelilingi sawah dan barisan gunung yang damai ini, berendam santai di air bersahaja yang dicintai warga setempat akan menenangkan hati dalam keheningan pedalaman Izumo.",
+  "quiz": "Apa nama legenda ular raksasa berkepala delapan yang diwariskan di Unnan, tempat Onsen Ushio berada?"
+ },
+ {
+  "id": "32-10139",
+  "desc": "Sumber air panas di sepanjang hulu Sungai Hii, daerah Yoshida, Kota Unnan. Inilah salah satu pemandian air panas Izumo yang sudah dikenal sejak lama, tempat Anda dapat menikmati berendam di lingkungan tepi sungai yang tenang. Yoshida dikenal dengan permukiman yang melestarikan sejarah peleburan besi tatara, dan tempat ini juga menjadi basis untuk menjelajahi desa-desa pegunungan tempat budaya besi masih hidup. Waktu yang dihabiskan sambil mendengarkan gemericik sungai yang jernih sungguh istimewa.",
+  "quiz": "Apa nama metode pembuatan besi dengan pasir besi dan arang yang berkembang di Yoshida, tempat Onsen Izumo Yumura berada?"
+ },
+ {
+  "id": "32-10143",
+  "desc": "Taman di daerah Mitoya, Kota Unnan. Mitoya adalah kota yang dialiri Sungai Mitoya, anak Sungai Hii, dengan pemandangan damai yang dikelilingi sungai dan pegunungan. Dari taman di dataran tinggi ini, Anda dapat memandang kota dan gunung-gunung di sekitarnya, berjalan-jalan sambil menikmati bunga musiman, atau bersantai bersama keluarga. Tempat ini layak disinggahi di sela-sela menjelajahi desa-desa mitologi Unnan.",
+  "quiz": "Memandang Unnan dari dataran tinggi Taman Akashi Midorigaoka, musim apa menurut Anda yang paling indah?"
+ },
+ {
+  "id": "32-10144",
+  "desc": "Taman alam di pegunungan daerah Kakeya, Kota Unnan, yang mencakup Air Terjun Ryuzu-ga-taki dan Yae-daki, keduanya terpilih sebagai bagian dari “100 Air Terjun Terbaik Jepang”. Ryuzu-ga-taki dikenal sebagai air terjun yang bisa dipandang dari belakang, dengan berjalan memutar ke balik air terjun utamanya, sedangkan Yae-daki adalah ngarai dengan delapan air terjun besar-kecil yang bersambung. Gemuruh air yang menggema di hutan lebat dan warna pepohonan yang berubah setiap musim menenangkan para pengunjung.",
+  "quiz": "Seperti Ryuzu-ga-taki, apa sebutan dalam bahasa Jepang untuk air terjun yang bisa dipandang dari balik alirannya?"
+ },
+ {
+  "id": "32-10150",
+  "desc": "Konon di sinilah Susanoo no Mikoto, setelah mengalahkan Yamata no Orochi, membangun istana untuk tinggal bersama Inatahime, sehingga kuil ini disebut “Istana Pertama di Jepang”. Puisi “Yakumo tatsu” yang konon digubah Susanoo di sini disebut sebagai waka pertama di Jepang, sehingga tempat ini juga dikenal sebagai tempat lahirnya waka. Di kuil dalamnya terdapat sepasang batu besar yang disebut Meoto-iwa.",
+  "quiz": "Karena puisi pertama yang digubah Susanoo no Mikoto, Kuil Suga dianggap sebagai tempat lahirnya apa?"
+ },
+ {
+  "id": "32-10159",
+  "desc": "Festival yang diadakan di Minari, pusat Kota Kecil Okuizumo. Okuizumo terletak di Pegunungan Chugoku dan dikenal dengan sejarah peleburan besi tatara, sawah terasering, beras Nita, serta soba. Orang-orang berkumpul di kota pegunungan ini untuk memeriahkan malam musim panas, dan suasananya dipenuhi kehangatan warga setempat. Rasakan musim panas Okuizumo bersama aliran Sungai Hii.",
+  "quiz": "Saat mengunjungi Okuizumo untuk Festival Atago Minari, beras atau soba khas apa yang ingin Anda cicipi?"
+ },
+ {
+  "id": "32-10160",
+  "desc": "Gunung di Kota Kecil Okuizumo yang menjulang di perbatasan dengan Prefektur Tottori dan menjadi hulu Sungai Hii. Dahulu disebut Gunung Torikami, gunung ini muncul dalam mitologi sebagai tempat turunnya Susanoo no Mikoto. Di musim semi, bunga katakuri tumbuh berkelompok di dekat puncak, dan bunganya yang ungu pucat dan mungil menyambut para pendaki. Dengan pohon yew raksasa dan lainnya, inilah gunung tempat Anda dapat menikmati mitologi sekaligus alam.",
+  "quiz": "Apa nama bunga mungil berwarna ungu pucat yang tumbuh berkelompok di dekat puncak Gunung Sentsu pada musim semi?"
+ },
+ {
+  "id": "32-10167",
+  "desc": "Michi-no-eki (tempat istirahat pinggir jalan) di dataran tinggi Pegunungan Chugoku, Kota Kecil Iinan, dekat perbatasan Prefektur Hiroshima. Iinan, yang terletak tinggi dan relatif sejuk bahkan di musim panas, adalah kota dataran tinggi yang damai dikelilingi pegunungan. Sayuran dataran tinggi hasil setempat dan produk khas berjajar di sini, sehingga ideal untuk beristirahat di tengah perjalanan bermobil. Sawah dan barisan gunung terbentang di sekelilingnya, dan Anda dapat menghirup udara segar dataran tinggi sepuas-puasnya.",
+  "quiz": "Jika memilih oleh-oleh di Michi-no-Eki Akagi Kogen, hasil dataran tinggi Kota Kecil Iinan apa yang ingin Anda beli?"
+ },
+ {
+  "id": "32-10171",
+  "desc": "Situs di sebuah lembah di daerah Hikawa, Kota Izumo, tempat 358 bilah pedang perunggu ditemukan sekaligus. Penemuan ini melampaui jumlah total pedang perunggu yang pernah ditemukan di seluruh Jepang hingga saat itu, sehingga mengguncang dunia arkeologi. Temuannya ditetapkan sebagai Harta Nasional. Taman ini merekonstruksi suasana saat penggalian, dan di musim panas bunga teratai kuno bermekaran, mengajak Anda larut dalam romantika Izumo kuno.",
+  "quiz": "Senjata perunggu apa yang ditemukan dalam jumlah besar sekaligus di Taman Situs Arkeologi Kojindani?"
+ },
+ {
+  "id": "32-10172",
+  "desc": "Sumber air panas di daerah Hikawa, Kota Izumo, yang bersama Onsen Ryujin di Wakayama dan Onsen Kawanaka di Gunma termasuk “Tiga Pemandian Kecantikan Jepang”. Berkaitan dengan air yang konon pernah dipakai berendam oleh dewi mitologi Yagamihime, tempat ini sejak lama digemari sebagai pemandian untuk kulit cantik. Letaknya dekat Bandara Izumo, sehingga mudah disinggahi di awal atau akhir perjalanan.",
+  "quiz": "Apa sebutan untuk tiga pemandian air panas ternama yang dianggap baik untuk kecantikan kulit, termasuk Onsen Yunokawa?"
+ },
+ {
+  "id": "32-10179",
+  "desc": "Sumber air panas di pegunungan Kota Kecil Kawamoto, yang dialiri Sungai Gonokawa, hampir di tengah-tengah Prefektur Shimane. Kawamoto adalah kota kecil yang tumbuh di sepanjang Sungai Gonokawa, dengan lingkungan tenang yang dikelilingi gunung dan sungai. Berendam santai di pemandian yang bersahaja sambil merasakan suasana penginapan tunggal yang terpencil, Anda bisa melupakan hiruk-pikuk sehari-hari dan benar-benar bersantai.",
+  "quiz": "Di desa pegunungan di tepi Sungai Gonokawa, tempat Onsen Yudani berada, ke mana Anda ingin berjalan-jalan setelah berendam?"
+ },
+ {
+  "id": "32-10187",
+  "desc": "Sumber air panas di daerah Yakami, Kota Kecil Ohnan. Ohnan terbentang di dataran tinggi Pegunungan Chugoku dan juga dikenal karena mempromosikan pesona kulinernya dengan slogan “Kota Gurmet Kelas A”. Di tengah pemandangan lapang yang dirajut sawah dan barisan gunung, Anda dapat menikmati perjalanan dengan melepas lelah di pemandian yang dicintai warga setempat sambil mencicipi bahan pangan lokal.",
+  "quiz": "Setelah menghangatkan diri di Onsen Iwami, hasil kuliner Kota Kecil Ohnan apa yang paling ingin Anda cicipi?"
+ },
+ {
+  "id": "32-10189",
+  "desc": "Kursi gantung yang membawa Anda hingga ke lereng tengah Gunung Reiki, menuju reruntuhan Kastil Tsuwano yang menghadap kota Tsuwano, “Kyoto Kecil di San'in”. Setelah turun dari kursi gantung dan berjalan di jalan setapak gunung, Anda akan tiba di bekas benteng utama dengan tembok batu berlumut, dan di bawah terbentang kota kastil beratap genteng merah. Pada pagi hari di musim gugur hingga musim dingin kadang terlihat lautan awan, sehingga tempat ini populer sebagai reruntuhan kastil di atas awan.",
+  "quiz": "Karena pesonanya, kota kastil yang terlihat dari reruntuhan Kastil Tsuwano dijuluki “… di San'in”. Apa julukan itu?"
+ },
+ {
+  "id": "32-10196",
+  "desc": "Sumber air panas di hulu Sungai Takatsu, Kota Kecil Yoshika, kota paling barat di Prefektur Shimane. Takatsu adalah sungai jernih yang dikenal karena kualitas airnya yang sangat baik dan terkenal dengan ikan ayu. Daerah Kakinoki sejak lama menekuni pertanian organik, dan pemandangan tenang yang dikelilingi sawah, ladang, dan pegunungan terbentang luas. Diselimuti keheningan desa pegunungan, Anda dapat menikmati berendam dengan santai.",
+  "quiz": "Apa nama sungai jernih yang mengalir di dekat Onsen Kakinoki dan dikenal karena kualitas airnya yang sangat baik?"
+ },
+ {
+  "id": "32-10197",
+  "desc": "Sumber air panas di Kibedani, jauh di pegunungan Kota Kecil Yoshika. Di sini terdapat sumber air panas yang menyembur pada selang waktu tertentu, dan Anda dapat menyaksikan tiang air panas yang menyembur dengan kuat. Airnya yang mengandung karbonat berwarna karena pengaruh zat besi, memberinya karakter yang unik. Tersembunyi di tengah pegunungan yang dalam, inilah pemandian yang penuh suasana pemandian rahasia.",
+  "quiz": "Apa sebutan untuk jenis sumber air panas yang terlihat di Onsen Kibedani, yang menyemburkan air pada selang waktu tertentu?"
+ },
+ {
+  "id": "32-10199",
+  "desc": "Michi-no-eki (tempat istirahat pinggir jalan) dengan fasilitas pemandian air panas di daerah Muikaichi, Kota Kecil Yoshika. Terletak dekat Simpang Susun Muikaichi di Jalan Tol Chugoku, tempat ini berada di pegunungan tempat perbatasan Prefektur Shimane, Yamaguchi, dan Hiroshima bertemu. Daya tariknya adalah bisa berendam melepas lelah di tengah perjalanan bermobil, dan Anda juga bisa membeli hasil bumi serta produk khas dari desa-desa pegunungan di daerah aliran Sungai Takatsu.",
+  "quiz": "Setelah membilas keringat di Michi-no-Eki Onsen Muikaichi, ke mana Anda ingin melanjutkan perjalanan bermobil?"
+ },
+ {
+  "id": "32-10201",
+  "desc": "Kuil Shinto di Kota Kecil Ama, Pulau Nakanoshima di Kepulauan Oki, yang memuja Mantan Kaisar Go-Toba, yang diasingkan ke pulau ini setelah Perang Jokyu dan wafat di sini. Kuil ini didirikan pada zaman Showa untuk memperingati 700 tahun wafatnya. Halaman kuil berdekatan dengan bekas istana sementaranya, dan situs-situs bersejarah yang terkait tersebar di sekitarnya. Sakura sangat indah di musim semi, dan Anda dapat merenungkan sejarah dalam suasana pulau yang tenang.",
+  "quiz": "Siapa mantan kaisar yang dipuja di Kuil Oki dan diasingkan ke Oki setelah Perang Jokyu?"
+ },
+ {
+  "id": "32-10203",
+  "desc": "Garis pantai bertebing curam yang membentang di barat laut Pulau Nishinoshima, Kepulauan Oki. Pemandangan megah hasil pahatan ombak ganas Laut Jepang terbentang di sini, termasuk Matengai, tebing tegak setinggi lebih dari 250 meter, dan “Tsutenkyo”, batu berbentuk lengkung yang membentang di atas laut. Sapi dan kuda digembalakan di padang rumput di atas tebing, dan kontras antara mereka yang santai merumput dan samudra luas sungguh berkesan.",
+  "quiz": "Apa nama batu berbentuk lengkung di Pantai Kuniga yang membentang di atas laut seperti jembatan?"
+ },
+ {
+  "id": "32-10206",
+  "desc": "Ichinomiya (kuil utama) Provinsi Oki yang berdiri di daerah Kori, Kota Kecil Okinoshima. Bangunan utamanya bergaya unik yang disebut “Oki-zukuri” dan ditetapkan sebagai Properti Budaya Penting negara. Halaman kuil dikelilingi pohon-pohon cedar besar dan suasananya tenang. Di Oki, acara tradisional seperti sumo klasik terus diwariskan, dan kepercayaan serta kehidupan warga pulau masih terjalin erat hingga kini.",
+  "quiz": "Apa sebutan gaya arsitektur kuil khas Oki yang terlihat pada bangunan utama Kuil Mizuwakasu?"
+ },
+ {
+  "id": "33-10002",
+  "desc": "Ichinomiya (kuil utama) Provinsi Bitchu yang berdiri di kaki Gunung Kibi-no-Nakayama. Bangunan utama dan aula pemujaannya yang beratap irimoya ganda merupakan Harta Nasional dan disebut juga gaya “Kibitsu-zukuri”. Koridor sepanjang sekitar 400 meter yang menyusuri lereng gunung sungguh menakjubkan. Dewanya, Kibitsuhiko no Mikoto, konon menjadi model tokoh Momotaro, dan ritual “Narukama”, yang meramal nasib dari bunyi sebuah kuali, juga terkenal.",
+  "quiz": "Siapa tokoh utama dongeng Jepang yang konon terinspirasi dari Kibitsuhiko no Mikoto, dewa Kuil Kibitsu?"
+ },
+ {
+  "id": "33-10003",
+  "desc": "Menjulang di tepi Sungai Asahi, Kastil Okayama juga dijuluki “Ujo” karena tampilan luarnya yang berlapis papan hitam. Menara utamanya terbakar dalam perang, tetapi dibangun kembali setelahnya, dan di dalamnya diperkenalkan sejarah kastil. Di seberang Sungai Asahi terbentang Korakuen, salah satu dari tiga taman terindah di Jepang, dan pemandangan menara kastil dari taman itu adalah salah satu panorama khas Okayama.",
+  "quiz": "Karena tampilan luarnya yang hitam diibaratkan seekor burung, Kastil Okayama dijuluki “Kastil” apa?"
+ },
+ {
+  "id": "33-10034",
+  "desc": "Reruntuhan Kastil Bitchu Takamatsu, yang terkenal dengan “serangan air” ketika Toyotomi Hideyoshi membangun tanggul dan menenggelamkan kastil. Penguasa kastil, Shimizu Muneharu, mengakhiri hidupnya sendiri sebagai ganti nyawa para prajuritnya, dan kisah akhir hidupnya masih diceritakan hingga kini. Bekas benteng utama kini ditata menjadi taman, dan di musim panas bunga teratai bermekaran di rawa. Di tengah sawah yang damai, Anda dapat merenungkan peristiwa besar zaman Sengoku.",
+  "quiz": "Apa nama taktik menenggelamkan kastil dengan air yang digunakan Toyotomi Hideyoshi saat menyerang Kastil Bitchu Takamatsu?"
+ },
+ {
+  "id": "33-10048",
+  "desc": "Festival sakura yang diadakan di “Takebe no Mori”, daerah Takebe, Distrik Kita, Kota Okayama. Takebe adalah kawasan yang kaya alam di sepanjang aliran tengah Sungai Asahi, dan di musim semi lereng-lereng gunungnya berwarna merah muda sakura. Di taman hutan ini, Anda dapat berjalan-jalan di bawah sakura yang mekar penuh atau menikmati hanami, merasakan musim semi pedesaan yang damai. Tempat ini layak dikunjungi sekaligus dengan berkendara di tepi sungai.",
+  "quiz": "Di Festival Bunga Sakura Happone Takebe no Mori, hidangan Okayama apa yang ingin Anda santap di bawah sakura yang mekar penuh?"
+ },
+ {
+  "id": "33-10063",
+  "desc": "“Saidaiji Eyo” yang diadakan di Kuil Saidaiji Kannon-in, Distrik Higashi, Kota Okayama, adalah festival telanjang yang termasuk salah satu dari tiga festival paling unik di Jepang. Pada malam di puncak musim dingin, para pria yang hanya mengenakan cawat berjejal di halaman kuil dan berebut sepasang tongkat kayu sakral yang dilemparkan ke arah mereka. Orang yang berhasil meraihnya disebut fuku-otoko (pria pembawa keberuntungan), dan halaman kuil yang dipenuhi panas dan uap menyuguhkan suasana yang luar biasa.",
+  "quiz": "Di Saidaiji Eyo, apa sebutan untuk kayu pembawa keberuntungan yang diperebutkan para pria bertelanjang dada?"
+ },
+ {
+  "id": "33-10088",
+  "desc": "Kawasan Bersejarah Kurashiki Bikan, dengan gudang berdinding putih dan rumah-rumah kota yang berjajar di sepanjang Sungai Kurashiki, menyimpan jejak kota pedagang yang makmur sebagai wilayah langsung keshogunan pada zaman Edo. Deretan pohon dedalu membayang di permukaan air dan perahu melaju perlahan, menciptakan pemandangan bak kartu pos. Di sini juga ada Museum Seni Ohara, museum swasta pertama di Jepang yang berfokus pada seni Barat, sehingga Anda bisa menikmati jalan-jalan dan seni sekaligus.",
+  "quiz": "Apa nama museum seni swasta pertama di Jepang yang berfokus pada seni Barat, yang terletak di Kawasan Bersejarah Kurashiki Bikan?"
+ },
+ {
+  "id": "33-10089",
+  "desc": "Jembatan Besar Seto yang menghubungkan Kota Kurashiki di Prefektur Okayama dan Kota Sakaide di Prefektur Kagawa adalah jembatan gabungan jalan raya dan rel kereta yang dibuka pada 1988. Beberapa jembatan tersambung berderet, melintasi pulau-pulau Laut Pedalaman Seto bagaikan batu loncatan. Dari Gunung Washu di Kota Kurashiki, Anda dapat memandang panorama megah jembatan yang membentang di atas laut bertabur pulau, dan pemandangan senja serta penerangan malamnya juga indah.",
+  "quiz": "Di Jembatan Besar Seto, mobil melaju di dek atas. Apa yang melintas di dek bawah jembatan gabungan ini?"
+ },
+ {
+  "id": "33-10120",
+  "desc": "Reruntuhan kastil yang dibangun oleh Mori Tadamasa, penguasa pertama Domain Tsuyama. Menara utama dan bangunan lainnya dibongkar pada zaman Meiji, tetapi tembok-tembok batunya yang megah masih bertahan seperti aslinya. Tembok batu tinggi yang bertumpuk-tumpuk sungguh memukau, dan menara Bitchu Yagura yang direkonstruksi menyampaikan wujud kastil di masa lalu. Di musim semi sekitar seribu pohon sakura menghiasi tembok batu, menjadikannya salah satu tempat hanami terbaik di Okayama yang terpilih dalam 100 tempat sakura terbaik.",
+  "quiz": "Apa nama menara pengawas yang direkonstruksi di reruntuhan Kastil Tsuyama dan menyampaikan wujud kastil di masa lalu?"
+ },
+ {
+  "id": "33-10129",
+  "desc": "Air terjun di pegunungan Kamiyokono, bagian utara Kota Tsuyama. Di tengah hutan yang terselip di lipatan Pegunungan Chugoku, air yang mengalir menuruni permukaan batu memperdengarkan suara yang menyejukkan. Sekelilingnya berubah wajah di setiap musim: teduh hijau yang sejuk di musim panas dan warna-warni daun di musim gugur. Inilah tempat yang layak dikunjungi dari pusat kota kastil Tsuyama untuk menyegarkan hati di tengah alam yang tenang.",
+  "quiz": "Sambil mendengarkan suara air yang menyejukkan di Air Terjun Yokono, apa yang terlintas di benak Anda?"
+ },
+ {
+  "id": "33-10131",
+  "desc": "Taman daimyo yang dibuat oleh keluarga Mori, penguasa Domain Tsuyama, dan ditetapkan sebagai Tempat Berpemandangan Indah Nasional. Taman ini bergaya kolam keliling, dengan pulau dan bukit buatan yang ditata di sekitar kolam besar, sehingga pemandangan setiap musim dapat dinikmati. Dahulu taman ini juga digunakan sebagai wisma tamu domain. Sakura di musim semi, iris di awal musim panas, dan daun merah di musim gugur terpantul di permukaan air, memancarkan suasana tenang kota kastil.",
+  "quiz": "Apa sebutan gaya taman Jepang, seperti Taman Shurakuen, tempat pengunjung berjalan mengelilingi kolam untuk menikmati pemandangan?"
+ },
+ {
+  "id": "33-10138",
+  "desc": "Kuil Buddha di Higashi-Tanabe, kota kastil Tsuyama. Berlatar pegunungan yang mengelilingi Cekungan Tsuyama, kuil ini berdiri di tengah dusun yang damai dan telah dijaga dengan baik sebagai tempat berdoa warga setempat. Tanaman musiman menyambut pengunjung di halamannya, tempat Anda bisa berkunjung dengan tenang. Kuil ini cocok bagi yang ingin sejenak menjauh dari pusat kota Tsuyama dan menikmati suasana tenang kuil pedesaan.",
+  "quiz": "Setelah mengunjungi Kuil Manpuku-ji, kuil atau tempat terkenal apa lagi yang ingin Anda jelajahi di Tsuyama?"
+ },
+ {
+  "id": "33-10139",
+  "desc": "Kuil Kojin di daerah Fukuriki, Kota Tsuyama. Kojin sejak lama dipuja di berbagai tempat sebagai dewa tungku dan api, serta dewa pelindung lingkungan dan rumah. Ditambah nama tempat “Fukuriki” yang dianggap membawa keberuntungan, para peziarah datang dengan harapan memperoleh berkah. Kuil sederhana ini dikelilingi sawah dan pegunungan, dan di sini Anda dapat merasakan kepercayaan warga setempat yang begitu kuat.",
+  "quiz": "Kojin, dewa yang dipuja di Kuil Fukuriki Kojin, sejak dahulu dipercaya menjaga bagian mana di dalam rumah?"
+ },
+ {
+  "id": "33-10140",
+  "desc": "Kuil Buddha di daerah Innosho, Kota Tsuyama. Innosho sejak lama berkembang sebagai pusat Provinsi Mimasaka dan juga dikenal karena kaitannya dengan Kojima Takanori, abdi setia dari zaman Nanboku-cho. Situs-situs bersejarah yang menuturkan masa lalu tersebar di sekitarnya, sehingga Anda bisa menikmati jalan-jalan sejarah sekaligus berkeliling kuil. Beristirahatlah sejenak di halaman yang tenang dan renungkan sejarah panjang Mimasaka.",
+  "quiz": "Di Innosho, lokasi Kuil Seigan-ji, siapa tokoh yang terkenal dengan kisah mengukir puisi Tionghoa di sebatang pohon sakura?"
+ },
+ {
+  "id": "33-10141",
+  "desc": "Kuil Buddha di daerah Iguchi, Kota Tsuyama, yang dikenal sebagai “Kuil Hortensia Mimasaka”. Pada musim hujan, bunga hortensia mekar memenuhi halaman kuil, dan bunga biru, ungu, dan putihnya menghiasi aula-aula tua dengan indah. Saat basah oleh hujan, warnanya semakin cerah, dan banyak orang datang mencari suasana sejuk yang anggun itu. Nikmatilah bunga musiman di kuil yang tenang di tengah pegunungan ini.",
+  "quiz": "Di antara bunga hortensia Kuil Chobo-ji (Kuil Hortensia) yang berwarna biru, ungu, putih, dan lainnya, warna apa yang paling Anda sukai?"
+ },
+ {
+  "id": "33-10165",
+  "desc": "Dari pesisir Kota Tamano, Anda dapat menikmati keindahan pulau-pulau yang bertumpuk di Laut Pedalaman Seto. Di sini terdapat Pelabuhan Uno yang dahulu menjadi pangkalan rute pelayaran ke Shikoku, dan kini menjadi tempat berangkatnya feri ke pulau-pulau yang terkenal dengan seni kontemporer seperti Naoshima dan Teshima. Naiklah ke dataran tinggi yang menghadap laut seperti Gunung Ojigatake, dan Anda dapat memandang siluet pulau di laut yang tenang serta kapal-kapal yang berlalu-lalang.",
+  "quiz": "Pulau apa yang terkenal dengan seni kontemporer dan bisa dicapai dengan feri dari Pelabuhan Uno di Kota Tamano?"
+ },
+ {
+  "id": "33-10173",
+  "desc": "Taman umum yang luas di daerah Tai, Kota Tamano. Di perbukitan yang diberkahi iklim hangat Laut Pedalaman Seto, tersedia hamparan rumput hijau, taman bunga, wahana bermain, dan fasilitas olahraga, sehingga ramai oleh keluarga. Bunga-bunga musiman mewarnai taman ini, menjadikannya tempat yang pas untuk berjalan-jalan santai. Taman ini layak disinggahi sekaligus saat berwisata di kota pelabuhan Tamano.",
+  "quiz": "Jika menghabiskan sehari di hamparan rumput luas Taman Miyama, apa yang ingin Anda lakukan?"
+ },
+ {
+  "id": "33-10189",
+  "desc": "Pulau terbesar di Kepulauan Kasaoka ini dikenal sebagai penghasil granit berkualitas tinggi yang disebut “batu Kitagi”. Batu Kitagi telah digunakan pada bangunan di berbagai tempat, termasuk tembok batu Kastil Osaka. Di pulau ini masih tersisa tambang batu yang digali sangat dalam, dan pemandangan dinding batu yang curam serta lubang tambang yang berisi air biru sungguh memukau. Nikmati perjalanan dengan kapal dari Pelabuhan Kasaoka ke pulau batu dan laut ini.",
+  "quiz": "Granit berkualitas tinggi yang ditambang di Pulau Kitagi disebut dengan nama pulaunya. Apa sebutannya?"
+ },
+ {
+  "id": "33-10190",
+  "desc": "Pulau di Kepulauan Kasaoka yang indah dengan pantai pasir putih dan bebatuan granit yang unik. Di musim panas, pulau ini ramai oleh pengunjung yang berenang menikmati laut Seto yang tenang. Tarian Bon pulau ini, “Shiraishi Odori”, adalah Warisan Budaya Rakyat Takbenda Penting negara, dan istimewa karena berbagai jenis tarian dibawakan secara bersamaan mengikuti satu lagu. Di sini Anda dapat menikmati waktu pulau yang santai.",
+  "quiz": "Apa nama tarian Bon yang diwariskan di Pulau Shiraishi dan ditetapkan sebagai Warisan Budaya Rakyat Takbenda Penting negara?"
+ },
+ {
+  "id": "33-10201",
+  "desc": "Ngarai di daerah Yoshii, Kota Ibara, dengan sungai jernih yang mengalir berkelok di antara bebatuan. Pemandangan yang dirajut kehijauan di kedua tepi dan aliran sungai berubah wajah di setiap musim. Di tepi sungai, Anda dapat berjalan-jalan dan bermain air sambil mendengarkan gemericiknya, dan di musim panas orang datang mencari kesejukan. Inilah tempat untuk bersantai, diselimuti alam pegunungan Ibara yang tenang.",
+  "quiz": "Di tepi sungai jernih Ngarai Tenjinkyo, bagaimana Anda ingin menghabiskan satu hari di musim panas?"
+ },
+ {
+  "id": "33-10212",
+  "desc": "Kuil Buddha yang terkenal dengan pagoda lima tingkatnya yang menjulang di tengah lanskap pedesaan Kibiji. Kuil ini adalah salah satu kokubun-ji (kuil provinsi) yang dibangun di seluruh Jepang atas perintah Kaisar Shomu pada zaman Nara. Pagoda yang ada sekarang dibangun pada zaman Edo dan ditetapkan sebagai Properti Budaya Penting negara. Pemandangan pagoda bersama bunga musiman, seperti ladang bunga renge dan bunga sawi di musim semi serta kosmos di musim gugur, adalah panorama khas Kibiji.",
+  "quiz": "Bunga musiman Kibiji apa yang ingin Anda abadikan bersama pagoda lima tingkat Kuil Bitchu Kokubun-ji?"
+ },
+ {
+  "id": "33-10214",
+  "desc": "Taman yang terbentang di sepanjang Sungai Sunagawa yang jernih, di daerah Kuroo, Kota Soja. Di sini Anda dapat bermain di sungai, berkemah, dan menikmati barbeku, dan di musim panas taman ini ramai oleh keluarga. Celupkan kaki ke air di tepi sungai yang dikelilingi pepohonan, dan kesejukan alami akan terasa begitu nyaman. Tempat ini cocok untuk bersantai di alam di sela-sela jalan-jalan sejarah di Kibiji.",
+  "quiz": "Jika mengadakan barbeku di tepi sungai Taman Sunagawa, bahan makanan khas Okayama apa yang ingin Anda panggang?"
+ },
+ {
+  "id": "33-10216",
+  "desc": "Reruntuhan benteng gunung kuno yang dibangun di puncak Gunung Kinojo, Kota Soja. Diperkirakan dibangun sekitar abad ke-7, tembok sepanjang sekitar 2,8 kilometer dahulu mengelilingi gunung ini. Gerbang Barat yang direkonstruksi tampak gagah, dan di bawahnya terbentang Dataran Kibi. Ada legenda bahwa raksasa jahat Ura pernah tinggal di benteng ini, dan kisahnya dikenal sebagai salah satu asal-usul legenda Momotaro.",
+  "quiz": "Siapa nama raksasa jahat yang konon tinggal di Kastil Kinojo dan kisahnya menjadi asal-usul cerita Momotaro menumpas raksasa?"
+ },
+ {
+  "id": "33-10221",
+  "desc": "Kuil Buddha kuno aliran Zen Rinzai di Kota Soja, yang dikenal sebagai tempat pelukis-biksu Sesshu berlatih semasa kecil. Kisah Sesshu yang diikat ke tiang karena malas berlatih, lalu menggambar seekor tikus di dekat kakinya dengan air matanya, sangat terkenal. Di halaman kuil berdiri pagoda tiga tingkat, dan kompleks bangunan yang diselimuti daun musim gugur atau hijau segar awal musim panas memancarkan suasana tenang kuil Zen.",
+  "quiz": "Menurut kisahnya, hewan apa yang digambar Sesshu kecil dengan air matanya saat berlatih di Kuil Iyama Hofuku-ji?"
+ },
+ {
+  "id": "33-10233",
+  "desc": "Berdiri di Gunung Gagyu pada ketinggian sekitar 430 meter, inilah kastil gunung dengan menara utama asli yang letaknya paling tinggi. Menara utamanya berasal dari zaman Edo dan ditetapkan sebagai Properti Budaya Penting negara. Pada pagi hari di musim gugur hingga musim dingin, kastil ini kadang terlihat mengapung di atas lautan awan, sehingga populer sebagai “kastil gunung di atas awan”. Tembok batunya yang dibangun di atas batuan dasar juga mengagumkan.",
+  "quiz": "Di antara kastil gunung yang memiliki menara utama asli, dalam hal apa Kastil Bitchu Matsuyama dianggap nomor satu di Jepang?"
+ },
+ {
+  "id": "33-10234",
+  "desc": "Taman di Kuil Raikyu-ji, Kota Takahashi, adalah taman kering (karesansui) yang konon karya Kobori Enshu dan ditetapkan sebagai Tempat Berpemandangan Indah Nasional. Taman ini dengan apik memasukkan Gunung Atago di belakangnya sebagai pemandangan pinjaman, dengan Pulau Bangau dan Pulau Kura-kura ditata di tengah lautan pasir putih. Semak azalea satsuki besar yang dipangkas melambangkan ombak, dan pada awal musim panas bunganya mekar membuat taman semakin semarak.",
+  "quiz": "Apa sebutan teknik taman Jepang, seperti di Taman Kuil Raikyu-ji, yang memasukkan gunung di kejauhan sebagai latar taman?"
+ },
+ {
+  "id": "33-10258",
+  "desc": "Gunung di Dataran Tinggi Kibi, daerah Kawakami, Kota Takahashi, yang menawarkan panorama 360 derajat dari puncaknya. Anda dapat memandang desa-desa yang tersebar di dataran tinggi yang landai serta barisan gunung yang bertumpuk, dan bila cuaca mendukung, terlihat hingga puncak-puncak di kejauhan. Area puncaknya ditata sebagai taman, tempat Anda dapat merasakan angin dataran tinggi yang segar sambil menikmati bunga musiman, hijau daun, dan daun musim gugur.",
+  "quiz": "Saat memandang panorama 360 derajat dari puncak Gunung Yatakayama, apa yang paling ingin Anda temukan di kejauhan?"
+ },
+ {
+  "id": "33-10259",
+  "desc": "Dataran Tinggi Nishiyama di daerah Bitchu, Kota Takahashi, adalah dataran tinggi berpemandangan luas di bagian barat Dataran Tinggi Kibi. Karena letaknya tinggi, angin segar berembus bahkan di musim panas, dan orang datang untuk berkemah dan berjalan-jalan. Karena sedikitnya cahaya kota, pada malam hari Anda juga dapat memandang langit yang penuh bintang. Di tengah pemandangan dataran tinggi yang lapang, tubuh dan pikiran bisa kembali segar.",
+  "quiz": "Jika menghabiskan satu malam di Dataran Tinggi Nishiyama, bintang atau rasi bintang apa yang paling ingin Anda temukan di langit malam?"
+ },
+ {
+  "id": "33-10261",
+  "desc": "Gua kapur di Kota Niimi ini dinamai Makido setelah penyair Yosano Akiko berkunjung pada zaman Taisho dan melukiskannya dalam puisi sebagai “gua yang penuh keajaiban”. Di dalamnya terdapat danau bawah tanah, endapan kapur berundak yang disebut “Senmaida”, serta stalaktit beraneka bentuk yang tampak misterius di bawah pencahayaan bak mimpi. Bahkan di musim panas, gua ini tetap sejuk dan nyaman.",
+  "quiz": "Siapa penyair zaman Meiji–Taisho yang mengunjungi Gua Makido dan menggubah kata-kata yang menjadi asal namanya?"
+ },
+ {
+  "id": "33-10262",
+  "desc": "Gua kapur yang mulutnya menganga di tebing batu kapur setinggi sekitar 240 meter di tepi Sungai Takahashi, Kota Niimi. Panjang gua ini lebih dari 1 kilometer, dan sambil naik turun di lorong yang berbeda-beda ketinggiannya, Anda dapat melihat air terjun bawah tanah dan stalaktit raksasa. Di dekat pintu masuk gua juga ada air terjun, dan pemandangan dinding batu yang menjulang serta sungai yang jernih menjadi daya tarik lainnya.",
+  "quiz": "Gua kapur seperti Gua Ikurado terbentuk ketika jenis batuan apa yang larut oleh air?"
+ },
+ {
+  "id": "33-10270",
+  "desc": "Sumber air panas di pegunungan daerah Shingo, Kota Niimi, dekat perbatasan Prefektur Tottori. Shingo adalah kawasan tenang yang dikelilingi alam Pegunungan Chugoku, tempat pemandangan sungai pegunungan dan hutan dapat dinikmati sepanjang tahun. Berendam di tengah udara desa pegunungan akan melemaskan hati dan tubuh. Inilah pemandian yang layak dikunjungi sekaligus menikmati kuliner sekitarnya, seperti sapi Chiya yang terkenal dari Niimi.",
+  "quiz": "Jika menginap di Onsen Shingo, daging sapi bermerek khas Niimi apa yang paling ingin Anda cicipi?"
+ },
+ {
+  "id": "33-10278",
+  "desc": "Gunung dataran tinggi di daerah Osa, Kota Niimi, yang menawarkan pemandangan barisan Pegunungan Chugoku. Dari kaki hingga lereng tengahnya terdapat fasilitas rekreasi seperti area perkemahan, dan di musim panas tempat ini ramai oleh orang yang menikmati kegiatan alam terbuka. Di musim dingin gunung ini tertutup salju dan menampilkan wajah yang sama sekali berbeda. Inilah basis bermain di gunung di Niimi, tempat Anda bisa merasakan alam empat musim dari dekat.",
+  "quiz": "Jika menghabiskan waktu di Gunung Osa, Anda lebih ingin mencoba kegiatan alam terbuka di musim panas atau bermain salju di musim dingin?"
+ },
+ {
+  "id": "33-10287",
+  "desc": "Taman yang ditata di tepi danau bendungan hasil pembendungan Sungai Hattoji, di daerah Yoshinaga, Kota Bizen. Permukaan danau yang tenang dan dikelilingi pegunungan berubah wajah setiap musim, memantulkan hijau segar musim semi dan daun merah musim gugur. Di daerah Hattoji di sekitarnya terbentang lanskap pedesaan dengan rumah-rumah beratap jerami yang masih bertahan, sehingga Anda dapat bersantai sambil berkendara atau berjalan-jalan.",
+  "quiz": "Menurut Anda, pada musim apa pemandangan yang terpantul di permukaan danau Taman Bendungan Hattojigawa paling indah?"
+ },
+ {
+  "id": "33-10288",
+  "desc": "Kuil Shinto di pegunungan daerah Yoshinaga, Kota Bizen, yang terkenal dengan patung-patung sapi tak terhitung jumlahnya dari tembikar Bizen yang dipersembahkan di halamannya. Ada tradisi di mana peziarah meminjam patung sapi kecil untuk dibawa pulang, lalu jika keinginannya terkabul, mengembalikannya dua kali lipat; tumpukan patung sapi yang terkumpul sungguh mencengangkan. Kuil ini dihormati sebagai pelindung sapi dan kuda, dan menyuguhkan pemandangan unik yang khas bagi kampung halaman tembikar Bizen.",
+  "quiz": "Patung-patung sapi yang banyak dipersembahkan di Kuil Takura Ushigami terbuat dari jenis tembikar apa?"
+ },
+ {
+  "id": "33-10290",
+  "desc": "Kebun pertanian di Desa Furusato Hattoji, daerah Yoshinaga, Kota Bizen. Hattoji adalah desa pegunungan yang masih memiliki rumah-rumah beratap jerami, tempat lanskap pedesaan tradisional Jepang tetap hidup. Di kebun ini, Anda dapat mencoba pengalaman bertani seperti menanam sayuran musiman, merasakan kehidupan satoyama yang santai sambil menyentuh tanah. Inilah tempat yang tepat bagi mereka yang ingin menjauh dari hiruk-pikuk kota.",
+  "quiz": "Sambil memandang rumah-rumah beratap jerami di Desa Furusato Hattoji, pengalaman hidup di desa seperti apa yang ingin Anda coba?"
+ },
+ {
+  "id": "33-10302",
+  "desc": "Pantai di Pulau Kojima yang terletak di lepas pantai Hinase, Kota Bizen. Hinase adalah kota nelayan yang terkenal dengan budi daya tiram, dan di lautnya terhampar pemandangan Kepulauan Hinase dengan pulau-pulau besar dan kecil. Anda menyeberang ke pulau dengan kapal dan dapat menghabiskan waktu santai di laut Seto yang tenang dan pantai yang sepi. Di musim dingin, hidangan khas kaki-oko juga patut dinantikan.",
+  "quiz": "Apa nama singkat untuk okonomiyaki khas Hinase yang diisi tiram berlimpah?"
+ },
+ {
+  "id": "33-10331",
+  "desc": "Reruntuhan Bizen Kokubun-ji, salah satu kokubun-ji (kuil provinsi) yang dibangun di seluruh Jepang atas perintah Kaisar Shomu pada zaman Nara. Di area kuil yang terbentang di tengah sawah Kota Akaiwa, penggalian arkeologi telah memastikan sisa-sisa bangunan seperti aula utama dan pagoda, dan situs ini ditetapkan sebagai Situs Bersejarah Nasional. Berjalan di situs yang luas ini, Anda seakan bisa membayangkan kompleks kuil megah yang dahulu menjulang di sini.",
+  "quiz": "Kaisar siapa yang memerintahkan pembangunan kuil provinsi seperti Bizen Kokubun-ji di seluruh Jepang?"
+ },
+ {
+  "id": "33-10335",
+  "desc": "Taman Shiroyama di daerah Suzai, Kota Akaiwa, terbentang di dataran tinggi yang menghadap Sungai Yoshii. Konon di sinilah dahulu berdiri sebuah kastil gunung, dan dari taman Anda dapat memandang deretan rumah di tepi sungai serta pegunungan di sekitarnya. Warna-warni musim, seperti sakura di musim semi dan daun merah di musim gugur, juga dapat dinikmati, sehingga cocok untuk berjalan-jalan atau beristirahat. Aliran Sungai Yoshii dan pemandangan desa yang damai menenangkan hati.",
+  "quiz": "Saat memandang Sungai Yoshii dari dataran tinggi Taman Shiroyama, pemandangan apa yang paling berkesan bagi Anda?"
+ },
+ {
+  "id": "33-10359",
+  "desc": "Kuil Buddha kuno yang berdiri di puncak Gunung Kiyama, Kota Maniwa. Sejak lama akrab disebut “Kiyama-sama”, kuil ini dikenal masih mempertahankan perpaduan Shinto dan Buddha. Menyusuri jalan masuk yang diapit pohon-pohon cedar raksasa, Anda akan tiba di kompleks bangunan yang agung, diselimuti suasana sakral pegunungan. Dari halaman kuil terlihat barisan gunung Maniwa, dan pemandangannya sangat indah pada musim daun musim gugur.",
+  "quiz": "Setelah mendaki jalan masuk berpohon cedar menuju Kuil Kiyama-ji, apa yang pertama kali ingin Anda lakukan di puncak gunung?"
+ },
+ {
+  "id": "33-10361",
+  "desc": "Festival untuk mengagumi “Daigo-zakura”, pohon sakura raksasa yang berdiri sendirian di atas bukit di daerah Bessho, Kota Maniwa. Pohon tua jenis azuma-higan ini konon berusia sekitar seribu tahun, dan namanya disebut berasal dari kisah bahwa Kaisar Go-Daigo memujinya dalam perjalanan pengasingan ke Oki. Saat mekar penuh, sakura yang membentangkan dahan-dahannya lebar mewarnai langit desa pegunungan dengan merah muda pucat.",
+  "quiz": "Kaisar siapa yang diasingkan ke Oki dan konon menjadi asal nama pohon Daigo-zakura?"
+ },
+ {
+  "id": "33-10383",
+  "desc": "Penginapan Kyukamura di Dataran Tinggi Hiruzen yang menghadap tiga puncak Hiruzen. Di dataran tinggi setinggi sekitar 500 meter ini terbentang padang rumput, dan sapi-sapi Jersey terlihat santai merumput. Musim panasnya sejuk, cocok untuk bersepeda dan hiking. Hidangan khas “Hiruzen yakisoba” dan es krim lembut dari susu sapi Jersey adalah cita rasa yang tak boleh dilewatkan dalam perjalanan ke dataran tinggi ini.",
+  "quiz": "Apa nama ras sapi yang terkenal dengan susunya yang lezat dan terlihat santai merumput di Dataran Tinggi Hiruzen?"
+ },
+ {
+  "id": "33-10391",
+  "desc": "Sumber air panas di daerah aliran Sungai Asahi, daerah Tsugitaru, Kota Maniwa. Maniwa adalah kota di Pegunungan Chugoku di bagian utara Prefektur Okayama, kawasan yang kaya daya tarik alam seperti Onsen Yubara dan Dataran Tinggi Hiruzen. Di pemandian pegunungan yang tenang ini, Anda dapat bersantai sambil memandang aliran sungai dan pemandangan hijau. Namanya yang diambil dari nama tempat dan terasa akrab juga membuatnya mudah diingat.",
+  "quiz": "Di Kota Maniwa, tempat Onsen Taru berada, kawasan pemandian atau tempat terkenal apa lagi yang ingin Anda kunjungi?"
+ },
+ {
+  "id": "33-10424",
+  "desc": "Dataran tinggi yang terbentang di pegunungan daerah Ueyama, Kota Mimasaka. Ueyama dahulu memiliki banyak sawah terasering, dan dalam beberapa tahun terakhir warga setempat dan pendatang baru berupaya memulihkannya. Dari atas dataran tinggi, Anda dapat memandang barisan gunung yang bertumpuk dan lanskap pedesaan, lalu menikmati waktu santai sambil merasakan angin musim.",
+  "quiz": "Di daerah Ueyama, Kota Mimasaka, tempat Dataran Tinggi Oashi berada, pemandangan sawah apa yang sejak dahulu dijaga oleh warga?"
+ },
+ {
+  "id": "33-10436",
+  "desc": "Kolam di daerah Kamogata, Kota Asakuchi, berupa tepian air yang tenang dan dikelilingi kehijauan. Kamogata dikenal sebagai penghasil mi somen yang ditarik dengan tangan, dan juga terkenal karena memiliki observatorium berkat iklimnya yang sering cerah sehingga ideal untuk pengamatan astronomi. Berjalan-jalan di tepi kolam, angin yang berembus di atas air dan bunga-bunga musiman akan menenangkan hati Anda.",
+  "quiz": "Mi khas apa yang sejak lama dibuat di daerah Kamogata, Kota Asakuchi, tempat Kolam Fujinami berada?"
+ },
+ {
+  "id": "33-10438",
+  "desc": "Fasilitas pemandian air panas untuk kunjungan sehari di Kota Kecil Wake. Wake adalah kota yang dialiri Sungai Yoshii dan dikenal sebagai tempat kelahiran Wake no Kiyomaro, abdi setia zaman Nara. Di lingkungan tenang berlatar pegunungan, Anda dapat berendam santai dan melepas lelah perjalanan. Inilah pemandian yang layak disinggahi bersama tempat-tempat menarik di kota ini, seperti Taman Fuji dan tepian Sungai Yoshii di dekatnya.",
+  "quiz": "Siapa abdi setia zaman Nara yang konon lahir di Kota Kecil Wake, tempat Onsen Wake Ukaidani berada?"
+ },
+ {
+  "id": "33-10439",
+  "desc": "Tempat terkenal untuk bunga wisteria di Kota Kecil Wake, tempat kelahiran Wake no Kiyomaro. Taman ini dibuat berkaitan dengan nama keluarga klan Wake yang aslinya adalah Fujino, dan di sini ditanam banyak varietas wisteria yang dikumpulkan dari seluruh Jepang. Pada puncak musimnya, untaian bunga panjang berwarna ungu, putih, dan merah muda pucat menjuntai dari para-para, dan taman yang diselimuti aroma manis ini berubah menjadi tempat yang memesona.",
+  "quiz": "Siapa tokoh zaman Nara yang konon berasal dari Kota Kecil Wake dan erat kaitannya dengan Taman Fuji (Taman Wisteria)?"
+ },
+ {
+  "id": "33-10461",
+  "desc": "Taman Kuil Daitsu-ji di Yakage, kota persinggahan di jalan kuno Sanyo-do. Yakage dikenal sebagai kota persinggahan yang masih memiliki honjin dan waki-honjin, dan deretan bangunan berdinding putih serta berkisi kayu masih bertahan. Taman Daitsu-ji ditata dengan apik, dengan susunan batu dan pepohonan di sekitar kolam, dan wajahnya berubah seiring pergantian musim. Di sini Anda dapat menikmati waktu yang tenang di sela-sela menjelajahi kota persinggahan.",
+  "quiz": "Di kota persinggahan Yakage, tempat Taman Kuil Daitsu-ji berada, apa sebutan untuk penginapan berstatus tinggi tempat para daimyo menginap?"
+ },
+ {
+  "id": "33-10479",
+  "desc": "Sumber air panas di hulu Sungai Yoshii, daerah Okutsu, Kota Kecil Kagamino. Di dekatnya terdapat Ngarai Okutsukei yang terkenal dengan keindahannya, dengan lubang-lubang batu dan bebatuan unik hasil erosi sungai serta daun musim gugur yang memukau. Di pemandian pegunungan yang tenang ini, Anda dapat berendam santai sambil mendengarkan suara sungai. Sebagai salah satu pemandian di kawasan Onsen Okutsu, tempat ini paling nikmat dipadukan dengan berjalan-jalan di ngarai.",
+  "quiz": "Apa nama ngarai di dekat Onsen Otsuri yang terkenal dengan keindahan daun musim gugur dan bebatuan uniknya?"
+ },
+ {
+  "id": "33-10480",
+  "desc": "Sumber air panas yang termasuk “Tiga Pemandian Mimasaka”, bersama Yubara dan Yunogo. Penginapan berjajar di sepanjang Sungai Yoshii, dan tempat ini terkenal dengan kebiasaan “ashibumi sentaku”, yaitu para perempuan mencuci pakaian di sungai dengan cara menginjak-injaknya. Ngarai Okutsukei di dekatnya adalah tempat terkenal untuk daun musim gugur, yang berubah merah dan kuning di musim gugur. Kualitas airnya sendiri, termasuk pemandian yang airnya memancar dari bawah kaki, juga menjadi daya tarik.",
+  "quiz": "Apa sebutan untuk kebiasaan lama di Onsen Okutsu, yaitu mencuci pakaian di sungai dengan menggunakan kaki?"
+ },
+ {
+  "id": "33-10486",
+  "desc": "Sumber air panas di pegunungan daerah Tominishidani, Kota Kecil Kagamino. Kagamino, di bagian utara Prefektur Okayama, adalah kota yang dipeluk Pegunungan Chugoku dan diberkahi hutan lebat serta sungai jernih. Karena terletak tinggi di pegunungan, daya tariknya adalah rasa lapang saat berendam sambil memandang barisan gunung di sekitarnya. Dikelilingi alam di desa pegunungan yang tenang, Anda dapat menikmati waktu berendam dengan santai.",
+  "quiz": "Saat berendam di pemandian pegunungan Onsen Notoro, pemandangan apa yang paling ingin Anda nikmati?"
+ },
+ {
+  "id": "33-10490",
+  "desc": "Sumber air panas di daerah Kamisaibara, Kota Kecil Kagamino, dekat perbatasan Prefektur Tottori. Kamisaibara terletak di dataran tinggi Pegunungan Chugoku; musim dinginnya bersalju tebal, dan Anda dapat bermain ski dan snowboard di tempat seperti Dataran Tinggi Onbara. Di musim panas, berkemah dan berjalan-jalan di tepi danau dengan memanfaatkan iklim yang sejuk sangat populer. Di tengah udara dataran tinggi yang jernih, Anda dapat menghangatkan tubuh di air panas setelah beraktivitas.",
+  "quiz": "Apa nama dataran tinggi di dekat Onsen Kamisaibara yang ramai oleh pemain ski di musim dingin dan para pekemah di musim panas?"
+ },
+ {
+  "id": "33-10500",
+  "desc": "Taman di daerah Doi, Kota Kecil Kagamino. Kagamino adalah kota yang kaya alam di daerah hulu Sungai Yoshii, dan daya tariknya adalah pemandangan tenang yang dikelilingi gunung dan sungai. Di dalam taman, Anda dapat berjalan-jalan sambil menikmati bunga musiman dan kehijauan, serta bersantai memandang kota dan pegunungan di sekitarnya. Taman ini dicintai warga setempat dan cocok untuk melepas penat sejenak.",
+  "quiz": "Nama Taman Onnayama ditulis dengan aksara yang berarti “gunung pria dan wanita”. Asal-usul seperti apa yang Anda bayangkan di balik nama yang menarik ini?"
+ },
+ {
+  "id": "33-10521",
+  "desc": "Kuil Buddha aliran Jodo-shu di Kota Kecil Kumenan, yang terkenal karena dibangun di tempat kelahiran Honen, pendiri aliran Jodo. Kuil ini didirikan di lokasi yang konon merupakan bekas kediaman orang tua Honen, dan gerbang besar serta aula utamanya berdiri berjajar. Di halamannya yang luas terdapat situs-situs bersejarah yang berkaitan dengan Honen, dan tempat ini merupakan tempat suci aliran Jodo yang dikunjungi banyak peziarah dari seluruh Jepang.",
+  "quiz": "Siapa pendiri aliran Jodo yang lahir di tempat ini dan menjadi asal nama Kuil Tanjo-ji?"
+ },
+ {
+  "id": "33-10525",
+  "desc": "Taman di puncak gunung di daerah Nishikawakami, Kota Kecil Misaki. Misaki adalah kota yang juga dikenal dengan pemandangan sawah terasering yang indah dan sebagai tempat terkenal untuk tamago kake gohan (nasi dengan telur mentah). Dari taman di dataran tinggi ini, Anda dapat memandang barisan gunung dan lanskap pedesaan Misaki, serta menikmati pemandangan tiap musim seperti bunga musim semi dan daun musim gugur. Sesuai namanya, inilah tempat untuk beristirahat sambil memandangi pemandangan dengan santai.",
+  "quiz": "Hidangan telur sederhana apa yang terkenal sebagai makanan khas Kota Kecil Misaki, tempat Taman Sankyu berada?"
+ },
+ {
+  "id": "33-10539",
+  "desc": "Kawasan pemandian air panas di Kota Kecil Kibichuo. Terletak hampir di tengah-tengah Prefektur Okayama, Kibichuo terbentang di Dataran Tinggi Kibi, dan daya tariknya adalah pemandangan damai sawah, ladang, dan hutan di atas perbukitan yang landai. Menghangatkan tubuh dengan santai di pemandian pegunungan yang tenang ini akan meredakan kelelahan sehari-hari. Inilah pemandian yang layak disinggahi saat berkendara menikmati alam dataran tinggi.",
+  "quiz": "Jika berkendara melintasi Dataran Tinggi Kibi, tempat Kawasan Onsen Yunose berada, di mana Anda ingin singgah?"
+ },
+ {
+  "id": "34-10001",
+  "desc": "Taman yang dibangun di pusat Kota Hiroshima, yang hancur oleh bom atom pada 6 Agustus 1945. Kubah Bom Atom yang berdiri di seberang Sungai Motoyasu terdaftar sebagai Situs Warisan Dunia, dan di dalam taman terdapat Cenotaf Korban Bom Atom, Api Perdamaian, dan Monumen Perdamaian Anak-Anak. Museum Peringatan Perdamaian memamerkan bahan-bahan yang menyampaikan kenyataan pengeboman, dan inilah tempat untuk memperbarui harapan akan perdamaian.",
+  "quiz": "Bangunan apa yang terdaftar sebagai Situs Warisan Dunia dan berdiri di seberang sungai dari Taman Peringatan Perdamaian Hiroshima?"
+ },
+ {
+  "id": "34-10002",
+  "desc": "Prefektur Hiroshima adalah daerah penghasil tiram terkenal dengan produksi terbesar di Jepang. Dibesarkan di rakit di Laut Pedalaman Seto yang tenang, tiramnya berdaging montok dengan rasa yang kaya. Pada musimnya di musim dingin, tiram dapat dinikmati dalam berbagai hidangan seperti tiram bakar, tiram goreng tepung, dote-nabe, dan nasi tiram. Menyantapnya di “kaki-bune”, perahu tiram yang mengapung di sungai, juga merupakan pengalaman khas Hiroshima.",
+  "quiz": "Hidangan tiram Hiroshima apa yang dimasak dalam panci yang tepinya dilapisi miso seperti tanggul?"
+ },
+ {
+  "id": "34-10010",
+  "desc": "Kumpulan fasilitas budaya di Pulau Shimokamagari, Kota Kure, yang menyampaikan sejarah pulau tempat singgahnya utusan diplomatik Korea pada zaman Edo. Museum utusan Korea “Gochiso Ichibankan” memamerkan antara lain replika hidangan yang disajikan untuk menjamu para utusan. Ada pula rumah-rumah tua yang dipindahkan ke sini serta museum keramik, sehingga Anda dapat merasakan budaya di sebuah pulau di Laut Pedalaman Seto.",
+  "quiz": "Apa nama rombongan utusan diplomatik dari Korea yang dijamu di Pulau Shimokamagari sebagai tempat singgah pada zaman Edo?"
+ },
+ {
+  "id": "34-10018",
+  "desc": "Okunoshima, pulau di lepas pantai Kota Takehara, dikenal sebagai “Pulau Kelinci” karena dihuni banyak kelinci liar. Di pulau ini ada penginapan Kyukamura, tempat Anda dapat menikmati waktu santai di pulau dengan berenang di laut dan bersepeda. Di sisi lain, pulau ini memiliki sejarah sebagai tempat produksi gas beracun pada masa perang, dan museum di pulau ini menyampaikan pentingnya perdamaian.",
+  "quiz": "Karena banyaknya hewan yang hidup di sana, Okunoshima juga dijuluki “Pulau” apa?"
+ },
+ {
+  "id": "34-10024",
+  "desc": "Dari pesisir Kota Mihara, Anda dapat menikmati keindahan pulau-pulau besar dan kecil yang terapung di Laut Pedalaman Seto. Naiklah ke gunung di tepi laut seperti Gunung Fudekage atau Gunung Ryuo, dan Anda akan melihat siluet pulau bertumpuk-tumpuk di laut yang tenang; pemandangan saat matahari terbenam sungguh istimewa. Mihara juga dikenal sebagai kota gurita, sehingga pesona Laut Pedalaman Seto dapat dinikmati bersama hasil laut khas kota pelabuhan.",
+  "quiz": "Setelah menikmati panorama pulau-pulau Mihara, hasil laut khas kota pelabuhan Mihara apa yang ingin Anda cicipi?"
+ },
+ {
+  "id": "34-10031",
+  "desc": "Taman tepi laut di daerah Sunami, Kota Mihara, yang ramai sebagai pantai pemandian di musim panas. Dari pantai berpasir tempat ombak tenang Laut Pedalaman Seto berdebur, Anda dapat memandang pulau-pulau di lepas pantai, sebuah pemandangan santai yang khas Laut Pedalaman Seto. Anda bisa menghabiskan waktu dengan bermain di laut bersama keluarga atau berjalan-jalan di tepi pantai saat senja.",
+  "quiz": "Setelah berenang di Pantai Pemandian Taman Tepi Laut Sunami, kuliner apa yang paling ingin Anda santap di Mihara?"
+ },
+ {
+  "id": "34-10032",
+  "desc": "Taman hutan yang sangat luas di sebelah Bandara Hiroshima, dilengkapi jalur bersepeda, lapangan golf, dan lainnya. Taman Jepang di dalamnya, “Sankeien”, adalah taman keliling yang menggambarkan tiga lanskap Prefektur Hiroshima: gunung, desa, dan laut. Taman ini dirancang sehingga air yang mengalir dari air terjun menjadi sungai kecil, lalu akhirnya bermuara ke sebuah kolam besar. Keindahan setiap musim, dari sakura di musim semi hingga daun merah di musim gugur, dapat dinikmati di sini.",
+  "quiz": "Taman Sankeien menggambarkan tiga lanskap Prefektur Hiroshima: gunung, desa, dan apa lagi?"
+ },
+ {
+  "id": "34-10033",
+  "desc": "Taman bertema buah di perbukitan daerah Daiwa, Kota Mihara. Terletak di dataran tinggi bagian tengah Prefektur Hiroshima, taman ini menanam pohon buah musiman, dan Anda bisa menikmati memetik buah sendiri. Ada pula hamparan rumput yang luas dan wahana bermain, sehingga keluarga dapat bersantai dengan leluasa. Pada musim panen, aroma manis memenuhi udara, dan cita rasa musiman siap menyambut Anda.",
+  "quiz": "Jika memetik buah di Taman Buah Kajitsu no Mori, buah apa yang paling ingin Anda petik sendiri?"
+ },
+ {
+  "id": "34-10039",
+  "desc": "Jalan Tol Nishiseto yang dikenal sebagai “Shimanami Kaido” menghubungkan Kota Onomichi di Prefektur Hiroshima dan Kota Imabari di Prefektur Ehime, dengan sejumlah jembatan yang menyambung pulau-pulau. Bentuknya beragam, mulai dari jembatan gantung hingga jembatan kabel, dan dari atas jembatan Anda dapat memandang keindahan pulau-pulau Laut Pedalaman Seto. Jalur untuk sepeda dan pejalan kaki juga tersedia, dan orang-orang dari seluruh dunia datang ke tempat yang dianggap surga para pesepeda ini.",
+  "quiz": "Di kalangan orang yang berkeliling pulau dengan sepeda, Shimanami Kaido disebut sebagai tanah suci untuk kegiatan apa?"
+ },
+ {
+  "id": "34-10040",
+  "desc": "Kereta gantung yang menghubungkan pusat kota Onomichi dengan puncak Gunung Senkoji hanya dalam beberapa menit. Dari kabin, Anda dapat memandang kapal-kapal yang melintasi Selat Onomichi, rumah-rumah yang berjejal di kota berbukit, serta Pulau Mukaishima di seberang. Taman Senkoji di puncak terkenal dengan bunga sakuranya, dan cara klasik untuk kembali adalah berjalan menuruni lereng melalui Jalan Sastra sambil mengunjungi kuil-kuil tua.",
+  "quiz": "Apa nama selat sempit antara Onomichi dan Mukaishima yang bisa dipandang dari Kereta Gantung Gunung Senkoji?"
+ },
+ {
+  "id": "34-10051",
+  "desc": "Museum yang menyampaikan sejarah klan Murakami Innoshima, cabang pasukan laut Murakami Suigun yang aktif di Laut Pedalaman Seto pada abad pertengahan dan berbasis di Innoshima. Di dalam bangunan berbentuk kastil ini dipamerkan baju zirah, dokumen kuno, dan benda-benda lain yang berkaitan dengan pasukan laut tersebut. Inilah fasilitas khas Innoshima, tempat Anda dapat mengenal sejarah gagah para ksatria laut yang menguasai Laut Pedalaman Seto.",
+  "quiz": "Apa nama kelompok ksatria laut yang aktif di Laut Pedalaman Seto dan diperkenalkan di Kastil Suigun Innoshima?"
+ },
+ {
+  "id": "34-10052",
+  "desc": "Taman di daerah Habu, Pulau Innoshima, yang dilalui Shimanami Kaido. Terbentang di dataran tinggi pulau, taman ini menghadap Laut Pedalaman Seto dengan pulau-pulaunya serta pelabuhan Habu yang dikenal sebagai kota galangan kapal. Daya tariknya adalah merasakan birunya laut dan kehidupan pulau sambil berjalan-jalan di antara bunga musiman dan kehijauan. Singgah untuk beristirahat di tengah perjalanan bersepeda juga sangat disarankan.",
+  "quiz": "Saat memandang Laut Pedalaman Seto dari dataran tinggi Taman Innoshima, apa yang pertama kali akan Anda cari?"
+ },
+ {
+  "id": "34-10060",
+  "desc": "Kebun binatang di perbukitan hijau daerah Ashida, Kota Fukuyama. Anda dapat mengamati dari dekat beragam makhluk hidup, mulai dari hewan populer seperti gajah dan jerapah hingga hewan-hewan kecil. Area kebun binatang yang memanfaatkan kontur alami ini nyaman bahkan hanya untuk berjalan-jalan, dan ramai oleh keluarga. Tingkah lucu para hewan membuat orang dewasa maupun anak-anak tersenyum.",
+  "quiz": "Jika berkunjung ke Kebun Binatang Fukuyama, hewan apa yang paling ingin Anda temui?"
+ },
+ {
+  "id": "34-10074",
+  "desc": "Balai Kannon yang berdiri di tebing ujung Tanjung Abuto, daerah Numakuma, Kota Fukuyama. Sosok balai berwarna merah terang yang bertengger di atas batu yang menjorok ke laut adalah salah satu pemandangan khas Laut Pedalaman Seto. Balai ini dihormati sebagai tempat memohon keselamatan di laut dan kelancaran persalinan. Saat menyusuri koridornya, laut terasa begitu dekat di bawah kaki, sungguh mendebarkan. Letaknya juga dekat Tomonoura, sehingga layak dikunjungi sekaligus.",
+  "quiz": "Sejak dahulu, apa yang dimohonkan para pelaut di Balai Abuto Kannon Kuil Bandai-ji?"
+ },
+ {
+  "id": "34-10082",
+  "desc": "Air terjun di daerah Saburomaru, Kota Fuchu, yang tampak menyegarkan dengan air yang mengalir di atas permukaan batu yang licin. Di musim panas, tempat ini ramai oleh orang yang menikmati “taki-suberi”, meluncur menuruni permukaan batu yang dijadikan perosotan alami. Sekelilingnya adalah pegunungan hijau, cocok untuk bermain air dan berjalan-jalan. Inilah tempat populer di Fuchu pada musim panas untuk bermain sepuasnya di alam.",
+  "quiz": "Apa sebutan untuk permainan musim panas di Air Terjun Saburo, yaitu meluncur di permukaan batu yang dijadikan perosotan alami?"
+ },
+ {
+  "id": "34-10083",
+  "desc": "Ngarai yang terbuka di hulu Sungai Ashida, daerah Kusa, Kota Fuchu. Pepohonan tumbuh rimbun di kedua tepi sungai yang jernih, dan pemandangan setiap musim dapat dinikmati. Di musim panas tempat ini ramai oleh orang yang berkemah dan bermain di sungai, dan di musim gugur daun-daun berwarna menghiasi permukaan air. Dekat dari pusat kota Fuchu, ngarai ini akrab bagi warga setempat sebagai tempat menyegarkan diri di alam dengan mudah.",
+  "quiz": "Jika berkemah di Ngarai Kawasa, apa yang ingin Anda masak dan santap di sekitar api unggun pada malam hari?"
+ },
+ {
+  "id": "34-10085",
+  "desc": "Danau di dataran tinggi daerah Morogemachi, Kota Fuchu, dikelilingi hutan dan dilengkapi area perkemahan serta pondok. Karena letaknya tinggi dan diselimuti udara segar bahkan di musim panas, Anda dapat menikmati waktu santai di alam, seperti berjalan-jalan di tepi danau dan mengamati bintang. Di musim gugur, pepohonan di sekitarnya berubah warna, dan daun-daun yang terpantul di permukaan danau menciptakan pemandangan yang indah.",
+  "quiz": "Jika berkemah di tepi Danau Hadaka, apa yang paling ingin Anda nikmati pada malam hari?"
+ },
+ {
+  "id": "34-10088",
+  "desc": "Kuil Buddha di daerah Mesaki, Kota Fuchu. Fuchu adalah kota bersejarah yang dahulu menjadi ibu kota Provinsi Bingo, dan juga dikenal sebagai penghasil mebel dan miso. Halaman kuil yang berdiri seolah mengawasi kota ini terasa tenang, dan bunga serta pepohonan musiman menenangkan hati pengunjung. Inilah tempat untuk beristirahat sejenak dan berkunjung saat berjalan-jalan di deretan rumah tua dan jalan kuno Fuchu.",
+  "quiz": "Kota Fuchu, tempat Kuil Anraku-ji berada, dahulu menjadi ibu kota provinsi apa?"
+ },
+ {
+  "id": "34-10093",
+  "desc": "Taman milik prefektur di Kota Miyoshi, dengan lapangan rumput, wahana bermain, dan fasilitas olahraga di areanya yang luas. Miyoshi adalah kota sungai tempat Sungai Gonokawa, Saijo, dan Basen bertemu, dan terkenal dengan “lautan kabut” yang menyelimuti cekungan pada pagi hari di musim gugur hingga musim dingin. Anda dapat menghabiskan waktu sesuka hati, berolahraga di tengah kehijauan atau berjalan-jalan santai.",
+  "quiz": "Apa sebutan untuk pemandangan kabut yang menyelimuti kota di Cekungan Miyoshi pada pagi hari di musim gugur hingga musim dingin?"
+ },
+ {
+  "id": "34-10094",
+  "desc": "Kebun wisata di daerah Kamita, Kota Miyoshi, tempat Anda dapat menikmati memetik berbagai buah sesuai musimnya, seperti anggur, apel, dan pir. Mencicipi buah yang baru saja dipetik sendiri di kebun yang terbentang di pegunungan Miyoshi adalah kenikmatan istimewa. Berkunjung di musim yang berbeda berarti bertemu buah yang berbeda pula, menjadikannya tempat penuh hasil panen yang tak tertahankan bagi pencinta buah.",
+  "quiz": "Jika ingin mencicipi buah segar petik sendiri di Kebun Wisata Hirata, pada musim apa Anda ingin datang?"
+ },
+ {
+  "id": "34-10099",
+  "desc": "Basis kegiatan alam terbuka di tepi Sungai Gonokawa, daerah Sakugi, Kota Miyoshi. Di aliran tenang Sungai Gonokawa, sungai terbesar di wilayah Chugoku, Anda dapat menikmati kano dan kayak. Tersedia juga area perkemahan dan pondok, sehingga Anda bisa menghabiskan sehari di tepi sungai dikelilingi alam. Sensasi menyegarkan meluncur di permukaan sungai di tengah pemandangan pegunungan yang tenang sungguh istimewa.",
+  "quiz": "Jika menyusuri sungai dengan kano di Taman Kano Gonokawa Sakugi, apa yang ingin Anda lihat?"
+ },
+ {
+  "id": "34-10102",
+  "desc": "Cabang Izumo Taisha di daerah Mirasaka, Kota Miyoshi. Seperti Izumo Taisha di Shimane, kuil ini memuja Okuninushi no Okami, yang dikenal sebagai dewa pengikat jodoh, dan orang-orang datang memohon jodoh yang baik serta keselamatan keluarga. Di lingkungan pegunungan Miyoshi yang tenang, kuil ini akrab bagi warga setempat sebagai tempat untuk berdoa kepada dewa jodoh tanpa harus pergi jauh ke Izumo.",
+  "quiz": "Jika memohon ikatan yang baik di Kuil Cabang Bingo Izumo Taisha, ikatan seperti apa yang ingin Anda mohonkan?"
+ },
+ {
+  "id": "34-10108",
+  "desc": "Taman di Kota Shobara ini adalah satu-satunya taman nasional yang dikelola pemerintah pusat di wilayah Chugoku. Di perbukitannya yang sangat luas terbentang ladang bunga, lapangan rumput, dan area yang merekonstruksi kehidupan pedesaan satoyama, sehingga Anda bisa bermain seharian. Bunga musiman seperti tulip di musim semi dan kosmos di musim gugur menambah warna, dan di musim dingin taman diselimuti iluminasi cahaya, ramai oleh keluarga.",
+  "quiz": "Taman Perbukitan Bihoku adalah satu-satunya taman jenis apa di wilayah Chugoku?"
+ },
+ {
+  "id": "34-10112",
+  "desc": "Festival musim panas di daerah Saijo, Kota Shobara. Saijo adalah kota di Pegunungan Chugoku yang diberkahi legenda Gunung Hiba dan alam pegunungan yang kaya di sepanjang perbatasan prefektur. Sesuai namanya yang mengingatkan pada kata dialek setempat “doerya”, keramaian penuh semangat menyelimuti kota. Inilah tradisi musim panas desa pegunungan tempat Anda dapat merasakan semangat dan kehangatan warga setempat.",
+  "quiz": "Di gunung mana dekat Saijo, tempat Festival Doerya, makhluk legendaris mirip kera “Hibagon” konon pernah muncul?"
+ },
+ {
+  "id": "34-10113",
+  "desc": "Fasilitas di daerah Tojo, Kota Shobara, yang menjadi basis untuk berjalan-jalan di kota. Tojo dahulu makmur sebagai kota kastil dan kota persinggahan pada zaman Edo, dan di jalan-jalan yang masih dihiasi rumah tua berdinding putih dan berkisi kayu, keramaian masa lalu masih terbayang. Di sepanjang jalan juga terlihat bangunan tua seperti tempat pembuatan sake, dan Anda dapat berjalan-jalan santai sambil merasakan suasana tempo dulu.",
+  "quiz": "Jika menyusuri deretan rumah tua dari Yu YOU Salon Tojo, toko apa yang ingin Anda singgahi?"
+ },
+ {
+  "id": "34-10114",
+  "desc": "Sumber air panas di daerah Tojo, Kota Shobara. Tojo adalah kota pegunungan dekat perbatasan Prefektur Okayama, dikelilingi alam yang kaya seperti Ngarai Taishakukyo yang terukir di dataran batu kapur. Menghangatkan tubuh dengan santai di pemandian desa pegunungan yang tenang, lelah perjalanan pun sirna. Inilah pemandian yang nikmat dipadukan dengan berjalan-jalan di ngarai dan menjelajahi deretan rumah tua.",
+  "quiz": "Setelah menghangatkan diri di Onsen Tojo, apa yang paling ingin Anda lihat di Ngarai Taishakukyo di dekatnya?"
+ },
+ {
+  "id": "34-10115",
+  "desc": "Taman di daerah Kuchiwa, Kota Shobara, tempat Anda bisa bermain akrab dengan sungai. Kuchiwa adalah kota tenang di Pegunungan Chugoku yang dialiri sungai jernih dan dikenal sebagai habitat ikan ayu. Di musim panas Anda dapat bermain di sungai dan menangkap ayu dengan tangan, menghabiskan waktu bersama keluarga di alam. Ayu bakar garam di atas arang adalah cita rasa musim panas khas desa sungai jernih ini.",
+  "quiz": "Jika mencicipi ayu dari sungai jernih di Taman Ayu no Sato, cara makan apa selain bakar garam yang ingin Anda coba?"
+ },
+ {
+  "id": "34-10118",
+  "desc": "Sumber air panas di daerah Takano, Kota Shobara. Takano terletak di dataran tinggi dekat perbatasan Prefektur Shimane dan bersalju tebal di musim dingin. Daerah ini dikenal sebagai penghasil apel, dan di musim gugur kebun-kebunnya diwarnai buah merah. Selain menghangatkan tubuh di air panas pada musim salju, Anda dapat menikmati berendam santai di alam pegunungan sepanjang tahun.",
+  "quiz": "Buah khas apa yang dipanen di musim gugur di daerah Takano, Kota Shobara, tempat Onsen Takano berada?"
+ },
+ {
+  "id": "34-10124",
+  "desc": "Taman alam di daerah Kuriya, Kota Otake, yang berpusat pada Gunung Mikura dengan tiga puncak granitnya yang menjulang. Dinding batunya yang curam dikenal sebagai tempat terkenal untuk panjat tebing, dan bila mendaki jalurnya, terbentang pemandangan menakjubkan pulau-pulau Laut Pedalaman Seto di bawah. Di kaki gunung juga ada area perkemahan, dan pada musim daun hijau segar maupun daun musim gugur, gunung ini ramai oleh para pendaki.",
+  "quiz": "Olahraga apa yang dicoba banyak orang di dinding batu curam Gunung Mikura?"
+ },
+ {
+  "id": "34-10126",
+  "desc": "Pulau kecil di Teluk Hiroshima, di lepas pantai Kota Otake. Pulau ini dapat dicapai dengan kapal dari Pelabuhan Otake, dan sebagai pulau dengan perikanan yang berkembang, di sini dibudidayakan tiram dan ikan hamachi. Dikelilingi permukiman yang tenang dan laut yang damai, waktu mengalir santai khas pulau. Anda dapat menikmati perjalanan pulau yang santai sambil memancing dan berjalan-jalan di tepi pantai.",
+  "quiz": "Setelah menyeberang dengan kapal ke Pulau Atada, ikan apa yang ingin Anda pancing dengan santai di tepi pantainya?"
+ },
+ {
+  "id": "34-10129",
+  "desc": "Taman di perbukitan daerah Saijo, Kota Higashihiroshima. Saijo dikenal sebagai kota sake dengan deretan tempat pembuatan sake dan diberkahi air yang berkualitas. Di dalam taman terdapat jalur jalan kaki di hutan dan lapangan, tempat Anda dapat bersantai dikelilingi pepohonan. Taman ini akrab sebagai tempat rekreasi keluarga, dan berkunjung sekaligus berjalan-jalan di jalan tempat pembuatan sake juga sangat disarankan.",
+  "quiz": "Saijo, tempat Taman Ikoi no Mori berada, dikenal sebagai kota dengan deretan gudang apa?"
+ },
+ {
+  "id": "34-10137",
+  "desc": "Kuil Shinto di teluk kecil Pulau Miyajima yang terkenal dengan bangunannya yang seolah mengapung di atas laut. Dihormati oleh Taira no Kiyomori, bangunan kuil ditata dengan mengadopsi gaya shinden-zukuri, gaya kediaman bangsawan. Saat air pasang, gerbang torii besar berwarna merah terang dan bangunan kuil tampak mengapung di laut, sedangkan saat surut Anda dapat berjalan hingga ke kaki torii. Kuil ini terdaftar sebagai Situs Warisan Dunia pada 1996 dan termasuk salah satu dari Tiga Pemandangan Terindah Jepang.",
+  "quiz": "Siapa panglima zaman Heian yang menata bangunan Kuil Itsukushima hingga memiliki wujud megah seperti sekarang?"
+ },
+ {
+  "id": "34-10143",
+  "desc": "Taman alam di Tsutsumigaura, sisi timur Pulau Miyajima. Pantainya yang tenang menawarkan kesempatan berenang di musim panas, dan tersedia area perkemahan serta bungalo. Rusa liar hidup di pulau ini, dan Anda mungkin berjumpa dengan mereka yang sedang berjalan santai. Sedikit menjauh dari keramaian di sekitar Kuil Itsukushima, inilah tempat untuk menikmati kekayaan alam Miyajima dan waktu tenang di tepi laut.",
+  "quiz": "Di Taman Alam Miyajima Tsutsumigaura, hewan apa yang mungkin Anda jumpai sedang berjalan santai?"
+ },
+ {
+  "id": "34-10150",
+  "desc": "Taman Jepang di daerah Koda, Kota Akitakata. Kolam dan bukit buatan ditata di area taman yang luas, dan pepohonan berbunga musiman menciptakan pemandangan di setiap musim. Pemandangan sakura dan azalea di musim semi atau daun merah di musim gugur yang terpantul di permukaan air begitu anggun, dan Anda dapat menghabiskan waktu tenang sambil berkeliling taman dengan santai. Inilah ruang yang menenangkan di desa pegunungan Akitakata.",
+  "quiz": "Di tepi kolam Taman Peringatan Wakunaga Mitsuyuki, pemandangan musim apa yang ingin Anda nikmati dengan santai?"
+ },
+ {
+  "id": "34-10158",
+  "desc": "Fasilitas bertema kagura (tarian sakral) dan pemandian air panas di daerah Midori, Kota Akitakata. Di area yang merekonstruksi suasana kota pemandian tempo dulu berjajar penginapan dan pemandian air panas, dan pertunjukan kagura digelar secara rutin di Kagura Dome khusus. Akitakata adalah tanah tempat kagura berkembang pesat, dan Anda akan terpukau oleh kostumnya yang gemerlap, tariannya yang gagah, serta lakon mendebarkan dengan ular raksasa yang menyemburkan api.",
+  "quiz": "Di antara lakon kagura yang dipentaskan di Desa Kagura Monzen Toji (Pertunjukan Kagura), apa lakon populer tentang penumpasan ular raksasa?"
+ },
+ {
+  "id": "34-10167",
+  "desc": "Dataran pasang surut di daerah Kirikushi, Kota Etajima. Etajima adalah pulau di Teluk Hiroshima yang juga dikenal sebagai daerah budi daya tiram. Saat air surut, muncul hamparan lumpur pasir yang luas dan ramai oleh orang yang mencari kerang. Daya tarik lainnya adalah bisa bermain dengan makhluk laut sambil mencari kepiting dan kerang kecil. Anda dapat bersantai di tepi pantai Laut Pedalaman Seto yang tenang.",
+  "quiz": "Jika mencari kerang di Dataran Pasang Surut Kirikushi, kerang jenis apa yang paling ingin Anda temukan?"
+ },
+ {
+  "id": "34-10170",
+  "desc": "Taman hutan di Kota Kecil Fuchu, bersebelahan dengan Kota Hiroshima, dengan jalur jalan kaki di sepanjang sungai pegunungan. Alam yang kaya masih bertahan di sini, sulit dipercaya letaknya begitu dekat dengan kota, dan aliran air yang jernih, air terjun kecil, serta hijaunya pepohonan menenangkan pengunjung. Anda dapat bermain air di musim panas dan menikmati daun musim gugur, dan taman ini akrab sebagai alam terdekat yang mudah dikunjungi.",
+  "quiz": "Jika berjalan di sepanjang sungai Taman Hutan Ngarai Mikumari, Anda ingin datang di musim daun hijau segar atau daun musim gugur?"
+ },
+ {
+  "id": "34-10172",
+  "desc": "Taman umum di dataran tinggi Kota Kecil Kaita, bersebelahan dengan Kota Hiroshima. Taman ini dilengkapi lapangan rumput yang luas, wahana bermain, dan fasilitas olahraga, serta ramai oleh keluarga setempat. Dari dataran tinggi, Anda dapat memandang kota Kaita hingga ke arah Teluk Hiroshima, dan berjalan-jalan sambil menikmati bunga musiman dan kehijauan terasa menyenangkan. Inilah tempat untuk menyegarkan diri dengan mudah dalam keseharian.",
+  "quiz": "Saat memandang kota dari dataran tinggi Taman Umum Kaita, pemandangan apa yang paling membekas di hati Anda?"
+ },
+ {
+  "id": "34-10176",
+  "desc": "Ngarai besar di Kota Kecil Akiota yang panjangnya lebih dari sepuluh kilometer dan ditetapkan sebagai Tempat Berpemandangan Indah Istimewa negara. Daya tarik seperti Air Terjun Sandan, Air Terjun Nidan, Sarutobi, dan Kurobuchi muncul silih berganti, dan khususnya di Kurobuchi Anda dapat menaiki perahu penyeberangan menyusuri lubuk yang dalam. Dikelilingi hutan purba, ngarai ini menampilkan keindahan yang memukau, baik di musim daun hijau segar maupun daun musim gugur.",
+  "quiz": "Di Kurobuchi, Ngarai Sandankyo, kendaraan apa yang bisa Anda naiki untuk menyeberangi lubuk berwarna hijau tua itu?"
+ },
+ {
+  "id": "34-10187",
+  "desc": "Upacara menanam padi yang diadakan setiap bulan Juni di daerah Mibu, Kota Kecil Kitahiroshima, dan terdaftar sebagai Warisan Budaya Takbenda UNESCO. Sapi-sapi berhias megah meratakan sawah, lalu para gadis penanam padi yang mengenakan kimono kasuri dan topi jerami menanam bibit mengikuti irama tabuhan genderang, seruling, dan lagu menanam padi. Inilah festival pedesaan yang penuh warna dan menggembirakan untuk memohon panen yang melimpah.",
+  "quiz": "Dalam Mibu no Hana Taue (Upacara Menanam Padi Berhias Bunga), apa sebutan untuk para perempuan berpakaian indah yang menanam bibit padi?"
+ },
+ {
+  "id": "34-10189",
+  "desc": "Puncak tertinggi di Pulau Osakikamijima, Kepulauan Geiyo. Dari menara pandang di puncak, terbentang panorama luas pulau-pulau besar dan kecil yang terapung di Laut Pedalaman Seto, dan pada hari cerah terlihat hingga barisan pegunungan Shikoku. Saat senja, siluet pulau-pulau mengapung di laut keemasan dengan keindahan yang membuat Anda terdiam. Kehidupan pulau yang bertumpu pada galangan kapal dan jeruk mikan juga terasa di sini.",
+  "quiz": "Saat memandang Laut Pedalaman Seto dari puncak Gunung Kannomine, kira-kira berapa pulau yang bisa Anda hitung?"
+ },
+ {
+  "id": "34-10191",
+  "desc": "Taman di Kota Kecil Sera yang dilengkapi kilang anggur. Sera terletak di dataran tinggi yang disebut Dataran Tinggi Sera, kota yang maju dalam budi daya buah dengan memanfaatkan perbedaan suhu siang dan malam serta wisata bunga. Di taman ini Anda dapat menikmati bunga musiman sekaligus mencicipi anggur (wine) dari buah anggur lokal dan produk khas lainnya. Anda bisa bersantai di tengah angin dataran tinggi yang segar.",
+  "quiz": "Di kilang anggur Taman Sera Yume (Kilang Anggur Sera), wine dari buah lokal apa yang ingin Anda cicipi?"
+ },
+ {
+  "id": "34-10192",
+  "desc": "Ngarai besar sepanjang sekitar 18 kilometer yang terukir di dataran batu kapur, membentang di Kota Kecil Jinsekikogen dan Kota Shobara. “Ondobashi”, jembatan alam raksasa hasil erosi sungai, adalah pemandangan yang langka bahkan di dunia dan ditetapkan sebagai Monumen Alam Nasional. Di Danau Shinryu, danau buatan, Anda dapat menaiki kapal wisata menyusuri ngarai yang diwarnai daun musim gugur dan menikmati panorama menakjubkan di setiap musim.",
+  "quiz": "Apa nama jembatan batu alam raksasa di Ngarai Taishakukyo yang terbentuk oleh erosi sungai?"
+ },
+ {
+  "id": "35-10001",
+  "desc": "Shimonoseki dikenal di seluruh Jepang sebagai “kampung halaman fuku” berkat banyaknya fugu (ikan buntal) yang ditangani di sini. Warga setempat terbiasa menyebutnya “fuku”, yang berbunyi sama dengan kata “keberuntungan”, untuk menghindari bunyi yang mirip kata “nasib buruk”. Fuku-sashi, irisan tipis yang ditata di piring besar menyerupai bunga krisan, begitu tipis hingga motif piring terlihat menembusnya. Di musim dingin, fuku dapat dinikmati dalam berbagai hidangan seperti hot pot fuku-chiri dan hire-zake (sake sirip).",
+  "quiz": "Demi membawa keberuntungan, warga Shimonoseki menyebut ikan fugu dengan nama apa?"
+ },
+ {
+  "id": "35-10010",
+  "desc": "Sumber air panas di pegunungan dekat Laut Hibikinada, daerah Toyoura, Kota Shimonoseki, yang dikenal sebagai tempat lahirnya hidangan terkenal “kawara soba”. Soba teh hijau disajikan di atas genteng yang dipanaskan, diberi daging sapi, telur dadar iris, rumput laut, lemon, dan parutan lobak pedas, lalu dicelup ke kuah hangat; hidangan ini wajib dicicipi saat berkunjung ke kota pemandian ini. Anda dapat bersantai di kota pemandian yang tenang ini.",
+  "quiz": "Hidangan khas apa yang disajikan di atas genteng panas dan berasal dari Onsen Kawatana?"
+ },
+ {
+  "id": "35-10015",
+  "desc": "Taman yang berpusat pada mercusuar di ujung barat laut Pulau Tsunoshima, daerah Hohoku, Kota Shimonoseki. Mercusuar Tsunoshima adalah mercusuar indah yang seluruhnya terbuat dari granit, dibangun pada zaman Meiji berdasarkan rancangan insinyur Inggris Brunton, dan pengunjung bisa naik hingga ke atas. Pulau ini dicapai dengan menyeberangi Jembatan Tsunoshima di atas laut biru kobalt, dan perjalanan bermobil di atasnya pun populer karena pemandangannya yang menakjubkan.",
+  "quiz": "Siapa insinyur Inggris yang merancang mercusuar di Taman Mercusuar Tsunoshima dan membangun banyak mercusuar di berbagai penjuru Jepang?"
+ },
+ {
+  "id": "35-10018",
+  "desc": "Sumber air panas di daerah Toyota, Kota Shimonoseki. Toyota diberkahi Sungai Koya yang jernih dan dikenal sebagai desa kunang-kunang, tempat kunang-kunang Genji menari-nari di awal musim panas. Berendam santai di tengah sawah yang damai dikelilingi gunung dan sungai akan menenangkan hati. Pada musim kunang-kunang, menikmati pemandian air panas sekaligus menyaksikan kunang-kunang sangat disarankan.",
+  "quiz": "Di daerah Toyota, tempat Onsen Nishiichi berada, makhluk apa yang memancarkan cahaya di tepi sungai pada malam awal musim panas?"
+ },
+ {
+  "id": "35-10020",
+  "desc": "Pulau kecil di Selat Kanmon yang nama resminya adalah Funashima. Pulau ini dikenal sebagai tempat duel antara Miyamoto Musashi dan Sasaki Kojiro pada awal zaman Edo, dan kemudian disebut Ganryu-jima berdasarkan nama aliran pedang Kojiro, “Ganryu”. Di pulau ini berdiri patung keduanya yang menggambarkan adegan duel, dan Anda dapat menyeberang dengan kapal dari Shimonoseki atau Moji untuk larut dalam romantika sejarah.",
+  "quiz": "Siapa pendekar pedang yang terkenal dengan teknik dua pedang dan konon berduel melawan Sasaki Kojiro di Pulau Ganryu-jima?"
+ },
+ {
+  "id": "35-10021",
+  "desc": "Sumber air panas di daerah Kikugawa, Kota Shimonoseki. Kikugawa terletak di bagian pedalaman Shimonoseki, kawasan tenang yang dikelilingi sawah dan pegunungan. Airnya bernuansa bersahaja, dan pemandian ini akrab sebagai bagian dari kehidupan sehari-hari warga setempat. Sedikit menjauh dari keramaian pesisir Shimonoseki, Anda dapat menikmati udara desa pegunungan sambil berendam dengan santai.",
+  "quiz": "Setelah menghangatkan diri di Onsen Kikugawa, hidangan khas apa yang ingin Anda cicipi di kota pedalaman Shimonoseki ini?"
+ },
+ {
+  "id": "35-10024",
+  "desc": "Kawasan pemandian air panas di pegunungan daerah Toyota, Kota Shimonoseki. Terletak di lingkungan tenang yang dikelilingi pegunungan, inilah desa pemandian yang damai dengan penginapan tersebar di sana-sini. Berendam santai di airnya yang terasa lembut licin di kulit dan menghabiskan waktu di tengah alam sungguh istimewa. Diberkahi alam yang kaya di daerah aliran Sungai Koya, lembahnya diwarnai hijau segar dan daun merah seiring pergantian musim.",
+  "quiz": "Di desa pemandian Onsen Ichinomata yang tenang, pemandangan apa yang ingin Anda nikmati setelah berendam?"
+ },
+ {
+  "id": "35-10025",
+  "desc": "Kuil Zen di kota kastil Chofu, yang aula Buddhanya dibangun pada zaman Kamakura dan ditetapkan sebagai Harta Nasional sebagai contoh representatif arsitektur gaya Zen. Kuil ini dikenal sebagai tempat Takasugi Shinsaku mengangkat senjata pada akhir zaman Edo, dan di halamannya berdiri patung Shinsaku di atas kuda. Kuil ini juga termasyhur dengan daun musim gugurnya; pada musim gugur, dari gerbang utama hingga aula Buddha diwarnai merah dan kuning.",
+  "quiz": "Siapa tokoh pejuang akhir zaman Edo yang mengangkat senjata di Kuil Kozan-ji dan mengubah arah Domain Choshu secara besar-besaran?"
+ },
+ {
+  "id": "35-10041",
+  "desc": "Ichinomiya (kuil utama) Provinsi Nagato di Ichinomiya Sumiyoshi, Kota Shimonoseki. Bangunan utamanya, yang dibangun oleh klan Ouchi pada zaman Muromachi, memiliki struktur tak biasa berupa sembilan bangunan kuil yang tersambung berdampingan, dan ditetapkan sebagai Harta Nasional. Sejak dahulu kuil ini dihormati sebagai dewa keselamatan di laut, dan halamannya yang dikelilingi hutan lebat diselimuti suasana khidmat.",
+  "quiz": "Klan penguasa militer dari Provinsi Suo manakah yang konon membangun bangunan utama Kuil Sumiyoshi (Shimonoseki) yang berstatus Harta Nasional pada zaman Muromachi?"
+ },
+ {
+  "id": "35-10050",
+  "desc": "Kuil Shinto di daerah Tako, Hohoku, Kota Shimonoseki, yang memuja Nakayama Tadamitsu, bangsawan istana pada akhir zaman Edo. Tadamitsu, yang bergabung dalam gerakan “hormati kaisar, usir orang asing”, kehilangan nyawanya di daerah ini ketika berlindung di Domain Choshu. Di kuil pegunungan yang tenang ini, pengunjung tak henti datang untuk mengenang kehidupan bangsawan muda yang melintasi zaman penuh gejolak itu.",
+  "quiz": "Siapa bangsawan istana yang dipuja di Kuil Nakayama dan bergabung dalam gerakan “hormati kaisar, usir orang asing” di akhir zaman Edo?"
+ },
+ {
+  "id": "35-10057",
+  "desc": "Danau buatan di daerah Toyota, Kota Shimonoseki, yang terbentuk oleh bendungan di Sungai Koya. Permukaan danau yang tenang dan dikelilingi gunung-gunung hijau berubah wajah setiap musim, dengan sakura di musim semi dan daun merah di musim gugur menghiasi tepiannya. Orang-orang datang untuk memancing, berperahu, dan berjalan-jalan di tepi danau, dan waktu berjalan pelan di sini. Di musim dingin, burung-burung air juga terlihat.",
+  "quiz": "Jika berjalan santai di tepi Danau Toyota, Anda ingin berkunjung di musim sakura atau musim daun gugur?"
+ },
+ {
+  "id": "35-10061",
+  "desc": "Sumber air panas di daerah Takibe, Hohoku, Kota Shimonoseki. Hohoku, di ujung barat Pulau Honshu yang menghadap Laut Hibikinada, dikenal dengan pemandangan pantai yang indah seperti Pulau Tsunoshima dan Pelabuhan Kottoi. Takibe adalah pusat kota ini, tempat Anda bisa menghangatkan tubuh dengan santai di pemandian yang dicintai warga setempat. Singgah saat pergi atau pulang dari berkendara ke Tsunoshima atau berwisata pantai juga sangat disarankan.",
+  "quiz": "Setelah menghangatkan diri di Onsen Takibe, tempat berpemandangan indah mana di pesisir Hohoku yang ingin Anda kunjungi berikutnya?"
+ },
+ {
+  "id": "35-10067",
+  "desc": "Sumber air panas di pegunungan daerah Toyoura, Kota Shimonoseki. Toyoura adalah kota yang menghadap Laut Hibikinada, diberkahi alam laut sekaligus pegunungan. Pemandian ini terletak di lingkungan desa pegunungan yang tenang, tempat Anda dapat berendam santai dikelilingi gemericik sungai dan hijaunya pepohonan. Bagaimana kalau berkeliling pemandian di Toyoura, bersama Onsen Kawatana yang terkenal dengan kawara soba-nya?",
+  "quiz": "Apa nama kawasan pemandian di Toyoura, sama seperti Onsen Okawachi, yang menjadi tempat lahirnya kawara soba?"
+ }
+]
