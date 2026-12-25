@@ -97,7 +97,7 @@
     "arr.descDefault": "Um recurso turístico em {place}.",
     "arr.quizDefault": "Qual é o destaque de {name}? Conte o seu favorito!",
     "share.title": "Click Trip",
-    "share.text": "[Click Trip] Cheguei a {name} ({pref})!\nP. {quiz}\nSabe a resposta? Me conte! #ClickTrip",
+    "share.text": "[Click Trip] Cheguei a {name} ({pref})!\nP. {quiz}\nSabe a resposta? Me conte! #ClickTrip #techgym",
     "share.dialog": "Pergunte a resposta aos amigos",
     "share.copied": "Texto copiado para compartilhar",
     "share.copyFail": "Não foi possível copiar",

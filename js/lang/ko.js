@@ -98,7 +98,7 @@
     "arr.descDefault": "{place}에 있는 관광 자원입니다.",
     "arr.quizDefault": "{name}의 볼거리라면? 당신의 추천을 알려 주세요!",
     "share.title": "클릭트립",
-    "share.text": "[클릭트립] {name}({pref})에 도착!\nQ. {quiz}\n답을 알면 댓글로 알려 줘! #ClickTrip",
+    "share.text": "[클릭트립] {name}({pref})에 도착!\nQ. {quiz}\n답을 알면 댓글로 알려 줘! #ClickTrip #techgym",
     "share.dialog": "퀴즈 답을 친구에게 묻기",
     "share.copied": "공유할 문장을 복사했습니다",
     "share.copyFail": "복사하지 못했습니다",

@@ -97,7 +97,7 @@
     "arr.descDefault": "แหล่งท่องเที่ยวใน {place}",
     "arr.quizDefault": "จุดเด่นของ {name} คืออะไร? บอกเราหน่อย!",
     "share.title": "Click Trip",
-    "share.text": "[Click Trip] ถึง {name} ({pref}) แล้ว!\nQ. {quiz}\nรู้คำตอบไหม? ตอบมาบอกหน่อย! #ClickTrip",
+    "share.text": "[Click Trip] ถึง {name} ({pref}) แล้ว!\nQ. {quiz}\nรู้คำตอบไหม? ตอบมาบอกหน่อย! #ClickTrip #techgym",
     "share.dialog": "ถามคำตอบจากเพื่อนๆ",
     "share.copied": "คัดลอกข้อความสำหรับแชร์แล้ว",
     "share.copyFail": "คัดลอกไม่ได้",

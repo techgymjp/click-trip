@@ -97,7 +97,7 @@
     "arr.descDefault": "Sumber daya wisata di {place}.",
     "arr.quizDefault": "Apa daya tarik utama {name}? Ceritakan favoritmu!",
     "share.title": "Click Trip",
-    "share.text": "[Click Trip] Aku tiba di {name} ({pref})!\nT. {quiz}\nTahu jawabannya? Balas dan kasih tahu aku! #ClickTrip",
+    "share.text": "[Click Trip] Aku tiba di {name} ({pref})!\nT. {quiz}\nTahu jawabannya? Balas dan kasih tahu aku! #ClickTrip #techgym",
     "share.dialog": "Tanya jawabannya ke teman",
     "share.copied": "Teks untuk dibagikan sudah disalin",
     "share.copyFail": "Tidak bisa menyalin",

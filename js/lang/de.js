@@ -97,7 +97,7 @@
     "arr.descDefault": "Eine Sehenswürdigkeit in {place}.",
     "arr.quizDefault": "Was ist das Highlight von {name}? Verrate uns deinen Favoriten!",
     "share.title": "Click Trip",
-    "share.text": "[Click Trip] Ich bin in {name} ({pref}) angekommen!\nF. {quiz}\nKennst du die Antwort? Schreib sie mir! #ClickTrip",
+    "share.text": "[Click Trip] Ich bin in {name} ({pref}) angekommen!\nF. {quiz}\nKennst du die Antwort? Schreib sie mir! #ClickTrip #techgym",
     "share.dialog": "Freunde nach der Antwort fragen",
     "share.copied": "Text zum Teilen kopiert",
     "share.copyFail": "Kopieren fehlgeschlagen",

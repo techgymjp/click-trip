@@ -80,7 +80,7 @@
     'arr.descDefault': '{place}にある観光資源です。',
     'arr.quizDefault': '{name}の見どころといえば？ あなたのおすすめを教えてください！',
     'share.title': 'クリックトリップ',
-    'share.text': '【クリックトリップ】{name}（{pref}）に到着！\nQ. {quiz}\n答え、知っていたらリプで教えて！ #クリックトリップ',
+    'share.text': '【クリックトリップ】{name}（{pref}）に到着！\nQ. {quiz}\n答え、知っていたらリプで教えて！ #クリックトリップ #techgym',
     'share.dialog': 'クイズの答えをみんなに聞く',
     'share.copied': '共有用の文章をコピーしました',
     'share.copyFail': 'コピーできませんでした',

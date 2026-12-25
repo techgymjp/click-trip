@@ -97,7 +97,7 @@
     "arr.descDefault": "Một điểm du lịch ở {place}.",
     "arr.quizDefault": "Điểm hấp dẫn nhất của {name} là gì? Hãy kể cho chúng tôi nhé!",
     "share.title": "Click Trip",
-    "share.text": "[Click Trip] Mình đã đến {name} ({pref})!\nH. {quiz}\nBiết đáp án thì trả lời mình nhé! #ClickTrip",
+    "share.text": "[Click Trip] Mình đã đến {name} ({pref})!\nH. {quiz}\nBiết đáp án thì trả lời mình nhé! #ClickTrip #techgym",
     "share.dialog": "Hỏi bạn bè đáp án",
     "share.copied": "Đã sao chép nội dung để chia sẻ",
     "share.copyFail": "Không thể sao chép",

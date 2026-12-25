@@ -536,8 +536,8 @@
   function shareText(s) {
     return t('share.text', { name: I18N.spot.name(s), pref: I18N.spot.pref(s), quiz: I18N.spot.quiz(s) || t('arr.quizDefault', { name: I18N.spot.name(s) }) });
   }
-  // 共有するのはゲームの紹介記事（遊び方とゲームへの入口がある）
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-click-trip/';
+  // 共有するのは Web 版のゲーム（GitHub Pages）。開けばすぐ遊べる
+  const SHARE_URL = 'https://techgymjp.github.io/click-trip/';
   const pageUrl = () => SHARE_URL;
 
   // ------------------------------------------------------------------

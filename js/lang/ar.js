@@ -97,7 +97,7 @@
     "arr.descDefault": "معلم سياحي في {place}.",
     "arr.quizDefault": "ما أبرز ما يميز {name}؟ أخبرنا بما تفضله!",
     "share.title": "Click Trip",
-    "share.text": "[Click Trip] وصلت إلى {name} ({pref})!\nس. {quiz}\nهل تعرف الجواب؟ أخبرني في الرد! #ClickTrip",
+    "share.text": "[Click Trip] وصلت إلى {name} ({pref})!\nس. {quiz}\nهل تعرف الجواب؟ أخبرني في الرد! #ClickTrip #techgym",
     "share.dialog": "اسأل أصدقاءك عن الجواب",
     "share.copied": "تم نسخ نص المشاركة",
     "share.copyFail": "تعذّر النسخ",

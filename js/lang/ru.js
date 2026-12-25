@@ -98,7 +98,7 @@
     "arr.descDefault": "Туристический объект: {place}.",
     "arr.quizDefault": "Чем больше всего интересно место «{name}»? Расскажите о своём любимом!",
     "share.title": "Click Trip",
-    "share.text": "[Click Trip] Я прибыл в {name} ({pref})!\nВ. {quiz}\nЗнаете ответ? Напишите мне! #ClickTrip",
+    "share.text": "[Click Trip] Я прибыл в {name} ({pref})!\nВ. {quiz}\nЗнаете ответ? Напишите мне! #ClickTrip #techgym",
     "share.dialog": "Спросить ответ у друзей",
     "share.copied": "Текст для публикации скопирован",
     "share.copyFail": "Не удалось скопировать",

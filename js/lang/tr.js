@@ -98,7 +98,7 @@
     "arr.descDefault": "{place} bölgesinde bir turistik yer.",
     "arr.quizDefault": "{name} için en güzel yer neresi? Favorini bize anlat!",
     "share.title": "Click Trip",
-    "share.text": "[Click Trip] {name} ({pref}) yerine vardım!\nS. {quiz}\nCevabı biliyor musun? Yanıtla, söyle! #ClickTrip",
+    "share.text": "[Click Trip] {name} ({pref}) yerine vardım!\nS. {quiz}\nCevabı biliyor musun? Yanıtla, söyle! #ClickTrip #techgym",
     "share.dialog": "Cevabı arkadaşlarına sor",
     "share.copied": "Paylaşılacak metin kopyalandı",
     "share.copyFail": "Kopyalanamadı",

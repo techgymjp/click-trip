@@ -98,7 +98,7 @@
     "arr.descDefault": "位於{place}的觀光資源。",
     "arr.quizDefault": "說到{name}的看點是什麼？告訴我們你的推薦！",
     "share.title": "Click Trip",
-    "share.text": "【Click Trip】抵達{name}（{pref}）！\nQ. {quiz}\n知道答案的話請回覆告訴我！ #ClickTrip",
+    "share.text": "【Click Trip】抵達{name}（{pref}）！\nQ. {quiz}\n知道答案的話請回覆告訴我！ #ClickTrip #techgym",
     "share.dialog": "向大家徵求猜謎答案",
     "share.copied": "已複製分享用的文字",
     "share.copyFail": "無法複製",

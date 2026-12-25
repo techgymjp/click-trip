@@ -79,7 +79,7 @@
     'arr.descDefault': 'A tourism resource in {place}.',
     'arr.quizDefault': 'What is the highlight of {name}? Tell us your favorite!',
     'share.title': 'Click Trip',
-    'share.text': '[Click Trip] I arrived at {name} ({pref})!\nQ. {quiz}\nKnow the answer? Reply and tell me! #ClickTrip',
+    'share.text': '[Click Trip] I arrived at {name} ({pref})!\nQ. {quiz}\nKnow the answer? Reply and tell me! #ClickTrip #techgym',
     'share.dialog': 'Ask friends for the answer',
     'share.copied': 'Copied the text to share',
     'share.copyFail': 'Could not copy',
