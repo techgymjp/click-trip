@@ -9,6 +9,8 @@ for (const item of ['index.html', 'css', 'js', 'icon.svg']) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
 }
+// SNS でシェアしたときのカード画像は Web 版だけに置く
+if (process.env.APP_BUILD !== '1') fs.copyFileSync(path.join(root, 'ogp.jpg'), path.join(out, 'ogp.jpg'));
 // 観光地データはゲームが読む spots.json だけを同梱する（spots_base.json はデータ作成用）
 fs.mkdirSync(path.join(out, 'data'), { recursive: true });
 fs.copyFileSync(path.join(root, 'data', 'spots.json'), path.join(out, 'data', 'spots.json'));
